@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-25",
+  "assets": 411,
+  "by_kind": {
+    "music": 91,
+    "sfx": 310,
+    "meme": 6,
+    "transition": 4
+  },
+  "all_checksums": true,
+  "all_probed": true,
+  "all_strict_decode": true,
+  "seconds": 52.7,
+  "network_during_render": false,
+  "paid_services": false,
+  "human_listening": false
+}

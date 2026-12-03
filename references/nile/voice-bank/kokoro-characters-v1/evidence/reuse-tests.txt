@@ -1,0 +1,11 @@
+test_changed_voice_asset_rejected_before_adapter (test_speak.CharacterSpeakTests.test_changed_voice_asset_rejected_before_adapter) ... ok
+test_indonesian_rejected_before_adapter (test_speak.CharacterSpeakTests.test_indonesian_rejected_before_adapter) ... ok
+test_language_required_for_generation (test_speak.CharacterSpeakTests.test_language_required_for_generation) ... ok
+test_list_does_not_invoke_adapter (test_speak.CharacterSpeakTests.test_list_does_not_invoke_adapter) ... ok
+test_profile_delegates_to_checked_adapter (test_speak.CharacterSpeakTests.test_profile_delegates_to_checked_adapter) ... ok
+test_unknown_profile_rejected_before_adapter (test_speak.CharacterSpeakTests.test_unknown_profile_rejected_before_adapter) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK

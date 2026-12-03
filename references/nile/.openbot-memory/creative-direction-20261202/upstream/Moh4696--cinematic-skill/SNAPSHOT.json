@@ -1,0 +1,53 @@
+{
+  "repository": "Moh4696/cinematic-skill",
+  "commit": "bf435561c6203f90f971300efe952b68b5ec3417",
+  "kind": "documentation-only study snapshot; not an executable or runtime installation",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9e22b0b3fd03d4b2c0e696c055c1d920af9a40e33eed82878844f018610e7102",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha256": "84fce43de49bd40641ff92eed4432edfdfa4b312bbc6ecc18da572d763470f6a",
+      "bytes": 7176
+    },
+    {
+      "path": "skills/cinematic-film/SKILL.md",
+      "sha256": "507be652654aa4e1ccb4aa508fab73ca9f2a718a9779b940a5081b62aeb5ad12",
+      "bytes": 9607
+    },
+    {
+      "path": "skills/cinematic-film/references/archive.md",
+      "sha256": "7d581c3dc53905da1bd04ba5b211f469020713de721c131ac31dba678b55f2bb",
+      "bytes": 5087
+    },
+    {
+      "path": "skills/cinematic-film/references/film.md",
+      "sha256": "695bd4f06a5049721c47d94582793cf39eb60d1d31c51fb238bea05d8c24f930",
+      "bytes": 8043
+    },
+    {
+      "path": "skills/cinematic-film/references/performance.md",
+      "sha256": "62d3d915dfcbb0f94e852e5a82faa985463d12b7cf3cda91cbb4432b9e972b61",
+      "bytes": 2884
+    },
+    {
+      "path": "skills/cinematic-film/references/sound.md",
+      "sha256": "781a2ac4b16324cd83213685611dd35786c95c1d7fb60accba4e63ac3ccaaa1c",
+      "bytes": 2659
+    },
+    {
+      "path": "skills/cinematic-film/references/story.md",
+      "sha256": "47f4da91e91ef094bee81dd6dd622936cf5144be2535db68d7bd5fce83c2b74e",
+      "bytes": 4997
+    },
+    {
+      "path": "skills/cinematic-film/references/voice.md",
+      "sha256": "558b319acb4d49cba0baf1b62dc8bbda1c509402efc5d8142cfea87625bb17f3",
+      "bytes": 2993
+    }
+  ],
+  "bytes": 44511
+}

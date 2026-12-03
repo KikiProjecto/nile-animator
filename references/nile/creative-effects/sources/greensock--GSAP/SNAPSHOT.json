@@ -1,0 +1,913 @@
+{
+  "repository": "greensock/GSAP",
+  "commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "url": "https://github.com/greensock/GSAP",
+  "captured_at": "2026-12-03T09:11:05.861986+00:00",
+  "archive_url": "https://codeload.github.com/greensock/GSAP/tar.gz/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "archive_sha256": "e11dbde38e1068ca1d02539cb3efc7f2be09fd6cedbab6c5f3d59ac56ed937a5",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "e7ec355a07c394390a730f8d2bc570079d4402ac271c148b7d35727890cc5106",
+      "bytes": 260
+    },
+    {
+      "path": "README.md",
+      "sha256": "af5842848530b4f645a822a08813c52789982e1d895189f0b3faeb034070225e",
+      "bytes": 6140
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "5f847cb9f6362062af4e3361bcccf7d2e5e19479dd7db9315b2177372d25b8be",
+      "bytes": 274
+    },
+    {
+      "path": "esm/CSSPlugin.js",
+      "sha256": "6afa874c23bb783a5f7dfac7f3ae22b72758b2d78c083e10faa1cbee406b0c36",
+      "bytes": 65156
+    },
+    {
+      "path": "esm/CSSRulePlugin.js",
+      "sha256": "5401c3f15ffe88d3a4707ea128b48f73220134c18eda1024f588fb6fa266940a",
+      "bytes": 3469
+    },
+    {
+      "path": "esm/CustomBounce.js",
+      "sha256": "5e446128ed407d7e4236e5e75f2efb3b5d6374c3ec7c9fc5863dae09559e5692",
+      "bytes": 4372
+    },
+    {
+      "path": "esm/CustomEase.js",
+      "sha256": "e1c03ebbb2857826f0fe4fccd764581ef43431a9835dff08724c799ea472740e",
+      "bytes": 11367
+    },
+    {
+      "path": "esm/CustomWiggle.js",
+      "sha256": "b6c00644f1f40b865d546455d52ca91bce9ff95e736a1dba63d9705c2207d03a",
+      "bytes": 4567
+    },
+    {
+      "path": "esm/Draggable.js",
+      "sha256": "ca235da2cf3c4941c195153fb02e1e81c97ec263bd39c7098eb4bd39b4b0fa0f",
+      "bytes": 101074
+    },
+    {
+      "path": "esm/DrawSVGPlugin.js",
+      "sha256": "2fa4f11bf233f1eb7fcf49276d3f32d9de7df2cab9164e85bc22a746e0dd6042",
+      "bytes": 10715
+    },
+    {
+      "path": "esm/EasePack.js",
+      "sha256": "632d5b0ea9dabf79b05fa8be78043596ee4b7a53422a0c6786896ab53a239546",
+      "bytes": 5278
+    },
+    {
+      "path": "esm/EaselPlugin.js",
+      "sha256": "d5764018f921c484a04a9e159d296cacb3c79c6681e5554fe35c9a3b0829fc85",
+      "bytes": 8713
+    },
+    {
+      "path": "esm/Flip.js",
+      "sha256": "4fb07975c07139e7724b59a977e243ef7554ea06774754811e6bc480ca3f0152",
+      "bytes": 49203
+    },
+    {
+      "path": "esm/GSDevTools.js",
+      "sha256": "b0fdd2c75eeb6784ecf17b69735a94c0186dc0ea61710c5d018dd0db1e1f521b",
+      "bytes": 62465
+    },
+    {
+      "path": "esm/InertiaPlugin.js",
+      "sha256": "be67a418e8fcdb2891b944528cc52412dfdfaaeb5b9171366fb80cc3ad499472",
+      "bytes": 16191
+    },
+    {
+      "path": "esm/MorphSVGPlugin.js",
+      "sha256": "4fb5f48e9763cc0bea3dfd57e25494812979d38ae621e67fd83ec290aaa7a16d",
+      "bytes": 38174
+    },
+    {
+      "path": "esm/MotionPathHelper.js",
+      "sha256": "ffa8a5a0b8011d42b8150256820e7d1538b76e46ebc1a0060223073905063320",
+      "bytes": 11817
+    },
+    {
+      "path": "esm/MotionPathPlugin.js",
+      "sha256": "9c205a8965d932b12dcdfba82d4d8f1ec6221207da08541a203e7b33ab3a268d",
+      "bytes": 12485
+    },
+    {
+      "path": "esm/Observer.js",
+      "sha256": "c452c4663239849fea4d4a5cd71735d601abbf014bd0449a78267b8675894c69",
+      "bytes": 26322
+    },
+    {
+      "path": "esm/Physics2DPlugin.js",
+      "sha256": "9a864e0862061bce140f75b50a4c5c06deb623ac6fa21454d9df0650c6ecbc96",
+      "bytes": 4950
+    },
+    {
+      "path": "esm/PhysicsPropsPlugin.js",
+      "sha256": "7eef0b2ff082d61285393cbd4eb6f5e09c41c62dbdcdae443d76eea3220b864e",
+      "bytes": 4825
+    },
+    {
+      "path": "esm/PixiPlugin.js",
+      "sha256": "000c730f220c5a8e6ad01592c4165926188ac1d36edd4a2355f4ef98eabb446d",
+      "bytes": 15319
+    },
+    {
+      "path": "esm/ScrambleTextPlugin.js",
+      "sha256": "d55005a34525f6557192a6d603e809d6a9a2dc2b686f1ab54412aeaef3de73cb",
+      "bytes": 8392
+    },
+    {
+      "path": "esm/ScrollSmoother.js",
+      "sha256": "962ae35fff9103185784e66777ba2be212a7771dd2ea795bbd4c44db0c3e341a",
+      "bytes": 40957
+    },
+    {
+      "path": "esm/ScrollToPlugin.js",
+      "sha256": "28e22fa3c4d138cad931c182cbc2323a3781c79c8c430d62bf55810c25971afb",
+      "bytes": 9111
+    },
+    {
+      "path": "esm/ScrollTrigger.js",
+      "sha256": "23d049402bab9adfa2239c69515be99832df61a68f4a1895430905e37cb13407",
+      "bytes": 113247
+    },
+    {
+      "path": "esm/SplitText.js",
+      "sha256": "61492fbbeca1f5cb6e966fb1ea32d0619cde5b6b42c612560dc25cb928210702",
+      "bytes": 17830
+    },
+    {
+      "path": "esm/TextPlugin.js",
+      "sha256": "808fed83110e528f5049a8472c7fd2f54196acbf97ec36b8ed089f13fe5a3c89",
+      "bytes": 4660
+    },
+    {
+      "path": "esm/all.js",
+      "sha256": "4a95a34c57663c4eb972968a5e535dd7d5abe8acdd5a2b45a57826778172e715",
+      "bytes": 1503
+    },
+    {
+      "path": "esm/gsap-core.js",
+      "sha256": "731756fb6a7cae2fa6878ac15a3030a4c2721c1c1b3f1c909431066eb4deef55",
+      "bytes": 172615
+    },
+    {
+      "path": "esm/index.js",
+      "sha256": "070038235ba75ec2186d054ebd83ae94e6de6a971f5d3f3d6cd1037551f94faa",
+      "bytes": 664
+    },
+    {
+      "path": "esm/utils/PathEditor.js",
+      "sha256": "6b67a99d2869a0e1cceb612c53dc7903049e51bc73af5a4826237b9f9cea3db7",
+      "bytes": 54966
+    },
+    {
+      "path": "esm/utils/VelocityTracker.js",
+      "sha256": "8ae4a2d6f8bda48d49a06b4ee52f8bb829cee3b930f582dc91eee87c6eb950e2",
+      "bytes": 6570
+    },
+    {
+      "path": "esm/utils/matrix.js",
+      "sha256": "4fa3d35d82f62bd86bb78e2f0e51dc330d09b9f0e05d1baf9fcb94ef058fcc02",
+      "bytes": 15372
+    },
+    {
+      "path": "esm/utils/paths.js",
+      "sha256": "3c6a590fb933e88e91e45de83c876c0e3f64b3f5b467831611767fdf1c42efa6",
+      "bytes": 53069
+    },
+    {
+      "path": "esm/utils/strings.js",
+      "sha256": "404f9caf1e84f5db028db556cbb1ba51570c26dd232e2fb8e585fe999db84bdf",
+      "bytes": 10428
+    },
+    {
+      "path": "package.json",
+      "sha256": "c836335f3d9111047da58b56a1e0ef7108df035a1940ae169abbbcbe19eaec37",
+      "bytes": 2255
+    },
+    {
+      "path": "src/CSSPlugin.js",
+      "sha256": "037a95cdc8e4d9ea780aadebab9d8a39e86061750f916250908f1f49785a2cce",
+      "bytes": 59818
+    },
+    {
+      "path": "src/CSSRulePlugin.js",
+      "sha256": "69615c6c2220ff010038b43ba65967379d02251cfc493f4337bda09d785bb985",
+      "bytes": 3055
+    },
+    {
+      "path": "src/CustomBounce.js",
+      "sha256": "1a33749989bf9fd6be3ef79953947cf454d959c24f1f51c53018fd426236be37",
+      "bytes": 3939
+    },
+    {
+      "path": "src/CustomEase.js",
+      "sha256": "669b8ce9165ce3c0296b2f53ab58f7eaa335ca6bd630a5f9535cfc456948763d",
+      "bytes": 9988
+    },
+    {
+      "path": "src/CustomWiggle.js",
+      "sha256": "1a2ab5c74eabf5c01f50314f9f7abcd60c7d22b8fc015ea4cce969d37af4ae81",
+      "bytes": 4043
+    },
+    {
+      "path": "src/Draggable.js",
+      "sha256": "722d43cc7fad8d37a6e73784fea64a66215f402d37d25ae1eff3c06bd222b6bf",
+      "bytes": 90405
+    },
+    {
+      "path": "src/DrawSVGPlugin.js",
+      "sha256": "4461daef172009b0660e1438c12e27150407a0acfd95a5bdd27ff370a603716f",
+      "bytes": 9629
+    },
+    {
+      "path": "src/EasePack.js",
+      "sha256": "a2722da59bc9a22f6ff5dbc43355ced1b848ad440a7ead870d63cd5476c5a992",
+      "bytes": 4743
+    },
+    {
+      "path": "src/EaselPlugin.js",
+      "sha256": "99a636a2a8ec4b7ddd73ed58fc40172dd7b068cc12cd43176279f2050b4354e4",
+      "bytes": 7948
+    },
+    {
+      "path": "src/Flip.js",
+      "sha256": "2aaa3468421529de71fb722b71117a27c75c20ad8682de93dc0acdc93e0b6718",
+      "bytes": 41063
+    },
+    {
+      "path": "src/GSDevTools.js",
+      "sha256": "677d05eefd29cd33495bf16589bd0b812e2fba3b42baab37fa38c6b5d7b1508e",
+      "bytes": 58359
+    },
+    {
+      "path": "src/InertiaPlugin.js",
+      "sha256": "0a542697e9a4862bec90e49bfeb5cce8f3bf7eb043f6cd0c6a768af2991ea91f",
+      "bytes": 14341
+    },
+    {
+      "path": "src/MorphSVGPlugin.js",
+      "sha256": "55003b179bd9a9c0221faf19cb6921c04c1bcddf71cbad4215ec511c28b3bb87",
+      "bytes": 34159
+    },
+    {
+      "path": "src/MotionPathHelper.js",
+      "sha256": "98d5980e2c6fea05738ad02ae12aa3c75e07fc2c883cc25b3cf34c932d7fef12",
+      "bytes": 10212
+    },
+    {
+      "path": "src/MotionPathPlugin.js",
+      "sha256": "7e12f578f4609b2f62040f536f905595a0eae00846beb4dd79c400de9fdff3ea",
+      "bytes": 10890
+    },
+    {
+      "path": "src/Observer.js",
+      "sha256": "afcd3b6588b7e751a3d087ddc16d6123f55b0260132cb62a410d9c74eba10c4b",
+      "bytes": 21922
+    },
+    {
+      "path": "src/Physics2DPlugin.js",
+      "sha256": "95977e7eae42da5f2833acce6ae65950af90b4dab8f17594011a2f0a15037032",
+      "bytes": 4293
+    },
+    {
+      "path": "src/PhysicsPropsPlugin.js",
+      "sha256": "b46759a79d6c6f443afebbfe491c50c1a8de940741cdd836a2f6c26517bc6b87",
+      "bytes": 4113
+    },
+    {
+      "path": "src/PixiPlugin.js",
+      "sha256": "69f371438a1ce5eb7f985bd41cb844993d6a0a5f3eddefec4107fa723529c335",
+      "bytes": 13745
+    },
+    {
+      "path": "src/ScrambleTextPlugin.js",
+      "sha256": "0eaa5bbf6d0ef44b6e5c749359643bb08bde9c5babd4de600ea4f9aafae1a285",
+      "bytes": 7182
+    },
+    {
+      "path": "src/ScrollSmoother.js",
+      "sha256": "c6a57b49020f1e43cb63a27c8f0cd56c6a328be3a1d040c8707175188793f089",
+      "bytes": 34904
+    },
+    {
+      "path": "src/ScrollToPlugin.js",
+      "sha256": "2639669343339f3d3063a7cdd902d273a3b704deb52a0bc13b3cefa08168b10c",
+      "bytes": 8113
+    },
+    {
+      "path": "src/ScrollTrigger.js",
+      "sha256": "47e9f265e6920bcd3e5fdb8aedbab706465a1706ad30c9c66cc2e26b9826e1fc",
+      "bytes": 100974
+    },
+    {
+      "path": "src/SplitText.js",
+      "sha256": "61492fbbeca1f5cb6e966fb1ea32d0619cde5b6b42c612560dc25cb928210702",
+      "bytes": 17830
+    },
+    {
+      "path": "src/SplitText.ts",
+      "sha256": "bd8d075bc334d24fdbd560f455a1c1d042735f936519bab006df0abf136a1a93",
+      "bytes": 26318
+    },
+    {
+      "path": "src/TextPlugin.js",
+      "sha256": "29a957b1eed5aaf9631392e59879e3b94085628b65d2403934193d08bb79c3d9",
+      "bytes": 3936
+    },
+    {
+      "path": "src/all.js",
+      "sha256": "4c526a2636c2c991ea34c1571c92601c661ceb5f9e15fa367e927ab37da72cca",
+      "bytes": 1505
+    },
+    {
+      "path": "src/gsap-core.js",
+      "sha256": "565632d859bd1197fdb3c147a58c76b0b38b690fa055132dfcc71b2ecbfbbc4d",
+      "bytes": 151850
+    },
+    {
+      "path": "src/index.js",
+      "sha256": "42762da509bffc6d759e694ccbd88e8451c031835592f915dc86bb0b14e9406a",
+      "bytes": 690
+    },
+    {
+      "path": "src/utils/PathEditor.js",
+      "sha256": "1cb11ec5134b1c93822302119d43db0a55521f980a9c1a9cf0bd13a529a14c8b",
+      "bytes": 48399
+    },
+    {
+      "path": "src/utils/VelocityTracker.js",
+      "sha256": "94ce58e8e0c5d35412a9765fae02d909a311a0b550feaa27fb2ae282ba2d10ae",
+      "bytes": 5532
+    },
+    {
+      "path": "src/utils/matrix.js",
+      "sha256": "6cac82d8f74a362dc5627dbaf043dab5d9860b30b93c361ff547d0d82f6c969f",
+      "bytes": 13713
+    },
+    {
+      "path": "src/utils/paths.js",
+      "sha256": "f6c53f2c43feecad12b05ed31407458533baad04e1cb482d1da1d3750d17fa95",
+      "bytes": 49315
+    },
+    {
+      "path": "src/utils/strings.js",
+      "sha256": "2e07fcb8f5a424467ac18cdf87e76747d7f07a4097ae71ab9e8cfcc97edb9192",
+      "bytes": 10263
+    },
+    {
+      "path": "types/animation.d.ts",
+      "sha256": "0e98bdca6b2f656ff783eccb891ad5b18b5e39d36a231b94bb407f46185a035f",
+      "bytes": 18219
+    },
+    {
+      "path": "types/css-plugin.d.ts",
+      "sha256": "033cc8d0cf4529bc62746a9a026e43454f06f86d560b533e2726e677caf43c5f",
+      "bytes": 16896
+    },
+    {
+      "path": "types/css-rule-plugin.d.ts",
+      "sha256": "56ed2fc77c5587ed572b52c0c679ab284a84254875628d39d63a1ad84aa47993",
+      "bytes": 1983
+    },
+    {
+      "path": "types/custom-bounce.d.ts",
+      "sha256": "2b8241ee9d522539245316c7d9efba3a7f7fb67e89edb6b8375841c5204323c1",
+      "bytes": 948
+    },
+    {
+      "path": "types/custom-ease.d.ts",
+      "sha256": "6dc855128df7aa80c5d937b26d853ec76375b9be022c8476735a82bcb205b582",
+      "bytes": 1377
+    },
+    {
+      "path": "types/custom-wiggle.d.ts",
+      "sha256": "2e38adf1d08fed1932323468c084f22f3b0ff96da903c213a52dce96e7c5314c",
+      "bytes": 1003
+    },
+    {
+      "path": "types/draggable.d.ts",
+      "sha256": "da04a353ae1f194880392596c1c65bd16039d7cb7d8c95394c8cc833bbeb5600",
+      "bytes": 12410
+    },
+    {
+      "path": "types/draw-svg-plugin.d.ts",
+      "sha256": "7f0b457714a6a7dc40d51506cf9e5ab38aec893d78d10dc853d51e4ece6c8a86",
+      "bytes": 2336
+    },
+    {
+      "path": "types/ease.d.ts",
+      "sha256": "42dc1c1fb9a082bfc981edb18b50e12f7fda5009a15468ef6e6f939e86300fbd",
+      "bytes": 4269
+    },
+    {
+      "path": "types/easel-plugin.d.ts",
+      "sha256": "4b36ac8539e453915ead7ddf25653d6a7691e6dac52003372c12244965480df2",
+      "bytes": 1461
+    },
+    {
+      "path": "types/flip.d.ts",
+      "sha256": "b98109e756e7e1adf0f305b3f1e9d65a40da0c71ec6d23ffddd9c0ea75cb312a",
+      "bytes": 14909
+    },
+    {
+      "path": "types/gs-dev-tools.d.ts",
+      "sha256": "b3bee285d6a28772aba2633b6bcd9cd53a517f7a4862cf7893197222e73cfddc",
+      "bytes": 2504
+    },
+    {
+      "path": "types/gsap-core.d.ts",
+      "sha256": "f699d663c17e6bad3d2860b6e03a09c79afc248d159e6f1cc1594b2489cc4e89",
+      "bytes": 20490
+    },
+    {
+      "path": "types/gsap-plugins.d.ts",
+      "sha256": "df847b79539e069a4eb66ae44ec8ea06f44daedd50ee5cec5a0042ef61357075",
+      "bytes": 2803
+    },
+    {
+      "path": "types/gsap-utils.d.ts",
+      "sha256": "28d03f63a7a5931c8225059693c41a102b52b8e39ca2a034bca11df726d06fda",
+      "bytes": 17238
+    },
+    {
+      "path": "types/index.d.ts",
+      "sha256": "baace3d380a208ebd640bdfdb70748ca60fbaead011b4a92900abf334188f6cd",
+      "bytes": 3819
+    },
+    {
+      "path": "types/inertia-plugin.d.ts",
+      "sha256": "f98e2b5fcf96686f2432d1823f195a2ad443762006d7fbda7b4d8d25efd0e384",
+      "bytes": 2779
+    },
+    {
+      "path": "types/morph-svg-plugin.d.ts",
+      "sha256": "8eeda691db0698ca770856d927239447d077a37e0e244e0f60e882f46961067c",
+      "bytes": 4552
+    },
+    {
+      "path": "types/motion-path-helper.d.ts",
+      "sha256": "5dabdd06cdb220b33a81312a965f8cab510044ccc522dfac4704baf7ae8aaa79",
+      "bytes": 3263
+    },
+    {
+      "path": "types/motion-path-plugin.d.ts",
+      "sha256": "598710556d7994badb8c5c72d65a602121488d233b70e1c1318faf476a3a76d6",
+      "bytes": 10329
+    },
+    {
+      "path": "types/observer.d.ts",
+      "sha256": "29c8673e8a6fe0116035c345438591056032a76cad5744c81b5feb039d26789a",
+      "bytes": 5403
+    },
+    {
+      "path": "types/physics-2d-plugin.d.ts",
+      "sha256": "9569b7fdc41e43e971cdd193685b085d682a3f2c7243c9a41360521cb21265fa",
+      "bytes": 1834
+    },
+    {
+      "path": "types/physics-props-plugin.d.ts",
+      "sha256": "a66a81b1b7e9582442c41807d62a7baee789e65a8ce6951e6a0b2553a94859a1",
+      "bytes": 1860
+    },
+    {
+      "path": "types/pixi-plugin.d.ts",
+      "sha256": "f4a2170e218a95ea4352470799614733e6ac9576e9f2d10b57a986dc26763936",
+      "bytes": 3385
+    },
+    {
+      "path": "types/scramble-text-plugin.d.ts",
+      "sha256": "1eb62bccdb763ded6f74a2ccd5eb939e3d63fc2a25677409d9c45bd982dec75e",
+      "bytes": 1924
+    },
+    {
+      "path": "types/scroll-smoother.d.ts",
+      "sha256": "8f54dfac75c73a9e55bb938d2dab1b48fb6fa8fc677dc7a21c3f90e92dae38b0",
+      "bytes": 11828
+    },
+    {
+      "path": "types/scroll-to-plugin.d.ts",
+      "sha256": "4bcb4739ebaa38c7c8bb85a5b40971ab83809c6f1f217e4d26c4418d9b9b07ad",
+      "bytes": 2792
+    },
+    {
+      "path": "types/scroll-trigger.d.ts",
+      "sha256": "f4f9f2b412304f6a4664dd395380965e704a66d10490ac990c398691e7c69823",
+      "bytes": 27225
+    },
+    {
+      "path": "types/split-text.d.ts",
+      "sha256": "d48c79e8502a2fb6274d2f41e12fbf5e3c51e53e770994af88b42bf0c53333f0",
+      "bytes": 3158
+    },
+    {
+      "path": "types/text-plugin.d.ts",
+      "sha256": "3bac8c62839badb7cf43d2a507d8df73e61a5313bb6bf0eb0e373b51b1d94e1b",
+      "bytes": 1613
+    },
+    {
+      "path": "types/timeline.d.ts",
+      "sha256": "5d94554e80c2392a2b51be4baad4619268158eccb18d23e5d7107849bc409485",
+      "bytes": 17005
+    },
+    {
+      "path": "types/tween.d.ts",
+      "sha256": "ceb1a78b91d40a8cef51b498546780d8842cd42811597af2c5584fa68defe048",
+      "bytes": 7717
+    },
+    {
+      "path": "types/utils/VelocityTracker.d.ts",
+      "sha256": "07cc2729a92e8293f16fa19e56aaeb9f350b4442a24724d358073131222e0bae",
+      "bytes": 1785
+    }
+  ],
+  "omitted": [
+    {
+      "path": "dist/CSSRulePlugin.js",
+      "bytes": 3318,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CSSRulePlugin.min.js",
+      "bytes": 1731,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CSSRulePlugin.min.js.map",
+      "bytes": 5396,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomBounce.js",
+      "bytes": 4461,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomBounce.min.js",
+      "bytes": 2068,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomBounce.min.js.map",
+      "bytes": 7510,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomEase.js",
+      "bytes": 18658,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomEase.min.js",
+      "bytes": 7143,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomEase.min.js.map",
+      "bytes": 78368,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomWiggle.js",
+      "bytes": 4504,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomWiggle.min.js",
+      "bytes": 2274,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/CustomWiggle.min.js.map",
+      "bytes": 7295,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Draggable.js",
+      "bytes": 93156,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Draggable.min.js",
+      "bytes": 35762,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Draggable.min.js.map",
+      "bytes": 171908,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/DrawSVGPlugin.js",
+      "bytes": 9253,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/DrawSVGPlugin.min.js",
+      "bytes": 4351,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/DrawSVGPlugin.min.js.map",
+      "bytes": 16819,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EasePack.js",
+      "bytes": 5523,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EasePack.min.js",
+      "bytes": 2437,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EasePack.min.js.map",
+      "bytes": 9011,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EaselPlugin.js",
+      "bytes": 9383,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EaselPlugin.min.js",
+      "bytes": 4826,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/EaselPlugin.min.js.map",
+      "bytes": 15893,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Flip.js",
+      "bytes": 54594,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Flip.min.js",
+      "bytes": 25596,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Flip.min.js.map",
+      "bytes": 98219,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/GSDevTools.js",
+      "bytes": 146501,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/GSDevTools.min.js",
+      "bytes": 62163,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/GSDevTools.min.js.map",
+      "bytes": 260969,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/InertiaPlugin.js",
+      "bytes": 19772,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/InertiaPlugin.min.js",
+      "bytes": 7335,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/InertiaPlugin.min.js.map",
+      "bytes": 33936,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MorphSVGPlugin.js",
+      "bytes": 55989,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MorphSVGPlugin.min.js",
+      "bytes": 21195,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MorphSVGPlugin.min.js.map",
+      "bytes": 131376,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathHelper.js",
+      "bytes": 90914,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathHelper.min.js",
+      "bytes": 44352,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathHelper.min.js.map",
+      "bytes": 197687,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathPlugin.js",
+      "bytes": 51882,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathPlugin.min.js",
+      "bytes": 22002,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/MotionPathPlugin.min.js.map",
+      "bytes": 120130,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Observer.js",
+      "bytes": 24209,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Observer.min.js",
+      "bytes": 10055,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Observer.min.js.map",
+      "bytes": 39431,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Physics2DPlugin.js",
+      "bytes": 4771,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Physics2DPlugin.min.js",
+      "bytes": 2243,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/Physics2DPlugin.min.js.map",
+      "bytes": 8426,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PhysicsPropsPlugin.js",
+      "bytes": 4503,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PhysicsPropsPlugin.min.js",
+      "bytes": 1989,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PhysicsPropsPlugin.min.js.map",
+      "bytes": 7575,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PixiPlugin.js",
+      "bytes": 15281,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PixiPlugin.min.js",
+      "bytes": 6601,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/PixiPlugin.min.js.map",
+      "bytes": 25873,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrambleTextPlugin.js",
+      "bytes": 16690,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrambleTextPlugin.min.js",
+      "bytes": 11687,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrambleTextPlugin.min.js.map",
+      "bytes": 25809,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollSmoother.js",
+      "bytes": 32406,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollSmoother.min.js",
+      "bytes": 13373,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollSmoother.min.js.map",
+      "bytes": 57437,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollToPlugin.js",
+      "bytes": 8428,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollToPlugin.min.js",
+      "bytes": 4059,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollToPlugin.min.js.map",
+      "bytes": 14969,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollTrigger.js",
+      "bytes": 115758,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollTrigger.min.js",
+      "bytes": 44683,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/ScrollTrigger.min.js.map",
+      "bytes": 204000,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/SplitText.js",
+      "bytes": 18996,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/SplitText.min.js",
+      "bytes": 7955,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/SplitText.min.js.map",
+      "bytes": 31348,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/TextPlugin.js",
+      "bytes": 14356,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/TextPlugin.min.js",
+      "bytes": 10570,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/TextPlugin.min.js.map",
+      "bytes": 20838,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/all.js",
+      "bytes": 810434,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/gsap.js",
+      "bytes": 180598,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/gsap.min.js",
+      "bytes": 73357,
+      "reason": "Generated dependency, cache or build tree"
+    },
+    {
+      "path": "dist/gsap.min.js.map",
+      "bytes": 346776,
+      "reason": "Generated dependency, cache or build tree"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

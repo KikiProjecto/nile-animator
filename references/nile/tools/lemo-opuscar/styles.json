@@ -1,0 +1,805 @@
+{
+  "upstream_commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "count": 99,
+  "attribution": "Lemo-Opuscar by Lemomo (LemoLab); local index, names unchanged",
+  "styles": [
+    {
+      "slug": "archive-lighttable",
+      "name": "Archive Light Table",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/archive-lighttable/STYLE.md",
+      "sha256": "2f18ac9a42822b7a9941866c42b0642e5417dea5431d61f141f6e11b29c1ec14"
+    },
+    {
+      "slug": "art-deco",
+      "name": "Art Deco",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/art-deco/STYLE.md",
+      "sha256": "d73b30c0fa6d153487549d32d8c6c599733cf5e7576badec862a12da6d284761"
+    },
+    {
+      "slug": "ascii-crt",
+      "name": "CRT ASCII Terminal",
+      "category": "Film & Tape",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/ascii-crt/STYLE.md",
+      "sha256": "471f294a40b8ca050daeaaee329b94036174e5eda1e521c8406a579d711bb9b6"
+    },
+    {
+      "slug": "assembly-line-diagram",
+      "name": "Assembly-Line Diagram",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/assembly-line-diagram/STYLE.md",
+      "sha256": "179a41acc3a10bf45d7a3d91eab316077d44fdd75b0ba067d42d87e5b2e598bf"
+    },
+    {
+      "slug": "backrooms",
+      "name": "Liminal Found Footage",
+      "category": "Film & Tape",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/backrooms/STYLE.md",
+      "sha256": "2a3697a1ce37d0fbae3281220ae6154eeb9789233f1fae472d55ac169ba26fb4"
+    },
+    {
+      "slug": "bauhaus-shapes",
+      "name": "Bauhaus Shapes",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/bauhaus-shapes/STYLE.md",
+      "sha256": "f501d8728bbcd8506cd77fc1109c6949432b36e89a6f3bf82b6ad2036d9e9a6e"
+    },
+    {
+      "slug": "blueprint",
+      "name": "Blueprint",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/blueprint/STYLE.md",
+      "sha256": "de01fc7fcb38b17b58eb017c9cdbcb36b9242b029435a33587614c93088e1717"
+    },
+    {
+      "slug": "brick-toy",
+      "name": "Brick Toy",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/brick-toy/STYLE.md",
+      "sha256": "29b23e846951856b722a698a03c9458cfc17b4fc71d044f45d773acf2a742768"
+    },
+    {
+      "slug": "briefing-board",
+      "name": "Engineering Briefing Board",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/briefing-board/STYLE.md",
+      "sha256": "44669da808da4ed37e2a4a0f6e5d2b23008775a3c4870add04641d714e9f323d"
+    },
+    {
+      "slug": "caption-news",
+      "name": "Caption News",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/caption-news/STYLE.md",
+      "sha256": "e884f887245ac40e070c1ac91664ff84c4a004cf03fbbc04c00cda34432071a2"
+    },
+    {
+      "slug": "cel-anime-80s",
+      "name": "80s Cel Anime",
+      "category": "Cartoons",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/cel-anime-80s/STYLE.md",
+      "sha256": "1e16f5c6f90ebf09556ec94d37434400d309c978e00ee89e9d38dec476664eaf"
+    },
+    {
+      "slug": "chalkboard",
+      "name": "Chalkboard",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/chalkboard/STYLE.md",
+      "sha256": "7f89f1a4694805e6bc767050007a6b44f2b7ab2474b0e3244032d3a0269b3e1c"
+    },
+    {
+      "slug": "circuit-board",
+      "name": "Circuit Board",
+      "category": "Light & Lines",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/circuit-board/STYLE.md",
+      "sha256": "3f5244726e732a8407355bebdec309942410104af32c956372ff4f1477a0cd9b"
+    },
+    {
+      "slug": "city-symphony",
+      "name": "City Symphony",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/city-symphony/STYLE.md",
+      "sha256": "e197b2e5327571c63f905280e46be6863555e5a2ded93bb4431ee0e03a1b848a"
+    },
+    {
+      "slug": "colored-pencil",
+      "name": "Colored-Pencil Science Illustration",
+      "category": "Painting & Illustration",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/colored-pencil/STYLE.md",
+      "sha256": "71d1970d26da38a4d6b0cbf4ce1f8ddd6462bece4f62107d7a2aa5ddb678c31d"
+    },
+    {
+      "slug": "comic-history",
+      "name": "Comic History Cartoon",
+      "category": "Cartoons",
+      "needs": [
+        "image-generation"
+      ],
+      "source": "tools/lemo-opuscar/upstream/styles/comic-history/STYLE.md",
+      "sha256": "4aec43d12d02f39438872c9825e6e0d952b2c5762643a4d0b0dffdd8adb38fac"
+    },
+    {
+      "slug": "countdown",
+      "name": "Live Countdown Split-screen",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/countdown/STYLE.md",
+      "sha256": "867cca6e0c9bb0d6fb914cc4e9a2e295623ecd345fda9bd00bc362ff233f220f"
+    },
+    {
+      "slug": "crayon-book",
+      "name": "Crayon Picture Book",
+      "category": "Painting & Illustration",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/crayon-book/STYLE.md",
+      "sha256": "ba558478fe519fa6777fe28fa7d1980117297c7beb6fe2e366ef6f00688aa175"
+    },
+    {
+      "slug": "crayon-world",
+      "name": "Crayon World 3D",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/crayon-world/STYLE.md",
+      "sha256": "50c5b5319fabd7189cf725524092b3c69af334ae7f92052f10da2581356030b0"
+    },
+    {
+      "slug": "dark-documentary",
+      "name": "Radar Sweep Documentary",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/dark-documentary/STYLE.md",
+      "sha256": "1c3183105543c0108ab248839b389234436b524982f4cedc38a8c33fb96290b5"
+    },
+    {
+      "slug": "dark-keynote",
+      "name": "Dark Tech Keynote",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/dark-keynote/STYLE.md",
+      "sha256": "b0791b5e95f56bf46c621e6064d426ebbee810c7515fb87e951b73668a2a0d24"
+    },
+    {
+      "slug": "data-physical",
+      "name": "Data Physicalization",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/data-physical/STYLE.md",
+      "sha256": "18c3c76d1ddb3d8616c7cd571433853885e8bd65146ab0b4ee2222e4475c6116"
+    },
+    {
+      "slug": "dataviz",
+      "name": "Data Storytelling",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/dataviz/STYLE.md",
+      "sha256": "e94013d5a7c548c8844598a671ff0b49bc78770696cbca0d8d00846336f3c67f"
+    },
+    {
+      "slug": "desktop-flythrough",
+      "name": "Tabletop App Flythrough",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/desktop-flythrough/STYLE.md",
+      "sha256": "38993ddb69447ba7c44890fbdcff8698b31cbfcd48de82932334b65124f2c390"
+    },
+    {
+      "slug": "double-exposure",
+      "name": "Double Exposure",
+      "category": "Film & Tape",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/double-exposure/STYLE.md",
+      "sha256": "dd8c7e6167f3323621dfbba2f286286be38c0bde58f3620a4beb91ff0243c52f"
+    },
+    {
+      "slug": "engraving",
+      "name": "Copperplate Engraving",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/engraving/STYLE.md",
+      "sha256": "0c6816b8b47163d158ae0ea668feecf53dcbef9d1310e27b9e797d9b9e7aac0d"
+    },
+    {
+      "slug": "firefly-pointillism",
+      "name": "Firefly Pointillism",
+      "category": "Light & Lines",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/firefly-pointillism/STYLE.md",
+      "sha256": "15ab75f6b7f2eebbf24471edb9d4050c2b4db6c8699727a43a9de2dc8c2c6c59"
+    },
+    {
+      "slug": "flat-space-explainer",
+      "name": "Scale Zoom Explainer",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/flat-space-explainer/STYLE.md",
+      "sha256": "a56b7e17f818efd1fe9ab3edcbd2f6b7a5c1bce8dcedd896e817089ac12c2b58"
+    },
+    {
+      "slug": "flow-field",
+      "name": "Flow-field Wind Lines",
+      "category": "Light & Lines",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/flow-field/STYLE.md",
+      "sha256": "4605fa6f3093dee6177f483d1ec5c7cea0cb7aa3aff9f7e1857f5dbb277993e9"
+    },
+    {
+      "slug": "game-show",
+      "name": "Rhythm Game Show",
+      "category": "Games",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/game-show/STYLE.md",
+      "sha256": "5dabcaabee826fb5e454cc05e2d0df62e3d2f165a7d578337ccdc89474b65c12"
+    },
+    {
+      "slug": "gilded-illumination",
+      "name": "Gilded Illumination",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/gilded-illumination/STYLE.md",
+      "sha256": "515c5d01d9892fc629abf521aef4796862320fb072422bc72da27f5cf6b17252"
+    },
+    {
+      "slug": "glass-product",
+      "name": "Glass Product Render",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/glass-product/STYLE.md",
+      "sha256": "630fa80cde0930154ba64f15bce5c8ee0c8dcf48d921253f8c7e3194712c8fb5"
+    },
+    {
+      "slug": "halftone-dossier",
+      "name": "Halftone Dossier",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/halftone-dossier/STYLE.md",
+      "sha256": "6a3eb7919f286515674f7d544ee4124881491723615ba15ac13abc304f57f85d"
+    },
+    {
+      "slug": "hardcore-info",
+      "name": "Line-Art Cutaway",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/hardcore-info/STYLE.md",
+      "sha256": "ddcd47faa4ca8a450baa159d73767f62f66d1efe91008aa9f0e7b6c6db48f283"
+    },
+    {
+      "slug": "hd-2d",
+      "name": "2.5D Pixel Art",
+      "category": "Games",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/hd-2d/STYLE.md",
+      "sha256": "f83bb4ee11739d4367bfce5371ba4110d5b6a5033b18aa5cc5fa37f82ceda323"
+    },
+    {
+      "slug": "hologram-hud",
+      "name": "Sci-fi Hologram HUD",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/hologram-hud/STYLE.md",
+      "sha256": "81e2c6b0ede2cc211a8dd676417a1ce5efda278514f273c5249165e38ff34573"
+    },
+    {
+      "slug": "impasto",
+      "name": "Impasto Oil Painting",
+      "category": "Painting & Illustration",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/impasto/STYLE.md",
+      "sha256": "38a0dcb2808c2ff03ef721c1319b9145438b4074ed37ab7a09dcf20b7268e062"
+    },
+    {
+      "slug": "ink-wash",
+      "name": "Chinese Ink Wash",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/ink-wash/STYLE.md",
+      "sha256": "5d71598f0b9cf4034c6461956b0d8bd63bd33750b4045376044f0d956b01d645"
+    },
+    {
+      "slug": "instruction-manual",
+      "name": "Instruction Manual Art",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/instruction-manual/STYLE.md",
+      "sha256": "57f9e69373bb36bafe5572bf960f9557c484210e0edaf89cfc286cc9be21282e"
+    },
+    {
+      "slug": "ipad-sketch",
+      "name": "Tablet Sketch Explainer",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/ipad-sketch/STYLE.md",
+      "sha256": "4a0e371e38f3660227e48886f3479ae060a310186a9ae2a35b8263da028c5d0f"
+    },
+    {
+      "slug": "iso-infographic",
+      "name": "Isometric Infographic",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/iso-infographic/STYLE.md",
+      "sha256": "a3bf89913255043ff2c8616bff9be9f9536efe1eb7a3b98c755cb4189bd7dff1"
+    },
+    {
+      "slug": "isometric-picture-book",
+      "name": "Isometric People Scene",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/isometric-picture-book/STYLE.md",
+      "sha256": "0118a0183745d8bbd29ab06792c2ea887edeee7d3dcd47b5a89889c57687cd59"
+    },
+    {
+      "slug": "kino-montage",
+      "name": "Constructivist Montage",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/kino-montage/STYLE.md",
+      "sha256": "8c63deefda22d4677d286ddfffb243ce6385dfa7ab56fbc493705fe13908f204"
+    },
+    {
+      "slug": "lidar-survey",
+      "name": "LiDAR Survey",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/lidar-survey/STYLE.md",
+      "sha256": "fe7034a4f7a66af8712562544e8dc33d68c25ee8cfe9975fff5d0ab98b253d28"
+    },
+    {
+      "slug": "living-screencast",
+      "name": "Mascot Screencast",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/living-screencast/STYLE.md",
+      "sha256": "62389f107308c738854f103e96c2b2e8bc47a14e28bf1081f15976d90e89b5f9"
+    },
+    {
+      "slug": "lowpoly-island",
+      "name": "Low-poly Isometric Island",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/lowpoly-island/STYLE.md",
+      "sha256": "1ae7bcd6aa3d521f563d8905f8109842fd7252ff8b70c1bd18265105a8a450f9"
+    },
+    {
+      "slug": "manga-panels",
+      "name": "Manga Panels",
+      "category": "Cartoons",
+      "needs": [
+        "image-generation"
+      ],
+      "source": "tools/lemo-opuscar/upstream/styles/manga-panels/STYLE.md",
+      "sha256": "5c53e55bce2df67d6c9cea3f12f559e4b92216b325be6581852ddf35dc0c0da8"
+    },
+    {
+      "slug": "map-explainer",
+      "name": "3D Map Explainer",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/map-explainer/STYLE.md",
+      "sha256": "fedb3f7444b78e65bc66c7c456fb5d4d09fc7228ffbd220ed90827ef8f816e6f"
+    },
+    {
+      "slug": "marker-paper",
+      "name": "Marker on Paper",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/marker-paper/STYLE.md",
+      "sha256": "26b384c99eeef6a9f119afeea237dc0916782f6b959f525d099c6891ebfe0458"
+    },
+    {
+      "slug": "memphis-diorama",
+      "name": "Memphis Diorama",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/memphis-diorama/STYLE.md",
+      "sha256": "7f1748f2741d069e074172800d501ec00527db8a018e1e5ab4ecfa630ed6763b"
+    },
+    {
+      "slug": "microgame",
+      "name": "Microgame Frenzy",
+      "category": "Games",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/microgame/STYLE.md",
+      "sha256": "04e2b7fa9dee5cac346b475e400e577e977b6753afe35ee4e45f66111496ce6a"
+    },
+    {
+      "slug": "microscope",
+      "name": "Under the Microscope",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/microscope/STYLE.md",
+      "sha256": "39f9d5ed9287ff42da82be62aac2eb50eacf635e85788c39428762a61f628030"
+    },
+    {
+      "slug": "midcentury-toon",
+      "name": "Mid-century Cartoon",
+      "category": "Cartoons",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/midcentury-toon/STYLE.md",
+      "sha256": "e73614b6f9e2f2e8ee279f4909da8429235b96f6d13a12345b6e57d5823c30b8"
+    },
+    {
+      "slug": "neon-tubes",
+      "name": "Neon Tubes",
+      "category": "Light & Lines",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/neon-tubes/STYLE.md",
+      "sha256": "86b5d2d9157b4e9e1cbc8e49d0e244f45e02619226a7cf228d14e513c93c8ea3"
+    },
+    {
+      "slug": "news-package",
+      "name": "Broadcast News Package",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/news-package/STYLE.md",
+      "sha256": "d763b356442dd0d7373fe409fa9108ec6a3c2901ec5534522af6b08b0915b72f"
+    },
+    {
+      "slug": "newsreel",
+      "name": "1920s Newsreel",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/newsreel/STYLE.md",
+      "sha256": "ec7cf8cef4efdc557c70f7743c5eb431d20e219e43a0a3dc2cbea1cfeea41e8d"
+    },
+    {
+      "slug": "one-bit-dither",
+      "name": "1-bit Dither",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/one-bit-dither/STYLE.md",
+      "sha256": "0bc40947535c1b1a3e41903ab3e7e75c372d1392e2145e0d79a6e6fc110eb16b"
+    },
+    {
+      "slug": "one-line",
+      "name": "One-line Drawing",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/one-line/STYLE.md",
+      "sha256": "69d26cb06f48ab6b03c12a76c2390d0945cdaddc38bc109b7d5e292b9af1399b"
+    },
+    {
+      "slug": "oscilloscope-math",
+      "name": "Oscilloscope Math",
+      "category": "Light & Lines",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/oscilloscope-math/STYLE.md",
+      "sha256": "2b9b1ca78c1bebaf58b2673356170e6dfe84f8e0b322617b16f016f53af8f635"
+    },
+    {
+      "slug": "paper-lantern",
+      "name": "Paper-cut Lightbox",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/paper-lantern/STYLE.md",
+      "sha256": "e8be26d64f33229859e284a33d77969f9a4468b7bf1b478ca8fa924c7dd9f27d"
+    },
+    {
+      "slug": "paper-popup",
+      "name": "Paper Pop-up Book",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/paper-popup/STYLE.md",
+      "sha256": "8e5c0ca430fd96b75c4d9c2af92a87c84d4d1af8cda64280a189c51279e1ee9b"
+    },
+    {
+      "slug": "papercut-red",
+      "name": "Red Paper-cut",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/papercut-red/STYLE.md",
+      "sha256": "65e317d83335e0cb34696b643e31ad9e46fb0bb93fd748c2e21d74358aea61ec"
+    },
+    {
+      "slug": "pen-plotter",
+      "name": "Pen Plotter",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/pen-plotter/STYLE.md",
+      "sha256": "6b4b45210d953e8ddee6741e7866b5cc7ad0a7fc37926b8cb7554f7209345412"
+    },
+    {
+      "slug": "pictogram-motion",
+      "name": "Pictogram Motion",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/pictogram-motion/STYLE.md",
+      "sha256": "52f0119e13e2d98ee9d2dbf5ea8b9dc84ffb309746fd93afc01eb07d1e2c2689"
+    },
+    {
+      "slug": "pip-simulation",
+      "name": "Blob Simulation",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/pip-simulation/STYLE.md",
+      "sha256": "eac2f8477b540ce02ee6d609643c5be94f99f83e6d70577ea382309a1fe5b8b8"
+    },
+    {
+      "slug": "pixel-rpg",
+      "name": "16-bit Pixel RPG",
+      "category": "Games",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/pixel-rpg/STYLE.md",
+      "sha256": "6624481152a77960b54bc3c0d2f2f9de6af15d4e95294525ef8e3635fe479fe5"
+    },
+    {
+      "slug": "pop-art",
+      "name": "Pop Art",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/pop-art/STYLE.md",
+      "sha256": "b072389250134a9cd7968a6123c384dff5fae07f8fc30a2e4c59852afe5f1926"
+    },
+    {
+      "slug": "precise-mechanism",
+      "name": "Color-Coded Mechanism",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/precise-mechanism/STYLE.md",
+      "sha256": "476538b1c0d602067bbac28c822eb70f8fad19ce0d29f1dda6354c3687af237d"
+    },
+    {
+      "slug": "printed-long-take",
+      "name": "Scratchboard Long Take",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/printed-long-take/STYLE.md",
+      "sha256": "ab296ec585615e3c0100ea22b879e88cd9790a493d0c995a24a25fe4ad25b97c"
+    },
+    {
+      "slug": "risograph",
+      "name": "Risograph Print",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/risograph/STYLE.md",
+      "sha256": "c3d85c91a81b0afde091d964482749482adc66c12730afe124708f7b18b331a6"
+    },
+    {
+      "slug": "rubber-hose",
+      "name": "1930s Rubber Hose Cartoon",
+      "category": "Cartoons",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/rubber-hose/STYLE.md",
+      "sha256": "bf850f9cd22e68b2125fed00d1b9804e91479620b44420ba7ec50e570e472a94"
+    },
+    {
+      "slug": "satellite-briefing",
+      "name": "Satellite Briefing",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/satellite-briefing/STYLE.md",
+      "sha256": "659e1d33189f252cec629685c60fc9b495d1c6f6679c5c8791b37b1192a3147f"
+    },
+    {
+      "slug": "scifi-toon",
+      "name": "Sci-Fi Sitcom Toon",
+      "category": "Cartoons",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/scifi-toon/STYLE.md",
+      "sha256": "9a720a57ce50dc554e9237e698a979cdf7311527e6e6a0dad803278dfe8ad2ce"
+    },
+    {
+      "slug": "scratch-film",
+      "name": "Scratch Film",
+      "category": "Film & Tape",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/scratch-film/STYLE.md",
+      "sha256": "79be9b3664338fb2f7f1877acaff9ec7a7ec0946fda096bc1c3e96bf9a64ec86"
+    },
+    {
+      "slug": "security-xray",
+      "name": "Security X-ray",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/security-xray/STYLE.md",
+      "sha256": "fef3d388f119c5e331093b20817b5fa312bb356ae1bacdab5098996fbe3f6321"
+    },
+    {
+      "slug": "shadow-puppet",
+      "name": "Shadow Puppetry",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/shadow-puppet/STYLE.md",
+      "sha256": "8be075a8262d5a3deea9b05684d8a9abdc1e54c0d90649bf14609ecb4106c3af"
+    },
+    {
+      "slug": "silent-film",
+      "name": "1920s Silent Film",
+      "category": "Film & Tape",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/silent-film/STYLE.md",
+      "sha256": "44633a4edd4ec6b84be809bd48b38503a75a71531112b3d28a52f27135012b20"
+    },
+    {
+      "slug": "silhouette-rhythm",
+      "name": "Silhouette Rhythm",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/silhouette-rhythm/STYLE.md",
+      "sha256": "66f1a0f7d44ad1067960046514336bb4d19fce9799a16ec1591696343987a291"
+    },
+    {
+      "slug": "silkscreen-poster",
+      "name": "Silkscreen Travel Poster",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/silkscreen-poster/STYLE.md",
+      "sha256": "f1c86a9f0cbe735de9fb1421d33ab44465122158e6c45a4786c98852ea9952b1"
+    },
+    {
+      "slug": "sketchnote",
+      "name": "Sketchnote",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/sketchnote/STYLE.md",
+      "sha256": "c1d8538cf0c8f2124fe3aa8597924f3f1fc4b63a5a90c2e436fdea633f400906"
+    },
+    {
+      "slug": "spreadsheet",
+      "name": "Spreadsheet Film",
+      "category": "Screens & Interfaces",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/spreadsheet/STYLE.md",
+      "sha256": "63b4c656fe1c63e38ac769ace40d7bf4a35313285e5f426003faf64b35f73f77"
+    },
+    {
+      "slug": "spy-titles",
+      "name": "60s Spy Title Sequence",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/spy-titles/STYLE.md",
+      "sha256": "ea6e9e9073af43ef0bb860e368f60b16ec32a91668386115a142907d92cb1f75"
+    },
+    {
+      "slug": "stained-glass",
+      "name": "Stained Glass",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/stained-glass/STYLE.md",
+      "sha256": "0f6551bd109a4127404068aa1e75f18f16b58c80b486c23480b3d193e597b060"
+    },
+    {
+      "slug": "stick-explainer",
+      "name": "Stick-figure Explainer",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/stick-explainer/STYLE.md",
+      "sha256": "da45e2773336892fb75b77e5cdd805d0376a532e509418df0c33780b7e477490"
+    },
+    {
+      "slug": "swiss-motion",
+      "name": "Swiss Motion Graphics",
+      "category": "Graphic & Type",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/swiss-motion/STYLE.md",
+      "sha256": "14ddeb6dc495e691a220497069a2ee4827d820f9ee7a3173de5846489ef41f57"
+    },
+    {
+      "slug": "teardown",
+      "name": "Exploded Teardown",
+      "category": "Line Diagrams",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/teardown/STYLE.md",
+      "sha256": "90df05a02a3d33add58e0dd99bef19ca20ea16b10390b3c2350d8483106922ee"
+    },
+    {
+      "slug": "telestrator",
+      "name": "Sports Telestrator",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/telestrator/STYLE.md",
+      "sha256": "7289027728dc5e1b6d095b7c7bc7806790bb579934c81682265c0c1b4897a3d0"
+    },
+    {
+      "slug": "text-flash-cuts",
+      "name": "Text Flash Cuts",
+      "category": "Graphic & Type",
+      "needs": [
+        "image-generation"
+      ],
+      "source": "tools/lemo-opuscar/upstream/styles/text-flash-cuts/STYLE.md",
+      "sha256": "f69fa08818c5d41099abe29c8afdd0a9f3ef89746d379346dc9bf384adbd1299"
+    },
+    {
+      "slug": "thermal-camera",
+      "name": "Thermal Camera",
+      "category": "Instruments & Evidence",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/thermal-camera/STYLE.md",
+      "sha256": "b6af38ba920121ef8b764831514b7c917ed24beadcb86e7d8a63f54fa47f45ae"
+    },
+    {
+      "slug": "tilt-shift",
+      "name": "Tilt-Shift Miniature",
+      "category": "3D & Miniature",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/tilt-shift/STYLE.md",
+      "sha256": "131ae50c6bddd30922638cbd5f2fae5c047223360a3f6924b074b0db525a5c63"
+    },
+    {
+      "slug": "transit-map",
+      "name": "Transit Map",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/transit-map/STYLE.md",
+      "sha256": "e6c62bc75071c86b67c30def595e919910d86245504c8c09882d151a3c719d1c"
+    },
+    {
+      "slug": "ukiyoe",
+      "name": "Ukiyo-e",
+      "category": "Traditional Crafts",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/ukiyoe/STYLE.md",
+      "sha256": "218c48a204f9034d1c2fb7f11698b4834f1faee1ca68c9e336f3d6ab992ff2e4"
+    },
+    {
+      "slug": "urban-sketch",
+      "name": "Urban Sketch \u00b7 Pen & Wash",
+      "category": "Painting & Illustration",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/urban-sketch/STYLE.md",
+      "sha256": "2baf1a19f31b06e55d66d62e4c3449c7a2686c689190976f3e3d0cbdce2faa9a"
+    },
+    {
+      "slug": "vintage-collage",
+      "name": "Vintage Engraving Collage",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/vintage-collage/STYLE.md",
+      "sha256": "9ae3f52c26a6d5e21315a9a73b82694bd29ea04f47c1c60482583eb5bebe0a6f"
+    },
+    {
+      "slug": "visual-investigation",
+      "name": "Visual Investigation",
+      "category": "Edit & Documentary",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/visual-investigation/STYLE.md",
+      "sha256": "8f4bab46692ba0a24e0c416b96ef3045aa107dc63e171e5164a43d7bb0324337"
+    },
+    {
+      "slug": "watercolor",
+      "name": "Watercolor Brush",
+      "category": "Painting & Illustration",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/watercolor/STYLE.md",
+      "sha256": "662d57568408a7c82ef8f64980ca85798b8bb239df3dc3a6715283d7f4555ef0"
+    },
+    {
+      "slug": "white-model",
+      "name": "Projection-Mapped Model",
+      "category": "Data & Maps",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/white-model/STYLE.md",
+      "sha256": "d285018ffffd5eac5c015550d3f5ffe32bc6b6222c9e37d9a1adfe8a03d929fb"
+    },
+    {
+      "slug": "whiteboard",
+      "name": "Whiteboard Explainer",
+      "category": "Sketch & Board",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/whiteboard/STYLE.md",
+      "sha256": "19f66326257bcafb8aca18af3e209d1fee31d9e23902ce1708bbb606cbf4b718"
+    },
+    {
+      "slug": "woodcut",
+      "name": "Woodcut Print",
+      "category": "Print & Printmaking",
+      "needs": [],
+      "source": "tools/lemo-opuscar/upstream/styles/woodcut/STYLE.md",
+      "sha256": "b96fda6eeac038137310cc0766d979c8d8a5f3ff6acd87bada5aa50d5136a6a0"
+    }
+  ]
+}

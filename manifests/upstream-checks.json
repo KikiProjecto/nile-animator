@@ -1,0 +1,32 @@
+{
+  "checked_on": "2026-12-03",
+  "sources": {
+    "three": {
+      "url": "https://registry.npmjs.org/three/latest",
+      "version": "0.187.0",
+      "engines": null,
+      "license": "MIT",
+      "peerDependencies": null
+    },
+    "hyperframes": {
+      "url": "https://registry.npmjs.org/hyperframes/latest",
+      "version": "0.10.10",
+      "engines": {
+        "node": ">=22.19.0"
+      },
+      "license": "Apache-2.0",
+      "peerDependencies": null
+    },
+    "remotion": {
+      "url": "https://registry.npmjs.org/remotion/latest",
+      "version": "4.0.548",
+      "engines": null,
+      "license": "SEE LICENSE IN LICENSE.md",
+      "peerDependencies": {
+        "react": ">=16.8.0",
+        "react-dom": ">=16.8.0"
+      }
+    }
+  },
+  "limits": "Primary npm registry metadata only; no package install or clean-platform test."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "nile-creative-effects-runtime",
+  "private": true,
+  "type": "module",
+  "description": "Isolated deterministic creative-effects integration; no upstream installers.",
+  "dependencies": {
+    "@types/three": "0.187.0",
+    "animejs": "5.0.0",
+    "esbuild": "0.28.2",
+    "gsap": "3.15.1",
+    "lottie-web": "5.13.0",
+    "p5": "2.4.0",
+    "roughjs": "4.6.6",
+    "three": "0.187.0",
+    "three.quarks": "0.18.0",
+    "zdog": "1.1.3"
+  }
+}

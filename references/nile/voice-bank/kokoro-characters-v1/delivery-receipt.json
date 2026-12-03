@@ -1,0 +1,54 @@
+{
+  "status": "delivered",
+  "files": [
+    {
+      "filename": "nile-kokoro-bank-suara-v1-20261202.zip",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/nile-kokoro-bank-suara-v1.zip",
+      "delivery_path": "/home/kiki/Outputs/nile-outputs/nile-kokoro-bank-suara-v1-20261202.zip",
+      "attachment_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/delivery-attachments/nile-kokoro-bank-suara-v1-20261202.zip",
+      "sha256": "03ea4f494e96625741889064e033fdfc81987e5a923250a7333b017deac06103",
+      "bytes": 2642526,
+      "project": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1",
+      "verification_status": "technical_checks_passed_listening_pending",
+      "category": "audisi stok sintetis Inggris dan bank suara reusable; bukan kloning manusia"
+    },
+    {
+      "filename": "nile-kokoro-audisi-8-suara-20261202.mp3",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/audisi-8-suara.mp3",
+      "delivery_path": "/home/kiki/Outputs/nile-outputs/nile-kokoro-audisi-8-suara-20261202.mp3",
+      "attachment_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/delivery-attachments/nile-kokoro-audisi-8-suara-20261202.mp3",
+      "sha256": "f7f1a3da05bc85dd248db70ee0fc258788425693fae4237deaf84ed737fd5869",
+      "bytes": 1192365,
+      "project": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1",
+      "verification_status": "technical_checks_passed_listening_pending",
+      "category": "audisi stok sintetis Inggris dan bank suara reusable; bukan kloning manusia"
+    },
+    {
+      "filename": "nile-kokoro-bank-suara-panduan-20261202.md",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/README.md",
+      "delivery_path": "/home/kiki/Outputs/nile-outputs/nile-kokoro-bank-suara-panduan-20261202.md",
+      "attachment_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/delivery-attachments/nile-kokoro-bank-suara-panduan-20261202.md",
+      "sha256": "9fa495922975bb464e7312574f1cfd4947c5c3413e09bc8e04b0f2e2a5f21c5d",
+      "bytes": 5951,
+      "project": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1",
+      "verification_status": "technical_checks_passed_listening_pending",
+      "category": "audisi stok sintetis Inggris dan bank suara reusable; bukan kloning manusia"
+    },
+    {
+      "filename": "nile-kokoro-bank-suara-verifikasi-20261202.json",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/verification.json",
+      "delivery_path": "/home/kiki/Outputs/nile-outputs/nile-kokoro-bank-suara-verifikasi-20261202.json",
+      "attachment_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1/delivery-attachments/nile-kokoro-bank-suara-verifikasi-20261202.json",
+      "sha256": "7804a3513cb5984590299b0ed68f6ba776391c83d9fdff8c735f2557b5c174c0",
+      "bytes": 12062,
+      "project": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/voice-bank/kokoro-characters-v1",
+      "verification_status": "technical_checks_passed_listening_pending",
+      "category": "audisi stok sintetis Inggris dan bank suara reusable; bukan kloning manusia"
+    }
+  ],
+  "sample_count": 8,
+  "archive_checked": true,
+  "human_listening": "unchecked",
+  "attached": true,
+  "attachment_message": "agent-attachments:9a8035da9a5977b95e4544f919228f7c"
+}

@@ -1,0 +1,1417 @@
+{
+  "engine": "Kokoro-FastAPI",
+  "language": "en",
+  "human_cloning": false,
+  "listening": "unchecked",
+  "samples": [
+    {
+      "profile": "narator_hangat",
+      "voice": "af_heart",
+      "speed": 0.98,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 9.32575,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "0d3838df012b91ffde955363aad1baf97c1ba7ac08012c41aaa6d9ff554fdedc",
+      "source": "audio/kokoro/b723ba56e9d79ce7716021a93232db063d1aa905c079fc394c0e40ce10745031.wav",
+      "sample": "samples/narator_hangat.wav",
+      "request_sha256": "b723ba56e9d79ce7716021a93232db063d1aa905c079fc394c0e40ce10745031",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.015291666666666703,
+          "end": 0.44029166666666664
+        },
+        {
+          "text": "home",
+          "start": 0.44029166666666664,
+          "end": 1.0402916666666666
+        },
+        {
+          "text": "Put",
+          "start": 1.1402916666666667,
+          "end": 1.2777916666666669
+        },
+        {
+          "text": "the",
+          "start": 1.2777916666666669,
+          "end": 1.3777916666666665
+        },
+        {
+          "text": "phone",
+          "start": 1.3777916666666665,
+          "end": 1.7152916666666669
+        },
+        {
+          "text": "down",
+          "start": 1.7152916666666669,
+          "end": 2.0402916666666666
+        },
+        {
+          "text": "for",
+          "start": 2.0402916666666666,
+          "end": 2.152791666666667
+        },
+        {
+          "text": "a",
+          "start": 2.152791666666667,
+          "end": 2.215291666666667
+        },
+        {
+          "text": "moment",
+          "start": 2.215291666666667,
+          "end": 2.940291666666667
+        },
+        {
+          "text": "Would",
+          "start": 3.0402916666666666,
+          "end": 3.190291666666667
+        },
+        {
+          "text": "you",
+          "start": 3.190291666666667,
+          "end": 3.2902916666666666
+        },
+        {
+          "text": "like",
+          "start": 3.2902916666666666,
+          "end": 3.5152916666666667
+        },
+        {
+          "text": "to",
+          "start": 3.5152916666666667,
+          "end": 3.652791666666667
+        },
+        {
+          "text": "sit",
+          "start": 3.652791666666667,
+          "end": 3.890291666666667
+        },
+        {
+          "text": "here",
+          "start": 3.890291666666667,
+          "end": 4.165291666666667
+        },
+        {
+          "text": "or",
+          "start": 4.240291666666667,
+          "end": 4.402791666666666
+        },
+        {
+          "text": "stretch",
+          "start": 4.402791666666666,
+          "end": 4.765291666666667
+        },
+        {
+          "text": "out",
+          "start": 4.765291666666667,
+          "end": 5.265291666666667
+        },
+        {
+          "text": "Wait",
+          "start": 5.377791666666667,
+          "end": 5.740291666666667
+        },
+        {
+          "text": "our",
+          "start": 5.790291666666667,
+          "end": 5.952791666666667
+        },
+        {
+          "text": "guest",
+          "start": 5.952791666666667,
+          "end": 6.252791666666667
+        },
+        {
+          "text": "is",
+          "start": 6.252791666666667,
+          "end": 6.390291666666667
+        },
+        {
+          "text": "already",
+          "start": 6.390291666666667,
+          "end": 6.752791666666667
+        },
+        {
+          "text": "at",
+          "start": 6.752791666666667,
+          "end": 6.827791666666667
+        },
+        {
+          "text": "the",
+          "start": 6.827791666666667,
+          "end": 6.915291666666667
+        },
+        {
+          "text": "door",
+          "start": 6.915291666666667,
+          "end": 7.440291666666667
+        },
+        {
+          "text": "I",
+          "start": 7.540291666666667,
+          "end": 7.690291666666667
+        },
+        {
+          "text": "hope",
+          "start": 7.690291666666667,
+          "end": 7.9152916666666675
+        },
+        {
+          "text": "they",
+          "start": 7.9152916666666675,
+          "end": 8.065291666666665
+        },
+        {
+          "text": "brought",
+          "start": 8.065291666666665,
+          "end": 8.352791666666667
+        },
+        {
+          "text": "snacks",
+          "start": 8.352791666666667,
+          "end": 9.140291666666666
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "narator_tegas",
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 10.083333,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "01693d613a92c7a5a214492201e2352b5ae23e2554c431e2909c96b92047ee5d",
+      "source": "audio/kokoro/59ef50485278c7c7e3a1bc760705cfe894fa39bfe9bcb4dbdc3b40325e425924.wav",
+      "sample": "samples/narator_tegas.wav",
+      "request_sha256": "59ef50485278c7c7e3a1bc760705cfe894fa39bfe9bcb4dbdc3b40325e425924",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.03866666666666668,
+          "end": 0.4761666666666667
+        },
+        {
+          "text": "home",
+          "start": 0.4761666666666667,
+          "end": 1.1136666666666668
+        },
+        {
+          "text": "Put",
+          "start": 1.2136666666666667,
+          "end": 1.3886666666666667
+        },
+        {
+          "text": "the",
+          "start": 1.3886666666666667,
+          "end": 1.5136666666666667
+        },
+        {
+          "text": "phone",
+          "start": 1.5136666666666667,
+          "end": 1.9136666666666666
+        },
+        {
+          "text": "down",
+          "start": 1.9136666666666666,
+          "end": 2.2636666666666665
+        },
+        {
+          "text": "for",
+          "start": 2.2636666666666665,
+          "end": 2.3761666666666663
+        },
+        {
+          "text": "a",
+          "start": 2.3761666666666663,
+          "end": 2.4386666666666663
+        },
+        {
+          "text": "moment",
+          "start": 2.4386666666666663,
+          "end": 3.1386666666666665
+        },
+        {
+          "text": "Would",
+          "start": 3.2386666666666666,
+          "end": 3.3886666666666665
+        },
+        {
+          "text": "you",
+          "start": 3.3886666666666665,
+          "end": 3.4886666666666666
+        },
+        {
+          "text": "like",
+          "start": 3.4886666666666666,
+          "end": 3.7136666666666667
+        },
+        {
+          "text": "to",
+          "start": 3.7136666666666667,
+          "end": 3.863666666666666
+        },
+        {
+          "text": "sit",
+          "start": 3.863666666666666,
+          "end": 4.1386666666666665
+        },
+        {
+          "text": "here",
+          "start": 4.1386666666666665,
+          "end": 4.3886666666666665
+        },
+        {
+          "text": "or",
+          "start": 4.438666666666666,
+          "end": 4.601166666666667
+        },
+        {
+          "text": "stretch",
+          "start": 4.601166666666667,
+          "end": 4.988666666666666
+        },
+        {
+          "text": "out",
+          "start": 4.988666666666666,
+          "end": 5.563666666666666
+        },
+        {
+          "text": "Wait",
+          "start": 5.713666666666667,
+          "end": 6.063666666666666
+        },
+        {
+          "text": "our",
+          "start": 6.1386666666666665,
+          "end": 6.3261666666666665
+        },
+        {
+          "text": "guest",
+          "start": 6.3261666666666665,
+          "end": 6.663666666666667
+        },
+        {
+          "text": "is",
+          "start": 6.663666666666667,
+          "end": 6.8261666666666665
+        },
+        {
+          "text": "already",
+          "start": 6.8261666666666665,
+          "end": 7.313666666666666
+        },
+        {
+          "text": "at",
+          "start": 7.313666666666666,
+          "end": 7.413666666666667
+        },
+        {
+          "text": "the",
+          "start": 7.413666666666667,
+          "end": 7.551166666666666
+        },
+        {
+          "text": "door",
+          "start": 7.551166666666666,
+          "end": 8.113666666666667
+        },
+        {
+          "text": "I",
+          "start": 8.213666666666667,
+          "end": 8.363666666666667
+        },
+        {
+          "text": "hope",
+          "start": 8.363666666666667,
+          "end": 8.588666666666667
+        },
+        {
+          "text": "they",
+          "start": 8.588666666666667,
+          "end": 8.738666666666667
+        },
+        {
+          "text": "brought",
+          "start": 8.738666666666667,
+          "end": 9.051166666666667
+        },
+        {
+          "text": "snacks",
+          "start": 9.051166666666667,
+          "end": 9.963666666666667
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "wanita_ceria",
+      "voice": "af_bella",
+      "speed": 1.02,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 9.278875,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "ff59f3a38e5689131468938fe3b8676eedefd3c363972e108a463a7e712af09f",
+      "source": "audio/kokoro/535f5fabff5f65f6ddbf6331d4bb12897113936dfc25a67aa2af2b415cd62e4b.wav",
+      "sample": "samples/wanita_ceria.wav",
+      "request_sha256": "535f5fabff5f65f6ddbf6331d4bb12897113936dfc25a67aa2af2b415cd62e4b",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.020666666666666667,
+          "end": 0.4456666666666667
+        },
+        {
+          "text": "home",
+          "start": 0.4456666666666667,
+          "end": 1.1206666666666667
+        },
+        {
+          "text": "Put",
+          "start": 1.2456666666666667,
+          "end": 1.3831666666666667
+        },
+        {
+          "text": "the",
+          "start": 1.3831666666666667,
+          "end": 1.4831666666666665
+        },
+        {
+          "text": "phone",
+          "start": 1.4831666666666665,
+          "end": 1.8206666666666664
+        },
+        {
+          "text": "down",
+          "start": 1.8206666666666664,
+          "end": 2.1456666666666666
+        },
+        {
+          "text": "for",
+          "start": 2.1456666666666666,
+          "end": 2.2581666666666664
+        },
+        {
+          "text": "a",
+          "start": 2.2581666666666664,
+          "end": 2.3206666666666664
+        },
+        {
+          "text": "moment",
+          "start": 2.3206666666666664,
+          "end": 3.0706666666666664
+        },
+        {
+          "text": "Would",
+          "start": 3.1706666666666665,
+          "end": 3.3206666666666664
+        },
+        {
+          "text": "you",
+          "start": 3.3206666666666664,
+          "end": 3.4206666666666665
+        },
+        {
+          "text": "like",
+          "start": 3.4206666666666665,
+          "end": 3.6456666666666666
+        },
+        {
+          "text": "to",
+          "start": 3.6456666666666666,
+          "end": 3.783166666666667
+        },
+        {
+          "text": "sit",
+          "start": 3.783166666666667,
+          "end": 4.045666666666667
+        },
+        {
+          "text": "here",
+          "start": 4.045666666666667,
+          "end": 4.320666666666667
+        },
+        {
+          "text": "or",
+          "start": 4.370666666666667,
+          "end": 4.533166666666667
+        },
+        {
+          "text": "stretch",
+          "start": 4.533166666666667,
+          "end": 4.895666666666667
+        },
+        {
+          "text": "out",
+          "start": 4.895666666666667,
+          "end": 5.420666666666667
+        },
+        {
+          "text": "Wait",
+          "start": 5.533166666666667,
+          "end": 5.845666666666667
+        },
+        {
+          "text": "our",
+          "start": 5.883166666666667,
+          "end": 6.020666666666667
+        },
+        {
+          "text": "guest",
+          "start": 6.020666666666667,
+          "end": 6.308166666666667
+        },
+        {
+          "text": "is",
+          "start": 6.308166666666667,
+          "end": 6.420666666666667
+        },
+        {
+          "text": "already",
+          "start": 6.420666666666667,
+          "end": 6.783166666666667
+        },
+        {
+          "text": "at",
+          "start": 6.783166666666667,
+          "end": 6.858166666666667
+        },
+        {
+          "text": "the",
+          "start": 6.858166666666667,
+          "end": 6.945666666666667
+        },
+        {
+          "text": "door",
+          "start": 6.945666666666667,
+          "end": 7.395666666666667
+        },
+        {
+          "text": "I",
+          "start": 7.470666666666667,
+          "end": 7.620666666666667
+        },
+        {
+          "text": "hope",
+          "start": 7.620666666666667,
+          "end": 7.845666666666666
+        },
+        {
+          "text": "they",
+          "start": 7.845666666666666,
+          "end": 7.995666666666667
+        },
+        {
+          "text": "brought",
+          "start": 7.995666666666667,
+          "end": 8.308166666666667
+        },
+        {
+          "text": "snacks",
+          "start": 8.308166666666667,
+          "end": 9.145666666666667
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "wanita_santai",
+      "voice": "af_sky",
+      "speed": 0.98,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.720708,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "bd2270ba3a6cc3ca351eceaed80853538deb4009c8e483349c0c7a44d23b074c",
+      "source": "audio/kokoro/f5b50ea15f212b3dbae5f8c73881e86d340c935de8212e0eff608cdc60b76909.wav",
+      "sample": "samples/wanita_santai.wav",
+      "request_sha256": "f5b50ea15f212b3dbae5f8c73881e86d340c935de8212e0eff608cdc60b76909",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.020083333333333342,
+          "end": 0.4450833333333333
+        },
+        {
+          "text": "home",
+          "start": 0.4450833333333333,
+          "end": 0.9200833333333334
+        },
+        {
+          "text": "Put",
+          "start": 1.0200833333333332,
+          "end": 1.1825833333333333
+        },
+        {
+          "text": "the",
+          "start": 1.1825833333333333,
+          "end": 1.2825833333333334
+        },
+        {
+          "text": "phone",
+          "start": 1.2825833333333334,
+          "end": 1.5950833333333334
+        },
+        {
+          "text": "down",
+          "start": 1.5950833333333334,
+          "end": 1.8700833333333333
+        },
+        {
+          "text": "for",
+          "start": 1.8700833333333333,
+          "end": 1.9825833333333331
+        },
+        {
+          "text": "a",
+          "start": 1.9825833333333331,
+          "end": 2.0450833333333334
+        },
+        {
+          "text": "moment",
+          "start": 2.0450833333333334,
+          "end": 2.6950833333333337
+        },
+        {
+          "text": "Would",
+          "start": 2.8200833333333337,
+          "end": 2.970083333333333
+        },
+        {
+          "text": "you",
+          "start": 2.970083333333333,
+          "end": 3.0575833333333335
+        },
+        {
+          "text": "like",
+          "start": 3.0575833333333335,
+          "end": 3.270083333333333
+        },
+        {
+          "text": "to",
+          "start": 3.270083333333333,
+          "end": 3.407583333333333
+        },
+        {
+          "text": "sit",
+          "start": 3.407583333333333,
+          "end": 3.645083333333334
+        },
+        {
+          "text": "here",
+          "start": 3.645083333333334,
+          "end": 3.895083333333334
+        },
+        {
+          "text": "or",
+          "start": 3.9450833333333337,
+          "end": 4.095083333333333
+        },
+        {
+          "text": "stretch",
+          "start": 4.095083333333333,
+          "end": 4.445083333333334
+        },
+        {
+          "text": "out",
+          "start": 4.445083333333334,
+          "end": 4.945083333333334
+        },
+        {
+          "text": "Wait",
+          "start": 5.082583333333334,
+          "end": 5.3700833333333335
+        },
+        {
+          "text": "our",
+          "start": 5.407583333333333,
+          "end": 5.545083333333333
+        },
+        {
+          "text": "guest",
+          "start": 5.545083333333333,
+          "end": 5.8075833333333335
+        },
+        {
+          "text": "is",
+          "start": 5.8075833333333335,
+          "end": 5.945083333333334
+        },
+        {
+          "text": "already",
+          "start": 5.945083333333334,
+          "end": 6.3075833333333335
+        },
+        {
+          "text": "at",
+          "start": 6.3075833333333335,
+          "end": 6.382583333333334
+        },
+        {
+          "text": "the",
+          "start": 6.382583333333334,
+          "end": 6.470083333333333
+        },
+        {
+          "text": "door",
+          "start": 6.470083333333333,
+          "end": 6.8700833333333335
+        },
+        {
+          "text": "I",
+          "start": 6.945083333333334,
+          "end": 7.070083333333334
+        },
+        {
+          "text": "hope",
+          "start": 7.070083333333334,
+          "end": 7.295083333333333
+        },
+        {
+          "text": "they",
+          "start": 7.295083333333333,
+          "end": 7.445083333333334
+        },
+        {
+          "text": "brought",
+          "start": 7.445083333333334,
+          "end": 7.732583333333334
+        },
+        {
+          "text": "snacks",
+          "start": 7.732583333333334,
+          "end": 8.545083333333334
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "wanita_dewasa",
+      "voice": "af_jessica",
+      "speed": 0.96,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 7.681708,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "4d67bfeb446cec8290670c7c0258416859271a37a27abe77f88b87b07762ecb8",
+      "source": "audio/kokoro/db560fc0bf0ccb47cc5f09abc0a93bb637efa03e63191bb836b469f74ae96c12.wav",
+      "sample": "samples/wanita_dewasa.wav",
+      "request_sha256": "db560fc0bf0ccb47cc5f09abc0a93bb637efa03e63191bb836b469f74ae96c12",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.03025,
+          "end": 0.38025
+        },
+        {
+          "text": "home",
+          "start": 0.38025,
+          "end": 0.68025
+        },
+        {
+          "text": "Put",
+          "start": 0.73025,
+          "end": 0.8677499999999999
+        },
+        {
+          "text": "the",
+          "start": 0.8677499999999999,
+          "end": 0.95525
+        },
+        {
+          "text": "phone",
+          "start": 0.95525,
+          "end": 1.2552500000000002
+        },
+        {
+          "text": "down",
+          "start": 1.2552500000000002,
+          "end": 1.53025
+        },
+        {
+          "text": "for",
+          "start": 1.53025,
+          "end": 1.64275
+        },
+        {
+          "text": "a",
+          "start": 1.64275,
+          "end": 1.70525
+        },
+        {
+          "text": "moment",
+          "start": 1.70525,
+          "end": 2.38025
+        },
+        {
+          "text": "Would",
+          "start": 2.4802500000000003,
+          "end": 2.61775
+        },
+        {
+          "text": "you",
+          "start": 2.61775,
+          "end": 2.69275
+        },
+        {
+          "text": "like",
+          "start": 2.69275,
+          "end": 2.88025
+        },
+        {
+          "text": "to",
+          "start": 2.88025,
+          "end": 3.00525
+        },
+        {
+          "text": "sit",
+          "start": 3.00525,
+          "end": 3.20525
+        },
+        {
+          "text": "here",
+          "start": 3.20525,
+          "end": 3.40525
+        },
+        {
+          "text": "or",
+          "start": 3.45525,
+          "end": 3.6052500000000003
+        },
+        {
+          "text": "stretch",
+          "start": 3.6052500000000003,
+          "end": 3.95525
+        },
+        {
+          "text": "out",
+          "start": 3.95525,
+          "end": 4.23025
+        },
+        {
+          "text": "Wait",
+          "start": 4.30525,
+          "end": 4.53025
+        },
+        {
+          "text": "our",
+          "start": 4.567749999999999,
+          "end": 4.7052499999999995
+        },
+        {
+          "text": "guest",
+          "start": 4.7052499999999995,
+          "end": 4.96775
+        },
+        {
+          "text": "is",
+          "start": 4.96775,
+          "end": 5.0802499999999995
+        },
+        {
+          "text": "already",
+          "start": 5.0802499999999995,
+          "end": 5.442749999999999
+        },
+        {
+          "text": "at",
+          "start": 5.442749999999999,
+          "end": 5.5177499999999995
+        },
+        {
+          "text": "the",
+          "start": 5.5177499999999995,
+          "end": 5.60525
+        },
+        {
+          "text": "door",
+          "start": 5.60525,
+          "end": 5.93025
+        },
+        {
+          "text": "I",
+          "start": 5.98025,
+          "end": 6.10525
+        },
+        {
+          "text": "hope",
+          "start": 6.10525,
+          "end": 6.29275
+        },
+        {
+          "text": "they",
+          "start": 6.29275,
+          "end": 6.43025
+        },
+        {
+          "text": "brought",
+          "start": 6.43025,
+          "end": 6.68025
+        },
+        {
+          "text": "snacks",
+          "start": 6.68025,
+          "end": 7.5802499999999995
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "pria_santai",
+      "voice": "am_fenrir",
+      "speed": 1.0,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.872958,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "86664640131aed14c5423465616afc58fef424cc04dcc262b2033a5e804a4fb8",
+      "source": "audio/kokoro/3b9a0b74289b0cf250151162cfadfe58669863b203d10b9f893ae64de010c2d0.wav",
+      "sample": "samples/pria_santai.wav",
+      "request_sha256": "3b9a0b74289b0cf250151162cfadfe58669863b203d10b9f893ae64de010c2d0",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.056041666666666656,
+          "end": 0.4810416666666667
+        },
+        {
+          "text": "home",
+          "start": 0.4810416666666667,
+          "end": 0.8560416666666667
+        },
+        {
+          "text": "Put",
+          "start": 0.9310416666666667,
+          "end": 1.1060416666666666
+        },
+        {
+          "text": "the",
+          "start": 1.1060416666666666,
+          "end": 1.2185416666666669
+        },
+        {
+          "text": "phone",
+          "start": 1.2185416666666669,
+          "end": 1.5810416666666667
+        },
+        {
+          "text": "down",
+          "start": 1.5810416666666667,
+          "end": 1.9060416666666669
+        },
+        {
+          "text": "for",
+          "start": 1.9060416666666669,
+          "end": 2.031041666666667
+        },
+        {
+          "text": "a",
+          "start": 2.031041666666667,
+          "end": 2.131041666666667
+        },
+        {
+          "text": "moment",
+          "start": 2.131041666666667,
+          "end": 2.6810416666666668
+        },
+        {
+          "text": "Would",
+          "start": 2.756041666666667,
+          "end": 2.906041666666667
+        },
+        {
+          "text": "you",
+          "start": 2.906041666666667,
+          "end": 3.031041666666667
+        },
+        {
+          "text": "like",
+          "start": 3.031041666666667,
+          "end": 3.256041666666667
+        },
+        {
+          "text": "to",
+          "start": 3.256041666666667,
+          "end": 3.406041666666667
+        },
+        {
+          "text": "sit",
+          "start": 3.406041666666667,
+          "end": 3.6810416666666668
+        },
+        {
+          "text": "here",
+          "start": 3.6810416666666668,
+          "end": 3.9810416666666666
+        },
+        {
+          "text": "or",
+          "start": 4.031041666666666,
+          "end": 4.206041666666667
+        },
+        {
+          "text": "stretch",
+          "start": 4.206041666666667,
+          "end": 4.606041666666666
+        },
+        {
+          "text": "out",
+          "start": 4.606041666666666,
+          "end": 4.931041666666666
+        },
+        {
+          "text": "Wait",
+          "start": 5.043541666666666,
+          "end": 5.331041666666667
+        },
+        {
+          "text": "our",
+          "start": 5.368541666666666,
+          "end": 5.543541666666666
+        },
+        {
+          "text": "guest",
+          "start": 5.543541666666666,
+          "end": 5.856041666666666
+        },
+        {
+          "text": "is",
+          "start": 5.856041666666666,
+          "end": 6.0060416666666665
+        },
+        {
+          "text": "already",
+          "start": 6.0060416666666665,
+          "end": 6.431041666666666
+        },
+        {
+          "text": "at",
+          "start": 6.431041666666666,
+          "end": 6.518541666666667
+        },
+        {
+          "text": "the",
+          "start": 6.518541666666667,
+          "end": 6.618541666666666
+        },
+        {
+          "text": "door",
+          "start": 6.618541666666666,
+          "end": 6.981041666666666
+        },
+        {
+          "text": "I",
+          "start": 7.031041666666666,
+          "end": 7.181041666666666
+        },
+        {
+          "text": "hope",
+          "start": 7.181041666666666,
+          "end": 7.406041666666666
+        },
+        {
+          "text": "they",
+          "start": 7.406041666666666,
+          "end": 7.556041666666666
+        },
+        {
+          "text": "brought",
+          "start": 7.556041666666666,
+          "end": 7.868541666666666
+        },
+        {
+          "text": "snacks",
+          "start": 7.868541666666666,
+          "end": 8.831041666666668
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "pria_ringan",
+      "voice": "am_liam",
+      "speed": 1.0,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 7.741792,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "ef8b24c634e80014b0d37a13c5056fbb840e099b08a24099bb4929d5d48696ee",
+      "source": "audio/kokoro/4551bdb5c28907a50e5f24cf9509f12eb507c16c66de3f0858db3e88f1cc80c2.wav",
+      "sample": "samples/pria_ringan.wav",
+      "request_sha256": "4551bdb5c28907a50e5f24cf9509f12eb507c16c66de3f0858db3e88f1cc80c2",
+      "cache_hit": false,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.021875000000000006,
+          "end": 0.37187499999999996
+        },
+        {
+          "text": "home",
+          "start": 0.37187499999999996,
+          "end": 0.646875
+        },
+        {
+          "text": "Put",
+          "start": 0.696875,
+          "end": 0.8343750000000001
+        },
+        {
+          "text": "the",
+          "start": 0.8343750000000001,
+          "end": 0.921875
+        },
+        {
+          "text": "phone",
+          "start": 0.921875,
+          "end": 1.221875
+        },
+        {
+          "text": "down",
+          "start": 1.221875,
+          "end": 1.496875
+        },
+        {
+          "text": "for",
+          "start": 1.496875,
+          "end": 1.609375
+        },
+        {
+          "text": "a",
+          "start": 1.609375,
+          "end": 1.671875
+        },
+        {
+          "text": "moment",
+          "start": 1.671875,
+          "end": 2.271875
+        },
+        {
+          "text": "Would",
+          "start": 2.371875,
+          "end": 2.509375
+        },
+        {
+          "text": "you",
+          "start": 2.509375,
+          "end": 2.584375
+        },
+        {
+          "text": "like",
+          "start": 2.584375,
+          "end": 2.771875
+        },
+        {
+          "text": "to",
+          "start": 2.771875,
+          "end": 2.909375
+        },
+        {
+          "text": "sit",
+          "start": 2.909375,
+          "end": 3.146875
+        },
+        {
+          "text": "here",
+          "start": 3.146875,
+          "end": 3.346875
+        },
+        {
+          "text": "or",
+          "start": 3.396875,
+          "end": 3.546875
+        },
+        {
+          "text": "stretch",
+          "start": 3.546875,
+          "end": 3.8968749999999996
+        },
+        {
+          "text": "out",
+          "start": 3.8968749999999996,
+          "end": 4.271875
+        },
+        {
+          "text": "Wait",
+          "start": 4.384375,
+          "end": 4.621875
+        },
+        {
+          "text": "our",
+          "start": 4.659375,
+          "end": 4.796875
+        },
+        {
+          "text": "guest",
+          "start": 4.796875,
+          "end": 5.059375
+        },
+        {
+          "text": "is",
+          "start": 5.059375,
+          "end": 5.171875
+        },
+        {
+          "text": "already",
+          "start": 5.171875,
+          "end": 5.534375
+        },
+        {
+          "text": "at",
+          "start": 5.534375,
+          "end": 5.609375
+        },
+        {
+          "text": "the",
+          "start": 5.609375,
+          "end": 5.696875
+        },
+        {
+          "text": "door",
+          "start": 5.696875,
+          "end": 6.046875
+        },
+        {
+          "text": "I",
+          "start": 6.096875,
+          "end": 6.221875
+        },
+        {
+          "text": "hope",
+          "start": 6.221875,
+          "end": 6.409375
+        },
+        {
+          "text": "they",
+          "start": 6.409375,
+          "end": 6.546875
+        },
+        {
+          "text": "brought",
+          "start": 6.546875,
+          "end": 6.834375
+        },
+        {
+          "text": "snacks",
+          "start": 6.834375,
+          "end": 7.646875
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    },
+    {
+      "profile": "pria_dewasa",
+      "voice": "am_adam",
+      "speed": 0.96,
+      "language": "en",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.529875,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sha256": "c8ef2122214bb3299398bd15975d303079cec080dc09b0c7fae4a376040f711d",
+      "source": "audio/kokoro/e4d6c1ceb82560a07740bdf704181192e92ee40b25124c019b74aff20ffe39e1.wav",
+      "sample": "samples/pria_dewasa.wav",
+      "request_sha256": "e4d6c1ceb82560a07740bdf704181192e92ee40b25124c019b74aff20ffe39e1",
+      "cache_hit": true,
+      "timing_events": 31,
+      "words": [
+        {
+          "text": "Welcome",
+          "start": 0.014333333333333365,
+          "end": 0.4393333333333333
+        },
+        {
+          "text": "home",
+          "start": 0.4393333333333333,
+          "end": 0.8393333333333335
+        },
+        {
+          "text": "Put",
+          "start": 0.9143333333333334,
+          "end": 1.0518333333333334
+        },
+        {
+          "text": "the",
+          "start": 1.0518333333333334,
+          "end": 1.1518333333333335
+        },
+        {
+          "text": "phone",
+          "start": 1.1518333333333335,
+          "end": 1.4893333333333334
+        },
+        {
+          "text": "down",
+          "start": 1.4893333333333334,
+          "end": 1.7893333333333332
+        },
+        {
+          "text": "for",
+          "start": 1.7893333333333332,
+          "end": 1.9018333333333335
+        },
+        {
+          "text": "a",
+          "start": 1.9018333333333335,
+          "end": 1.9643333333333335
+        },
+        {
+          "text": "moment",
+          "start": 1.9643333333333335,
+          "end": 2.5893333333333333
+        },
+        {
+          "text": "Would",
+          "start": 2.6893333333333334,
+          "end": 2.8393333333333333
+        },
+        {
+          "text": "you",
+          "start": 2.8393333333333333,
+          "end": 2.9393333333333334
+        },
+        {
+          "text": "like",
+          "start": 2.9393333333333334,
+          "end": 3.139333333333333
+        },
+        {
+          "text": "to",
+          "start": 3.139333333333333,
+          "end": 3.2768333333333333
+        },
+        {
+          "text": "sit",
+          "start": 3.2768333333333333,
+          "end": 3.514333333333333
+        },
+        {
+          "text": "here",
+          "start": 3.514333333333333,
+          "end": 3.739333333333333
+        },
+        {
+          "text": "or",
+          "start": 3.789333333333333,
+          "end": 3.9518333333333335
+        },
+        {
+          "text": "stretch",
+          "start": 3.9518333333333335,
+          "end": 4.314333333333334
+        },
+        {
+          "text": "out",
+          "start": 4.314333333333334,
+          "end": 4.814333333333334
+        },
+        {
+          "text": "Wait",
+          "start": 4.951833333333334,
+          "end": 5.214333333333333
+        },
+        {
+          "text": "our",
+          "start": 5.251833333333334,
+          "end": 5.389333333333334
+        },
+        {
+          "text": "guest",
+          "start": 5.389333333333334,
+          "end": 5.651833333333333
+        },
+        {
+          "text": "is",
+          "start": 5.651833333333333,
+          "end": 5.764333333333334
+        },
+        {
+          "text": "already",
+          "start": 5.764333333333334,
+          "end": 6.126833333333334
+        },
+        {
+          "text": "at",
+          "start": 6.126833333333334,
+          "end": 6.201833333333334
+        },
+        {
+          "text": "the",
+          "start": 6.201833333333334,
+          "end": 6.289333333333333
+        },
+        {
+          "text": "door",
+          "start": 6.289333333333333,
+          "end": 6.689333333333334
+        },
+        {
+          "text": "I",
+          "start": 6.739333333333334,
+          "end": 6.864333333333334
+        },
+        {
+          "text": "hope",
+          "start": 6.864333333333334,
+          "end": 7.089333333333333
+        },
+        {
+          "text": "they",
+          "start": 7.089333333333333,
+          "end": 7.239333333333334
+        },
+        {
+          "text": "brought",
+          "start": 7.239333333333334,
+          "end": 7.551833333333334
+        },
+        {
+          "text": "snacks",
+          "start": 7.551833333333334,
+          "end": 8.514333333333333
+        }
+      ],
+      "strict_decode": "passed",
+      "human_listening": "unchecked",
+      "human_clone": false
+    }
+  ],
+  "failures": []
+}

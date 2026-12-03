@@ -1,0 +1,64 @@
+{
+  "captured_at": "2026-12-03T08:35:28.041661+00:00",
+  "host_observations": {
+    "node": {
+      "path": "/usr/bin/node",
+      "version_output": [
+        "v26.13.1"
+      ],
+      "exit": 0
+    },
+    "npm": {
+      "path": "/usr/bin/npm",
+      "version_output": [
+        "12.2.3"
+      ],
+      "exit": 0
+    },
+    "python3": {
+      "path": "/usr/bin/python3",
+      "version_output": [
+        "Python 3.14.10"
+      ],
+      "exit": 0
+    },
+    "ffmpeg": {
+      "path": "/usr/bin/ffmpeg",
+      "version_output": [
+        "ffmpeg version n9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+        "built with gcc 16 (GCC)"
+      ],
+      "exit": 0
+    },
+    "ffprobe": {
+      "path": "/usr/bin/ffprobe",
+      "version_output": [
+        "ffprobe version n9.1 Copyright (c) 2007-2026 the FFmpeg developers",
+        "built with gcc 16 (GCC)"
+      ],
+      "exit": 0
+    },
+    "blender": {
+      "path": "/usr/bin/blender",
+      "version_output": [
+        "Blender 5.3.0",
+        "\tbuild date: 2026-11-11"
+      ],
+      "exit": 0
+    }
+  },
+  "historical_manifests": [
+    "references/nile/tools/kokoro-runtime/manifest.json",
+    "references/nile/tools/lemo-opuscar/verification.json",
+    "references/nile/cartoon-shorts-lab/toolkit-status.json",
+    "references/nile/cartoon-shorts-lab/animation-libraries/package.json"
+  ],
+  "limits": "Local read-only presence/version observations, not clean-platform installs or full capability acceptance.",
+  "creative_effects": {
+    "registry": "references/nile/creative-effects/registry.json",
+    "readiness": "references/nile/creative-effects/readiness.json",
+    "dependency_manifest": "references/nile/creative-effects/runtime/package.json",
+    "dependency_lock": "references/nile/creative-effects/runtime/package-lock.json",
+    "installed_dependencies_not_included": true
+  }
+}

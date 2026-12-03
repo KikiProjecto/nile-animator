@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "version": "1.0",
+  "scope": "Audisi stok Kokoro bahasa Inggris sesuai pilihan pengguna; bukan VO Indonesia dan bukan kloning manusia",
+  "source_commit": "f2a5270d2ccd9590bc87e2393c774814f23fe7a1",
+  "languages_allowed": [
+    "en"
+  ],
+  "indonesian_supported": false,
+  "reference_tuner_enabled": false,
+  "tuner_weights_downloaded": false,
+  "profiles": [
+    {
+      "id": "narator_hangat",
+      "engine": "Kokoro-FastAPI",
+      "voice": "af_heart",
+      "speed": 0.98,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Narator hangat; arah akting jelas dan akrab",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "narator_tegas",
+      "engine": "Kokoro-FastAPI",
+      "voice": "am_michael",
+      "speed": 0.98,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Narator tegas; arah akting tenang dan informatif",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "9a443b79a4b22489a5b0ab7c651a0bcd1a30bef675c28333f06971abbd47bd37",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "wanita_ceria",
+      "engine": "Kokoro-FastAPI",
+      "voice": "af_bella",
+      "speed": 1.02,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Wanita dewasa; arah akting ceria dan responsif",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "8cb64e02fcc8de0327a8e13817e49c76c945ecf0052ceac97d3081480e8e48d6",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "wanita_santai",
+      "engine": "Kokoro-FastAPI",
+      "voice": "af_sky",
+      "speed": 0.98,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Wanita dewasa; arah akting santai dan datar untuk komedi",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "c799548aed06e0cb0d655a85a01b48e7f10484d71663f9a3045a5b9362e8512c",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "wanita_dewasa",
+      "engine": "Kokoro-FastAPI",
+      "voice": "af_jessica",
+      "speed": 0.96,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Wanita dewasa; arah akting lebih tenang untuk peran Ibu",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "cdfdccb8cc975aa34ee6b89642963b0064237675de0e41a30ae64cc958dd4e87",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "pria_santai",
+      "engine": "Kokoro-FastAPI",
+      "voice": "am_fenrir",
+      "speed": 1.0,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Pria dewasa; arah akting santai dan akrab",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "98e507eca1db08230ae3b6232d59c10aec9630022d19accac4f5d12fcec3c37a",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "pria_ringan",
+      "engine": "Kokoro-FastAPI",
+      "voice": "am_liam",
+      "speed": 1.0,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Pria dewasa; arah akting ringan dan cepat bereaksi",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "c82550757ddb31308b97f30040dda8c2d609a9e2de6135848d0a948368138518",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    },
+    {
+      "id": "pria_dewasa",
+      "engine": "Kokoro-FastAPI",
+      "voice": "am_adam",
+      "speed": 0.96,
+      "language": "en",
+      "arah_akting_bukan_hasil_uji_dengar": "Pria dewasa; arah akting lebih tenang untuk peran Ayah",
+      "source_kind": "bundled_stock_voice",
+      "voice_asset_sha256": "ced7e284aba12472891be1da3ab34db84cc05cc02b5889535796dbf2d8b0cb34",
+      "human_clone": false,
+      "reference_tuning": false,
+      "listening_approved": false
+    }
+  ]
+}

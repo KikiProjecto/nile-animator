@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "file": "docs/proof/threejs-technical-audio-smoke.mp4",
+  "sha256": "88e823b8fa7b414e37037541ef6a9c2f0c13307f753a77d56ac5673639cf2793",
+  "bytes": 72407,
+  "width": 320,
+  "height": 480,
+  "fps": 12.0,
+  "frames": 24,
+  "duration_seconds": 2.0,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "strict_full_decode": "passed",
+  "audio": {
+    "integrated_lufs": -16.01,
+    "true_peak_dbtp": -12.04,
+    "start_difference_seconds": 0.0,
+    "end_difference_seconds": 0.0,
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  "failures": [],
+  "review": {
+    "visual": "not performed by this script",
+    "motion": "not performed by this script",
+    "caption_semantics": "not performed by this script",
+    "human_listening": "not performed"
+  },
+  "limits": "Signal/container checks only. Review picture, motion, speech, captions, rights and brief separately.",
+  "motion_strip": "docs/proof/threejs-motion-strip.png"
+}

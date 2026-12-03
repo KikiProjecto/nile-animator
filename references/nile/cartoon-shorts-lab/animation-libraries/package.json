@@ -1,0 +1,39 @@
+{
+  "name": "nile-animation-libraries-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:imports": "node scripts/smoke-imports.mjs"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.37.2",
+    "@createjs/tweenjs": "2.0.0-beta.4",
+    "@ffmpeg/core": "0.12.10",
+    "@ffmpeg/ffmpeg": "0.12.15",
+    "@motion-canvas/2d": "3.17.2",
+    "@motion-canvas/core": "3.17.2",
+    "@motion-canvas/ui": "3.17.2",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "animejs": "4.5.0",
+    "gifenc": "1.0.3",
+    "gl-react": "6.0.0",
+    "konva": "10.11.0",
+    "lume": "0.3.0-alpha.46",
+    "motion": "14.14.0",
+    "ola": "1.2.2",
+    "proton-engine": "7.1.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "shifty": "3.0.9",
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.10.0",
+    "tone": "15.1.22",
+    "two.js": "0.8.24"
+  },
+  "overrides": {
+    "@react-three/fiber": {
+      "three": "0.187.0"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-02T02:49:02.941467+00:00",
+  "status": "installed_technical_smoke_passed_human_listening_unchecked",
+  "source": {
+    "repository": "https://github.com/remsky/Kokoro-FastAPI",
+    "release": "v0.10.0",
+    "commit": "f2a5270d2ccd9590bc87e2393c774814f23fe7a1",
+    "path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-fastapi",
+    "pyproject_sha256": "8133e01f8af6927002a1dbd83de1a9ab444790c54ae6740e965f3ec4b189165b",
+    "lockfile_sha256": "a175fc76b1db51ecc535afbc530b0d68dcfca629d89568391a0f415014c34e24",
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "model": {
+    "repository": "hexgrad/Kokoro-82M",
+    "revision": "41e5892b9d8b43e56fc560f892312a328a410973",
+    "files": {
+      "kokoro-v1_0.pth": {
+        "path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime/models/v1_0/kokoro-v1_0.pth",
+        "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+        "bytes": 327212226
+      },
+      "config.json": {
+        "path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime/models/v1_0/config.json",
+        "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+        "bytes": 2351
+      }
+    },
+    "weights_sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+    "license": "Apache-2.0 (pinned model-card declaration)",
+    "model_card_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.openbot-memory/kokoro-setup-20261202/model-card-pinned.md",
+    "model_card_sha256": "ad9a74049bf265f7c92263986c709f24ac476273e22e2056f0dc76188acd0a87"
+  },
+  "bridge": {
+    "version": "1.0.0",
+    "root": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime",
+    "client": "speech.py",
+    "hashes": {
+      "prepare_model.py": "ce04dfcc9c2b08e430009ac00cdf44c3071dc158f0ea57f57fb9c70c2a9f7a65",
+      "service.py": "b8762b3bb8189fa009b781124ae8599def7672788004d3c3847a0fc7a0c03149",
+      "speech.py": "35f32616aade5002f4fbd6743a640890d65454f385ce782f832c43fdad466783",
+      "verify_install.py": "8680e67eb07fc9d4cbba8bd920d996ccb10c3224e6f06a4ed5d711fc72d0b339",
+      "verify_runtime.py": "a51f24ec20e674686146959535c6028502a2775ffe70136de518339b5655cafe"
+    },
+    "environment_sha256": "eacbb8adc974cdf64f902e5f341a1ead9962651919561543a5e1d955a937d9e2",
+    "start_sha256": "24e1e2224a282bb1840f33b0ffc66a3877b1e3890b3fe3bb7336eff711e671ec",
+    "output_contract": "WAV plus matching JSON containing input, voice, speed, elapsed_seconds, timestamps (spoken tokens), raw_timestamps, timestamp_policy and unchecked listening limit. --captions uses nonstream /dev/captioned_speech; no download-link path.",
+    "readme_sha256": "161a5326622820b621e11198875ce2d65eba7697e626b8677d0785b2df0c03c0"
+  },
+  "runtime": {
+    "python": "3.12.8",
+    "environment": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime/venv",
+    "torch": "2.8.0+cpu",
+    "device": "cpu",
+    "base_url": "http://127.0.0.1:8880",
+    "service_state_file": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime/service.json",
+    "manual_service_no_boot_autostart": true,
+    "threads": 4,
+    "tuner_enabled": false,
+    "tuner_weights_installed": false,
+    "personal_reference_used": false,
+    "last_checked_service": {
+      "state": "running",
+      "healthy": true,
+      "pid": 3593816,
+      "start_ticks": "5000112",
+      "url": "http://127.0.0.1:8880",
+      "created_unix": 1796179603.4742696
+    }
+  },
+  "evidence": {
+    "verification": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.openbot-memory/kokoro-setup-20261202/verification.json",
+    "voices": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.openbot-memory/kokoro-setup-20261202/voices.json",
+    "dependencies": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.openbot-memory/kokoro-setup-20261202/dependencies.json",
+    "progress": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.openbot-memory/kokoro-setup-20261202/progress.json",
+    "README": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/tools/kokoro-runtime/README.md",
+    "verification_sha256": "6dfc5ac398fa59e3cc4173ee02dc6509cda66eb8a24d7bcbc12aacee1a3854d3"
+  },
+  "limitations": [
+    "Human listening and acting quality unchecked.",
+    "Only American English stock/blend requests technically checked.",
+    "Tuning is disabled, was not run and is not exact voice cloning.",
+    "Raw punctuation-only timing can overrun audio; bridge retains raw events and excludes them from spoken tokens.",
+    "Shared-host generation times are observations, not speed guarantees."
+  ]
+}

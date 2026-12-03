@@ -1,0 +1,175 @@
+{
+  "id": "audition-en",
+  "speaker": "narator_hangat",
+  "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+  "voice": "af_heart",
+  "speed": 0.98,
+  "start": 0.0,
+  "end": 9.32575,
+  "words": [
+    {
+      "text": "Welcome",
+      "start": 0.015291666666666703,
+      "end": 0.44029166666666664
+    },
+    {
+      "text": "home",
+      "start": 0.44029166666666664,
+      "end": 1.0402916666666666
+    },
+    {
+      "text": "Put",
+      "start": 1.1402916666666667,
+      "end": 1.2777916666666669
+    },
+    {
+      "text": "the",
+      "start": 1.2777916666666669,
+      "end": 1.3777916666666665
+    },
+    {
+      "text": "phone",
+      "start": 1.3777916666666665,
+      "end": 1.7152916666666669
+    },
+    {
+      "text": "down",
+      "start": 1.7152916666666669,
+      "end": 2.0402916666666666
+    },
+    {
+      "text": "for",
+      "start": 2.0402916666666666,
+      "end": 2.152791666666667
+    },
+    {
+      "text": "a",
+      "start": 2.152791666666667,
+      "end": 2.215291666666667
+    },
+    {
+      "text": "moment",
+      "start": 2.215291666666667,
+      "end": 2.940291666666667
+    },
+    {
+      "text": "Would",
+      "start": 3.0402916666666666,
+      "end": 3.190291666666667
+    },
+    {
+      "text": "you",
+      "start": 3.190291666666667,
+      "end": 3.2902916666666666
+    },
+    {
+      "text": "like",
+      "start": 3.2902916666666666,
+      "end": 3.5152916666666667
+    },
+    {
+      "text": "to",
+      "start": 3.5152916666666667,
+      "end": 3.652791666666667
+    },
+    {
+      "text": "sit",
+      "start": 3.652791666666667,
+      "end": 3.890291666666667
+    },
+    {
+      "text": "here",
+      "start": 3.890291666666667,
+      "end": 4.165291666666667
+    },
+    {
+      "text": "or",
+      "start": 4.240291666666667,
+      "end": 4.402791666666666
+    },
+    {
+      "text": "stretch",
+      "start": 4.402791666666666,
+      "end": 4.765291666666667
+    },
+    {
+      "text": "out",
+      "start": 4.765291666666667,
+      "end": 5.265291666666667
+    },
+    {
+      "text": "Wait",
+      "start": 5.377791666666667,
+      "end": 5.740291666666667
+    },
+    {
+      "text": "our",
+      "start": 5.790291666666667,
+      "end": 5.952791666666667
+    },
+    {
+      "text": "guest",
+      "start": 5.952791666666667,
+      "end": 6.252791666666667
+    },
+    {
+      "text": "is",
+      "start": 6.252791666666667,
+      "end": 6.390291666666667
+    },
+    {
+      "text": "already",
+      "start": 6.390291666666667,
+      "end": 6.752791666666667
+    },
+    {
+      "text": "at",
+      "start": 6.752791666666667,
+      "end": 6.827791666666667
+    },
+    {
+      "text": "the",
+      "start": 6.827791666666667,
+      "end": 6.915291666666667
+    },
+    {
+      "text": "door",
+      "start": 6.915291666666667,
+      "end": 7.440291666666667
+    },
+    {
+      "text": "I",
+      "start": 7.540291666666667,
+      "end": 7.690291666666667
+    },
+    {
+      "text": "hope",
+      "start": 7.690291666666667,
+      "end": 7.9152916666666675
+    },
+    {
+      "text": "they",
+      "start": 7.9152916666666675,
+      "end": 8.065291666666665
+    },
+    {
+      "text": "brought",
+      "start": 8.065291666666665,
+      "end": 8.352791666666667
+    },
+    {
+      "text": "snacks",
+      "start": 8.352791666666667,
+      "end": 9.140291666666666
+    }
+  ],
+  "source": "audio/kokoro/b723ba56e9d79ce7716021a93232db063d1aa905c079fc394c0e40ce10745031.wav",
+  "request_sha256": "b723ba56e9d79ce7716021a93232db063d1aa905c079fc394c0e40ce10745031",
+  "boundary_type": "Kokoro model-derived spoken-token timings",
+  "human_listening": "unchecked",
+  "cache_hit": true,
+  "generation_seconds": 20.46278,
+  "profile": "narator_hangat",
+  "language": "en",
+  "human_clone": false
+}

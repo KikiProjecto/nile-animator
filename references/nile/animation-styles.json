@@ -1,0 +1,1101 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-11-25",
+  "scope": "All explicitly enumerated looks in the selected installed visual recipes and four verified reference packs, plus three standalone references; overlapping recipes are retained. Not every possible animation style.",
+  "entry_count": 117,
+  "entries": [
+    {
+      "id": "local:minimal-line",
+      "name": "Minimal black-and-white line art",
+      "group": "Installed visual recipes",
+      "look": "Thin outlines, a moving dot, quiet typography; calm conceptual stories.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/minimalistic-graphics/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "3575fb5c19edca96c1978bebf86f837b4d29e734e63517faa0aa9653a468f73d"
+    },
+    {
+      "id": "local:branching-line",
+      "name": "Branching monochrome line art (Dan Koe reference)",
+      "group": "Installed visual recipes",
+      "look": "A growing hairline tree, restrained pulses; choices, habits and compounding.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/dan-koe/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "dd9f707a6bb8ff88e235018c1ad3e5c8d07e917ad92ddcd323ee6ba24ca1db26"
+    },
+    {
+      "id": "local:flat-science",
+      "name": "Flat-vector science (Kurzgesagt reference)",
+      "group": "Installed visual recipes",
+      "look": "Rounded vivid shapes and clear labels; illustrated science and space.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/kurzgesagt/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "9e0f556d701fef0303cb3842388bd928f38fe7aec16ee1f54f4b1703e3f144f8"
+    },
+    {
+      "id": "local:voxel",
+      "name": "Minecraft / voxel 3D",
+      "group": "Installed visual recipes",
+      "look": "Block geometry, pixel textures, block-by-block building and camera travel.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/minecraft/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "a7a908eb02d505d30ceaf553438cd0c3603254fe71817424c4f94c25ac7a306c"
+    },
+    {
+      "id": "local:retro-3d",
+      "name": "PS1 / N64 retro low-poly 3D",
+      "group": "Installed visual recipes",
+      "look": "Faceted meshes, pixelation, dithering and deliberately limited detail.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/low-poly/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "db30ef7b91dfbca641cbd7c4699a1ff89ccb87f4ffaa1654b0b8f72578327c9b"
+    },
+    {
+      "id": "local:cartoon-3d",
+      "name": "3D cartoon explainer (Zach / Zack D. Films reference)",
+      "group": "Installed visual recipes",
+      "look": "Procedural characters and props, slow-motion action and visible depth.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/zach-d-films/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "eeda3e4a59e4f8cd5e873465303a84bd04ff8c6c3aef3aa5be16af94feee5744"
+    },
+    {
+      "id": "local:stick-cartoon",
+      "name": "Stick-figure cartoon explainer",
+      "group": "Installed visual recipes",
+      "look": "Outlined characters, expressive poses, playful worlds and action beats.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/stick-figure/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "1cc1638fb021515e47289e946833198654a9347f81ca582ddddb951f9bc36e4a"
+    },
+    {
+      "id": "local:exploded",
+      "name": "Exploded product breakdown",
+      "group": "Installed visual recipes",
+      "look": "Separated 3D parts, leader lines and labels for internal structure.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/breakdown/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "e1062d520e96738f858ed4be6c706fe5933b76070bfafe07f55c07666752f8c8"
+    },
+    {
+      "id": "local:route",
+      "name": "3D map route / journey",
+      "group": "Installed visual recipes",
+      "look": "A route draws through a dimensional city while a camera follows.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/map-route/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "4d87472c022889d1a39384ef5629bbb5fa21f35ff0776bd5435eb5980bd0a335"
+    },
+    {
+      "id": "local:graph",
+      "name": "Minimal animated graph / statistic",
+      "group": "Installed visual recipes",
+      "look": "A line draws while a counter follows; use verified data and clear scales.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/graph/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "38de05a8476445451d9bb71fdc6982aee8478f1f83fcb6a4328a9e3b41d97021"
+    },
+    {
+      "id": "local:clean-demo",
+      "name": "Clean product / SaaS explainer",
+      "group": "Installed visual recipes",
+      "look": "Airy UI, clear text, close product demonstrations and restrained moves.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/explainer-default/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "3dc4247d1e916cc070c432afbff4fb211e224ad463b4ca10c90c617abf68162e"
+    },
+    {
+      "id": "local:continuous",
+      "name": "Continuous-shot journey explainer",
+      "group": "Installed visual recipes",
+      "look": "One hero object travels through stations; camera follows and reveals the whole.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/explainer-engaging/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "969a4114a2396cd62bc381da6c8ffe61b68e471d3e4f16206d74d7574340d656"
+    },
+    {
+      "id": "local:energy",
+      "name": "High-energy kinetic promo",
+      "group": "Installed visual recipes",
+      "look": "Beat-aligned cuts, kinetic type, carrying shapes and strong accents.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/explainer-high-energy/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "4aafa6ddae8bc81e4e621d2852d2d0675d421bbba318eb81334f4dac1556fdec"
+    },
+    {
+      "id": "local:morph-broll",
+      "name": "Continuous one-shape motion B-roll",
+      "group": "Installed visual recipes",
+      "look": "A morphing element supports the speaker, timed to actual transcript words.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/motion-broll/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "78e7d064aba37b8b10ea39973c61200e3c16e325fa20074f97ab29e1df1866d2"
+    },
+    {
+      "id": "local:logo",
+      "name": "Minimal vector logo reveal",
+      "group": "Installed visual recipes",
+      "look": "Clean SVG contours with draw-on, reveal and deliberate logo choreography.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/pixel2motion/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "db12866ecbaf5aabbf72793c26e91e1d2f7f80807207fb47d394ff54acede4cb"
+    },
+    {
+      "id": "local:brand",
+      "name": "Brand-driven motion system",
+      "group": "Installed visual recipes",
+      "look": "Use supplied brand palette, typography, shapes and motion rules consistently.",
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/brandkit/SKILL.md",
+      "status": "installed guidance; renderer readiness checked per project",
+      "source_sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede"
+    },
+    {
+      "id": "01-whiteboard",
+      "name": "Whiteboard",
+      "group": "39-style template reference",
+      "family": "Drawn on a board",
+      "look": "A marker hand draws black lines on a white board, then fills the cup with colour.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/originals/originals.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d25fe93ea729d04fafd5b4dd41d4ca8f20d3d7ed8891c4097117804d65f26db0"
+    },
+    {
+      "id": "02-chalkboard",
+      "name": "Chalkboard",
+      "group": "39-style template reference",
+      "family": "Drawn on a board",
+      "look": "Dusty coloured chalk on a green-black board in a wooden frame.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/boards.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8d2b08636f9764e6b9d37fe447e4740ec4157509d44c86ce999112e0341c076d"
+    },
+    {
+      "id": "05-notepad-doodle",
+      "name": "Notepad doodle",
+      "group": "39-style template reference",
+      "family": "Drawn on a board",
+      "look": "Blue and red ballpoint doodles on lined, spiral-bound notebook paper.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/boards.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8d2b08636f9764e6b9d37fe447e4740ec4157509d44c86ce999112e0341c076d"
+    },
+    {
+      "id": "06-blueprint",
+      "name": "Blueprint",
+      "group": "39-style template reference",
+      "family": "Drawn on a board",
+      "look": "White technical drawing on blueprint blue, with grid, dimensions and a title block.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/boards.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8d2b08636f9764e6b9d37fe447e4740ec4157509d44c86ce999112e0341c076d"
+    },
+    {
+      "id": "08-hand-drawn",
+      "name": "Hand-drawn pencil sketch",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "Wobbly graphite lines and soft shading on warm paper, drawn on twos.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/originals/originals.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d25fe93ea729d04fafd5b4dd41d4ca8f20d3d7ed8891c4097117804d65f26db0"
+    },
+    {
+      "id": "09-urban-sketch",
+      "name": "Urban sketch",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "Loose ink lines with watercolour washes and a street in the background.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/paint.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "b0b7e9326e15b9b63cab7d9b5d2c3b1f54ff9eac334ec5073a22c647cbd2f764"
+    },
+    {
+      "id": "10-crayon-book",
+      "name": "Crayon book",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "Waxy crayon strokes like a child's colouring book, with a sun and crayons.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/paint.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "b0b7e9326e15b9b63cab7d9b5d2c3b1f54ff9eac334ec5073a22c647cbd2f764"
+    },
+    {
+      "id": "11-watercolour",
+      "name": "Watercolour",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "Soft wet-edged washes and blooms on textured paper.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/paint.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "b0b7e9326e15b9b63cab7d9b5d2c3b1f54ff9eac334ec5073a22c647cbd2f764"
+    },
+    {
+      "id": "13-one-line",
+      "name": "One line",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "A single unbroken white line draws everything on a bold flat colour.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/line.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "57ab4c03cdc94e9a518235e5008012806d8429ea4b300c1e9c9fff3ba791d946"
+    },
+    {
+      "id": "16-cel-line-boil",
+      "name": "Cel line boil",
+      "group": "39-style template reference",
+      "family": "Hand-drawn and painted",
+      "look": "Classic frame-by-frame cel look: ink outlines that jitter (boil) every few frames.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/drawn/line.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "57ab4c03cdc94e9a518235e5008012806d8429ea4b300c1e9c9fff3ba791d946"
+    },
+    {
+      "id": "17-flat-vector",
+      "name": "Flat vector",
+      "group": "39-style template reference",
+      "family": "Cartoon",
+      "look": "Clean 2D flat shapes, bright colours and no outlines, like an explainer app.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/toon.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "16e96f271b0fe22ec8ac1acc13ec35f81329068eb788bb12fee694cce616970a"
+    },
+    {
+      "id": "21-cel-anime-80s",
+      "name": "80s cel anime",
+      "group": "39-style template reference",
+      "family": "Cartoon",
+      "look": "Hard cel shading, a sunset sky and a city skyline, like an 80s anime still.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/toon.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "16e96f271b0fe22ec8ac1acc13ec35f81329068eb788bb12fee694cce616970a"
+    },
+    {
+      "id": "22-stick-figure",
+      "name": "Stick figure",
+      "group": "39-style template reference",
+      "family": "Cartoon",
+      "look": "A white round-head stick figure pours the chai under one hanging lamp.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/toon.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "16e96f271b0fe22ec8ac1acc13ec35f81329068eb788bb12fee694cce616970a"
+    },
+    {
+      "id": "23-cut-out",
+      "name": "Cut-out collage",
+      "group": "39-style template reference",
+      "family": "Paper and puppets",
+      "look": "Paper shapes with torn edges and drop shadows, moved like a cut-out puppet.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/originals/originals.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d25fe93ea729d04fafd5b4dd41d4ca8f20d3d7ed8891c4097117804d65f26db0"
+    },
+    {
+      "id": "24-red-papercut",
+      "name": "Red papercut",
+      "group": "39-style template reference",
+      "family": "Paper and puppets",
+      "look": "Red cut paper with lacy patterns and flowers on a warm background.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/paper.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d434cd1ff6c0d9b45007635708603030cbe82d9bf8027a040eeb9f1957d987f1"
+    },
+    {
+      "id": "25-paper-pop-up",
+      "name": "Paper pop-up",
+      "group": "39-style template reference",
+      "family": "Paper and puppets",
+      "look": "A pop-up book page: layered card that stands up with folds and shadows.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/paper.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d434cd1ff6c0d9b45007635708603030cbe82d9bf8027a040eeb9f1957d987f1"
+    },
+    {
+      "id": "27-shadow-puppet",
+      "name": "Shadow puppet",
+      "group": "39-style template reference",
+      "family": "Paper and puppets",
+      "look": "Black puppets with cut-out holes on rods, lit from behind on a glowing screen.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/toon-and-paper/paper.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d434cd1ff6c0d9b45007635708603030cbe82d9bf8027a040eeb9f1957d987f1"
+    },
+    {
+      "id": "28-woodcut",
+      "name": "Woodcut",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Black and white relief print with gouged lines and rough edges.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/print.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "4948a69859458889f447934acaf629f5edbd0a89943c96e5f3a37c19b8316bf3"
+    },
+    {
+      "id": "29-engraving",
+      "name": "Engraving",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Fine hatched lines like an old banknote, in a green ornamental frame.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/print.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "4948a69859458889f447934acaf629f5edbd0a89943c96e5f3a37c19b8316bf3"
+    },
+    {
+      "id": "31-silkscreen-poster",
+      "name": "Silkscreen poster",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Flat ink layers, sunburst rays and slight misregistration, like a screen-printed poster.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/print.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "4948a69859458889f447934acaf629f5edbd0a89943c96e5f3a37c19b8316bf3"
+    },
+    {
+      "id": "33-ukiyo-e",
+      "name": "Ukiyo-e",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Flat colour and ink outlines like a Japanese woodblock print, with clouds and blossom.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/craft.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "627bbd96f26ee11e8a47089ef4134d85416fb842c5f147359377ebd402649364"
+    },
+    {
+      "id": "34-art-deco",
+      "name": "Art deco",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Gold lines, stepped frames and sunrays on deep teal, like a 1920s poster.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/craft.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "627bbd96f26ee11e8a47089ef4134d85416fb842c5f147359377ebd402649364"
+    },
+    {
+      "id": "35-stained-glass",
+      "name": "Stained glass",
+      "group": "39-style template reference",
+      "family": "Print and craft",
+      "look": "Coloured glass panes and black lead lines in an arched window.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/craft.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "627bbd96f26ee11e8a47089ef4134d85416fb842c5f147359377ebd402649364"
+    },
+    {
+      "id": "39-memphis-diorama",
+      "name": "Memphis diorama",
+      "group": "39-style template reference",
+      "family": "Graphic and explainer",
+      "look": "80s Memphis design: loud patterns, squiggles and a checkered floor in a little room.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/graphic-and-cinema/graphic-and-cinema.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7fcce5fb97edee2395738274eb9f1c069aa4bad7d3c6cc768887fb64aa0dbce9"
+    },
+    {
+      "id": "51-sticker-explainer",
+      "name": "Sticker explainer",
+      "group": "39-style template reference",
+      "family": "Graphic and explainer",
+      "look": "Die-cut stickers with white borders that pop in, with bold word stickers.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/info/info.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "cab06c7b8255453eb04f9d2352054cbde3d2ae4813e74b3b05098acd12b80a1f"
+    },
+    {
+      "id": "52-math-diagram",
+      "name": "Math diagram",
+      "group": "39-style template reference",
+      "family": "Graphic and explainer",
+      "look": "A chalk-on-navy maths explainer: angles, points, a dotted pour path and a fill graph.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/info/info.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "cab06c7b8255453eb04f9d2352054cbde3d2ae4813e74b3b05098acd12b80a1f"
+    },
+    {
+      "id": "57-low-poly-island",
+      "name": "Low-poly island",
+      "group": "39-style template reference",
+      "family": "3D look",
+      "look": "Faceted low-poly 3D: the cup sits on a tiny island with palm trees in a polygon sea.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/3d/island-and-bricks.ts",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "2a77308a4bdd5199c95f9f65bca0cacc47821616ee381f2ba8d51dfc374ea890"
+    },
+    {
+      "id": "58-brick-toy",
+      "name": "Brick toy",
+      "group": "39-style template reference",
+      "family": "3D look",
+      "look": "Everything built from toy bricks and studs on a green baseplate.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/3d/island-and-bricks.ts",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "2a77308a4bdd5199c95f9f65bca0cacc47821616ee381f2ba8d51dfc374ea890"
+    },
+    {
+      "id": "59-glass-product",
+      "name": "Glass product",
+      "group": "39-style template reference",
+      "family": "3D look",
+      "look": "A clear glass kettle and cup lit like a product shot, with refraction and glow.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/3d/glass.ts",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "bd8cd5a63ab6b47597121c21e8279f82b477a2663d6bae6cfc18ae855631b53b"
+    },
+    {
+      "id": "62-claymation",
+      "name": "Claymation",
+      "group": "39-style template reference",
+      "family": "3D look",
+      "look": "Lumpy plasticine shapes with fingerprints, stepped like stop-motion.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/3d/clay-and-lidar.ts",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "05f25f610f32d606924eb245aede20a94b0b39072562b9b00120be7e3009ea8a"
+    },
+    {
+      "id": "80-lidar-survey",
+      "name": "Lidar survey",
+      "group": "39-style template reference",
+      "family": "3D look",
+      "look": "A glowing 3D point cloud, like a laser scan, in blue and gold.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/3d/clay-and-lidar.ts",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "05f25f610f32d606924eb245aede20a94b0b39072562b9b00120be7e3009ea8a"
+    },
+    {
+      "id": "70-silent-film",
+      "name": "Silent film",
+      "group": "39-style template reference",
+      "family": "Cinema eras",
+      "look": "Black and white 1920s film: grain, flicker, scratches and a stage curtain.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/graphic-and-cinema/graphic-and-cinema.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7fcce5fb97edee2395738274eb9f1c069aa4bad7d3c6cc768887fb64aa0dbce9"
+    },
+    {
+      "id": "71-newsreel",
+      "name": "Newsreel",
+      "group": "39-style template reference",
+      "family": "Cinema eras",
+      "look": "Sepia 1940s newsreel with a slanted headline banner and film damage.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/graphic-and-cinema/graphic-and-cinema.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7fcce5fb97edee2395738274eb9f1c069aa4bad7d3c6cc768887fb64aa0dbce9"
+    },
+    {
+      "id": "64-pixel-art-rpg",
+      "name": "Pixel art RPG",
+      "group": "39-style template reference",
+      "family": "Screens and science",
+      "look": "Chunky pixel sprites and stepped motion in a cosy room, with a game dialogue box.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/screens/pixel.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "6a3dbd3ba86f4eecc09209b8da7d79ac425458f91033298914ac0b2e3c6f314d"
+    },
+    {
+      "id": "81-microscope",
+      "name": "Microscope",
+      "group": "39-style template reference",
+      "family": "Screens and science",
+      "look": "The chai seen through a microscope: a round lens view of bubbles and specks.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/screens/microscope.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "0366792e90c1a05c60af2dd4dfbc0a2f824ac58682677a65ecbdf633525d3d09"
+    },
+    {
+      "id": "84-hologram-hud",
+      "name": "Hologram HUD",
+      "group": "39-style template reference",
+      "family": "Screens and science",
+      "look": "A cyan sci-fi hologram with wireframes, readouts and a fill gauge.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/screens/hologram.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "08991d2b7008c6f051a046904db7199de44461e86098a73058aa995727042932"
+    },
+    {
+      "id": "85-circuit-board",
+      "name": "Circuit board",
+      "group": "39-style template reference",
+      "family": "Screens and science",
+      "look": "A green circuit board where the chai flows along glowing copper traces.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/screens/circuit.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "00fb519460777c7473ac416ab186d3f495ffa670a6c148431d998a0b380f03fa"
+    },
+    {
+      "id": "87-liquid-motion",
+      "name": "Liquid motion",
+      "group": "39-style template reference",
+      "family": "Abstract",
+      "look": "Smooth, bouncy, glossy shapes that stretch and settle like liquid.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/abstract.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "88fe51bb056f52d3bc882193d8a8aaf01ebde4b9a80a25b9d327cccc40c0e748"
+    },
+    {
+      "id": "89-generative-abstract",
+      "name": "Generative abstract",
+      "group": "39-style template reference",
+      "family": "Abstract",
+      "look": "Thousands of tiny strokes in a flow field that form the kettle, pour and cup.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/src/styles/print-and-abstract/abstract.tsx",
+      "entrypoint": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "88fe51bb056f52d3bc882193d8a8aaf01ebde4b9a80a25b9d327cccc40c0e748"
+    },
+    {
+      "id": "code-video:arcade",
+      "name": "16-bit arcade",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/arcade.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "e83861280c0ef00b6c19bec1c02f98e25721811b16bce9e6d0910ae752ca5b7b"
+    },
+    {
+      "id": "code-video:beat",
+      "name": "beat-synced footage",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/beat.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "c2c9d0a6d0fe7dd787bd87e9afbbbb4b65d977d4ac4c78d9abb93319d58ced66"
+    },
+    {
+      "id": "code-video:blueprint",
+      "name": "blueprint",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/blueprint.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "9cb69998502065977ddadab2f1ec9102212f8e977b4abb12b89791b5baafdd3b"
+    },
+    {
+      "id": "code-video:brand",
+      "name": "brand design language (Apple, Samsung, Ferrari, Nike, Spotify presets, or any site's DESIGN.md)",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/brand.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "613f9abb0f1eda55d7f4a09dfbc1a5a6d37497ab9e851160b04785b1c66cbe75"
+    },
+    {
+      "id": "code-video:collage",
+      "name": "torn-paper collage",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/collage.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "654e0ddeaa157866254cee9e8facf21a494f4703fb67d7631233a3373bbea9c3"
+    },
+    {
+      "id": "code-video:comic",
+      "name": "hero comic",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/comic.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "1d07a6e656089ff3f77dbf8f9727da146f98992ee7d7ea3e04832ee0ec83f2fa"
+    },
+    {
+      "id": "code-video:comicbook",
+      "name": "comic book issue (cover, page turns, splash pages)",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/comicbook.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "f5099238945496b24b1493a0c6208916045ebd7c774c0ff50f2fb84fc0a25413"
+    },
+    {
+      "id": "code-video:detective",
+      "name": "detective evidence board",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/detective.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "e7b1ef2772f3848dabd1adc14c2138da3cb9f68e1d90421ec6fdace7846863aa"
+    },
+    {
+      "id": "code-video:documentary",
+      "name": "documentary case file",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/documentary.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "e78341353ff7f8bc6bc0089597e67788d59c0985150ad2a8ee44acb76dce5ddf"
+    },
+    {
+      "id": "code-video:free",
+      "name": "free",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/free.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "5cfbed63c8cb9329a194e58a1d934e1a2055eb9ffbd6f4cb0a3b4c21803f7521"
+    },
+    {
+      "id": "code-video:handdrawn",
+      "name": "hand-drawn + 8-bit minis (default)",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/handdrawn.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "0c5209a31b58eea7272b2dbb21bb6a647c074b1782c2e6ebb06f25a55a1d6fdb"
+    },
+    {
+      "id": "code-video:infomercial",
+      "name": "home-shopping infomercial",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/infomercial.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7ba1d9967f615ef2b91eab13b12632cb62b0a6c823efb805481d06a4262299fb"
+    },
+    {
+      "id": "code-video:lyric",
+      "name": "lyric music video",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/lyric.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "712aca43816c30a963c309a2fb8f6d3ed2bcbc83bcfd4168912c8e689f684c29"
+    },
+    {
+      "id": "code-video:manual",
+      "name": "assembly manual",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/manual.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "fbebc066b6123f8fec105605f23fd7234dbc3ecd9cde2e8bbe3873c662af01da"
+    },
+    {
+      "id": "code-video:mathlecture",
+      "name": "math proof lecture",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/mathlecture.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7b8a51ec92cbdda568daf63aa9c7a7a35ed394f3b44a26f276c769c572a46cd4"
+    },
+    {
+      "id": "code-video:motion",
+      "name": "brand motion graphics",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/motion.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "ee4759239e9dfc1a4acd23846f0c66784be81ae2efe3d2b6cdb673fe42f63956"
+    },
+    {
+      "id": "code-video:museum",
+      "name": "museum exhibit tour",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/museum.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "cc558ddbf0c2235dd6fd4d400de7fe63ab66a2ce3efaa2843567f9750a9718e1"
+    },
+    {
+      "id": "code-video:neon",
+      "name": "neon sign",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/neon.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "dc079a1c7463d5efe2de5433bbdf43d265d2baeb789f4f4c583c5649c4c2cf23"
+    },
+    {
+      "id": "code-video:news",
+      "name": "breaking-news broadcast",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/news.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d27b89f36722123b6f98aa96b7acf3d15ca6ec4776ea9de5898d49bc24d36ef8"
+    },
+    {
+      "id": "code-video:particles",
+      "name": "particles",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/particles.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "fac9d985a5779d608e5e21c4d273dd7bb9f5ebfa49bbd95d0f8820d41ae06977"
+    },
+    {
+      "id": "code-video:rpg",
+      "name": "16-bit RPG quest",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/rpg.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "57d3a6b97ade60056cd0d8ce7ed706b3c3cbc0b2c6c5bbac9a3143d2436e763e"
+    },
+    {
+      "id": "code-video:sand",
+      "name": "sand art chronicle",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/sand.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "0daf0bcfc2480feb4b82688b09350195b1c758fc663c62756aab64fa75923306"
+    },
+    {
+      "id": "code-video:scrapbook",
+      "name": "scrapbook",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/scrapbook.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "7127b0bc9bd4c095e0ed9c072079e7daa9dc862719f9ccf2edfbd2611ffcf824"
+    },
+    {
+      "id": "code-video:splitflap",
+      "name": "split-flap board",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/splitflap.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "45d24fee9bfffccd5cf869604d726e45056421d71883b672fd3b743b4d2fd9ba"
+    },
+    {
+      "id": "code-video:sports",
+      "name": "sports broadcast",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/sports.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "cff301e80bad4a964495bf2a6c2f05bb20ba903d8aead147e3a13ddb2235a7c5"
+    },
+    {
+      "id": "code-video:storybook",
+      "name": "picture storybook",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/storybook.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "6d8c2ef662c2a26debf0678bb3897e5c74706bfa3c39049192af6626a61183b1"
+    },
+    {
+      "id": "code-video:terminal",
+      "name": "CRT terminal",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/terminal.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "072556e6b0a1848c7770aa2417c00e2e8272c6904cb6ecb4ac53a6b20b330203"
+    },
+    {
+      "id": "code-video:thermal",
+      "name": "thermal receipt",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/thermal.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "c74a924ae3b2696b2407e8f6c48c7fb4e8ced04595c6969faf8b0f7d4aebed69"
+    },
+    {
+      "id": "code-video:trailer",
+      "name": "movie trailer",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/trailer.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "9b051019606689ebc36798492e35e8746d599a0ec666cbe991dc758bbe0c60b9"
+    },
+    {
+      "id": "code-video:transit",
+      "name": "transit map",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/transit.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8889a8654fc6554769ef4060bcafddef5611d4af3b3256d2ef22de0162bf4926"
+    },
+    {
+      "id": "code-video:uimorph",
+      "name": "UI morph",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/uimorph.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "786345a56a0d37cb263b6d9a480ff8272c106c3266307b7f93fa3de16cadeca7"
+    },
+    {
+      "id": "code-video:weather",
+      "name": "TV weather forecast",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/weather.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "36898794bfa5ad927c50362b868e425509ee13e1c3fc2284ba51c10a1db7662e"
+    },
+    {
+      "id": "code-video:whiteboard",
+      "name": "whiteboard lecture",
+      "group": "Narrative and visual style guides",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video/references/styles/whiteboard.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "26673504cbd3922e3fbdc2ffaecfcf418787746075b8bc9b5a928512ec51a644"
+    },
+    {
+      "id": "gallery:paper-world",
+      "name": "Cut-paper world",
+      "group": "Gallery looks",
+      "look": "Story openers, travel, calm brand films",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/paper-world/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "42d44106a9baf760e0ead28e382470f77c1e137748f2404ed89fdd237944c594"
+    },
+    {
+      "id": "gallery:ink-line",
+      "name": "One ink line",
+      "group": "Gallery looks",
+      "look": "Brand stings, calm intros, one idea into the next",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/ink-line/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8c875f3a3726a83a752e016207d65773a8ee23be841a86b845e6ced5fb4ea13e"
+    },
+    {
+      "id": "gallery:weather-widget",
+      "name": "One widget, every sky",
+      "group": "Gallery looks",
+      "look": "App and product UI promos, change over time",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/weather-widget/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "9537e09f11bf81f4b9a3808972fa9f51e7ea246a5e9dcb4ca6e228af0b9148e7"
+    },
+    {
+      "id": "gallery:data-story",
+      "name": "Where viewers leave",
+      "group": "Gallery looks",
+      "look": "Charts, data stories, before and after",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/data-story/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "d76323f1204d5a9b6dde42c93aa515b16f67572129ef6b7c7670c0fc2167da73"
+    },
+    {
+      "id": "gallery:swiss-kinetic",
+      "name": "Swiss kinetic type",
+      "group": "Gallery looks",
+      "look": "Kinetic type, music, bold titles",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/swiss-kinetic/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "f786ae8050567fbcbac81849eb1a95fd58c08ba6129339ca238d21c8dff8f3fb"
+    },
+    {
+      "id": "gallery:particle-field",
+      "name": "Ten thousand points",
+      "group": "Gallery looks",
+      "look": "AI and science topics, reveals, portraits",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/particle-field/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "e9c3be271c89d503a8201c78d6df7787b6b453e044fab363f9767b39363c930f"
+    },
+    {
+      "id": "gallery:growing-city",
+      "name": "A city that grows",
+      "group": "Gallery looks",
+      "look": "Growth stories, milestones, worlds that build",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/growing-city/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "54441ec46ef144f13bdfda4134947779c341cb02f56a7458613d1262a5bb6be6"
+    },
+    {
+      "id": "gallery:explainer-diagram",
+      "name": "How an AI makes a video",
+      "group": "Gallery looks",
+      "look": "Workflows, how it works, tool explainers",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/explainer-diagram/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "32c28367c53c36adfbcef87f34f147cbe3a5a2ed8275871d0ace53b113084433"
+    },
+    {
+      "id": "gallery:time-travel",
+      "name": "30,000 years in 15 seconds",
+      "group": "Gallery looks",
+      "look": "History, timelines, then and now",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/time-travel/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "8be1728a4b4e3be92f69adc64c53e0e14d8784c149cd18ce2fdc2625eb2401b0"
+    },
+    {
+      "id": "gallery:editor-ui",
+      "name": "Edited in a pro editor",
+      "group": "Gallery looks",
+      "look": "AI edits my video, intros, before and after",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/editor-ui/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "e1723a9a07f97cde0c15e13071a01f9f8eadba8350b272bb8b87315c803495f0"
+    },
+    {
+      "id": "gallery:motion-app-ui",
+      "name": "Animated in a motion app",
+      "group": "Gallery looks",
+      "look": "Easing and keyframe explainers, title launches",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/motion-app-ui/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "55e3704190f703c0948c95bc90081a986d3d9eb99f0ec3ce6ad146f80d0d9401"
+    },
+    {
+      "id": "gallery:design-app-ui",
+      "name": "A thumbnail, designed",
+      "group": "Gallery looks",
+      "look": "Design tool demos, thumbnails, layout builds",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/design-app-ui/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "52de965d0281a4409c42b75c3cf828b39fa498c73777f118edac16bd16977f22"
+    },
+    {
+      "id": "gallery:audio-app-ui",
+      "name": "Scored in a music app",
+      "group": "Gallery looks",
+      "look": "Music and audio demos, beat sync",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/audio-app-ui/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "c9cfbf7a886b36266b7956f30ef09586af7bb97679571de1602443e62c74fe09"
+    },
+    {
+      "id": "gallery:swiss-grid",
+      "name": "Swiss grid",
+      "group": "Gallery looks",
+      "look": "Titles, product facts, launch cards",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/swiss-grid/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "26cd172b4efb5116de2d3b01bd16f84b25d8d7ca7fab2a1e9d4395dc807df73b"
+    },
+    {
+      "id": "gallery:editorial-paper",
+      "name": "Editorial paper",
+      "group": "Gallery looks",
+      "look": "Data, charts, what the numbers say",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/editorial-paper/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "61c96a2ff6b6d73796c6e0dca9f9ccddd13ab438e8002bd5e59529bec9a15d47"
+    },
+    {
+      "id": "gallery:midnight-grid",
+      "name": "Midnight grid",
+      "group": "Gallery looks",
+      "look": "Tech explainers, diagrams, flows",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/midnight-grid/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "dd2fae79d8fa1272a3970ab75a9fff65cd210b113a1b48f63872f220d9d7d340"
+    },
+    {
+      "id": "gallery:paper-cut",
+      "name": "Paper cut",
+      "group": "Gallery looks",
+      "look": "Title cards, gentle brand moments, loops",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/paper-cut/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "003b2e35a565736f0fee12feeef277a165a4d8c283552858ce6601da30464dd9"
+    },
+    {
+      "id": "gallery:risograph",
+      "name": "Risograph",
+      "group": "Gallery looks",
+      "look": "Events, music, playful promos",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/risograph/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "1454cf21d74d8d329e7acf406b62169700417c2ff7b0bcb2943f471f3e8c4585"
+    },
+    {
+      "id": "gallery:blueprint",
+      "name": "Blueprint",
+      "group": "Gallery looks",
+      "look": "How things work, product parts",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/blueprint/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "32f72bc84ca3cf819a5adaf97cb77ed3c229be25fde44d4864f6059bb5127a2f"
+    },
+    {
+      "id": "gallery:graphite-ui",
+      "name": "Graphite UI",
+      "group": "Gallery looks",
+      "look": "Software launches, feature reveals",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/graphite-ui/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "461b6a8b04605f909b6c14f0daa53b97ccf6343a7ecd210754bdc9fe21cd26ce"
+    },
+    {
+      "id": "gallery:poster-pop",
+      "name": "Poster pop",
+      "group": "Gallery looks",
+      "look": "Hooks, Shorts, countdowns, big claims",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse/styles/poster-pop/STYLE.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "f10a2f7a72ba33946cff3283ee1c1f6f45c832a4f430adf12a5433b4c0191b07"
+    },
+    {
+      "id": "reference:line-art",
+      "name": "Living ink / line-art scenes",
+      "group": "Additional named references",
+      "look": "Thin ink illustrations with character walks, environmental action and day/night changes.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/JDhruv14--line-art-animation/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "b4fcc85ca49f715d36b264167a7dbba26c5b48d49525f61bc29b9375e4edf9a2"
+    },
+    {
+      "id": "reference:vox",
+      "name": "Documentary halftone paper collage (Vox reference)",
+      "group": "Additional named references",
+      "look": "Halftone photo cut-outs, scissor borders, torn paper and stepped movement.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Melvynx--video-agent-skills/skills/vox/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "2222155f4d83ae2ac3d8a456ca85c4de615a32c7bec4f466be5f73850b31ff66"
+    },
+    {
+      "id": "reference:paper-short",
+      "name": "Paper-style talking-head edit",
+      "group": "Additional named references",
+      "look": "A camera card, textured paper boards, counters and word-timed captions.",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Melvynx--video-agent-skills/skills/short-editing/SKILL.md",
+      "status": "reference only; runtime unverified",
+      "source_sha256": "28f01905fbe4bc249368bd7550b0e621d0e3726219306e65112ae6bff523d03f"
+    },
+    {
+      "id": "pro:collage-explainer",
+      "name": "Collage Explainer",
+      "group": "Service-dependent template references",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse/skills/style-sampling/SKILL.md",
+      "status": "reference only; Pro template not fetched; service/cost not authorized",
+      "source_sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+    },
+    {
+      "id": "pro:finance-explainer",
+      "name": "Finance Explainer",
+      "group": "Service-dependent template references",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse/skills/style-sampling/SKILL.md",
+      "status": "reference only; Pro template not fetched; service/cost not authorized",
+      "source_sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+    },
+    {
+      "id": "pro:animated-science-explainer",
+      "name": "Animated Science Explainer",
+      "group": "Service-dependent template references",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse/skills/style-sampling/SKILL.md",
+      "status": "reference only; Pro template not fetched; service/cost not authorized",
+      "source_sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+    },
+    {
+      "id": "pro:3d-brand-explainer",
+      "name": "3D Brand Explainer",
+      "group": "Service-dependent template references",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse/skills/style-sampling/SKILL.md",
+      "status": "reference only; Pro template not fetched; service/cost not authorized",
+      "source_sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+    },
+    {
+      "id": "pro:3d-true-crime",
+      "name": "3D True Crime",
+      "group": "Service-dependent template references",
+      "source": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse/skills/style-sampling/SKILL.md",
+      "status": "reference only; Pro template not fetched; service/cost not authorized",
+      "source_sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1"
+    }
+  ]
+}

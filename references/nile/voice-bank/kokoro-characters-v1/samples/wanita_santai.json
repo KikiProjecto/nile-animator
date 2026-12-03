@@ -1,0 +1,176 @@
+{
+  "profile": "wanita_santai",
+  "voice": "af_sky",
+  "speed": 0.98,
+  "language": "en",
+  "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+  "duration_seconds": 8.720708,
+  "sample_rate": 24000,
+  "channels": 1,
+  "sha256": "bd2270ba3a6cc3ca351eceaed80853538deb4009c8e483349c0c7a44d23b074c",
+  "source": "audio/kokoro/f5b50ea15f212b3dbae5f8c73881e86d340c935de8212e0eff608cdc60b76909.wav",
+  "sample": "samples/wanita_santai.wav",
+  "request_sha256": "f5b50ea15f212b3dbae5f8c73881e86d340c935de8212e0eff608cdc60b76909",
+  "cache_hit": true,
+  "timing_events": 31,
+  "words": [
+    {
+      "text": "Welcome",
+      "start": 0.020083333333333342,
+      "end": 0.4450833333333333
+    },
+    {
+      "text": "home",
+      "start": 0.4450833333333333,
+      "end": 0.9200833333333334
+    },
+    {
+      "text": "Put",
+      "start": 1.0200833333333332,
+      "end": 1.1825833333333333
+    },
+    {
+      "text": "the",
+      "start": 1.1825833333333333,
+      "end": 1.2825833333333334
+    },
+    {
+      "text": "phone",
+      "start": 1.2825833333333334,
+      "end": 1.5950833333333334
+    },
+    {
+      "text": "down",
+      "start": 1.5950833333333334,
+      "end": 1.8700833333333333
+    },
+    {
+      "text": "for",
+      "start": 1.8700833333333333,
+      "end": 1.9825833333333331
+    },
+    {
+      "text": "a",
+      "start": 1.9825833333333331,
+      "end": 2.0450833333333334
+    },
+    {
+      "text": "moment",
+      "start": 2.0450833333333334,
+      "end": 2.6950833333333337
+    },
+    {
+      "text": "Would",
+      "start": 2.8200833333333337,
+      "end": 2.970083333333333
+    },
+    {
+      "text": "you",
+      "start": 2.970083333333333,
+      "end": 3.0575833333333335
+    },
+    {
+      "text": "like",
+      "start": 3.0575833333333335,
+      "end": 3.270083333333333
+    },
+    {
+      "text": "to",
+      "start": 3.270083333333333,
+      "end": 3.407583333333333
+    },
+    {
+      "text": "sit",
+      "start": 3.407583333333333,
+      "end": 3.645083333333334
+    },
+    {
+      "text": "here",
+      "start": 3.645083333333334,
+      "end": 3.895083333333334
+    },
+    {
+      "text": "or",
+      "start": 3.9450833333333337,
+      "end": 4.095083333333333
+    },
+    {
+      "text": "stretch",
+      "start": 4.095083333333333,
+      "end": 4.445083333333334
+    },
+    {
+      "text": "out",
+      "start": 4.445083333333334,
+      "end": 4.945083333333334
+    },
+    {
+      "text": "Wait",
+      "start": 5.082583333333334,
+      "end": 5.3700833333333335
+    },
+    {
+      "text": "our",
+      "start": 5.407583333333333,
+      "end": 5.545083333333333
+    },
+    {
+      "text": "guest",
+      "start": 5.545083333333333,
+      "end": 5.8075833333333335
+    },
+    {
+      "text": "is",
+      "start": 5.8075833333333335,
+      "end": 5.945083333333334
+    },
+    {
+      "text": "already",
+      "start": 5.945083333333334,
+      "end": 6.3075833333333335
+    },
+    {
+      "text": "at",
+      "start": 6.3075833333333335,
+      "end": 6.382583333333334
+    },
+    {
+      "text": "the",
+      "start": 6.382583333333334,
+      "end": 6.470083333333333
+    },
+    {
+      "text": "door",
+      "start": 6.470083333333333,
+      "end": 6.8700833333333335
+    },
+    {
+      "text": "I",
+      "start": 6.945083333333334,
+      "end": 7.070083333333334
+    },
+    {
+      "text": "hope",
+      "start": 7.070083333333334,
+      "end": 7.295083333333333
+    },
+    {
+      "text": "they",
+      "start": 7.295083333333333,
+      "end": 7.445083333333334
+    },
+    {
+      "text": "brought",
+      "start": 7.445083333333334,
+      "end": 7.732583333333334
+    },
+    {
+      "text": "snacks",
+      "start": 7.732583333333334,
+      "end": 8.545083333333334
+    }
+  ],
+  "strict_decode": "passed",
+  "human_listening": "unchecked",
+  "human_clone": false
+}

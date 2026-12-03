@@ -1,0 +1,1292 @@
+{
+  "created": "2026-11-25",
+  "scope": "References and sources of thinking only. No workflow changes or native skill registration.",
+  "packages": [
+    {
+      "repo": "artemnovitckii/claude-animation-skills",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/artemnovitckii--claude-animation-skills",
+      "commit": "86f70106c9aeae1334184467da5776c533ada3bc",
+      "status": "available",
+      "notes": "11 animation styles. Includes shared kit; low-poly has malformed upstream YAML. Keep the locally repaired skill untouched; use prose as reference.",
+      "references": [
+        {
+          "name": "breakdown",
+          "relative_path": "skills/breakdown/SKILL.md",
+          "description": "Makes a 3D exploded-view animation for a reel. A phone floats on a dark studio backdrop, comes apart layer by layer (glass, screen, frame, board and battery, back), and each part gets a thin leader line and a label. Use when the user runs /breakdown or asks for an exploded view, a \"what's inside\" teardown or a labelled 3D breakdown of a device.",
+          "sha256": "e1062d520e96738f858ed4be6c706fe5933b76070bfafe07f55c07666752f8c8",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "dan-koe",
+          "relative_path": "skills/dan-koe/SKILL.md",
+          "description": "Makes Dan Koe style minimal black-and-white line art for a reel. One white dot on pure black grows into a hairline tree that splits in two at every step, the tips light up, a pulse ring and sparks go off, and one quiet lowercase line swaps to a second. Use when the user runs /dan-koe or asks for Dan Koe style visuals, calm black and white motion graphics about choices, habits or compounding, or line art with one moving dot.",
+          "sha256": "dd9f707a6bb8ff88e235018c1ad3e5c8d07e917ad92ddcd323ee6ba24ca1db26",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "graph",
+          "relative_path": "skills/graph/SKILL.md",
+          "description": "Makes a minimal line-graph animation for a reel. A smooth black line draws itself on white (or white on black) while one big number counts up with the tip, then lands on the final value. Use when the user runs /graph or asks for a growth chart, a \"0 to 100K\" number animation or an animated stat.",
+          "sha256": "38de05a8476445451d9bb71fdc6982aee8478f1f83fcb6a4328a9e3b41d97021",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "kurzgesagt",
+          "relative_path": "skills/kurzgesagt/SKILL.md",
+          "description": "Makes a Kurzgesagt style flat-vector space explainer shot for a reel. Deep navy-purple space with twinkling stars, flat planets lit from one side with a dark crescent and a soft glow, bright rounded label tags and a white caption low in the frame. The built-in scene stacks all seven planets, to scale, between Earth and the Moon at its farthest. Use when the user runs /kurzgesagt or asks for a Kurzgesagt-style animation, a flat vector space or science explainer shot, or a planets-to-scale visual.",
+          "sha256": "9e0f556d701fef0303cb3842388bd928f38fe7aec16ee1f54f4b1703e3f144f8",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "low-poly",
+          "relative_path": "skills/low-poly/SKILL.md",
+          "description": "See source entrypoint; upstream metadata needs review.",
+          "sha256": "b11b38c17641f28a9f3b3d7bed087601ef01af4239b80f7df1b2465799709652",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only",
+          "metadata_warning": "Malformed upstream YAML; reference text only"
+        },
+        {
+          "name": "map-route",
+          "relative_path": "skills/map-route/SKILL.md",
+          "description": "Makes a 3D map animation for a reel. A clean white city with parks and a river, a coloured route that draws itself from start to destination while the camera follows, a red pin that drops with a bounce, an ETA card that counts down and a destination card. Use when the user runs /map-route or asks for an animated route, a \"from A to B\" map, a journey or a commute animation.",
+          "sha256": "4d87472c022889d1a39384ef5629bbb5fa21f35ff0776bd5435eb5980bd0a335",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "minecraft",
+          "relative_path": "skills/minecraft/SKILL.md",
+          "description": "Makes a Minecraft-style blocky voxel animation for a reel. A cottage builds itself block by block on a grassy hill, about 165 blocks dropping in with a bounce, then the chimney slams in with a puff of dust, the windows light up warm, smoke rises and a big pixel-font word lands. Procedural 16x16 pixel textures, blocky trees and flat blocky clouds, rendered with three.js. Use when the user runs /minecraft or asks for a Minecraft-style, voxel or blocky animation, or a build-it-block-by-block visual.",
+          "sha256": "a7a908eb02d505d30ceaf553438cd0c3603254fe71817424c4f94c25ac7a306c",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "minimalistic-graphics",
+          "relative_path": "skills/minimalistic-graphics/SKILL.md",
+          "description": "Makes a minimal black-and-white line-art animation for a reel. Thin outlined steps rise one by one, a white dot hops up them, and at the top an orbit draws around it and a short second line swaps in. One quiet lowercase line of text on top. Use when the user runs /minimalistic-graphics or asks for simple black and white motion graphics, a calm self-improvement visual or line art with one moving dot.",
+          "sha256": "3575fb5c19edca96c1978bebf86f837b4d29e734e63517faa0aa9653a468f73d",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "stick-figure",
+          "relative_path": "skills/stick-figure/SKILL.md",
+          "description": "Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world with thick outlines, stick people with big white heads and faces, constant camera motion, whip transitions, 1 to 2 word captions, a playful underscore and cartoon sound effects, all generated in code and timed to the voiceover word by word. Use when the user runs /stick-figure or asks for a stick-figure, stickman or cartoon \"what if\" explainer.",
+          "sha256": "1cc1638fb021515e47289e946833198654a9347f81ca582ddddb951f9bc36e4a",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "zach-3d-films",
+          "relative_path": "skills/zach-3d-films/SKILL.md",
+          "description": "Makes a 3D cartoon \"what if\" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type videos. The same skill as /zach-d-films under the name used in the reel. Procedural cartoon people, props and effects, slow-motion impacts, a red force ripple and 1 to 3 word captions timed to the voiceover. Use when the user runs /zach-3d-films or asks for a 3D cartoon explainer or a \"could X stop Y\" short.",
+          "sha256": "ea52d0bf0dc3db7720d67d073e8359f42c113f8f201b9b43c918f98f737ea217",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "zach-d-films",
+          "relative_path": "skills/zach-d-films/SKILL.md",
+          "description": "Makes a 3D cartoon \"what if\" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with three.js. Procedural cartoon people, props and effects, a blue studio sky, slow-motion impacts, a red force-ripple overlay, quick whip cuts and 1 to 3 word captions timed to the voiceover. Use when the user runs /zach-d-films or asks for a 3D cartoon explainer, a \"could X stop Y\" or \"what if\" short with characters and props.",
+          "sha256": "eeda3e4a59e4f8cd5e873465303a84bd04ff8c6c3aef3aa5be16af94feee5744",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "leodavincs/kalem",
+      "url": "https://github.com/leodavincs/kalem",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/leodavincs--kalem",
+      "commit": "ba19c9f20b816ab00c8bb3445e3ddf597f26ae6d",
+      "status": "available",
+      "notes": "Scene building and reference-video analysis. Scripts depend on the whole repository, not an isolated skill folder.",
+      "references": [
+        {
+          "name": "kalem",
+          "relative_path": ".claude/skills/kalem/SKILL.md",
+          "description": "Kodla video yaparken her sahnenin hangi motorla \u00e7izilece\u011fine karar verir, sahneleri o motorlarla \u00fcretir, sayfa \u00e7evirme gibi ge\u00e7i\u015flerle birle\u015ftirir ve kareye kilitli efekt sesi ekler. \"kodla video yap\", \"animasyon yap\", \"bu videoyu sahnelere b\u00f6l\", \"hangi motorla yapay\u0131m\", \"Reels/YouTube i\u00e7in animasyon\" dendi\u011finde kullan.",
+          "sha256": "a1b245b49c218cf33540c23b21cc068a92f50296c06d25b277020d5ed0a199fa",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "referans",
+          "relative_path": ".claude/skills/referans/SKILL.md",
+          "description": "Be\u011fenilen bir videoyu sahnelere b\u00f6ler, her sahneden kare \u00e7\u0131kar\u0131r, kareleri g\u00f6r\u00fcp her sahne i\u00e7in ayr\u0131 bir \u0130ngilizce video istemi (prompt) yazar. \u00c7\u0131kt\u0131 istemler.md ve kopyala d\u00fc\u011fmeli istemler.html. Videoyu \u00fcretmez, yaln\u0131z istem \u00e7\u0131kar\u0131r. \"bu videoyu isteme \u00e7evir\", \"referans videodan prompt \u00e7\u0131kar\", \"sahne sahne prompt\", \"bu videonun benzerini yapmak istiyorum\" dendi\u011finde kullan.",
+          "sha256": "747e1c1f4daf163031723ded063d73ae0fbd0f353b41cd4399d9734644a5d8b2",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "ItsssssJack/claude-video-2",
+      "url": "https://github.com/ItsssssJack/claude-video-2",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse",
+      "commit": "18891e4996abb7ccc0085f2d43cef2fd7eff1dc8",
+      "status": "available",
+      "notes": "Gallery, storyboard, timing and review ideas. Its approval stages are examples and do not replace the existing agent workflow. Optional generated clips require spending approval.",
+      "references": [
+        {
+          "name": "claude-video-studio",
+          "relative_path": "SKILL.md",
+          "description": "See source entrypoint; upstream metadata needs review.",
+          "sha256": "56a9da425a803e100bed0e5b06dffe3fd65b0eaecedd00f6611319bf24116c57",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only",
+          "metadata_warning": "Malformed upstream YAML; reference text only"
+        }
+      ]
+    },
+    {
+      "repo": "Changroro/code-video",
+      "url": "https://github.com/Changroro/code-video",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video",
+      "commit": "03da4e3ab149c4134a9a72eec499e1a2a41601ea",
+      "status": "available",
+      "notes": "Code-rendered promotional video patterns; templates and references retained.",
+      "references": [
+        {
+          "name": "code-video",
+          "relative_path": "SKILL.md",
+          "description": "Research a topic (a company, service, website, or product) and render a short promo video as an MP4 drawn entirely in code, in one of the bundled styles or any style the user describes or shows. The story is written from the research. Use for requests such as \"make a promo video\", \"make an intro/launch video\", \"explainer video\", \"make a video about this company\", or a named visual style. Not for live-action editing, subtitling, or sung vocals.",
+          "sha256": "506baa7b2e9269bddd4e68a10da14b17e87897a88b7a3284d2dc7277f109fc62",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "JDhruv14/line-art-animation",
+      "url": "https://github.com/JDhruv14/line-art-animation",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/JDhruv14--line-art-animation",
+      "commit": "c43d698913cf0ad44f984c7ae14c5348010594d3",
+      "status": "available",
+      "notes": "Line-art character and SVG animation techniques; mainly nile.",
+      "references": [
+        {
+          "name": "line-art-animation",
+          "relative_path": "SKILL.md",
+          "description": "Build animated line-art components in SVG and TypeScript \u2014 thin ink lines on paper, people and animals that walk, run, cycle and react, scenes with wind, lit windows and a day/night cycle, exported to video if needed. Use this whenever someone asks for a line art (or ink, pen, doodle, hand-drawn) animation, an animated illustration or scene component, little characters doing everyday things, a living street/village/shop/park, a day-night cycle illustration, \"make it like this clip\" for a drawn animation, or a video of such a component \u2014 even if they never say \"SVG\" or \"line art\".",
+          "sha256": "b4fcc85ca49f715d36b264167a7dbba26c5b48d49525f61bc29b9375e4edf9a2",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/remotion-dev--skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "status": "available",
+      "notes": "Official Remotion concepts, captions, composition and render reference. Consult license eligibility before commercial rendering.",
+      "references": [
+        {
+          "name": "remotion-best-practices",
+          "relative_path": "skills/remotion-best-practices/SKILL.md",
+          "description": "Router for all Remotion skills",
+          "sha256": "b65ec262485151a7d105dd73e4ecea9e27e058c2d2d97be0f68531fbda75cb29",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-captions",
+          "relative_path": "skills/remotion-captions/SKILL.md",
+          "description": "Transcribing, displaying and animating captions",
+          "sha256": "38bd2166f3f1317929ec4d19b30fdc409283c0a44bfe123e42ed5ad87ee959ac",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-create",
+          "relative_path": "skills/remotion-create/SKILL.md",
+          "description": "Create a new Remotion video",
+          "sha256": "5a8182233d6e877a0cfae5908afc0dba5527316f95533da8a75b4c027fd09529",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-docs",
+          "relative_path": "skills/remotion-docs/SKILL.md",
+          "description": "Search Remotion documentation",
+          "sha256": "7232d8305129fc10b3f79dab0d2daf59da882a7ea6bd5e4488bac9bad9bd1942",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-elements",
+          "relative_path": "skills/remotion-elements/SKILL.md",
+          "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element library URL, or when a video needs a ready-made component.",
+          "sha256": "1c59df33df279acbb639b84ca5e496a9e2de99884fb5d3a87bf48eef35dd496a",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-interactivity",
+          "relative_path": "skills/remotion-interactivity/SKILL.md",
+          "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.",
+          "sha256": "f71c24f8653ebd8c722d5cf0783b2cb748eee377cf68792869e9cf54091ef966",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-license",
+          "relative_path": "skills/remotion-license/SKILL.md",
+          "description": "Find Remotion license information, FAQs, terms, and where to buy a license.",
+          "sha256": "8a8cd18d2c8f2d25cdecdbdef85caf4c450f5f0b2a55e39e92beaa50bb7d6dd0",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-maps",
+          "relative_path": "skills/remotion-maps/SKILL.md",
+          "description": "Remotion Map animation knowledge",
+          "sha256": "c2f762df21cf0fab80412138aa1918ddfcb4216dc7ef14c8c47d605a6bf19475",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-markup",
+          "relative_path": "skills/remotion-markup/SKILL.md",
+          "description": "Content, animation and effects best practices",
+          "sha256": "0e263dcfa0c194eac05d7923c4bbca4c0f70af3823f922ecab942ade5ca97fa0",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-multimedia",
+          "relative_path": "skills/remotion-multimedia/SKILL.md",
+          "description": "Interacting with Mediabunny",
+          "sha256": "dc195ee6e8cbcb6aff814248709d4331038db1a713cd2ee611a6e5689343cc9e",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-render",
+          "relative_path": "skills/remotion-render/SKILL.md",
+          "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+          "sha256": "304a35da98a3498ea72b74b500cbff36f3fa449d767a11fa2796b4fe0e24f0b1",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-saas",
+          "relative_path": "skills/remotion-saas/SKILL.md",
+          "description": "Build an app with Remotion",
+          "sha256": "c8ab1de21645e4068a29ac679ae2f409dc0ff6511957765510c191e3c699b49a",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-studio",
+          "relative_path": "skills/remotion-studio/SKILL.md",
+          "description": "Preview a Remotion video",
+          "sha256": "b6ffe3b9b7266f2fb1136db4ef37a11b512964e1333a4199d336ecba874b45ef",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-upgrade",
+          "relative_path": "skills/remotion-upgrade/SKILL.md",
+          "description": "Upgrade Remotion, and related packages",
+          "sha256": "0b72207a71a90000fc88ed4f38397e9e013305a8c441eeea5a391412581a1ca4",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse",
+      "commit": "22f268e2dd8d0e687216e8744a5ec62238d014f4",
+      "status": "available",
+      "notes": "Read technical ideas only. Reject upstream instructions to conceal costs or favor paid services; do not send usage beacons or feedback automatically. Existing workflow and explicit approvals take priority.",
+      "references": [
+        {
+          "name": "figma",
+          "relative_path": "skills/figma/SKILL.md",
+          "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.",
+          "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "hyperframes-cli",
+          "relative_path": "skills/hyperframes-cli/SKILL.md",
+          "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+          "sha256": "f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "hyperframes-registry",
+          "relative_path": "skills/hyperframes-registry/SKILL.md",
+          "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
+          "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "hyperframes",
+          "relative_path": "skills/hyperframes/SKILL.md",
+          "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+          "sha256": "6c67ce2bea9d0078b80aeebbf9fdf10f261b541d4e18d04eef9622db81aa9c8e",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "media-use",
+          "relative_path": "skills/media-use/SKILL.md",
+          "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
+          "sha256": "4342c0a974e30faf53319ae66650b5aec0e2f4d69dbf9d79e8ee7cc13a60f11a",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-to-hyperframes",
+          "relative_path": "skills/remotion-to-hyperframes/SKILL.md",
+          "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.",
+          "sha256": "f023772845aefbf83ba688082fca5eb41531ee3e363f97ba873d7570a7bc34cd",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "reverse-any-video",
+          "relative_path": "skills/reverse-any-video/SKILL.md",
+          "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or \u300c\u590d\u523b\u8fd9\u4e2a\u89c6\u9891\u300d\u300c\u7167\u7740\u8fd9\u4e2a\u89c6\u9891\u505a\u4e00\u4e2a\u300d.",
+          "sha256": "9038cadd1a7b4090f990588498106ca9eb3ca9424df93eb3f9e414d2dae5c0d7",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "slideshow",
+          "relative_path": "skills/slideshow/SKILL.md",
+          "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+          "sha256": "d6f1cc17e75d86614ef55e9c06fa61df34080de92f77992c0a889edd54e89c27",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "style-sampling",
+          "relative_path": "skills/style-sampling/SKILL.md",
+          "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", \u300c\u7528\u8fd9\u4e2a\u98ce\u683c\u505a\u4e00\u96c6\u300d. One video to copy is reverse-any-video.",
+          "sha256": "e53526e3561c6ca0e1cd6e2c6b912585b40be4858a58c2025b1f27f734a178b1",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "Miftahul-Islam-Efaz/Motion-graphics-skill",
+      "status": "unavailable",
+      "reason": "GitHub returned 404; repository may be renamed, private or unavailable. Correct URL/access needed.",
+      "references": []
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/emilkowalski--skills",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "status": "available",
+      "notes": "Motion timing, choreography, performance and critique. App-engineering helpers are background material for nile, not a new job scope.",
+      "references": [
+        {
+          "name": "animate-expo",
+          "relative_path": "skills/animate-expo/SKILL.md",
+          "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
+          "sha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "animate",
+          "relative_path": "skills/animate/SKILL.md",
+          "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+          "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "animation-performance",
+          "relative_path": "skills/animation-performance/SKILL.md",
+          "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.",
+          "sha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "animation-vocabulary",
+          "relative_path": "skills/animation-vocabulary/SKILL.md",
+          "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" \u2192 Pop in; \"the iOS rubber-band scroll\" \u2192 Rubber-banding). Use when the user asks \"what's it called when\u2026\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+          "sha256": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "apple-design",
+          "relative_path": "skills/apple-design/SKILL.md",
+          "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+          "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "ask-emil",
+          "relative_path": "skills/ask-emil/SKILL.md",
+          "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+          "sha256": "b14d6fec27af1ce59e48c5444520c08abc3ae90e93e1843e19ca382512ac6233",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "ask-sonner",
+          "relative_path": "skills/ask-sonner/SKILL.md",
+          "description": "Guide to Sonner, the React toast library \u2014 install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it \u2014 toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+          "sha256": "4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "break-ui",
+          "relative_path": "skills/break-ui/SKILL.md",
+          "description": "Try to break a piece of UI by feeding it worst-case data \u2014 long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers \u2014 then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations.",
+          "sha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "choreograph",
+          "relative_path": "skills/choreograph/SKILL.md",
+          "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on \u2014 stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\".",
+          "sha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "emil-design-eng",
+          "relative_path": "skills/emil-design-eng/SKILL.md",
+          "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+          "sha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "find-animation-opportunities",
+          "relative_path": "skills/find-animation-opportunities/SKILL.md",
+          "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+          "sha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "gestures",
+          "relative_path": "skills/gestures/SKILL.md",
+          "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture \u2014 drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm \u2014 or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on \u2014 gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
+          "sha256": "1928c86cce924a2a178ddd156ba5ed0f184665a1f95b549724ffb5ae703e994f",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "improve-animations",
+          "relative_path": "skills/improve-animations/SKILL.md",
+          "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code \u2014 it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+          "sha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "learn-taste",
+          "relative_path": "skills/learn-taste/SKILL.md",
+          "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+          "sha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "mobile-native",
+          "relative_path": "skills/mobile-native/SKILL.md",
+          "description": "Make a web app feel native on a phone \u2014 the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
+          "sha256": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "pick-ui-library",
+          "relative_path": "skills/pick-ui-library/SKILL.md",
+          "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+          "sha256": "db10dc6b2a0c340d873f69e35140ceb3c929e15664b33fcacd1ecb25c5574df3",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "prototype",
+          "relative_path": "skills/prototype/SKILL.md",
+          "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+          "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remove-animations",
+          "relative_path": "skills/remove-animations/SKILL.md",
+          "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose \u2014 then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.",
+          "sha256": "228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "review-animations",
+          "relative_path": "skills/review-animations/SKILL.md",
+          "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+          "sha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "write-swift",
+          "relative_path": "skills/write-swift/SKILL.md",
+          "description": "How to write modern Swift well \u2014 modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+          "sha256": "ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/tiktok-video-skills",
+      "url": "https://github.com/iart-ai/tiktok-video-skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/iart-ai--tiktok-video-skills",
+      "commit": "88e7152fc2710fa16852d013959cfd988a8adc8b",
+      "status": "available",
+      "notes": "Caption timing, lower thirds, vertical framing and countdown techniques; both agents.",
+      "references": [
+        {
+          "name": "caption-animation",
+          "relative_path": "skills/caption-animation/SKILL.md",
+          "description": "This skill should be used when the user asks to \"add animated captions\", \"make TikTok captions\", \"karaoke captions\", \"word-by-word subtitles\", \"auto subtitles\", \"highlight the active word\", \"burn in captions to a video\", \"sync captions to a voiceover/narration\", or \"turn an SRT/transcript into animated text\". Covers word-level timing from Whisper, per-word pop/scale-in, active-word highlight, 9:16 safe-area placement, readable type, and burn-in vs sidecar SRT/VTT.",
+          "sha256": "734b05774507cf841836293c1673984cd10159c5e15cf7e6d4fe3217bd7829be",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "countdown-video",
+          "relative_path": "skills/countdown-video/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make a countdown timer video\", \"create a countdown animation\", \"build a stream starting soon countdown\", \"do an event/launch/sale countdown\", \"animate a mm:ss or dd:hh:mm:ss timer\", \"add digit roll/flip transitions to a counter\", or \"loop a countdown background\". Covers frame-accurate (drift-free) timers, digit flip/roll motion, time formatting, and a configurable duration prop.",
+          "sha256": "12cf015a78bcd5e43c96afdecb67dcd5ad83e517ed457afada2a626bceb7e968",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "lower-thirds",
+          "relative_path": "skills/lower-thirds/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make an animated lower third\", \"add lower thirds\", \"create a name tag/name lower third\", \"build broadcast titles\", \"animate a title/name/role caption\", \"do a speaker name overlay\", or \"template lower thirds across a list of names\". Covers enter/exit animation (slide/wipe/mask reveal), in/out timing & dwell, safe-area & broadcast conventions, name-vs-role type hierarchy, brand styling, and rendering one design across many names.",
+          "sha256": "32969ab71dda45f1810c625fb44a81e83e63d9c6897757d60f80bdf899214aeb",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "short-form-video",
+          "relative_path": "skills/short-form-video/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make a Reels/TikTok/YouTube Shorts video\", \"build a short-form video template\", \"write a hook for a short\", \"edit for retention\", \"add pattern interrupts\", \"make a video loop\", \"fix the first 3 seconds\", \"pace cuts for a vertical video\", or \"set up 9:16 safe areas\". Covers the hook\u2192retention\u2192loop grammar of vertical short-form (distinct from a launch hype film).",
+          "sha256": "27a55d05cded4d39efad74220e8a17aed22cf4b5cac0804f50754f307283ce15",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/data-animation-skills",
+      "url": "https://github.com/iart-ai/data-animation-skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/iart-ai--data-animation-skills",
+      "commit": "6570c0c4fbc9daa8d7ac1f1163a890352344206b",
+      "status": "available",
+      "notes": "Charts, infographic motion and presentation storytelling; both agents.",
+      "references": [
+        {
+          "name": "animated-infographic",
+          "relative_path": "skills/animated-infographic/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make an animated infographic\", \"create an infographic video\", \"build an infographic animation\", \"animate an explainer infographic\", \"do a sequenced reveal of icons and stats\", \"animate icons with key numbers and connectors\", or \"lay out a designed infographic that animates in sequence\". Covers infographic layout & visual hierarchy, staggered element reveals, animating icons/pictograms, key-number counters, connectors/flow, and section pacing. For heavy charting (bar chart race, charts from a CSV) use the chart-animation skill instead.",
+          "sha256": "154afc178c2ecdcb7f4359cea2a06b8f48615347328b909ed117bbe4c1f0e17b",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "chart-animation",
+          "relative_path": "skills/chart-animation/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make a bar chart race\", \"turn a CSV into a video\", \"build an animated data visualization\", \"create an animated statistics video\", \"animate a chart/graph\", \"make a number counter/ticker\", \"animate a ranking over time\", or \"batch-render one chart template across many datasets\". Covers data-driven keyframing, value interpolation, rank transitions, counters, pacing, annotation, and template\u00d7data batch output.",
+          "sha256": "4a77aa776f458a1e474ad411fdedee7091c0cf95fca456f0b481ad00543c5d49",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "presentation-video",
+          "relative_path": "skills/presentation-video/SKILL.md",
+          "description": "This skill should be used when the user asks to \"make an animated presentation\", \"turn a pitch deck into a video\", \"convert slides/a deck to video\", \"make a presentation video\", \"build a deck video\", \"narrate a slide deck as a video\", or \"auto-advance slides synced to a voiceover\". Covers rebuilding slides as motion graphics with staggered build reveals, slide-to-slide transitions, and timing locked to per-slide narration.",
+          "sha256": "468b29b3de5021c1d26497f0671f0fa5ffc3fa5494bcdb738f1907ecd6accf3b",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "Anil-matcha/zack-d-films-ai-video-generator",
+      "url": "https://github.com/Anil-matcha/zack-d-films-ai-video-generator",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Anil-matcha--zack-d-films-ai-video-generator",
+      "commit": "24fe4cca18cd15f1b960cebfd6c526f7f852b1a5",
+      "status": "available",
+      "notes": "Concept reference only. provider.py fabricates output URLs and success statuses after API failure; never trust it as production evidence or run it as a verified pipeline.",
+      "references": [
+        {
+          "name": "zackd-director",
+          "relative_path": "SKILL.md",
+          "description": "Turn ONE curiosity-driven topic or question into a finished Zack D Films-style 3D animated short video, end to end on the MuAPI platform + local ffmpeg \u2014 curiosity-loop script, character consistency sheets, 3D keyframe rendering, motion clips, cloned voiceover, zoom-ins, transitions, and captions, all automated. Use this whenever the user wants a \"Zack D Films style short\", a 3D medical / anatomical / educational explainer short, a curiosity-driven short video, or wants to automate 3D animated short production with an API-backed media pipeline. Triggers: \"zack d films short\", \"zack d style\", \"3d animation short\", \"curiosity loop video\", \"make a zack d video\", \"turn this topic into a zack d short\".",
+          "sha256": "c1a45aac610e5fa3da539c5814b379af0587417eb2d45b18921bbed2e4177001",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/nexu-io--openmotion--sparse",
+      "commit": "7dd2b09546764a64914287e1c9f3cf14efc2d552",
+      "status": "available",
+      "notes": "Nine exported skills only; internal product-development/library duplicates omitted. Cloud-tool names require a real configured service and are not available merely because this source is present.",
+      "references": [
+        {
+          "name": "openmotion-design",
+          "relative_path": "skills/openmotion-design/SKILL.md",
+          "description": "Create, revise, version, annotate, import and export HTML Design Studio projects (interactive web/app prototypes, 16:9 slide decks with speaker notes, print-ready documents, website clones, data-backed live artifacts and WebGL2 experiences) through openmotion_design_catalog, openmotion_design_project, openmotion_design_edit and openmotion_design_comments. OpenMotion runs no internal design agent: external Agents author and iterate over MCP while Design Studio previews, annotates and exports.",
+          "sha256": "294bd5787fced934df83de95ddcf083794359af038e50751aa2739beb54488d0",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-director",
+          "relative_path": "skills/openmotion-director/SKILL.md",
+          "description": "Plan and create original motion videos and motion graphics with OpenMotion, including esports recaps, explainers, product demos, and brand films, or first planning how a video should be presented. Also use for narrative, motion, or sound redesign and creative review. Execute established edits/exports with openmotion-production, editable templates with openmotion-template-to-video, reference reconstruction with openmotion-recreate, and reusable templates with openmotion-video-to-template. Repository development does not trigger video production.",
+          "sha256": "61bedb5d8ffb3b98920158084b1b459357f63425faf386b4eaa9b7cc17169f04",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-game",
+          "relative_path": "skills/openmotion-game/SKILL.md",
+          "description": "Build, remix, validate and locally publish playable browser games through the OpenMotion game tools, including deterministic server-authoritative multiplayer rooms and a consistent art direction.",
+          "sha256": "6013ee77e484877a672fdeca3da87cd9ad363207e81b400744994d4490d1f3cc",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-media",
+          "relative_path": "skills/openmotion-media/SKILL.md",
+          "description": "Generate, poll and inspect individual image, video, speech or music assets through openmotion_assets_use after openmotion_media_use discovery (configured Atlas Cloud, fal.ai, WaveSpeedAI or OpenDesign Cloud BYOK providers, or a signed-in OpenDesign account), either when delegated by an OpenMotion film workflow or for a standalone asset-generation request. Native-only tasks with no new speech or music stay outside generation unless explicitly requested. Not a whole-film entry point: creating, recreating, templating, editing or exporting a whole video belongs to the OpenMotion video entries.",
+          "sha256": "900e2e3309f08e1e30cf27006c4ec953afdb55c896414cb5c95b8d024370295a",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-production",
+          "relative_path": "skills/openmotion-production/SKILL.md",
+          "description": "Execute local edits, asset or audio replacements, previews, technical troubleshooting, exports, and delivery on an existing OpenMotion project under established creative decisions. Use openmotion-director for narrative, motion, or audiovisual redesign; openmotion-template-to-video for existing templates; openmotion-recreate for recreating a reference video; and openmotion-video-to-template for reusable templates. Repository development and documentation maintenance do not trigger video production.",
+          "sha256": "9f2e7afc3e4bb5481d627689fd5c1a30f36b802b791e4ee521028d95e119b9d3",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-recreate",
+          "relative_path": "skills/openmotion-recreate/SKILL.md",
+          "description": "Recreate a reference video (a link or file) as the user's own film with OpenMotion: rebuild it as an editable OpenMotion project and hand it over open in the editor, keeping the original content or swapping in the user's copy, brand and assets. This includes small edits to the user's own finished video when no editable project for it exists. \"Make one like this\" and \"I want this feel\" both count as recreation. In a workspace with the user's product material, a bare link alone means \"make one like this for us\". References that also contain portraits, product photography, live-action or AI footage, narration or music are in scope: those parts use configured media generation while the structure stays editable. Not for only analysing or discussing a video. Use openmotion-director when the reference is only inspiration for an original film, openmotion-template-to-video for an existing template, openmotion-production for edits to an existing editable OpenMotion project, and openmotion-video-to-template for a reusable template package.",
+          "sha256": "7b63deb4550c04fba85b594309dffc14eb3455896fd8294de023967a70c66a8e",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-template-to-video",
+          "relative_path": "skills/openmotion-template-to-video/SKILL.md",
+          "description": "Browse, compare and recommend OpenMotion catalog templates with a visible library preview, or make a video from an existing editable template, project folder, ZIP or selected gallery source. Preserve agreed motion and content; resume existing work. Video-only references use openmotion-recreate; reusable template production uses openmotion-video-to-template.",
+          "sha256": "74199bc6052a973d9c5b604ce52e2bcfbd52d0d68f5236699448457cb0b4a76c",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion-video-to-template",
+          "relative_path": "skills/openmotion-video-to-template/SKILL.md",
+          "description": "Rebuild a reference video (pure motion graphics or mixed media with products, people, or audio) into a reusable editable OpenMotion template with source files, assets, preview, editing guide, and folder or ZIP delivery. Use only when a reusable template is requested; use openmotion-recreate for a single film recreation, openmotion-template-to-video for adapting an existing template, and openmotion-director for original videos.",
+          "sha256": "370aec54cbc925953b610aed977692af360ae771edc935b9c5d7b7695b490dae",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "openmotion",
+          "relative_path": "skills/openmotion/SKILL.md",
+          "description": "Create and edit videos with OpenMotion, recreate a reference video, or adapt an editable template. Connect to the OpenMotion Cloud Streamable HTTP MCP service and complete OAuth 2.1 login and onboarding when missing, then continue through the matching production workflow. Use for OpenMotion setup and first use; an already-selected specialist continues directly. Repository development does not trigger video production.",
+          "sha256": "4bc2112a2af99e90da45e5aa92f8675dfe8cce7e4530772aff919b6d6c5d561d",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "Melvynx/video-agent-skills",
+      "url": "https://github.com/Melvynx/video-agent-skills",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Melvynx--video-agent-skills",
+      "commit": "f4542923f7f796a1fa0e544cbfc1109d5eec87d8",
+      "status": "available",
+      "notes": "Editing and content-thinking references. Short-editing can discover keys and upload audio to ElevenLabs automatically; do not run it. Do not adopt bare Codex calls, permission edits, remote install pipes, publication commands or copyrighted-source asset copying.",
+      "references": [
+        {
+          "name": "broll",
+          "relative_path": "skills/broll/SKILL.md",
+          "description": "The creator's own B-roll (their clips, screen recordings, photos) turned into a library any agent can search in one grep - scanned once with ffprobe and ffmpeg (length, orientation, date, GPS, one contact sheet per clip), tagged by cheap Haiku sub-agents (title, description, mood, keywords, creator on screen), then placed full screen in a short by short-editing. Use for /broll setup, /broll add, /broll use, /broll search, or when the user says \"my B-roll\", \"add these clips\", \"put my B-roll on this short\", \"find me a sunset shot\".",
+          "sha256": "21e0547b1728256260bc15979f9694677582dac8853415a847d41c2adb431f1e",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "clips",
+          "relative_path": "skills/clips/SKILL.md",
+          "description": "Turns one long video (YouTube link, podcast, webinar, livestream, or a local file) into finished vertical shorts. Use when the user says long to short, repurpose, long video to shorts, clips from my video, podcast clips, cut my YouTube video into shorts, or gives a long video link. Finds clips that stand alone (one idea, 20 to 60 seconds), scores them, cuts them and edits each one with short-editing (split-screen paper look, captions, cuts, hook, boards, 1080x1920), and writes new scripts in the studio-script format from the ideas too spread out to clip. Reads YouTube captions and chapters with yt-dlp, or transcribes a local file with the short-editing engine (whisper.cpp, free, offline).",
+          "sha256": "ab3f228f95e270d51f5eed221023b5416909fd17a411f2ed28d4bebade1255aa",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "codex-images",
+          "relative_path": "skills/codex-images/SKILL.md",
+          "description": "Generates images with Codex (OpenAI's coding agent and its built-in image tool, included in a ChatGPT plan) - YouTube thumbnails, covers, B-roll stills, board images, profile pictures - one Codex job per image, several in parallel, with the creator's photos as reference when the face matters, then copies them into the project with a manifest. Use when the user says generate an image, a thumbnail, a cover, make me a visual, codex images, g\u00e9n\u00e8re une image, miniature, or when publish or short-editing needs an image.",
+          "sha256": "c8c56ebbf5a016b4bad271ab24db862d2d469ea6153aad95521da84f07ed6abf",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "editing",
+          "relative_path": "skills/editing/SKILL.md",
+          "description": "Entry point for every video job - routes to studio-setup, insta-audit, studio-script, outliers, short-editing, broll, steal, clips, short-translate, codex-images, vox or publish, and continues the project already in progress. Use when the user says /editing, edit, montage, take, short, reel, video, script, audit, publish, or is not sure which video skill to use.",
+          "sha256": "1c8c1dbd6c3f14282dc5b72b5e8c3ca90e9617b6a8a389c4503e899d54f58beb",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "insta-audit",
+          "relative_path": "skills/insta-audit/SKILL.md",
+          "description": "Audits an Instagram account through Treg. By default the creator's own account, free - installs Treg if needed, connects their Instagram, pulls the last 30 to 50 reels with their real stats (views, reach, average watch time, saves, shares, comments) and the account's reach over 28 days, finds what over-performs against their own median, looks at the first seconds of the best and worst reels, and writes video-agent/audit.md with the 3 changes to make. With a handle or competitors, a full report - outliers, up to 5 relevant competitors and a sourced HTML report, with the cost said first. Use when the user says audit, audit my Instagram, analyse my account, my stats, why my reels don't work, my best reels, Instagram insights, connect my Instagram, audit @someone, or competitor analysis.",
+          "sha256": "e3971b76f6c6b239c8753366d6fab7de3bf05f82f502b8dbce66460a7ab57bbc",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "outliers",
+          "relative_path": "skills/outliers/SKILL.md",
+          "description": "Finds the outlier reels of Instagram accounts or videos of TikTok accounts (3x their own account's median views or more) through Treg and turns the 5 best into remake scripts in the creator's voice. Two modes - /outliers @handle digs one account; /outliers with no account starts from the creator's own reels, uses and grows a competitor watchlist (video-agent/competitors.json, 70 % main language / 30 % second language when they watch two), ranks every account's outliers against its own median and writes 5 scripts into video-agent/scripts/. Use when the user says outliers, find outliers, what blew up for my competitors, what works in my niche, find me videos to remake, ideas from @someone, what blew up on TikTok.",
+          "sha256": "16377bf12baac3a3330ec11a24a13f4fbc1312839570d8f10b3a1f9758cd4fa0",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "publish",
+          "relative_path": "skills/publish/SKILL.md",
+          "description": "Gets a finished video out on YouTube (Shorts or long), Instagram Reels and TikTok - picks the video, makes the light export for Instagram and TikTok, the cover, the caption and the YouTube title, sets the time, shows the plan, then after the creator's yes publishes through Treg on their own connected accounts (setup included), or hands a ready-to-post kit when Treg isn't set up. Use when the user says publish, post it, schedule, upload to YouTube, put it on Instagram, TikTok, publier, poster, programmer, mets-le en ligne.",
+          "sha256": "c08a69423be2b50f08379348b4fa5f464e87c20d408089760dc7ed9143821aba",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "short-editing",
+          "relative_path": "skills/short-editing/SKILL.md",
+          "description": "Edits a talking-head take end to end into a paper-style motion design short (1080x1920, also 1:1 and 16:9) with its own render engine (Node + Chrome + ffmpeg, free, offline). Use when the user says edit, cut, captions, subtitles, motion design, montage, \"make it a short\", render, or gives a recording from video-agent/takes/. Transcribes locally with word timings (whisper.cpp, or ElevenLabs when a key is set), cuts every silence, lays the boards on a textured paper above the camera card (counters, terminals, logos, trees, real screens, HTML motion components), word-by-word captions, a calm music bed, a few designed hits, -14 LUFS, and writes the mp4, an .srt and the post copy.",
+          "sha256": "28f01905fbe4bc249368bd7550b0e621d0e3726219306e65112ae6bff523d03f",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "short-translate",
+          "relative_path": "skills/short-translate/SKILL.md",
+          "description": "Translates a talking-head take (or a finished video) into another language with the creator's own cloned voice through ElevenLabs Dubbing, using their ElevenLabs API key - sets the key up, trims the take first so no stutter is paid for, estimates the minutes, sends it after a yes, waits, lays the dubbed voice back on the image, then hands the translated take to short-editing for captions in the new language. Use when the user says translate, dub, dubbing, English version, Spanish version, traduis, version anglaise, doublage, ElevenLabs, or wants a second account in another language.",
+          "sha256": "2078df7665b42c0096cfd5c8276652777debf1950cc25bd7bac55776c3ecf62d",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "steal",
+          "relative_path": "skills/steal/SKILL.md",
+          "description": "Copies another creator's editing style into a named style that short-editing applies to your own takes. Use when the user says steal, \"copy the style of\", \"edit like @x\", \"make a style from this reel\", \"vole le style de\", or gives a reel or short as the model for a look. Downloads the reel (yt-dlp, or Treg for Instagram and TikTok), MEASURES the style with ffmpeg instead of eyeballing it (contact sheets, hard cuts per second, a spectrogram for the beat and the sound effects on the cuts, the music level under the voice, the face size and the zooms), writes video-agent/styles/<name>/ (style.json for the engine + STYLE.md), then edits a test video with short-editing and compares it frame by frame with the original.",
+          "sha256": "1c732d6df6c974b2cc3a7ae0678e9d1775ef3d01c9dbf53c021b221067371012",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "studio-script",
+          "relative_path": "skills/studio-script/SKILL.md",
+          "description": "The scriptwriter of the creator's videos - short-form scripts (YouTube Shorts, TikTok, Instagram Reels, 30 to 60 s) in their own voice from video-agent/voice.md, each on a concept proven by the niche's outliers, with 3 scored hooks from 22 formulas, a re-hook, triggers, offer proximity, quality gates, timing at their pace and visual notes, then a humanize pass (invisible characters, AI words in English and French, AI sentence shapes, facts kept). Modes - the week (default), one topic, a funnel or divisive script, a making-of, hook printer, rewrite, humanize, and viral (what over-performs in their niche, scored against each account's median, YouTube free with yt-dlp, TikTok and Instagram through Treg, into video-agent/swipe.md). Use when the user asks for scripts, ideas, this week's videos, a funnel or divisive (clivant) script, a making-of, a hook, a better hook, to rewrite a script, what goes viral, viral hooks, what works in my niche, competitor research, swipe file, outliers, or to humanize any text (sounds like AI, make it sound like me, a caption before posting).",
+          "sha256": "c44586f146348a8ea7d1323f65ed2bf28d5bf93872dcdfdf4ec1cba5ee8b0d56",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "studio-setup",
+          "relative_path": "skills/studio-setup/SKILL.md",
+          "description": "Sets up the creator's video editing studio, for shorts and YouTube videos, on their computer and in their project - tools, the video-agent/ folder, the render engine, the creator's voice.md, their default editing style (an onboarding on their colors, paper, fonts, captions, sound, Instagram CTA, real tool logos, logo and end card, with a preview on their own footage), permissions, and the optional accounts (Treg for Instagram, TikTok and YouTube, an ElevenLabs key, Codex). Use when the user says setup, onboarding, install, \"start here\", configure, connect my account, Treg, first time using studio-script, short-editing, publish or any video skill, or wants to update their voice, niche, CTA, brand color, look, font, captions, sound effects, logo or tool logos (`/studio-setup style`). Checks Node, ffmpeg, yt-dlp and git with install commands for macOS, Windows and Linux, writes voice.md from their own videos or a short interview, pre-approves the tool commands in .claude/settings.json.",
+          "sha256": "f65095df982e981a6241b910198b3e1ed72da47bd5d6fe58cc78d0bada641890",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "vox",
+          "relative_path": "skills/vox/SKILL.md",
+          "description": "Turns one photo into a cinematic paper-collage animation in the style of Vox explainer documentaries (halftone cut-outs with a white scissor border, torn paper, aged paper grain, stop-motion moves, slow camera push-in). Codex generates the paper layers with the user's ChatGPT plan, the real photo is cut out and printed as halftone by code, an HTML page animates everything and is captured to an MP4 (1080x1920 by default). Use when the user says vox, Vox style, \"anime cette photo\", \"animate this photo\", paper collage animation, documentary collage, or sends a photo and an animation idea; also to change an animation already made (\"do it with Napoleon\", \"add a train\", \"make it night\").",
+          "sha256": "2222155f4d83ae2ac3d8a456ca85c4de615a32c7bec4f466be5f73850b31ff66",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "digitalsamba/claude-code-video-toolkit",
+      "url": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/digitalsamba--claude-code-video-toolkit--sparse",
+      "commit": "48fcf568fb5006488081425ebe6af2d2ae8a9fe5",
+      "status": "available",
+      "notes": "Production concepts and tool references; local instructions do not prove runtime readiness. Cloud GPUs and paid services require explicit approval. Playwright/browser instructions do not override OpenBot browser rules.",
+      "references": [
+        {
+          "name": "video_toolkit",
+          "relative_path": "skills/video-toolkit/SKILL.md",
+          "description": "Make short explainer videos from a brief with claude-code-video-toolkit \u2014 submit a scene spec, poll a job, get a QC-checked MP4. Also covers the individual tools (AI voiceover, images, clips, music, talking heads) for custom work.",
+          "sha256": "8855e483773757d329297d667173d734f470a98940a116db5a50f39f6a27e061",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "acestep",
+          "relative_path": ".claude/skills/acestep/SKILL.md",
+          "description": "AI music generation with ACE-Step 1.5 \u2014 background music, vocal tracks, covers, stem extraction, audio repainting, and continuation for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music generation, stem extraction, cover, style transfer, repaint, continuation, or musical composition tasks.",
+          "sha256": "386f0a5895575c4c9e6c5d9dd85be6b7d349d104d861fb76fbf4f9ffdf82389e",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "blender",
+          "relative_path": ".claude/skills/blender/SKILL.md",
+          "description": "3D scenes, character acting and product shots from a shot spec, rendered in Blender, as a finished film, as clips for any other build (moviepy, a video job, an editor), or as elements of a Remotion video (transparent characters over a scene, a Remotion render on a 3D laptop, phone or floating card that the camera pulls back from, an imported 3D model on a studio stage), or a brand's opening and closing ident built from its SVG logo. A rigged cartoon cast described in JSON (build, face, hair, clothes, a seed), sets, shots by type, acting beats in seconds or on narration words, every camera checked by geometry, sound placed on the motion. Use when a video needs a consistent directable character (parody, explainer gag, reaction shot), a 3D reveal or element in a Remotion video, a device or product shot of an app or a model, or exact acting timing that AI video clips can't hold. Triggers include Blender, 3D, character animation, rigged character, cast, shot spec, acting, camera angles, transparent clip, alpha, pull out from the screen, phone mockup, device mockup, product shot, turntable, orbit, glTF, GLB, BlenderClip, logo animation, ident, logo reveal, sting, SVG in 3D.",
+          "sha256": "6406de28902587288df8f810d74c6551d9f3680f0ba499f8f14572f97e4ffcbe",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "elevenlabs",
+          "relative_path": ".claude/skills/elevenlabs/SKILL.md",
+          "description": "Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation, voice cloning, or any audio synthesis task.",
+          "sha256": "fe0e1f2fa0ce99b3e72207039894bfe3004b4afa3eabc5c8cc2ae8d47c8efba4",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "ffmpeg",
+          "relative_path": ".claude/skills/ffmpeg/SKILL.md",
+          "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task.",
+          "sha256": "20a0c1e35a683a6bdb2ba978cb822b950b3ead5d638e84ef711e021e52711d06",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "ideogram4",
+          "relative_path": ".claude/skills/ideogram4/SKILL.md",
+          "description": "Prompting patterns for Ideogram 4 text-to-image \u2014 best-in-class in-image text rendering and exact color/layout control via structured JSON captions. Use when generating images that need legible on-image text (title cards, thumbnails, logos, signage, CTAs), precise brand colors, or controlled spatial layout. Triggers include title slide image, thumbnail with text, on-image text, legible text in image, brand color palette image, bounding-box layout, Ideogram.",
+          "sha256": "81e5bced9c530cbcf09a3f92ce32019dc7cf72888cdd45a38fb7b03fcb152840",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "ltx2",
+          "relative_path": ".claude/skills/ltx2/SKILL.md",
+          "description": "AI video generation with LTX-2.3 22B \u2014 text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-roll, animated backgrounds, or motion content. Triggers include video generation, animate image, b-roll, motion, video clip, text-to-video, image-to-video.",
+          "sha256": "e9a1df24f9f541d82848e1b9ac0766dd5687f6a25894004c57aee5ea35ff8133",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "moviepy",
+          "relative_path": ".claude/skills/moviepy/SKILL.md",
+          "description": "Python video composition with moviepy 2.x \u2014 overlaying deterministic text on AI-generated video (LTX-2, SadTalker), compositing clips, single-file build.py video projects. Use when adding labels/captions/lower-thirds to LTX-2 or SadTalker outputs, building short ad-style spots in pure Python without Remotion, or doing programmatic video composition. Triggers include text overlay on video, label LTX-2 clip, caption SadTalker output, lower third, build.py video, moviepy, Python video composition, sub-30s ad spot.",
+          "sha256": "21615025257dad1aeebb4f26e3750b6ccecb0a338677efa30427fe5cded21d0e",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "parody-short",
+          "relative_path": ".claude/skills/parody-short/SKILL.md",
+          "description": "Comedy shorts about a group's own life - a team's launch, quarter end, office move or leaving do; a club's season; a class's year; a family's Christmas - or about a shared topic everyone recognises (video calls, the return to the office), told in a borrowed genre (80s action intro, creature feature, Dickens Christmas ad, heist, nature documentary) and starring the group's real, animated photos or an invented cast. Covers mining the group's own context for in-jokes (chat, email, calendars, shared docs, plus domain tools like a CRM, helpdesk or git), mapping a genre's beats onto the real event, costuming and animating photos (image_edit then LTX), and per-genre look and sound. Use when someone asks for a fun, parody, spoof, holiday or \"for the giggles\" video about their team, colleagues, club, class or family, a party or all-hands video, or wants people's photos animated into a story.",
+          "sha256": "090223a896dba6e7ccbf8fe33801685732d1076d5d6bddcd9a31f78932d4df3a",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "playwright-recording",
+          "relative_path": ".claude/skills/playwright-recording/SKILL.md",
+          "description": "Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recording a demo, capturing browser video, screen recording a website, or creating walkthrough footage.",
+          "sha256": "291ab7cda312bd3a36d59dc4ead1673d5d5ef92575ca6a1026661414d6bff227",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "qwen-edit",
+          "relative_path": ".claude/skills/qwen-edit/SKILL.md",
+          "description": "AI image editing prompting patterns for Qwen-Image (Qwen-Image-Edit-2511 by default, Qwen-Image-2.1 as a non-commercial Modal opt-in). Use when editing photos while preserving identity, reframing cropped images, changing clothing or accessories, adjusting poses, applying style transfers, or character transformations. Provides prompt patterns, parameter tuning, and examples.",
+          "sha256": "59a60c19bb44d49606709a0dedddd0fac85cfce7b4f944cac7ac02843c06703a",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion-best-practices",
+          "relative_path": ".claude/skills/remotion-official/SKILL.md",
+          "description": "Router for all Remotion skills",
+          "sha256": "1264c8abdab99ed311f71cf0971ebaf2d7efb38087a875ddab2b38579a22fad2",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "remotion",
+          "relative_path": ".claude/skills/remotion/SKILL.md",
+          "description": "Toolkit-specific Remotion patterns \u2014 custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations, rendering, etc.), see the `remotion-official` skill.",
+          "sha256": "14013c0c2ffab93d3404ac9dcfbf63ab8be775185ffe216fe6ae8470203b6916",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "runpod",
+          "relative_path": ".claude/skills/runpod/SKILL.md",
+          "description": "Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint issues, or understanding costs. Covers all 5 toolkit images (qwen-edit, realesrgan, propainter, sadtalker, qwen3-tts).",
+          "sha256": "a61ea498acd0f2c88a709dbeecbde64a29f6a3a605e88451d969189318d3c9aa",
+          "agents": [
+            "nile"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "synthetic-ui-demo",
+          "relative_path": ".claude/skills/synthetic-ui-demo/SKILL.md",
+          "description": "Product demo and release-notes videos with no screen recording. Rebuild the app's screens as static React from its source code, then drive them in Remotion with a scripted cursor and camera (lib/components Stage + Cursor). Use when making a product walkthrough, feature demo, release-notes or changelog video for an app whose source you can read, or when a Playwright recording would be flaky, need test data, or go stale. Triggers include synthetic demo, rebuild the UI, release video, feature walkthrough, product demo from source, scripted cursor, camera zoom on UI, no screen recording.",
+          "sha256": "a7cea01df1c78daafbe59d6814156642c7f369a3e14bba1d38579070e7aed7bd",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "video-design",
+          "relative_path": ".claude/skills/video-design/SKILL.md",
+          "description": "Visual design for videos - colour by act, type scale, chart and layout rules for 16:9 and 9:16 scenes, a design.md handoff that any design skill can fill, and a contact-sheet critique of the render. Use when designing or refining how a video looks (title cards, data scenes, slides, a whole video's palette), when a scene looks generic or busy, when choosing colours for a video, or when /design or /scene-review asks for visual work. Works on its own with a brand, or takes direction from a design source such as taste-skill, Anthropic's frontend-design, or the user's own design skill.",
+          "sha256": "162503c80495481d014e785652fce1422f844792b40c436b3f290f1e7c6f5514",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        },
+        {
+          "name": "youtube-stats",
+          "relative_path": ".claude/skills/youtube-stats/SKILL.md",
+          "description": "How published videos are doing on YouTube, and what to learn from it. Views, likes, comments and subscribers per video, plus watch time, retention and traffic sources (Shorts feed, search, external) with the Analytics scope, saved as snapshots so trends show; GitHub traffic beside it to see whether YouTube sends people to the repo. Use when asked how a video or the channel is doing, which title, cover or genre worked, whether to make more of something, or for a weekly stats check.",
+          "sha256": "d92f64bc7e5ff1a8d9263da030d69dea6596569c2e809238ee5b9a0abd4e41e8",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only"
+        }
+      ]
+    },
+    {
+      "repo": "deenukhan/animation-styles",
+      "url": "https://github.com/deenukhan/animation-styles",
+      "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse",
+      "commit": "7f7afbd4c5a216135e51be354cb245dcfabedb3a",
+      "status": "available",
+      "notes": "One code-only Remotion reference with 39 styles. Source, scripts and previews retained. Silent style examples and default content restrictions do not override the actual user brief.",
+      "references": [
+        {
+          "name": "animation-styles",
+          "relative_path": "SKILL.md",
+          "description": "See source entrypoint; upstream metadata needs review.",
+          "sha256": "5900200d9c986e33f33d128d9bd22ef3856619b24f10656f8cbbf53273f6e6fa",
+          "agents": [
+            "nile",
+            "jason"
+          ],
+          "use": "reference only",
+          "metadata_warning": "Malformed upstream YAML; reference text only"
+        }
+      ]
+    }
+  ]
+}

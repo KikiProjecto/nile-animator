@@ -1,0 +1,14 @@
+{
+  "voice": "am_eric",
+  "request_sha256": "aa8edd358e5e9a7998011d2af7fb12b11edcbd6e8b56f8488cb0ba2973d136a0",
+  "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+  "duration_seconds": 7.275792,
+  "invalid_events": [
+    {
+      "word": "Welcome",
+      "start_time": -0.007750000000000007,
+      "end_time": 0.34224999999999994
+    }
+  ],
+  "result": "not_released_no_timestamp_clipping"
+}

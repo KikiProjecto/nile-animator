@@ -1,0 +1,143 @@
+{
+  "repository": "freshtechbro/claudedesignskills",
+  "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+  "kind": "documentation-only study snapshot; not an executable or runtime installation",
+  "files": [
+    {
+      "path": ".claude/skills/threejs-webgl/SKILL.md",
+      "sha256": "2fb912c851db124e212afdd2e80b5213f756ca62af6e2eb50de320f6f8ba4f9e",
+      "bytes": 15731
+    },
+    {
+      "path": ".claude/skills/threejs-webgl/assets/starter_scene/README.md",
+      "sha256": "c51aa6b863c4e3d0710b9459e087b06405a80273ac6c4bf19532ce0c07a3b8ac",
+      "bytes": 2983
+    },
+    {
+      "path": ".claude/skills/threejs-webgl/references/api_reference.md",
+      "sha256": "bfa33ca7913f94b2b4404cd640daf443193e81b85029e9bbe09260752029829d",
+      "bytes": 11038
+    },
+    {
+      "path": ".claude/skills/threejs-webgl/references/materials_guide.md",
+      "sha256": "b91be979f68e66134b1cad89f780f765574336f341a0813e1e012276660f8e6b",
+      "bytes": 11484
+    },
+    {
+      "path": ".claude/skills/threejs-webgl/references/optimization_checklist.md",
+      "sha256": "833584d45545d850cf28982e344ad7225d09c748345234892c14e51f23862a7e",
+      "bytes": 9675
+    },
+    {
+      "path": ".factory/droids/threejs-webgl.md",
+      "sha256": "7c40fb51762c2355f6a037327db0121773587b53550354b9f9c7a780caa67d6d",
+      "bytes": 16425
+    },
+    {
+      "path": ".factory/skills/threejs-webgl/SKILL.md",
+      "sha256": "2fb912c851db124e212afdd2e80b5213f756ca62af6e2eb50de320f6f8ba4f9e",
+      "bytes": 15731
+    },
+    {
+      "path": ".factory/skills/threejs-webgl/assets/starter_scene/README.md",
+      "sha256": "c51aa6b863c4e3d0710b9459e087b06405a80273ac6c4bf19532ce0c07a3b8ac",
+      "bytes": 2983
+    },
+    {
+      "path": ".factory/skills/threejs-webgl/references/api_reference.md",
+      "sha256": "bfa33ca7913f94b2b4404cd640daf443193e81b85029e9bbe09260752029829d",
+      "bytes": 11038
+    },
+    {
+      "path": ".factory/skills/threejs-webgl/references/materials_guide.md",
+      "sha256": "b91be979f68e66134b1cad89f780f765574336f341a0813e1e012276660f8e6b",
+      "bytes": 11484
+    },
+    {
+      "path": ".factory/skills/threejs-webgl/references/optimization_checklist.md",
+      "sha256": "833584d45545d850cf28982e344ad7225d09c748345234892c14e51f23862a7e",
+      "bytes": 9675
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ce2998ef766b060dfeaf9239781aea4696a2e8c459a8ec6c0088e777bae68dfe",
+      "bytes": 1078
+    },
+    {
+      "path": "README.md",
+      "sha256": "b769f55e90a97ac0ec6d249f8ab7da0ce7e3c2e34a9c0af00ccffb4413a54889",
+      "bytes": 10238
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/agents/threejs-webgl-architect.md",
+      "sha256": "469ae751a5707f9597c29ce51b1a2317d56c87dd0056ca855845ff50a0755431",
+      "bytes": 1011
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/commands/threejs-webgl-setup_scene.md",
+      "sha256": "a3e3227115820d66e11d1d27fefb94bba1453a58c61532c0b45b285a297624a8",
+      "bytes": 534
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/skills/threejs-webgl/SKILL.md",
+      "sha256": "2fb912c851db124e212afdd2e80b5213f756ca62af6e2eb50de320f6f8ba4f9e",
+      "bytes": 15731
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/skills/threejs-webgl/assets/starter_scene/README.md",
+      "sha256": "c51aa6b863c4e3d0710b9459e087b06405a80273ac6c4bf19532ce0c07a3b8ac",
+      "bytes": 2983
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/skills/threejs-webgl/references/api_reference.md",
+      "sha256": "bfa33ca7913f94b2b4404cd640daf443193e81b85029e9bbe09260752029829d",
+      "bytes": 11038
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/skills/threejs-webgl/references/materials_guide.md",
+      "sha256": "b91be979f68e66134b1cad89f780f765574336f341a0813e1e012276660f8e6b",
+      "bytes": 11484
+    },
+    {
+      "path": "plugins/bundles/core-3d-animation/skills/threejs-webgl/references/optimization_checklist.md",
+      "sha256": "833584d45545d850cf28982e344ad7225d09c748345234892c14e51f23862a7e",
+      "bytes": 9675
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/agents/threejs-webgl-architect.md",
+      "sha256": "469ae751a5707f9597c29ce51b1a2317d56c87dd0056ca855845ff50a0755431",
+      "bytes": 1011
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/commands/setup_scene.md",
+      "sha256": "a3e3227115820d66e11d1d27fefb94bba1453a58c61532c0b45b285a297624a8",
+      "bytes": 534
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/skills/threejs-webgl/SKILL.md",
+      "sha256": "2fb912c851db124e212afdd2e80b5213f756ca62af6e2eb50de320f6f8ba4f9e",
+      "bytes": 15731
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/skills/threejs-webgl/assets/starter_scene/README.md",
+      "sha256": "c51aa6b863c4e3d0710b9459e087b06405a80273ac6c4bf19532ce0c07a3b8ac",
+      "bytes": 2983
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/skills/threejs-webgl/references/api_reference.md",
+      "sha256": "bfa33ca7913f94b2b4404cd640daf443193e81b85029e9bbe09260752029829d",
+      "bytes": 11038
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/skills/threejs-webgl/references/materials_guide.md",
+      "sha256": "b91be979f68e66134b1cad89f780f765574336f341a0813e1e012276660f8e6b",
+      "bytes": 11484
+    },
+    {
+      "path": "plugins/individual/threejs-webgl/skills/threejs-webgl/references/optimization_checklist.md",
+      "sha256": "833584d45545d850cf28982e344ad7225d09c748345234892c14e51f23862a7e",
+      "bytes": 9675
+    }
+  ],
+  "bytes": 234475
+}

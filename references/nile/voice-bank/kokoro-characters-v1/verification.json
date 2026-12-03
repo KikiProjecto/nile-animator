@@ -1,0 +1,346 @@
+{
+  "status": "technical_checks_passed_listening_pending",
+  "sample_count": 8,
+  "language": "en",
+  "indonesian_vo_generated": false,
+  "human_clones": 0,
+  "reference_tuner_activated": false,
+  "human_listening": "unchecked",
+  "casting": "provisional_until_listening",
+  "samples": [
+    {
+      "profile": "narator_hangat",
+      "sha256": "0d3838df012b91ffde955363aad1baf97c1ba7ac08012c41aaa6d9ff554fdedc",
+      "duration_seconds": 9.32575,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 13814,
+      "rms_pcm16": 1725.604
+    },
+    {
+      "profile": "narator_tegas",
+      "sha256": "01693d613a92c7a5a214492201e2352b5ae23e2554c431e2909c96b92047ee5d",
+      "duration_seconds": 10.083333,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 13566,
+      "rms_pcm16": 1411.928
+    },
+    {
+      "profile": "wanita_ceria",
+      "sha256": "ff59f3a38e5689131468938fe3b8676eedefd3c363972e108a463a7e712af09f",
+      "duration_seconds": 9.278875,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 16250,
+      "rms_pcm16": 1973.473
+    },
+    {
+      "profile": "wanita_santai",
+      "sha256": "bd2270ba3a6cc3ca351eceaed80853538deb4009c8e483349c0c7a44d23b074c",
+      "duration_seconds": 8.720708,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 11679,
+      "rms_pcm16": 1396.118
+    },
+    {
+      "profile": "wanita_dewasa",
+      "sha256": "4d67bfeb446cec8290670c7c0258416859271a37a27abe77f88b87b07762ecb8",
+      "duration_seconds": 7.681708,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 19019,
+      "rms_pcm16": 1777.941
+    },
+    {
+      "profile": "pria_santai",
+      "sha256": "86664640131aed14c5423465616afc58fef424cc04dcc262b2033a5e804a4fb8",
+      "duration_seconds": 8.872958,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 24426,
+      "rms_pcm16": 2458.218
+    },
+    {
+      "profile": "pria_ringan",
+      "sha256": "ef8b24c634e80014b0d37a13c5056fbb840e099b08a24099bb4929d5d48696ee",
+      "duration_seconds": 7.741792,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 14025,
+      "rms_pcm16": 1832.867
+    },
+    {
+      "profile": "pria_dewasa",
+      "sha256": "c8ef2122214bb3299398bd15975d303079cec080dc09b0c7fae4a376040f711d",
+      "duration_seconds": 8.529875,
+      "strict_full_decode": true,
+      "sample_rate": 24000,
+      "channels": 1,
+      "word_timing_bounds": true,
+      "timing_events": 31,
+      "non_silent": true,
+      "sample_peak_pcm16": 19747,
+      "rms_pcm16": 2758.317
+    }
+  ],
+  "cache_reuse": {
+    "cache_hit": true,
+    "request_sha256": "b723ba56e9d79ce7716021a93232db063d1aa905c079fc394c0e40ce10745031",
+    "new_synthesis": false
+  },
+  "reuse_tests": {
+    "passed": 6
+  },
+  "montage": {
+    "file": "audisi-8-suara.mp3",
+    "sha256": "f7f1a3da05bc85dd248db70ee0fc258788425693fae4237deaf84ed737fd5869",
+    "container_duration_seconds": 74.457042,
+    "pcm_timeline_seconds": 74.435,
+    "integrated_lufs": -19.88,
+    "true_peak_dbtp": -3.38,
+    "strict_full_decode": true,
+    "music_sfx": "intentionally_absent_for_dry_audition"
+  },
+  "excluded_candidates": [
+    {
+      "voice": "af_nicole",
+      "duration_seconds": 14.932375,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 13.841833333333334,
+          "end_time": 15.004333333333333
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "af_nicole",
+      "request_sha256": "069ab6ee75e3e7d8a1904132e79ad158a1d516b56e8421791d4e5f42e27c4a7d",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 14.932375,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 13.841833333333334,
+          "end_time": 15.004333333333333
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "af_nicole",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 14.932375,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 13.841833333333334,
+          "end_time": 15.004333333333333
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "af_sarah",
+      "request_sha256": "03c90226a272f73ded427d6312721be2e7567cee810354afcc5c80909759a6d1",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.872708,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.908583333333334,
+          "end_time": 8.946083333333334
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "af_sarah",
+      "request_sha256": "f83b17d72c3417f5531ab0238bafbafa0108aca3b9a44f7a6d5c3a6736f56274",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks. Let's sit down.",
+      "duration_seconds": 9.788125,
+      "invalid_events": [
+        {
+          "word": "down",
+          "start_time": 8.99875,
+          "end_time": 9.87375
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "af_sarah",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.872708,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.908583333333334,
+          "end_time": 8.946083333333334
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_echo",
+      "request_sha256": "342a72b834052619011c72b15492d5fb6eed7a1fc07735775610380fa6ccd181",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 7.935583,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.022166666666666,
+          "end_time": 7.959666666666667
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_echo",
+      "request_sha256": "584635e1cb38c89fca889d80f12b47e8f4b681077a167d6635159e599deab758",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought tea.",
+      "duration_seconds": 7.7085,
+      "invalid_events": [
+        {
+          "word": "tea",
+          "start_time": 7.043125,
+          "end_time": 7.805625
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_eric",
+      "request_sha256": "aa8edd358e5e9a7998011d2af7fb12b11edcbd6e8b56f8488cb0ba2973d136a0",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 7.275792,
+      "invalid_events": [
+        {
+          "word": "Welcome",
+          "start_time": -0.007750000000000007,
+          "end_time": 0.34224999999999994
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_puck",
+      "request_sha256": "51e83068dc28f120a3e869d60df826f280da347fbe2c891fc6abdea850bb4704",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks. Let's sit down.",
+      "duration_seconds": 8.972083,
+      "invalid_events": [
+        {
+          "word": "down",
+          "start_time": 8.21325,
+          "end_time": 9.21325
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_puck",
+      "request_sha256": "b305ec1b91fafb16ec128da877c353e0d20b1974105a71fb79a7a5067ac187b7",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.115167,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.1535,
+          "end_time": 8.291
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "am_puck",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.115167,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.1535,
+          "end_time": 8.291
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "bf_emma",
+      "duration_seconds": 8.373125,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.4422500000000005,
+          "end_time": 8.44225
+        }
+      ],
+      "metadata": "audio/kokoro/d49d89bb731c363382f91ad825fe96800720d58f10066b7d259395df56e9d4dc.json",
+      "action": "Kandidat tidak dipakai; audio/metadata gagal dipertahankan, tidak dipangkas atau dilewati validasinya."
+    },
+    {
+      "voice": "bf_emma",
+      "request_sha256": "d49d89bb731c363382f91ad825fe96800720d58f10066b7d259395df56e9d4dc",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.373125,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.4422500000000005,
+          "end_time": 8.44225
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    },
+    {
+      "voice": "bf_emma",
+      "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+      "duration_seconds": 8.373125,
+      "invalid_events": [
+        {
+          "word": "snacks",
+          "start_time": 7.4422500000000005,
+          "end_time": 8.44225
+        }
+      ],
+      "result": "not_released_no_timestamp_clipping"
+    }
+  ],
+  "limitations": [
+    "English stock auditions only; not human voice cloning",
+    "Indonesian scripts unchanged; no Indonesian narration synthesized",
+    "No human listening or acting/pronunciation acceptance",
+    "Word timing is model-derived, not independent transcription",
+    "Reuse CLI requires existing Nile Kokoro installation at the documented folder"
+  ]
+}

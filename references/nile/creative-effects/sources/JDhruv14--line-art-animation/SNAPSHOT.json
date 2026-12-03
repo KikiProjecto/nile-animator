@@ -1,0 +1,268 @@
+{
+  "repository": "JDhruv14/line-art-animation",
+  "commit": "f9be468823ce9efa763be038dca1a90077d2404e",
+  "url": "https://github.com/JDhruv14/line-art-animation",
+  "captured_at": "2026-12-03T09:10:53.842618+00:00",
+  "archive_url": "https://codeload.github.com/JDhruv14/line-art-animation/tar.gz/f9be468823ce9efa763be038dca1a90077d2404e",
+  "archive_sha256": "5a0cd2e35f7de4bfc3d2c127665e3f63469dd034dcaa8de25185fad26be90f6e",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "sha256": "e62df135269ec4b2bd48184aa68205836a204c81e0c5ababaf7ef96b9c8a9a32",
+      "bytes": 382
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "62a7bde51ab9f2239f174aef6cd1125cd6e6c22e59c935acb4da3d883787bc26",
+      "bytes": 260
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "788b60e491be05f02fe001d16ebc578038acc05a2822b0b792219d86e5e3e032",
+      "bytes": 365
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "586969acfd2c9eba9a92cd4e3a83931fd84d3aa86fd61f0b8d5243c2aca7994a",
+      "bytes": 967
+    },
+    {
+      "path": ".cursor-plugin/plugin.json",
+      "sha256": "2b7db510fef70b579ba72829b5b81a343d250fd62a7d5c65a9e4cbb708ae7b33",
+      "bytes": 570
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "5c95067427674b1468c6568bf79d31abc0c4ae9f3ed07af34d0daf444141626f",
+      "bytes": 46
+    },
+    {
+      "path": ".mcp.json",
+      "sha256": "d82b780ecb7bc7a5f923b29963989930d15e558c6e5894428448c0eb2d24c1a4",
+      "bytes": 179
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "46a7890b47e4734ce4a0d2b83ef3cf6ca5e155f0068f1b284c088aa49c152b45",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha256": "a983faaa76278cf24fb4ddedd69941e0048b8fee5c83cecde5963bd2455f7765",
+      "bytes": 7999
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "5c26596f660a57fcbd959e053704323c47d82e99a29cc27179ec71f1a3d12028",
+      "bytes": 777
+    },
+    {
+      "path": "assets/icon.svg",
+      "sha256": "ea286b54bd8679993df9f091655e279e43dd091a1ac68246db099f44f1d42dab",
+      "bytes": 428
+    },
+    {
+      "path": "examples/village/canal.ts",
+      "sha256": "17f302a0f06520a921179fc8e222914db229299c25c40de354a56536e462bc15",
+      "bytes": 10653
+    },
+    {
+      "path": "examples/village/critters.ts",
+      "sha256": "9d81c91f92c71ee2c06d93255f766b9abfa9cdd6d11a28a61140b68f081bb913",
+      "bytes": 15769
+    },
+    {
+      "path": "examples/village/houses.ts",
+      "sha256": "3a8d86d5110819cfa7245847653bb100b2a028a27848e855935919cb8cf3c4c0",
+      "bytes": 30425
+    },
+    {
+      "path": "examples/village/index.html",
+      "sha256": "78fca06eae33e34c1d1155b548935524947bc03724fa6e05933dc0121739940d",
+      "bytes": 1892
+    },
+    {
+      "path": "examples/village/kit.ts",
+      "sha256": "d2ce450d4d5d2619d3d06f883392856b7c775a769b2375702b350877780351d9",
+      "bytes": 2445
+    },
+    {
+      "path": "examples/village/main.ts",
+      "sha256": "8437ba6a534c24c2ffa6d6099f09b8feb9ce166f1428b8727513f492d39ba655",
+      "bytes": 10236
+    },
+    {
+      "path": "examples/village/people.ts",
+      "sha256": "2dcf495e35ac7a72c84b0864a0a7b31950ccd4f571011af8ceb3ab6dd56ad50e",
+      "bytes": 31433
+    },
+    {
+      "path": "examples/village/sky.ts",
+      "sha256": "62edd81eb72ee6d9aba423bdf1db9237fa1857492643c9beafe44fa7700421fe",
+      "bytes": 10184
+    },
+    {
+      "path": "examples/village/tsconfig.json",
+      "sha256": "f8056eaa3bde28a85cba82fa1815a4e844b227431706348a87d0da2f54950ee8",
+      "bytes": 143
+    },
+    {
+      "path": "examples/walker/index.html",
+      "sha256": "2511b15c002022d2e84dc1bd3cc0f09b4e8d89771f6276b55435e44ab0fa35ca",
+      "bytes": 786
+    },
+    {
+      "path": "examples/walker/walker.ts",
+      "sha256": "06ba7826ca4e93cf1b08fac42723d5233383370abd381fdd3543733f6d16579f",
+      "bytes": 6954
+    },
+    {
+      "path": "gemini-extension.json",
+      "sha256": "15599425194e2f370022ceb61ed5b3c89d5c9f8354ab3bf2f00c9d7c9da29a59",
+      "bytes": 303
+    },
+    {
+      "path": "index.html",
+      "sha256": "4867383181a7ae54bb7dedc31eb483d20e5cccffa653c2d03e24aca9bd2ab6a8",
+      "bytes": 1177
+    },
+    {
+      "path": "lib/daynight.ts",
+      "sha256": "ea5f883475146b79188d30cc1cfb70971c5f2db7e910b1d547f38e8a0ed3863a",
+      "bytes": 3598
+    },
+    {
+      "path": "lib/gait.ts",
+      "sha256": "804750a1d3637831466acd53f764c7c05b9a9ff3e293c9c8eca0695e27b73b5d",
+      "bytes": 6336
+    },
+    {
+      "path": "lib/ink.ts",
+      "sha256": "e95e90f3ab16125d8896356c142d6326713a9abdd29c6ade17008e3fed317956",
+      "bytes": 9803
+    },
+    {
+      "path": "lib/motion.ts",
+      "sha256": "1d5a33261cfc9a23ba7d6e20b2a1c94ae6507814b5843504630bda9a52efe000",
+      "bytes": 3689
+    },
+    {
+      "path": "mcp.json",
+      "sha256": "a9a15e96473d1e2e251b0b3a16295b153b36e33542cc74168258e237a3c75601",
+      "bytes": 244
+    },
+    {
+      "path": "mcp/server.mjs",
+      "sha256": "3f66d909df9d46bde66902b23654af893321ddbd3e1c307a8678e3b175bbe245",
+      "bytes": 3716
+    },
+    {
+      "path": "mcp/server.test.mjs",
+      "sha256": "a4faba89b51ed739f3deb62a9927b98283650276e50aa1944291e238f22154ce",
+      "bytes": 3309
+    },
+    {
+      "path": "media/day.png",
+      "sha256": "9a2ed981a819401e3ee169f9da17529ebd95c831eed930e35468f439851befd4",
+      "bytes": 574996
+    },
+    {
+      "path": "media/night.png",
+      "sha256": "bf1e4660212d43eaaeee951e7a60d729534c87cc42891bae1e6270b54624c86d",
+      "bytes": 708329
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "57a53ffd9289972704760807549c524bcdb3cb0880589727a68a5eca9dcc642a",
+      "bytes": 35961
+    },
+    {
+      "path": "package.json",
+      "sha256": "1c9afd8661eede5932ce1d7a464109fcdc6d286ebbb5ae0b5e2309d8d7c12304",
+      "bytes": 507
+    },
+    {
+      "path": "plugin.json",
+      "sha256": "29481ed5131d2106c051afda19cc9fba667ca2c64ec47998fcedae211d9542f7",
+      "bytes": 1075
+    },
+    {
+      "path": "references/matching.md",
+      "sha256": "bfb884d1d2fb7d1cbade33acb115163370bf360c18211c26e9de8f4cf031a290",
+      "bytes": 2529
+    },
+    {
+      "path": "references/motion.md",
+      "sha256": "bf1e8d32432af400083ea9d6823796c69e53d0c856cd63ec49e3fc4518c19729",
+      "bytes": 4016
+    },
+    {
+      "path": "references/scenes.md",
+      "sha256": "5581f817611c11ff38183790034d24cc4c0776924d445de6ec719b77a38e6881",
+      "bytes": 3619
+    },
+    {
+      "path": "references/style.md",
+      "sha256": "50411b28cfd28784806c1975fe3ab936bf7abfb7a967d1aca91f17ef603aff24",
+      "bytes": 3473
+    },
+    {
+      "path": "references/verify.md",
+      "sha256": "29ac6f52491a9ae1edfafa3882eb0b9437c25790c5dd5a39f5ff5e9ae1bc25b2",
+      "bytes": 2681
+    },
+    {
+      "path": "references/video.md",
+      "sha256": "6a8074c4fa233ce4de105121ae2f509abdbf4e7656a3f514defed103b34796fc",
+      "bytes": 1486
+    },
+    {
+      "path": "scripts/capture.ts",
+      "sha256": "c27da23edfed94ec1f7876c90006a89a480f34a4c04f549d3c448240dccef8d3",
+      "bytes": 5942
+    },
+    {
+      "path": "scripts/clip.ts",
+      "sha256": "cac4ac98516cdcb06e2e65323dda19ec01121ef734c1064fa8bf496aa124f1f1",
+      "bytes": 3596
+    },
+    {
+      "path": "scripts/frames.sh",
+      "sha256": "9d1f7099121fe048c06de4f64900e103c9dfb6e99109725df7c5484e1881e26e",
+      "bytes": 685
+    },
+    {
+      "path": "skills/line-art-animation/SKILL.md",
+      "sha256": "96d33753b4c06685b964ee33194943ef2dfc74302bb2c1120cf3da9d9f92b14b",
+      "bytes": 7039
+    },
+    {
+      "path": "skills/line-art-animation/agents/openai.yaml",
+      "sha256": "b3021384105c4f619f5c094a44a8ef580039e846af87f436ef4f6ec1a6b0640b",
+      "bytes": 197
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "6def3178af590e57f4484f1b67691eb6684e615539cff8429809e25ea7ccf128",
+      "bytes": 421
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "90c365029947bcb64267bec822f274faac43417eadc0c5a4dfa96e74937ab9cc",
+      "bytes": 390
+    }
+  ],
+  "omitted": [
+    {
+      "path": "media/village.gif",
+      "bytes": 5891018,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "media/walker.gif",
+      "bytes": 247506,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

@@ -1,0 +1,13 @@
+{
+  "voice": "bf_emma",
+  "duration_seconds": 8.373125,
+  "invalid_events": [
+    {
+      "word": "snacks",
+      "start_time": 7.4422500000000005,
+      "end_time": 8.44225
+    }
+  ],
+  "metadata": "audio/kokoro/d49d89bb731c363382f91ad825fe96800720d58f10066b7d259395df56e9d4dc.json",
+  "action": "Kandidat tidak dipakai; audio/metadata gagal dipertahankan, tidak dipangkas atau dilewati validasinya."
+}

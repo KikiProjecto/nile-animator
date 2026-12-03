@@ -1,0 +1,360 @@
+{
+  "engine": "Kokoro-FastAPI",
+  "endpoint": "/dev/captioned_speech",
+  "input": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+  "voice": "af_heart",
+  "speed": 0.98,
+  "elapsed_seconds": 20.46278,
+  "timestamps": [
+    {
+      "word": "Welcome",
+      "start_time": 0.015291666666666703,
+      "end_time": 0.44029166666666664
+    },
+    {
+      "word": "home",
+      "start_time": 0.44029166666666664,
+      "end_time": 1.0402916666666666
+    },
+    {
+      "word": "Put",
+      "start_time": 1.1402916666666667,
+      "end_time": 1.2777916666666669
+    },
+    {
+      "word": "the",
+      "start_time": 1.2777916666666669,
+      "end_time": 1.3777916666666665
+    },
+    {
+      "word": "phone",
+      "start_time": 1.3777916666666665,
+      "end_time": 1.7152916666666669
+    },
+    {
+      "word": "down",
+      "start_time": 1.7152916666666669,
+      "end_time": 2.0402916666666666
+    },
+    {
+      "word": "for",
+      "start_time": 2.0402916666666666,
+      "end_time": 2.152791666666667
+    },
+    {
+      "word": "a",
+      "start_time": 2.152791666666667,
+      "end_time": 2.215291666666667
+    },
+    {
+      "word": "moment",
+      "start_time": 2.215291666666667,
+      "end_time": 2.940291666666667
+    },
+    {
+      "word": "Would",
+      "start_time": 3.0402916666666666,
+      "end_time": 3.190291666666667
+    },
+    {
+      "word": "you",
+      "start_time": 3.190291666666667,
+      "end_time": 3.2902916666666666
+    },
+    {
+      "word": "like",
+      "start_time": 3.2902916666666666,
+      "end_time": 3.5152916666666667
+    },
+    {
+      "word": "to",
+      "start_time": 3.5152916666666667,
+      "end_time": 3.652791666666667
+    },
+    {
+      "word": "sit",
+      "start_time": 3.652791666666667,
+      "end_time": 3.890291666666667
+    },
+    {
+      "word": "here",
+      "start_time": 3.890291666666667,
+      "end_time": 4.165291666666667
+    },
+    {
+      "word": "or",
+      "start_time": 4.240291666666667,
+      "end_time": 4.402791666666666
+    },
+    {
+      "word": "stretch",
+      "start_time": 4.402791666666666,
+      "end_time": 4.765291666666667
+    },
+    {
+      "word": "out",
+      "start_time": 4.765291666666667,
+      "end_time": 5.265291666666667
+    },
+    {
+      "word": "Wait",
+      "start_time": 5.377791666666667,
+      "end_time": 5.740291666666667
+    },
+    {
+      "word": "our",
+      "start_time": 5.790291666666667,
+      "end_time": 5.952791666666667
+    },
+    {
+      "word": "guest",
+      "start_time": 5.952791666666667,
+      "end_time": 6.252791666666667
+    },
+    {
+      "word": "is",
+      "start_time": 6.252791666666667,
+      "end_time": 6.390291666666667
+    },
+    {
+      "word": "already",
+      "start_time": 6.390291666666667,
+      "end_time": 6.752791666666667
+    },
+    {
+      "word": "at",
+      "start_time": 6.752791666666667,
+      "end_time": 6.827791666666667
+    },
+    {
+      "word": "the",
+      "start_time": 6.827791666666667,
+      "end_time": 6.915291666666667
+    },
+    {
+      "word": "door",
+      "start_time": 6.915291666666667,
+      "end_time": 7.440291666666667
+    },
+    {
+      "word": "I",
+      "start_time": 7.540291666666667,
+      "end_time": 7.690291666666667
+    },
+    {
+      "word": "hope",
+      "start_time": 7.690291666666667,
+      "end_time": 7.9152916666666675
+    },
+    {
+      "word": "they",
+      "start_time": 7.9152916666666675,
+      "end_time": 8.065291666666665
+    },
+    {
+      "word": "brought",
+      "start_time": 8.065291666666665,
+      "end_time": 8.352791666666667
+    },
+    {
+      "word": "snacks",
+      "start_time": 8.352791666666667,
+      "end_time": 9.140291666666666
+    }
+  ],
+  "raw_timestamps": [
+    {
+      "word": "Welcome",
+      "start_time": 0.015291666666666703,
+      "end_time": 0.44029166666666664
+    },
+    {
+      "word": "home",
+      "start_time": 0.44029166666666664,
+      "end_time": 1.0402916666666666
+    },
+    {
+      "word": ".",
+      "start_time": 1.0402916666666666,
+      "end_time": 1.1402916666666667
+    },
+    {
+      "word": "Put",
+      "start_time": 1.1402916666666667,
+      "end_time": 1.2777916666666669
+    },
+    {
+      "word": "the",
+      "start_time": 1.2777916666666669,
+      "end_time": 1.3777916666666665
+    },
+    {
+      "word": "phone",
+      "start_time": 1.3777916666666665,
+      "end_time": 1.7152916666666669
+    },
+    {
+      "word": "down",
+      "start_time": 1.7152916666666669,
+      "end_time": 2.0402916666666666
+    },
+    {
+      "word": "for",
+      "start_time": 2.0402916666666666,
+      "end_time": 2.152791666666667
+    },
+    {
+      "word": "a",
+      "start_time": 2.152791666666667,
+      "end_time": 2.215291666666667
+    },
+    {
+      "word": "moment",
+      "start_time": 2.215291666666667,
+      "end_time": 2.940291666666667
+    },
+    {
+      "word": ".",
+      "start_time": 2.940291666666667,
+      "end_time": 3.0402916666666666
+    },
+    {
+      "word": "Would",
+      "start_time": 3.0402916666666666,
+      "end_time": 3.190291666666667
+    },
+    {
+      "word": "you",
+      "start_time": 3.190291666666667,
+      "end_time": 3.2902916666666666
+    },
+    {
+      "word": "like",
+      "start_time": 3.2902916666666666,
+      "end_time": 3.5152916666666667
+    },
+    {
+      "word": "to",
+      "start_time": 3.5152916666666667,
+      "end_time": 3.652791666666667
+    },
+    {
+      "word": "sit",
+      "start_time": 3.652791666666667,
+      "end_time": 3.890291666666667
+    },
+    {
+      "word": "here",
+      "start_time": 3.890291666666667,
+      "end_time": 4.165291666666667
+    },
+    {
+      "word": ",",
+      "start_time": 4.165291666666667,
+      "end_time": 4.240291666666667
+    },
+    {
+      "word": "or",
+      "start_time": 4.240291666666667,
+      "end_time": 4.402791666666666
+    },
+    {
+      "word": "stretch",
+      "start_time": 4.402791666666666,
+      "end_time": 4.765291666666667
+    },
+    {
+      "word": "out",
+      "start_time": 4.765291666666667,
+      "end_time": 5.265291666666667
+    },
+    {
+      "word": "?",
+      "start_time": 5.265291666666667,
+      "end_time": 5.377791666666667
+    },
+    {
+      "word": "Wait",
+      "start_time": 5.377791666666667,
+      "end_time": 5.740291666666667
+    },
+    {
+      "word": ",",
+      "start_time": 5.740291666666667,
+      "end_time": 5.790291666666667
+    },
+    {
+      "word": "our",
+      "start_time": 5.790291666666667,
+      "end_time": 5.952791666666667
+    },
+    {
+      "word": "guest",
+      "start_time": 5.952791666666667,
+      "end_time": 6.252791666666667
+    },
+    {
+      "word": "is",
+      "start_time": 6.252791666666667,
+      "end_time": 6.390291666666667
+    },
+    {
+      "word": "already",
+      "start_time": 6.390291666666667,
+      "end_time": 6.752791666666667
+    },
+    {
+      "word": "at",
+      "start_time": 6.752791666666667,
+      "end_time": 6.827791666666667
+    },
+    {
+      "word": "the",
+      "start_time": 6.827791666666667,
+      "end_time": 6.915291666666667
+    },
+    {
+      "word": "door",
+      "start_time": 6.915291666666667,
+      "end_time": 7.440291666666667
+    },
+    {
+      "word": ".",
+      "start_time": 7.440291666666667,
+      "end_time": 7.540291666666667
+    },
+    {
+      "word": "I",
+      "start_time": 7.540291666666667,
+      "end_time": 7.690291666666667
+    },
+    {
+      "word": "hope",
+      "start_time": 7.690291666666667,
+      "end_time": 7.9152916666666675
+    },
+    {
+      "word": "they",
+      "start_time": 7.9152916666666675,
+      "end_time": 8.065291666666665
+    },
+    {
+      "word": "brought",
+      "start_time": 8.065291666666665,
+      "end_time": 8.352791666666667
+    },
+    {
+      "word": "snacks",
+      "start_time": 8.352791666666667,
+      "end_time": 9.140291666666666
+    },
+    {
+      "word": ".",
+      "start_time": 9.140291666666666,
+      "end_time": 9.290291666666667
+    }
+  ],
+  "timestamp_policy": "punctuation-only events excluded; raw events retained",
+  "human_listening": "unchecked",
+  "reference_tuning": "disabled"
+}

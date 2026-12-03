@@ -1,0 +1,14 @@
+{
+  "voice": "am_puck",
+  "request_sha256": "b305ec1b91fafb16ec128da877c353e0d20b1974105a71fb79a7a5067ac187b7",
+  "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks.",
+  "duration_seconds": 8.115167,
+  "invalid_events": [
+    {
+      "word": "snacks",
+      "start_time": 7.1535,
+      "end_time": 8.291
+    }
+  ],
+  "result": "not_released_no_timestamp_clipping"
+}

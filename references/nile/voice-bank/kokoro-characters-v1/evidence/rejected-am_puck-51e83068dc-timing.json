@@ -1,0 +1,14 @@
+{
+  "voice": "am_puck",
+  "request_sha256": "51e83068dc28f120a3e869d60df826f280da347fbe2c891fc6abdea850bb4704",
+  "text": "Welcome home. Put the phone down for a moment. Would you like to sit here, or stretch out? Wait, our guest is already at the door. I hope they brought snacks. Let's sit down.",
+  "duration_seconds": 8.972083,
+  "invalid_events": [
+    {
+      "word": "down",
+      "start_time": 8.21325,
+      "end_time": 9.21325
+    }
+  ],
+  "result": "not_released_no_timestamp_clipping"
+}

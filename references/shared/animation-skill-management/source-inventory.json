@@ -1,0 +1,236 @@
+[
+  {
+    "repo": "artemnovitckii/claude-animation-skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/artemnovitckii--claude-animation-skills",
+    "commit": "86f70106c9aeae1334184467da5776c533ada3bc",
+    "skills": [
+      "skills/breakdown/SKILL.md",
+      "skills/dan-koe/SKILL.md",
+      "skills/graph/SKILL.md",
+      "skills/kurzgesagt/SKILL.md",
+      "skills/low-poly/SKILL.md",
+      "skills/map-route/SKILL.md",
+      "skills/minecraft/SKILL.md",
+      "skills/minimalistic-graphics/SKILL.md",
+      "skills/stick-figure/SKILL.md",
+      "skills/zach-3d-films/SKILL.md",
+      "skills/zach-d-films/SKILL.md"
+    ]
+  },
+  {
+    "repo": "leodavincs/kalem",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/leodavincs--kalem",
+    "commit": "ba19c9f20b816ab00c8bb3445e3ddf597f26ae6d",
+    "skills": [
+      ".claude/skills/kalem/SKILL.md",
+      ".claude/skills/referans/SKILL.md"
+    ]
+  },
+  {
+    "repo": "ItsssssJack/claude-video-2",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/ItsssssJack--claude-video-2--sparse",
+    "commit": "18891e4996abb7ccc0085f2d43cef2fd7eff1dc8",
+    "skills": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "Changroro/code-video",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Changroro--code-video",
+    "commit": "03da4e3ab149c4134a9a72eec499e1a2a41601ea",
+    "skills": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "JDhruv14/line-art-animation",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/JDhruv14--line-art-animation",
+    "commit": "c43d698913cf0ad44f984c7ae14c5348010594d3",
+    "skills": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/remotion-dev--skills",
+    "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+    "skills": [
+      "skills/remotion-best-practices/SKILL.md",
+      "skills/remotion-captions/SKILL.md",
+      "skills/remotion-create/SKILL.md",
+      "skills/remotion-docs/SKILL.md",
+      "skills/remotion-elements/SKILL.md",
+      "skills/remotion-interactivity/SKILL.md",
+      "skills/remotion-license/SKILL.md",
+      "skills/remotion-maps/SKILL.md",
+      "skills/remotion-markup/SKILL.md",
+      "skills/remotion-multimedia/SKILL.md",
+      "skills/remotion-render/SKILL.md",
+      "skills/remotion-saas/SKILL.md",
+      "skills/remotion-studio/SKILL.md",
+      "skills/remotion-upgrade/SKILL.md"
+    ]
+  },
+  {
+    "repo": "heygen-com/hyperframes",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/heygen-com--hyperframes--sparse",
+    "commit": "22f268e2dd8d0e687216e8744a5ec62238d014f4",
+    "skills": [
+      "skills/figma/SKILL.md",
+      "skills/hyperframes-cli/SKILL.md",
+      "skills/hyperframes-registry/SKILL.md",
+      "skills/hyperframes/SKILL.md",
+      "skills/media-use/SKILL.md",
+      "skills/remotion-to-hyperframes/SKILL.md",
+      "skills/reverse-any-video/SKILL.md",
+      "skills/slideshow/SKILL.md",
+      "skills/style-sampling/SKILL.md",
+      ".claude/skills/captions-overlay/SKILL.md",
+      ".claude/skills/changelog-video/SKILL.md",
+      ".claude/skills/cut-the-curve/SKILL.md",
+      ".claude/skills/motion-doctrine/SKILL.md",
+      ".claude/skills/oversized-cursor/SKILL.md",
+      ".claude/skills/seam-craft/SKILL.md",
+      ".agents/skills/captions-overlay/SKILL.md",
+      ".agents/skills/changelog-video/SKILL.md",
+      ".agents/skills/cut-the-curve/SKILL.md",
+      ".agents/skills/motion-doctrine/SKILL.md",
+      ".agents/skills/oversized-cursor/SKILL.md",
+      ".agents/skills/seam-craft/SKILL.md"
+    ]
+  },
+  {
+    "repo": "Miftahul-Islam-Efaz/Motion-graphics-skill",
+    "error": "Cloning into '/home/kiki/OpenBot/Shared/animation-skill-management/sources/Miftahul-Islam-Efaz--Motion-graphics-skill'...\nremote: Repository not found.\nfatal: repository 'https://github.com/Miftahul-Islam-Efaz/Motion-graphics-skill.git/' not found\n"
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/emilkowalski--skills",
+    "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "skills": [
+      "skills/animate-expo/SKILL.md",
+      "skills/animate/SKILL.md",
+      "skills/animation-performance/SKILL.md",
+      "skills/animation-vocabulary/SKILL.md",
+      "skills/apple-design/SKILL.md",
+      "skills/ask-emil/SKILL.md",
+      "skills/ask-sonner/SKILL.md",
+      "skills/break-ui/SKILL.md",
+      "skills/choreograph/SKILL.md",
+      "skills/emil-design-eng/SKILL.md",
+      "skills/find-animation-opportunities/SKILL.md",
+      "skills/gestures/SKILL.md",
+      "skills/improve-animations/SKILL.md",
+      "skills/learn-taste/SKILL.md",
+      "skills/mobile-native/SKILL.md",
+      "skills/pick-ui-library/SKILL.md",
+      "skills/prototype/SKILL.md",
+      "skills/remove-animations/SKILL.md",
+      "skills/review-animations/SKILL.md",
+      "skills/write-swift/SKILL.md"
+    ]
+  },
+  {
+    "repo": "iart-ai/tiktok-video-skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/iart-ai--tiktok-video-skills",
+    "commit": "88e7152fc2710fa16852d013959cfd988a8adc8b",
+    "skills": [
+      "skills/caption-animation/SKILL.md",
+      "skills/countdown-video/SKILL.md",
+      "skills/lower-thirds/SKILL.md",
+      "skills/short-form-video/SKILL.md"
+    ]
+  },
+  {
+    "repo": "iart-ai/data-animation-skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/iart-ai--data-animation-skills",
+    "commit": "6570c0c4fbc9daa8d7ac1f1163a890352344206b",
+    "skills": [
+      "skills/animated-infographic/SKILL.md",
+      "skills/chart-animation/SKILL.md",
+      "skills/presentation-video/SKILL.md"
+    ]
+  },
+  {
+    "repo": "Anil-matcha/zack-d-films-ai-video-generator",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Anil-matcha--zack-d-films-ai-video-generator",
+    "commit": "24fe4cca18cd15f1b960cebfd6c526f7f852b1a5",
+    "skills": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "nexu-io/openmotion",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/nexu-io--openmotion--sparse",
+    "commit": "7dd2b09546764a64914287e1c9f3cf14efc2d552",
+    "skills": [
+      "skills/openmotion-design/SKILL.md",
+      "skills/openmotion-director/SKILL.md",
+      "skills/openmotion-game/SKILL.md",
+      "skills/openmotion-media/SKILL.md",
+      "skills/openmotion-production/SKILL.md",
+      "skills/openmotion-recreate/SKILL.md",
+      "skills/openmotion-template-to-video/SKILL.md",
+      "skills/openmotion-video-to-template/SKILL.md",
+      "skills/openmotion/SKILL.md",
+      ".agents/skills/add-byok-provider/SKILL.md",
+      ".agents/skills/desktop-client-dev/SKILL.md",
+      ".agents/skills/odui-apply/SKILL.md",
+      ".agents/skills/odui-build/SKILL.md",
+      ".agents/skills/odui-check/SKILL.md",
+      ".agents/skills/odui-dev/SKILL.md"
+    ]
+  },
+  {
+    "repo": "Melvynx/video-agent-skills",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/Melvynx--video-agent-skills",
+    "commit": "f4542923f7f796a1fa0e544cbfc1109d5eec87d8",
+    "skills": [
+      "skills/broll/SKILL.md",
+      "skills/clips/SKILL.md",
+      "skills/codex-images/SKILL.md",
+      "skills/editing/SKILL.md",
+      "skills/insta-audit/SKILL.md",
+      "skills/outliers/SKILL.md",
+      "skills/publish/SKILL.md",
+      "skills/short-editing/SKILL.md",
+      "skills/short-translate/SKILL.md",
+      "skills/steal/SKILL.md",
+      "skills/studio-script/SKILL.md",
+      "skills/studio-setup/SKILL.md",
+      "skills/vox/SKILL.md"
+    ]
+  },
+  {
+    "repo": "digitalsamba/claude-code-video-toolkit",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/digitalsamba--claude-code-video-toolkit--sparse",
+    "commit": "48fcf568fb5006488081425ebe6af2d2ae8a9fe5",
+    "skills": [
+      "skills/video-toolkit/SKILL.md",
+      ".claude/skills/acestep/SKILL.md",
+      ".claude/skills/blender/SKILL.md",
+      ".claude/skills/elevenlabs/SKILL.md",
+      ".claude/skills/ffmpeg/SKILL.md",
+      ".claude/skills/ideogram4/SKILL.md",
+      ".claude/skills/ltx2/SKILL.md",
+      ".claude/skills/moviepy/SKILL.md",
+      ".claude/skills/parody-short/SKILL.md",
+      ".claude/skills/playwright-recording/SKILL.md",
+      ".claude/skills/qwen-edit/SKILL.md",
+      ".claude/skills/remotion-official/SKILL.md",
+      ".claude/skills/remotion/SKILL.md",
+      ".claude/skills/runpod/SKILL.md",
+      ".claude/skills/synthetic-ui-demo/SKILL.md",
+      ".claude/skills/video-design/SKILL.md",
+      ".claude/skills/youtube-stats/SKILL.md"
+    ]
+  },
+  {
+    "repo": "deenukhan/animation-styles",
+    "path": "/home/kiki/OpenBot/Shared/animation-skill-management/sources/deenukhan--animation-styles--sparse",
+    "commit": "7f7afbd4c5a216135e51be354cb245dcfabedb3a",
+    "skills": [
+      "SKILL.md"
+    ]
+  }
+]

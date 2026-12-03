@@ -1,0 +1,387 @@
+{
+  "repository": "xikhar/papercraft",
+  "commit": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+  "url": "https://github.com/xikhar/papercraft",
+  "captured_at": "2026-12-03T09:10:54.946838+00:00",
+  "archive_url": "https://codeload.github.com/xikhar/papercraft/tar.gz/30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
+  "archive_sha256": "3df6b8d8832fa905fbc9cd9f3149f9f41feb0b8195ac950827761b6c6accf692",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "916480efca32fbc5a8a6448917d38ac19ecb59c92ca65845c0c16d458dcab530",
+      "bytes": 72
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "fe3b58a8bbad9cdcdc28efee5bb39ad2887b17ca036ec9a51a5c77c1a660f627",
+      "bytes": 88
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "af6de1c2f8b64543f158327a80eb008c195825b4400331296b51e1f9f686506c",
+      "bytes": 1064
+    },
+    {
+      "path": "README.md",
+      "sha256": "48f10be052de1ccf63ab210c3b49f9cd680d7f483d303fe775abe356e859d796",
+      "bytes": 8057
+    },
+    {
+      "path": "skills/papercraft/SKILL.md",
+      "sha256": "924038999077fd73a73fee558e433f83b40dfc7fff5e0d231efc934d36b19ba9",
+      "bytes": 32953
+    },
+    {
+      "path": "skills/papercraft/assets/examples/built-ground.js",
+      "sha256": "33a96ac7482d7a235fc13bdd2ad1bed221a75b9aff1c73219a5ee1705714824d",
+      "bytes": 19402
+    },
+    {
+      "path": "skills/papercraft/assets/examples/countryside.js",
+      "sha256": "51d0cebf34f118838bb1542c059a95c18fdb5565bba52ee875242af23cba9543",
+      "bytes": 48565
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/autumn-farmland-close.jpg",
+      "sha256": "9e95964b1f4da8cdb94b1e0afcc3547799f9803aa3b1212cc9a3a7da013ad955",
+      "bytes": 228871
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/autumn-farmland.jpg",
+      "sha256": "5054a19c300e704a67f8a8575ab091d9e31f863c162ccde008b899a4173345ad",
+      "bytes": 202637
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/desert-oasis-close.jpg",
+      "sha256": "534392ee7128cc19cccf8e39448d1733f09d236cfb5e2a556786c5367d8dc304",
+      "bytes": 221140
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/desert-oasis.jpg",
+      "sha256": "0fae76b3d1dcd0d5654dfd6d53a196be440b7bcffa5e0d891792c731ca72066f",
+      "bytes": 177084
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/pine-forest-close.jpg",
+      "sha256": "38a7582532810a5c3bd96900675efdbd3aedbf2b4bb25f8d48464bbe91a5914b",
+      "bytes": 236245
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/pine-forest.jpg",
+      "sha256": "b0b8d983f55139e2e2bb414136244da88efaad85e7baafca9c8300882416e530",
+      "bytes": 207506
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/bakery-interior.jpg",
+      "sha256": "37f3552fc9ecea70ac1fb5d27794ff4fae4a055efba35d993c7615a01467342a",
+      "bytes": 216352
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/canal-town.jpg",
+      "sha256": "14144d28442d4103d795e189554458a667ce0e07c7c1f068bb416164cb35051d",
+      "bytes": 230221
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/castle-village.jpg",
+      "sha256": "b279d278d75fbe11bd16cdaa89bf352e84b79056490ae807e1ddee938ef026b7",
+      "bytes": 201870
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/city-rain-night.jpg",
+      "sha256": "14af6e1ca2145275964a60860a01110617ee3cfc65b2c552f31083158fa66421",
+      "bytes": 198522
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/crystal-mine.jpg",
+      "sha256": "878edb1537c338a56a64625e989e05dbdbd4afe66b3c5532d2b633b2ce0b50c7",
+      "bytes": 161279
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/fairground-dusk.jpg",
+      "sha256": "c35d305f447334d67c60fe52592fbbc529a216471262617a8fb1b209f30e8845",
+      "bytes": 183230
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/figure-sheet.jpg",
+      "sha256": "7383517959b0a54ef23a654dc4f67324cf6803bacceea76795b15e7832cc88bd",
+      "bytes": 144685
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/harbour-dusk.jpg",
+      "sha256": "13b4b4aacc8b783540f21382cd7c280220bac14e9a89debf612b846cb2a37b69",
+      "bytes": 196923
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/jungle-ruin.jpg",
+      "sha256": "02fa18aa65fa3c5be1ac8a35c663ea1c66d2034562fc8767a220792f6d511896",
+      "bytes": 211872
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/material-close.jpg",
+      "sha256": "238a41d8fe5c88d0ea4a87d88f0dfedd4071d2544bb67080746b32cdd2a7bc97",
+      "bytes": 116937
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/night-country.jpg",
+      "sha256": "449c4ae874a8e9cfa2097c09c8a5dbb0b092ff9cdcd8844ea96a28975edf5c5d",
+      "bytes": 201106
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/paper-ui.jpg",
+      "sha256": "00a0ec563c038b60b1902ddc8651661b6b153f4366461269d37415e3b34f128c",
+      "bytes": 168556
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/railway-rising.jpg",
+      "sha256": "b3d500c7f0a11ba6fe72e278ae717f1f6ac0fe1ffff6f60108b336d6970d5a73",
+      "bytes": 168032
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/reef.jpg",
+      "sha256": "557001205c3ac21beb785a2fc3fc34d35fd246a8cc745f1b3c95de6a3b56eee9",
+      "bytes": 204703
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/space-station.jpg",
+      "sha256": "1add04fb0b855bf73e07ddb9ee2ca30322443711f4c3b8c9794609a0bcb98b73",
+      "bytes": 189528
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/range/volcano-island.jpg",
+      "sha256": "a886f85408c6ad6351513514265caca938bb5f0026f04832dd46bdbb2ebacfc2",
+      "bytes": 180032
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/snow-hamlet-close.jpg",
+      "sha256": "7fb6a203c7fb5ad3eeec5bb99d31820bc4d1135154a482b44204fd3db829ee92",
+      "bytes": 205548
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/snow-hamlet-night.jpg",
+      "sha256": "2388ee777bc781e08c2292276cdab99ef644b7a338c0466f48b00dc362bdc96d",
+      "bytes": 173230
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/snow-hamlet.jpg",
+      "sha256": "74793841b533c70ba4055ac6f14c8f68a73883674e1b501ca0bc6f3f130f36f0",
+      "bytes": 185036
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/spring-gardens-close.jpg",
+      "sha256": "4fe6d462af0820dd928a069cb9732dbd4cf57e8cb2ed3b0729522c10205ded74",
+      "bytes": 252650
+    },
+    {
+      "path": "skills/papercraft/assets/gallery/spring-gardens.jpg",
+      "sha256": "1ac24bf5c9946124c5fcc47d438b25e70fc5e6ba02eb5160e4018f8140e2023e",
+      "bytes": 209976
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paper-life.js",
+      "sha256": "25e5527552998ea9dc2fe8a65b07df53517a782393f2d526434d279ec2e449ec",
+      "bytes": 32627
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paper-motion.js",
+      "sha256": "84f18bbae23a47123f823d76fe6f58de1b83fd8dcece6477015fa03c95a0e6c6",
+      "bytes": 22402
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paper-music.js",
+      "sha256": "ce4b4368c8253efd69e47ea7a4bb7ad76f526992dc3fe1ee911680bacb3498fa",
+      "bytes": 21413
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paper-sound.js",
+      "sha256": "2a4250df384062c74b66c32dfc0b4e361035b6c6dddb6b8543d362231334087c",
+      "bytes": 28834
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paperkit-2d.js",
+      "sha256": "877df515aa0a284d0af8c8b7b3f11bf778343732e00d921b5f7deb6fddd98bf1",
+      "bytes": 70970
+    },
+    {
+      "path": "skills/papercraft/assets/lib/paperkit-3d.js",
+      "sha256": "62c4d63a053b888cf5b2c343007b3eb13614e976da719ff7fca74e34d243e9a0",
+      "bytes": 88161
+    },
+    {
+      "path": "skills/papercraft/assets/lights.json",
+      "sha256": "72d05ca5c698d825441d9feb00adda24540bc094c6e597e22664c814e3495206",
+      "bytes": 2435
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-2d/harness-2d.js",
+      "sha256": "d9b1d9281a78249da80fd2e866ed86238bc4eacdc8db62d5ce038610e39aeb4f",
+      "bytes": 30661
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-2d/index.html",
+      "sha256": "0aad005e909fdb35881cfaa6c0c5f76fbaa6278bbeef7a8bbcc2183c2bfa2f1e",
+      "bytes": 1408
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-2d/scene.js",
+      "sha256": "51920d98f37fc4a7b834483965e6636f07a71935f588eeb0aecf39beee0fbb3b",
+      "bytes": 19478
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-3d/harness.js",
+      "sha256": "bc5973f8907c0cba2e685a24929ca5306b66a2188530eb1a8a1d6e2988c0cfdd",
+      "bytes": 87227
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-3d/index.html",
+      "sha256": "a21a95fc0a328722c298a6621e55d3bcc1d203cdc6c57cad14fcf95172f5ea9d",
+      "bytes": 1676
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-3d/scene.js",
+      "sha256": "8234cf0606b4c028b16d24859e482b719ebc26ea1075ff613a86ff2884516513",
+      "bytes": 46738
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-3d/structures.html",
+      "sha256": "e86423386764afd1e112eaba02f57dfa228021cff80b512c6cbbea257c090eff",
+      "bytes": 1527
+    },
+    {
+      "path": "skills/papercraft/assets/templates/popup-3d/structures.js",
+      "sha256": "21040251d03af4098e0a1770447aec4bb4129d455ae34df0a069c3f3789c5d4e",
+      "bytes": 8402
+    },
+    {
+      "path": "skills/papercraft/references/engines.md",
+      "sha256": "d7101c512bd7e810df45c365fe2dffed0d82918302f7bf4939d9a18b6b11e406",
+      "bytes": 7794
+    },
+    {
+      "path": "skills/papercraft/references/formats.md",
+      "sha256": "9c2ab26057e991d6695422f0e62218f0932266661932aecce390ef3088f8db90",
+      "bytes": 15741
+    },
+    {
+      "path": "skills/papercraft/references/gallery.md",
+      "sha256": "b1a446a5c6ff6647518eb0b0014b63498ee3efba28cda2ec46f26a3b5e8571bd",
+      "bytes": 17162
+    },
+    {
+      "path": "skills/papercraft/references/image-gen.md",
+      "sha256": "bb4aa82f4473989b596a1b99e0507d6678fd941e4990527961d670322b832094",
+      "bytes": 14974
+    },
+    {
+      "path": "skills/papercraft/references/look.md",
+      "sha256": "7eff60b3fde67e5746fb8460dca5c03c459f6213b8af83c5bf17a27e6f7d88eb",
+      "bytes": 35149
+    },
+    {
+      "path": "skills/papercraft/references/mechanisms.md",
+      "sha256": "8544e7ca6f8d4e676afabd7611debc23c63073312f3234ecd96a1e08ce18ff6d",
+      "bytes": 60396
+    },
+    {
+      "path": "skills/papercraft/references/motion.md",
+      "sha256": "e74c2388e52ae94ae70b6dab8f48d827dea8be7e52c31ec8da878100be061bfb",
+      "bytes": 53434
+    },
+    {
+      "path": "skills/papercraft/references/palettes.md",
+      "sha256": "0db95f0bc8e69e9cba74bc73e7b8c43621159a1b5d4f32a453832cda56d9c4f1",
+      "bytes": 9635
+    },
+    {
+      "path": "skills/papercraft/references/paper-ui.md",
+      "sha256": "545c4d685af65d159e9ac3f580a592a4c1dece43f736131b3ac059ef05acf3fa",
+      "bytes": 27509
+    },
+    {
+      "path": "skills/papercraft/references/procedural-art.md",
+      "sha256": "0b2aa457c05751e0f66e547dc80c2f0a5226b9f16ae659a9e634eed534823a48",
+      "bytes": 53623
+    },
+    {
+      "path": "skills/papercraft/references/process.md",
+      "sha256": "2bff7610ce3e89f58a1d9854990b6aa0d2f8dc85213c5baa97ec3418745e0f6b",
+      "bytes": 42717
+    },
+    {
+      "path": "skills/papercraft/references/sound.md",
+      "sha256": "da3cd5bac0ce441b74c83d8e78c10d6a705f6383e6a563e14fd4c188250bb200",
+      "bytes": 34020
+    },
+    {
+      "path": "skills/papercraft/references/structures.md",
+      "sha256": "2e292d9dafe6e9983f27b9271922c16e101695ea81a3df99003b26724aaa5f2e",
+      "bytes": 19510
+    },
+    {
+      "path": "skills/papercraft/references/three-js.md",
+      "sha256": "4060341e103af204d5c7ad26daa80a50bba5170784976ea63db395dc1a659468",
+      "bytes": 40522
+    },
+    {
+      "path": "skills/papercraft/references/web-2d.md",
+      "sha256": "feb606725430ec83d4a4a051b01ae90fa6f2ccd500bd0a0e45977a24da4cb100",
+      "bytes": 30712
+    },
+    {
+      "path": "skills/papercraft/references/worlds.md",
+      "sha256": "c18f2a7c3f0eb4ca2fa60f90dc9f03a1e85639d86f4c30f7a354e23f04284a29",
+      "bytes": 27997
+    },
+    {
+      "path": "skills/papercraft/scripts/ab_sheet.py",
+      "sha256": "5a5daf73bae9dd897fd8c41583a9f58c058f1c7468b6daa0356f212406f27b77",
+      "bytes": 9960
+    },
+    {
+      "path": "skills/papercraft/scripts/capture.py",
+      "sha256": "17fd10fd525c9060526cb4ccb1935f59c0be39e9c6cc27956ab42001bcc2da2b",
+      "bytes": 46120
+    },
+    {
+      "path": "skills/papercraft/scripts/extract_cutouts.py",
+      "sha256": "357e4aed7ebd0ad6d67f8d7b5501214e2e2431015837625087c3c13379bba6f5",
+      "bytes": 18720
+    },
+    {
+      "path": "skills/papercraft/scripts/measure.py",
+      "sha256": "37686502ed57f6932d20fe303944713776b4461923e9a8eaccf5872994d46c62",
+      "bytes": 48373
+    },
+    {
+      "path": "skills/papercraft/scripts/paper_textures.py",
+      "sha256": "fcd51b6522982d535d676dc541e0925b364868c444f062ce1ca13bfca95a3d32",
+      "bytes": 39522
+    },
+    {
+      "path": "tests/browser.py",
+      "sha256": "69f5fe7fc5b9f636c14d15a5af8f612808aa516570ca89e3606dac69d8507ecc",
+      "bytes": 14748
+    },
+    {
+      "path": "tests/cutouts.py",
+      "sha256": "d239e81f6cfc53486b6ec55972f59c792bdc50be246fb86b65b403d6659d5cca",
+      "bytes": 11168
+    },
+    {
+      "path": "tests/pages/film/index.html",
+      "sha256": "93c3828093ca86798aad0d3eaa2128cf9fd69cd4d61333d6484674ee9c0b085e",
+      "bytes": 3468
+    },
+    {
+      "path": "tests/pages/steps/index.html",
+      "sha256": "367b7087262e8990360194d4607afdbec1efef0db0c0c091ac31aac421a1f611",
+      "bytes": 1579
+    },
+    {
+      "path": "tests/unit.mjs",
+      "sha256": "e85b40d480fe111dd317fad2be90440bbfcfd2431f8904d73d94f2e06d56b128",
+      "bytes": 14569
+    }
+  ],
+  "omitted": [],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

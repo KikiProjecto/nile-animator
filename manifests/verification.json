@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "counts": {
+    "source_files": 24121,
+    "skills": 475,
+    "package_files": 24184,
+    "authored_markdown_links": 533,
+    "scanned_files": 24186
+  },
+  "errors": [],
+  "limits": [
+    "proofs are two-second technical smoke tests, not finished films",
+    "clean-machine macOS/Windows installs not tested",
+    "optional provider accounts, inference and listening not verified",
+    "source redistribution terms vary; package has no blanket licence"
+  ],
+  "tests": {
+    "command": "python3 -B -m unittest discover -s tests -q",
+    "passed": 58,
+    "failed": 0
+  },
+  "relocated_install": {
+    "tested": true,
+    "install_path_contains_spaces": true,
+    "integrity": "passed",
+    "reference_resolver": "passed",
+    "markdown_links_with_spaces": "passed",
+    "starter_projects": [
+      "threejs",
+      "blender"
+    ],
+    "preflight_tools": [
+      "python3",
+      "node",
+      "npm",
+      "ffmpeg",
+      "ffprobe",
+      "blender"
+    ]
+  },
+  "renderer_proofs": {
+    "threejs": {
+      "file": "docs/proof/threejs-technical-audio-smoke.mp4",
+      "sha256": "88e823b8fa7b414e37037541ef6a9c2f0c13307f753a77d56ac5673639cf2793",
+      "bytes": 72407,
+      "dimensions": [
+        320,
+        480
+      ],
+      "fps": 12,
+      "frames": 24,
+      "duration_seconds": 2,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_note": "synthetic test tone, not narration"
+    },
+    "blender": {
+      "file": "docs/proof/blender-picture-smoke.mp4",
+      "sha256": "a205f749680e66bb5141303e3df9df77fbfca40a54e39fcca2eedadf06b0bf1c",
+      "bytes": 19420,
+      "dimensions": [
+        320,
+        480
+      ],
+      "fps": 12,
+      "frames": 24,
+      "duration_seconds": 2,
+      "video_codec": "h264",
+      "audio_codec": null,
+      "audio_note": "intentionally silent technical picture"
+    }
+  },
+  "repository_installation": {
+    "skills_cli_version": "1.10.0",
+    "local_source_copy": "passed",
+    "fixture_completion": {
+      "status": "complete",
+      "restored": 457,
+      "checked": 457
+    },
+    "repeated_fixture_completion": {
+      "status": "complete",
+      "restored": 0,
+      "checked": 457
+    },
+    "local_installed_integrity": {
+      "status": "passed",
+      "counts": {
+        "source_files": 24121,
+        "skills": 475,
+        "package_files": 24184,
+        "authored_markdown_links": 533,
+        "scanned_files": 24186
+      },
+      "errors": [],
+      "limits": "Structural integrity only; renderer/provider readiness and media rights require separate checks."
+    },
+    "full_archive_installer": {
+      "status": "passed",
+      "transport": "loopback HTTP",
+      "source": "complete locally built tar.gz archive",
+      "relative_destination_survives_cleanup": true,
+      "verification": {
+        "status": "passed",
+        "sealed_files_compared": 24184,
+        "package_manifest_matches_source": true
+      }
+    },
+    "relative_directory_and_project_regressions": "passed with real copying helper",
+    "remote_github_urls": "not tested; repository publication required",
+    "native_windows_macos": "not tested",
+    "git_commands_executed": false
+  },
+  "checked_at": "2026-12-03T13:06:34.512510+00:00",
+  "retained_technical_proof_rechecks": [
+    {
+      "file": "threejs-technical-audio-smoke.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 320,
+            "height": 480,
+            "r_frame_rate": "12/1",
+            "nb_frames": "24"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "nb_frames": "95"
+          }
+        ],
+        "format": {
+          "duration": "2.000000"
+        }
+      },
+      "full_decode_exit_code": 0,
+      "decode_stderr": ""
+    },
+    {
+      "file": "blender-picture-smoke.mp4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 320,
+            "height": 480,
+            "r_frame_rate": "12/1",
+            "nb_frames": "24"
+          }
+        ],
+        "format": {
+          "duration": "2.000000"
+        }
+      },
+      "full_decode_exit_code": 0,
+      "decode_stderr": ""
+    }
+  ]
+}

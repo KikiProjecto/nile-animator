@@ -1,0 +1,12 @@
+{
+  "voice": "af_nicole",
+  "duration_seconds": 14.932375,
+  "invalid_events": [
+    {
+      "word": "snacks",
+      "start_time": 13.841833333333334,
+      "end_time": 15.004333333333333
+    }
+  ],
+  "result": "not_released_no_timestamp_clipping"
+}

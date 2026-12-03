@@ -1,0 +1,508 @@
+{
+  "repository": "Impertio-Studio/Three.js-Claude-Skill-Package",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "kind": "documentation-only study snapshot; not an executable or runtime installation",
+  "files": [
+    {
+      "path": "INDEX.md",
+      "sha256": "6c2c859591dfe8d5e5c47cf89f0b43807d988386f25f4bfc9d2b6d837dd123d4",
+      "bytes": 5341
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "200f2d85a78cf27244dc1f0301a583336c3f39ed53bfe7c1691b283be0c48d83",
+      "bytes": 1075
+    },
+    {
+      "path": "README.md",
+      "sha256": "095729f8963e221ed4df436baa21972b672c48c44fc61a460bd996748144c950",
+      "bytes": 7256
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "e3a80dae0869c5c0548137c5824e53dfd569059d2f9a147ef535ba6f8ec4efca",
+      "bytes": 3584
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/SKILL.md",
+      "sha256": "8cdc1941a6a8ea6ddb4f9503c1ea788b7b4c473c140a611631c4c165b4133f73",
+      "bytes": 13484
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/anti-patterns.md",
+      "sha256": "00d6270076bc72d61cd7d6c2c0e28349aba0c92a55c201230fa6e5ab5ab2d9b1",
+      "bytes": 8753
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/examples.md",
+      "sha256": "9239e18c642f3aa46819db364c5709770cc98359450b6ff972b89dc711961292",
+      "bytes": 8303
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-model-optimizer/references/methods.md",
+      "sha256": "8f25406431397d086193bf1799aab4d8abaed4038b30f1cc39cf0218cc296f32",
+      "bytes": 6973
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/SKILL.md",
+      "sha256": "73e2b175f59bb74207cc628bc501d971d35622f82e078c2d28a6701349f16326",
+      "bytes": 13494
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/anti-patterns.md",
+      "sha256": "d77f5fcdcb9baf7796cac6fd0b6a2435a8b2471f3340af9bc81e538bbc4cefd8",
+      "bytes": 10789
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/examples.md",
+      "sha256": "cda9370caaa37a4b5079d1a55e39a591a161ae6ea0fd4f28455b557733eabef8",
+      "bytes": 10114
+    },
+    {
+      "path": "skills/source/threejs-agents/threejs-agents-scene-builder/references/methods.md",
+      "sha256": "669b0366e571658567e292274ca453709b98946345e088dc08587a74dff6576f",
+      "bytes": 7860
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/SKILL.md",
+      "sha256": "bae9c0bcd1ab1fc2ec220eb7cedc4d141c515d0adee84358630092d73ae74a7c",
+      "bytes": 10630
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/anti-patterns.md",
+      "sha256": "9a9295d27d224e2ac0debd7b510bc76bdcfcac62e44abb24001ee7fa018908eb",
+      "bytes": 8852
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/examples.md",
+      "sha256": "3750ffdcbf873f259802ce52d236b90d528a20c7c5972f3b922eda6204334e11",
+      "bytes": 7844
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-math/references/methods.md",
+      "sha256": "4fdde5874a4119451a29a4d2072d961c6af265ee8fe54924a0f47523f10463cb",
+      "bytes": 17734
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/SKILL.md",
+      "sha256": "9d647209e862b5fc5b6c49b4977db38e338d480fbe835a37de8598eecb46a50d",
+      "bytes": 9893
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/anti-patterns.md",
+      "sha256": "eb542b0f6c20a4d2fcf6bef26d3b87ffb1d95e94fad27f35e152ae6c279f07f9",
+      "bytes": 8530
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/examples.md",
+      "sha256": "39234c2ba66d88ab863dcae65841fdaac5734ff9bfae89c0deed350c84e29556",
+      "bytes": 11667
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-raycaster/references/methods.md",
+      "sha256": "7149c24d9889a83655baefb24c0aa035d64c90403173c4baf499dcd4f47ac885",
+      "bytes": 6944
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/SKILL.md",
+      "sha256": "ee5b1ace6f0d112f7c20e80c9b6c34957fe0c1bd48e2bd7c6e238fde26b654ac",
+      "bytes": 11264
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/anti-patterns.md",
+      "sha256": "7feb7b0abd46da59b7a85bd011efe3a86d9c3e2a92d1cb4bafd7a20b094d478a",
+      "bytes": 9050
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/examples.md",
+      "sha256": "72a7b4434c15ebf635bf8593375d2612201d45cca6d0e9375d745344eb22643e",
+      "bytes": 9836
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-renderer/references/methods.md",
+      "sha256": "6e157e2d2a3f0fbad8269da35a50548de88332c3cfe92e2acadbb969b17aaff9",
+      "bytes": 11599
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/SKILL.md",
+      "sha256": "824a4d34fbdd9df2e0560d8ef03cf8fe59de59a68377d058c62fe006ea292dd5",
+      "bytes": 12371
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/anti-patterns.md",
+      "sha256": "17bb24821cabfe06ce311218038e7a0bcc570ff391efbd2a2ba5d53028b428b7",
+      "bytes": 9171
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/examples.md",
+      "sha256": "eeffb361cef5852bf8b74213e5860d9f0e7d34baad0ef28d5e3913834c24a302",
+      "bytes": 7692
+    },
+    {
+      "path": "skills/source/threejs-core/threejs-core-scene-graph/references/methods.md",
+      "sha256": "70a5d9c2031212829e9e7bc77e84053e392a8fc7ba3b79521c96db178a4f7fab",
+      "bytes": 11262
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/SKILL.md",
+      "sha256": "5a754c534a778339f9218d8306000ba55f6f7713ca3e6c88be4993a3f114e680",
+      "bytes": 13958
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/anti-patterns.md",
+      "sha256": "1ec50ef12b2f5100156c9ad08a398a8a95d61242b5e424e35b7d117dd5c4bb5b",
+      "bytes": 7607
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/examples.md",
+      "sha256": "e42918202be40c1b090d2ab94994aa7b082606a4c1f4b1fc18dd96ad060385b9",
+      "bytes": 6972
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-performance/references/methods.md",
+      "sha256": "ff2a02ad0f00d5ada8412b127b821cb69ea03e370c0749a55dc01806e5d4bf7b",
+      "bytes": 5571
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/SKILL.md",
+      "sha256": "30eeb2b20f3f2fb7b761f91587f5f1824ae85f94ff17fc3a675b090e8801e2fe",
+      "bytes": 12640
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/anti-patterns.md",
+      "sha256": "ea35e0f64b0a17137eef643a9fbffe094e1af2b1a92dbee7791c911be9d8be88",
+      "bytes": 7587
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/examples.md",
+      "sha256": "41ec4818cab1e3e99d818e16a5492e485889bab3aa2af480660b4a80126602c9",
+      "bytes": 7642
+    },
+    {
+      "path": "skills/source/threejs-errors/threejs-errors-rendering/references/methods.md",
+      "sha256": "853b7b2918ba0d3497cf14e16b00a334cc67947a6325fd82791019792a04352d",
+      "bytes": 4932
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/SKILL.md",
+      "sha256": "62dc5735aae7a37a4a21739e674beb7aa38958eefa3a5a94cef925473dd97793",
+      "bytes": 11845
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/anti-patterns.md",
+      "sha256": "f1cd25f334cd6435e3034c9d22c00d2cb65c28039d16dbbab2f2c4f310d5a1b8",
+      "bytes": 7570
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/examples.md",
+      "sha256": "152e56e18960e0d78f1fab2d244883ecd090a3fcc5d48f0a5fa698955f23e054",
+      "bytes": 8256
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-animation/references/methods.md",
+      "sha256": "d09787c12ee90de40a6ccdb8d35c94c8340e6b7e13b2c9152f7133c1c30b9af9",
+      "bytes": 9511
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/SKILL.md",
+      "sha256": "fbb2766f9f172cc9b525c4dfda9eba335676593ff4d600f93e6b9318597f64b5",
+      "bytes": 8768
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/anti-patterns.md",
+      "sha256": "ed18972cd32c5aac96e270dc74cbf70fec3d05effa902f147e4adeecda241e32",
+      "bytes": 7680
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/examples.md",
+      "sha256": "bf0f58e099a83ca287b4aa751b0ba01764c3ae09b9280781c0705b68955aae66",
+      "bytes": 6992
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-audio/references/methods.md",
+      "sha256": "b76f50926bf1f1762b027c38dc2ae9293918771c41937fe23a9792db3c804ed8",
+      "bytes": 8197
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/SKILL.md",
+      "sha256": "5a985c6ffbf82d66e3cd896e76ba38bb24ffa8f628e867a97af5b98ca132afbb",
+      "bytes": 14012
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/anti-patterns.md",
+      "sha256": "b9644ff0af2dd7bd768b5e58777d1ddeac018222f4d16b3c0138d8d45f369781",
+      "bytes": 9182
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/examples.md",
+      "sha256": "9f35cdeb10c69c4378cccabbba0e9ce25c77e50948886c117ee9045b91d23279",
+      "bytes": 8335
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-drei/references/methods.md",
+      "sha256": "837ee0a155cfe1ed65a459b73c8882dfc3c5fb6d7e393b2992c87e694e158953",
+      "bytes": 16212
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/SKILL.md",
+      "sha256": "a9d346e638602c911e24a452744a09c91871faca3a3932a4007ac1b88f2acc71",
+      "bytes": 13248
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/anti-patterns.md",
+      "sha256": "60e909d9c0fe5d360796b88e91e1b52986d581ba0e75d6722bc53793a17e06ec",
+      "bytes": 8023
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/examples.md",
+      "sha256": "89e215b00b36faf707fc458fe4cb5206914a2c8d9cc22d842b4cb64922616841",
+      "bytes": 9933
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-ifc-viewer/references/methods.md",
+      "sha256": "bd9860cd8983069c837556852ac4f8c7b1ccdcfecbca4b75d0e10a6881cd1a49",
+      "bytes": 6136
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/SKILL.md",
+      "sha256": "e3e2d3b70e2f7096a0d4d259f77efd1960896930843d62407ccb690aa23f909f",
+      "bytes": 11532
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/anti-patterns.md",
+      "sha256": "b8295fc2af0667bb400d655a2f2b02b114c68ce94c0e3c0da1a92ba6ed4c5fcf",
+      "bytes": 8592
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/examples.md",
+      "sha256": "cb5ca839b2a8e52d77ef56c07a8b1368efea602aefc8f659e05f832982a5a095",
+      "bytes": 8386
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-lighting/references/methods.md",
+      "sha256": "7d34a278edfeb6cf88c94766199ee71c4588bf7564fa0bc090c9b9ee797be4fa",
+      "bytes": 8820
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/SKILL.md",
+      "sha256": "aac5193dad332ebf6861720018bdd455ccb9e3f9e08bf6a746ca61ac1a1a69fa",
+      "bytes": 11908
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/anti-patterns.md",
+      "sha256": "8eb54d6c344d4ba81bb502a6e97b97cd1edd4bd8b01575b439618d113c41fdaf",
+      "bytes": 8444
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/examples.md",
+      "sha256": "8a0f4274db0314cecb7c0d20402b2a923a93784414c98158153f009c20aa2c04",
+      "bytes": 9718
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-physics/references/methods.md",
+      "sha256": "7818636ef2ed349cc61e2c67308533b53923a64f61fddfca707e6e9f317ba583",
+      "bytes": 13471
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/SKILL.md",
+      "sha256": "af7c998915f6a75a28b787fdcd57577051ea9c80ff858b0baf1f0e14bbb470ea",
+      "bytes": 11510
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/anti-patterns.md",
+      "sha256": "248079f65e14d54d36d504154557cd036e1280fddc71c93db53eb04470541797",
+      "bytes": 8550
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/examples.md",
+      "sha256": "928b99bbdb104f798987b32a623e688f5c2f6fb501fe3d45f237b22b55c9ba01",
+      "bytes": 9205
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-post-processing/references/methods.md",
+      "sha256": "b407d4277bcb48f773f311d4482a880f619c23014bb059afd6c64018a9f0f62d",
+      "bytes": 9281
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/SKILL.md",
+      "sha256": "ba2627006881c5149b736eb1f3a57d98d1f8bd18d7e973b77cf3dddb524f6c17",
+      "bytes": 10802
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/anti-patterns.md",
+      "sha256": "4953fc74f4a37da8b9e564d9fc2692b0d46fd907753cf105cf639ee432ac9f98",
+      "bytes": 7593
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/examples.md",
+      "sha256": "d296e6ebe0e2fc1e33de3f0eb23d388e8d8c093f172a4c84ad34b3db8d4261c6",
+      "bytes": 6369
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-react-three-fiber/references/methods.md",
+      "sha256": "5f77833dc42508769c2c667e9db67554298c18f11aa64a5e899d14465597b1a4",
+      "bytes": 6808
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/SKILL.md",
+      "sha256": "a97f772a19aa6ad1aa64813bc0fbd6c60f83d9f11c14ca54b7d62157a72befce",
+      "bytes": 11213
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/anti-patterns.md",
+      "sha256": "70240e5b7af38ccc0cc8190fa55a797a5ec10c5054e5df67f2444c8f42f5b143",
+      "bytes": 8500
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/examples.md",
+      "sha256": "aa98f6793dfc38759967668c9c5f6f88965bfc06e9391b223d7c2db49c64a5b8",
+      "bytes": 7741
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-shadows/references/methods.md",
+      "sha256": "26b54a54182a9818163e1019a3e4fb13617e7c47d04f670c015e237401841ded",
+      "bytes": 5888
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/SKILL.md",
+      "sha256": "964398938fcd6e90657896a050b721510c689421811a228aeebdf8ed4aefdb6f",
+      "bytes": 11716
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/anti-patterns.md",
+      "sha256": "047a31dd6043800bd948e2e256884c7d2b57b25ec260228db1056373e5336688",
+      "bytes": 7115
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/examples.md",
+      "sha256": "019598fe9e0b957e0215cbbbdd0f087bf993e450a620625f2866a2140aa74144",
+      "bytes": 7036
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-webgpu/references/methods.md",
+      "sha256": "1b241e3e9f42eadf57d5780e079012eb8eacabe1c207bb16dd6b4052e7106d59",
+      "bytes": 9945
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/SKILL.md",
+      "sha256": "0ba1a8833a58a196f6faf83471221507132dcea87741ff87cacc971d30a204d5",
+      "bytes": 12989
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/anti-patterns.md",
+      "sha256": "510eb27a0faba2a41c2977c34c93bdedf77a21eb67b0a226026f8bb02dae2b55",
+      "bytes": 8160
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/examples.md",
+      "sha256": "abff2ebe2a6e2588b215b925ac73f9c57388a0913dadfa6f28ad1aa9572f10ef",
+      "bytes": 11897
+    },
+    {
+      "path": "skills/source/threejs-impl/threejs-impl-xr/references/methods.md",
+      "sha256": "00070d1940cb5476db6fbd706a811bc05e0f47a28ca932fcd4707828a305a4fe",
+      "bytes": 6624
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/SKILL.md",
+      "sha256": "3e73759aa0e5911e60d4031476289b6113ee99e1136ef144b40e21930d2bdb9a",
+      "bytes": 13406
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/anti-patterns.md",
+      "sha256": "5ea550b11fbfacf253b91a9c1b87105b1dbcbbd442b1289ac64952c3fd0ea996",
+      "bytes": 7513
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/examples.md",
+      "sha256": "b88cd751697432634d961d2b268fcb415663bc9688e8e5967f2c539f03579a2e",
+      "bytes": 9862
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-controls/references/methods.md",
+      "sha256": "39e5f02fc8dcc6b5573535f93ee1ce2257aac63af0ca3bd5c17bcd1625bbe85a",
+      "bytes": 12087
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/SKILL.md",
+      "sha256": "a9cd311bbd5a4dfe07e38580738cc939fdbf4fcab36ba76d29684aa7015febde",
+      "bytes": 13743
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/anti-patterns.md",
+      "sha256": "6f67561efa67cfaf4b9a501fd73d9d05ce66106a80e6549d45408cc20fc86c8d",
+      "bytes": 8872
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/examples.md",
+      "sha256": "95c99997522b98e324af612748b47c4a2fd4e105e3ba151e552b6a161bc0e81f",
+      "bytes": 6965
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-geometries/references/methods.md",
+      "sha256": "5d27a51f53326328fbd12071d9fa22f76806192438fe41754c685fc6f7d56a06",
+      "bytes": 12932
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/SKILL.md",
+      "sha256": "ef1e404eb8f5d0a5fcc44a9e4207faec3c121ff663c12c3442a585844acae01c",
+      "bytes": 11800
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/anti-patterns.md",
+      "sha256": "12c5f945d6be20c3ccf3a2ef89310335b32ce80d4bb4e94f4ed72ae75bcc239c",
+      "bytes": 8051
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/examples.md",
+      "sha256": "909ca41407dbbe562408545ab8ae7e95f362538f62f0bd0731f2eec6834cfa24",
+      "bytes": 6820
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-loaders/references/methods.md",
+      "sha256": "0f1ca490982b59a18f7f7e3572d7b0e239b555a27937df5c5c4afe2c253c8626",
+      "bytes": 10365
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/SKILL.md",
+      "sha256": "b11ca1f7fb0331fadaf6d1e24e2aefa53db50d014d80981c1b16eb8cde02bf32",
+      "bytes": 13584
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/anti-patterns.md",
+      "sha256": "0ec9199342a56d6822a688331322e6ea547438b3c8bd7e5c6b6d3719657bb5cb",
+      "bytes": 8811
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/examples.md",
+      "sha256": "172af7f99c04226f56d1deec2224930c51f5106badb6fbc0a6c59d9c20cadc2a",
+      "bytes": 6702
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-materials/references/methods.md",
+      "sha256": "df8039f31979421db29efb7961bb00a47952967fbf9befa4f655db4970cf090f",
+      "bytes": 13567
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/SKILL.md",
+      "sha256": "7da94c88c7d84f11497d970d3ce149ae4dbbaa74bb5d3bed3abbfc59165e02f1",
+      "bytes": 11774
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/anti-patterns.md",
+      "sha256": "d6bd325f710dbf66d31a7b2f1b7a116ae295857e795d5d9273e678b5684e508c",
+      "bytes": 8045
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/examples.md",
+      "sha256": "6270aeea8fd2d595560bc4b80ed773df8eaf51e5fef2fcc168baf2b2c658fdec",
+      "bytes": 6594
+    },
+    {
+      "path": "skills/source/threejs-syntax/threejs-syntax-shaders/references/methods.md",
+      "sha256": "76f1427ff3092fa30751193289ee0e2a4c8e7953fd3b35433ce7ab22a6cd0d96",
+      "bytes": 6577
+    }
+  ],
+  "bytes": 940057
+}
