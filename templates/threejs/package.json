@@ -1,0 +1,7 @@
+{
+  "name": "nile-original-three-film",
+  "private": true,
+  "type": "module",
+  "scripts": {"proof": "node render.mjs --proof", "render": "node render.mjs"},
+  "dependencies": {"three": "0.187.0", "playwright-core": "1.63.0"}
+}
