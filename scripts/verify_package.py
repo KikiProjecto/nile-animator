@@ -106,7 +106,7 @@ def verify(root=ROOT):
             continue
         counts['scanned_files'] += 1
         if (path.name in FORBIDDEN_NAMES or path.name.startswith('.env.')
-                and path.name != '.env.example' or path.suffix.lower() in FORBIDDEN_SUFFIXES):
+                and path.name not in {'.env.example', '.env.example.reference'} or path.suffix.lower() in FORBIDDEN_SUFFIXES):
             errors.append(f'Forbidden configuration/state/weight file: {relative}')
         if re.fullmatch(r'[0-9a-f]{64}\.lock', path.name):
             errors.append(f'Local narration process lock: {relative}')

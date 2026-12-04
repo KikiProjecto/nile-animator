@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 SKIP_DIRS = {'.git', 'node_modules', '.venv', 'venv', 'envs', '__pycache__', '.pytest_cache', '.mypy_cache', '.ruff_cache', 'uv-cache', 'models', 'huggingface', 'temp_audio', 'tmp', 'cache', 'work', 'delivery-attachments', 'delivery-20261125-final-review', 'renders', 'smoke', '.openbot', '.next', 'target'}
 SKIP_SUFFIXES = {'.pyc', '.pyo', '.pt', '.pth', '.onnx', '.safetensors', '.gguf', '.ckpt', '.log', '.pid', '.lockfile', '.ecproj'}
 SKIP_NAMES = {'.DS_Store', 'Thumbs.db', '.env', '.env.local', '.env.production', 'state.json', 'service-state.json', 'service.json', 'session.json', 'cookies.json', '.npmrc', '.pypirc', 'id_rsa', 'id_ed25519', '.service.lock'}
-TOP_DOCS = ['ANIMATOR_WORKFLOW.md', 'ANIMATOR_SKILLS.md', 'ANIMATOR_SKILLS_STATUS.md', 'ANIMATION_STYLES.md', 'DUMBLE_2_5D_MOTION_STUDIO.md', 'EFFECTCRAFT_HELPER.md', 'KOKORO_VOICE_WORKFLOW.md', 'LEMO_OPUSCAR.md', 'STICKMAN_VIDEO_DIRECTOR.md', 'VIDEO_REFERENCE_LIBRARY.md', 'animation-skill-imports.json', 'animation-styles.json', 'animator-skills.json', 'skills-lock.json', 'CREATIVE_EFFECTS.md']
+TOP_DOCS = ['ANIMATOR_WORKFLOW.md', 'ANIMATOR_SKILLS.md', 'ANIMATOR_SKILLS_STATUS.md', 'ANIMATION_STYLES.md', 'DUMBLE_2_5D_MOTION_STUDIO.md', 'EFFECTCRAFT_HELPER.md', 'KOKORO_VOICE_WORKFLOW.md', 'LEMO_OPUSCAR.md', 'STICKMAN_VIDEO_DIRECTOR.md', 'VIDEO_REFERENCE_LIBRARY.md', 'animation-skill-imports.json', 'animation-styles.json', 'animator-skills.json', 'skills-lock.json', 'CREATIVE_EFFECTS.md', 'BLENDER_WORKFLOW.md']
 
 def digest(p):
  h=hashlib.sha256()
@@ -22,7 +22,30 @@ def digest(p):
  return h.hexdigest()
 
 def build(source, output, include_study_media=False):
+ output_root=output.resolve()
+ if output.is_symlink() or any(p.is_symlink() for p in output.rglob('*')):
+  raise ValueError('Snapshot destination contains a symlink; preserving it')
  records=[]; omitted=[]; origins={}; queue=[]; cycles=[]; path_renames=[]
+ pinned_base=(source/'blender-integrations/sources').resolve()
+ pinned_files={}; pinned_dirs={pinned_base}
+ blender_registry=source/'blender-integrations/registry.json'
+ if blender_registry.is_file():
+  for item in json.loads(blender_registry.read_text())['sources']:
+   if not item.get('bundled'):continue
+   root=(source/'blender-integrations'/item['path']).resolve()
+   if not root.is_relative_to(pinned_base):raise ValueError('Pinned Blender source escapes its library')
+   manifest=root/'SNAPSHOT.json'
+   if digest(manifest)!=item['snapshot_sha256']:raise ValueError('Pinned Blender source manifest changed')
+   rows=json.loads(manifest.read_text())['files']
+   pinned_files[manifest]={'sha256':item['snapshot_sha256']}
+   for row in rows:
+    member=(root/row['path']).resolve()
+    if not member.is_relative_to(root):raise ValueError('Pinned Blender member escapes its source')
+    pinned_files[member]=row
+   for member in [manifest]+[(root/row['path']).resolve() for row in rows]:
+    for parent in member.parents:
+     if not parent.is_relative_to(pinned_base):break
+     pinned_dirs.add(parent)
  asset_exclusions=[]
  effects_registry=source/'creative-effects/registry.json'
  if effects_registry.is_file():
@@ -37,7 +60,7 @@ def build(source, output, include_study_media=False):
  for name in TOP_DOCS:add(source/name,Path('references/nile')/name,'nile-workflow')
  for name,dest in [('AGENTS.md','NILE_AGENT_INSTRUCTIONS.md'),('CLAUDE.md','NILE_CLAUDE_INSTRUCTIONS.md')]:
   add(source/name,Path('references/nile')/dest,'captured-instructions-as-reference-data')
- for name in ['creative-direction','scripts','skill-bundles','voice-bank/kokoro-characters-v1','cartoon-shorts-lab','tools/kokoro-runtime','tools/kokoro-fastapi','tools/lemo-opuscar','creative-effects']:
+ for name in ['creative-direction','scripts','skill-bundles','voice-bank/kokoro-characters-v1','cartoon-shorts-lab','tools/kokoro-runtime','tools/kokoro-fastapi','tools/lemo-opuscar','creative-effects','blender-integrations']:
   add(source/name,Path('references/nile')/name,'nile-helper')
  # Only the reviewed upstream snapshots are copied from the private archive.
  add(source/'.openbot-memory/creative-direction-20261202/upstream','references/nile/.openbot-memory/creative-direction-20261202/upstream','pinned-documentation')
@@ -61,12 +84,19 @@ def build(source, output, include_study_media=False):
    parent=parent.parent
  while queue:
   src,dst,group,ancestors=queue.pop()
+  if src.absolute().is_relative_to(pinned_base) and src.is_symlink():
+   raise ValueError('Pinned Blender source symlinks are not allowed')
+  if dst.is_symlink() or not dst.resolve().is_relative_to(output_root):
+   raise ValueError('Snapshot destination escapes its output root')
   try:resolved=src.resolve(strict=True)
   except (OSError,RuntimeError):
    omitted.append({'source':str(src),'reason':'unresolvable symlink'});continue
   if resolved.is_dir():
    if resolved in ancestors:cycles.append(str(src));continue
-   if src.name in SKIP_DIRS or src.name.startswith('.env'):
+   pinned_directory=resolved.is_relative_to(pinned_base) and resolved in pinned_dirs
+   if resolved.is_relative_to(pinned_base) and not pinned_directory:
+    omitted.append({'source':str(src),'destination':dst.relative_to(output).as_posix(),'reason':'not in reviewed Blender source manifest'});continue
+   if (src.name in SKIP_DIRS and not (pinned_directory and src.name in {'models','work','smoke'})) or src.name.startswith('.env'):
     if dst.exists() or dst.is_symlink():raise ValueError(f'Excluded destination already exists; review it before refreshing: {dst}')
     omitted.append({'source':str(src),'destination':dst.relative_to(output).as_posix(),'reason':'runtime, dependency, cache, build, or private configuration directory'});continue
    dst.mkdir(parents=True,exist_ok=True)
@@ -74,21 +104,26 @@ def build(source, output, include_study_media=False):
    for p in sorted(src.iterdir(),reverse=True):
     name=p.name.replace('|','%7C')
     if name in {'.gitattributes','.gitignore'}:name += '.reference'
+    if p.name=='.env.example' and p.resolve() in pinned_files:name += '.reference'
     if name in mapped_names:raise ValueError(f'Portable filename collision: {src/name}')
     mapped_names.add(name)
     if name!=p.name:
      mapped=dst/name
-     reason='Captured repository rules kept inert for portable byte-preserving publication' if p.name in {'.gitattributes','.gitignore'} else 'Windows-incompatible pipe encoded as %7C'
+     reason='Captured repository rules/template kept inert for portable byte-preserving publication' if p.name in {'.gitattributes','.gitignore','.env.example'} else 'Windows-incompatible pipe encoded as %7C'
      path_renames.append({'source':str(p.resolve()),'path':mapped.relative_to(output).as_posix(),'reason':reason})
      origins.setdefault(str(p.resolve()),mapped.relative_to(output).as_posix())
     queue.append((p,dst/name,group,ancestors+(resolved,)))
    continue
   if not resolved.is_file():continue
+  if resolved.is_relative_to(pinned_base) and resolved not in pinned_files:
+   omitted.append({'source':str(resolved),'destination':dst.relative_to(output).as_posix(),'reason':'not in reviewed Blender source manifest'});continue
+  pinned_template=src.name=='.env.example' and resolved in pinned_files
+  if resolved in pinned_files and digest(resolved)!=pinned_files[resolved]['sha256']:raise ValueError('Pinned Blender source bytes changed: '+str(src))
   reason=None
   for excluded,explanation in asset_exclusions:
    if resolved==excluded or excluded in resolved.parents:reason='asset rights exclusion: '+explanation
   if src.name=='browser-check.bundle.js' and src.parent==source/'creative-effects/runtime':reason='generated dependency bundle; rebuild from the supplied original test source'
-  if src.name in SKIP_NAMES or src.name.startswith('.env.') or src.suffix.lower() in SKIP_SUFFIXES:reason='secret/configuration, process state, compiled cache, or model weight'
+  if src.name in SKIP_NAMES or (src.name.startswith('.env.') and not pinned_template) or src.suffix.lower() in SKIP_SUFFIXES:reason='secret/configuration, process state, compiled cache, or model weight'
   if re.fullmatch(r'[0-9a-f]{64}\.lock', src.name):reason='local narration process lock'
   # No native binaries or generated archives belong in a cross-platform agent skill.
   if src.suffix.lower() in {'.zip','.tar','.gz','.xz','.7z','.so','.dylib','.dll','.exe','.appimage','.bin'}:reason='binary runtime, archive, or downloaded dependency; reproduce from installation guides'

@@ -15,6 +15,7 @@ ALIASES = {
     'stickman': 'STICKMAN_VIDEO_DIRECTOR.md', 'cartoon': 'DUMBLE_2_5D_MOTION_STUDIO.md',
     'lab': 'cartoon-shorts-lab/README.md', 'effectcraft': 'EFFECTCRAFT_HELPER.md',
     'video-references': 'VIDEO_REFERENCE_LIBRARY.md', 'effects': 'CREATIVE_EFFECTS.md',
+    'blender': 'BLENDER_WORKFLOW.md',
 }
 
 def markdown_links_with_spaces(text):
