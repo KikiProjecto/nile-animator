@@ -1,0 +1,57 @@
+{
+  "repository": "sixtysevenlf/dsh-skill-blender-modeling",
+  "commit": "10d78cd1dd252bb09436d2a365d549b2b5910b10",
+  "url": "https://github.com/sixtysevenlf/dsh-skill-blender-modeling",
+  "captured_at": "2026-12-04T04:11:47.044926+00:00",
+  "archive_url": "https://codeload.github.com/sixtysevenlf/dsh-skill-blender-modeling/tar.gz/10d78cd1dd252bb09436d2a365d549b2b5910b10",
+  "archive_sha256": "937f15b04f63b5ff76b5b0bf78b2313fa5ff936e56c0ad68ddcf2e366d75312d",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "192c133ddd640f7c333d19a41bb4e9d9c8c09ac167ae56cb14233412771af68d",
+      "bytes": 48
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "216b31d411aa95fe162236587013c047206f383b69c07363596e3db3f6f7a43b",
+      "bytes": 1384
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "164197e829ecdc20ce0ccdeebd2114840458a92e2a18bc63f863ad0b15d7330b",
+      "bytes": 1258
+    },
+    {
+      "path": "README.md",
+      "sha256": "3b35ce89ec15f842c23895f18110437fa9767d0ce5bb6ad94d811f3fed3bb9e3",
+      "bytes": 9727
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "c6444f658d49b8ee636eac13aa1a913f403f0082df51acc6bef4d9927eb750da",
+      "bytes": 161581
+    },
+    {
+      "path": "references/modeling-overview.md",
+      "sha256": "611e6f58b60922fbe1b70dde0239c6a7f45e23bfc3181a7bcaf0ffdfe601ba0a",
+      "bytes": 12440
+    },
+    {
+      "path": "references/multiview-calibration.md",
+      "sha256": "fbb407f616adeac938985ef194f3748f6f705d149655537a14648273b8500177",
+      "bytes": 21732
+    },
+    {
+      "path": "references/参考图通用还原SOP.md",
+      "sha256": "54b5e8a69676808b0b558bfd0fc5320b09fd9bd5e15348c0c1469c9a01b7a867",
+      "bytes": 7930
+    },
+    {
+      "path": "references/验收清单.md",
+      "sha256": "42cfbbf8ba8f3b582df84a8ddb982a6f68e8b83c8fe9a381929b113810e27726",
+      "bytes": 8425
+    }
+  ],
+  "omitted": [],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

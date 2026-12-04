@@ -1,0 +1,2718 @@
+{
+  "repository": "sandraschi/blender-mcp",
+  "commit": "4a7ff0a2747440b518b5b33fb04417d3866dda2e",
+  "url": "https://github.com/sandraschi/blender-mcp",
+  "captured_at": "2026-12-04T04:12:10.975488+00:00",
+  "archive_url": "https://codeload.github.com/sandraschi/blender-mcp/tar.gz/4a7ff0a2747440b518b5b33fb04417d3866dda2e",
+  "archive_sha256": "1aec80048b380d629cd4d839ebcab56d777e7e37db044104e7b6ceaf9383c6ca",
+  "files": [
+    {
+      "path": ".assess-fix-timestamp",
+      "sha256": "b57749df5b2ea36f5b8a8ce8dfbe78d52f2db55f9b9adddd1af2c4e9d339cbc1",
+      "bytes": 209
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "6b9a805f918b88e8c1a17ce71ec6ddc4174058baa42d53e69aad744b81356982",
+      "bytes": 134
+    },
+    {
+      "path": ".cursor/rules/architect.mdc",
+      "sha256": "8e7c0f00520a4c562adf1cb4f062138f139ecfae3961d6c1ef1ddeaa90039f6d",
+      "bytes": 4210
+    },
+    {
+      "path": ".cursor/settings.json",
+      "sha256": "db46e2a1c9c4886b661c3a6e54fca1c08ded367a8156d59a46e05b44e8c56c9a",
+      "bytes": 1008
+    },
+    {
+      "path": ".cursor/skills/full-stack-developer/SKILL.md",
+      "sha256": "dac159fc1b7e0faa67d957de6d0eec8fd36b78c408d06265c6e96bf680b15ab2",
+      "bytes": 16133
+    },
+    {
+      "path": ".cursor/skills/full-stack-developer/_toc.md",
+      "sha256": "b62b5f262bab77d72f8e872f18a7fdaf84e6aa02fd59c2971a6a7528ae5a4edd",
+      "bytes": 4823
+    },
+    {
+      "path": ".cursor/skills/full-stack-developer/modules/core-guidance.md",
+      "sha256": "6c96712f26c30ec2d2ba682b7b10c4e8f8289b1c5000745127005295b3873ef4",
+      "bytes": 20380
+    },
+    {
+      "path": ".cursor/skills/full-stack-developer/modules/known-gaps.md",
+      "sha256": "9c47fceef6741ac4c129e29fe68ccda4f03028377af72b20ad481edef42fa52d",
+      "bytes": 10745
+    },
+    {
+      "path": ".cursor/skills/full-stack-developer/modules/research-checklist.md",
+      "sha256": "0d37d9a1db4834634ea05ba76a6cfb0dd7c41b7c343c5e0b638c56500f80a398",
+      "bytes": 11181
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/SKILL.md",
+      "sha256": "3c30f3830dd62529622c98cbf701fb1d8c6ad5d362f8a4609dfbbc4cf2fb5b31",
+      "bytes": 12742
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/_toc.md",
+      "sha256": "92bb7e6f427ee7871d0bc01971eeb2f6c9dcfd4249fcce676ec5ec5f175eecb4",
+      "bytes": 807
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/ai-ide-development.md",
+      "sha256": "be2a80e623fae3c0caf933f86763a443b6d97b17130d704e30bc4986b1c2b813",
+      "bytes": 3487
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/architecture-and-standards.md",
+      "sha256": "45f046884f5f5c73a33d56c896b25948997239828b30b0d9ebc28e59aed24062",
+      "bytes": 5143
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/core-guidance.md",
+      "sha256": "c7b10d0ca8ff476c9318a942c697bcadb953c48a9be31dc4a4c36ba3bcd35f20",
+      "bytes": 22912
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/development-workflow.md",
+      "sha256": "0cfab96509fb73361471fffe4b711389314ea058b254ba58a87554b3bb310781",
+      "bytes": 3647
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/distribution-and-installation.md",
+      "sha256": "1f10046f4e452f67876321fe1666a1b992c125311413a3cb610fa2b5d7ad8d46",
+      "bytes": 5343
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/ecosystem-and-publishing.md",
+      "sha256": "3e16ec0cddd0a3e3848c7ae14911753f137057b90f4cc7f2b6a15d9203fcf4e5",
+      "bytes": 2858
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/innovation-playbook.md",
+      "sha256": "c4c0ea0f051deeeb5444b8aaa124ba2f2d32124ff0067756820018047d299637",
+      "bytes": 3227
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/known-gaps.md",
+      "sha256": "3e5359734b5b7fe8ffb90a9e211ce628cf56c1a047c14adab3789555403463c8",
+      "bytes": 830
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/mcp-history-and-outlook.md",
+      "sha256": "0c04d30644dd0e2451c9f312965f6bbef1ae31aa07464700be991aff4ef3a9a9",
+      "bytes": 5444
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/minimal-mcp-server.md",
+      "sha256": "ec39f67809fb7ec3c70cf1a74a1bdb3c3448002c84a9af2d5a5d748d54e086d4",
+      "bytes": 7319
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/release-readiness.md",
+      "sha256": "59ecf5b9e20295ef6cfc32bc3dceb51af10909f1488dcb577f76277b22f4d510",
+      "bytes": 2807
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/research-checklist.md",
+      "sha256": "95fd41c4e676ef09672bd6edf05371f8f30dd8c919cbaa4492779f4c53b35b13",
+      "bytes": 11461
+    },
+    {
+      "path": ".cursor/skills/mcp-server-developer/modules/tooling-strategy.md",
+      "sha256": "e20cbd0088cbc3fd855601d0a28c5b50a88dc787bcd5ded0e100521469c2a75e",
+      "bytes": 3464
+    },
+    {
+      "path": ".cursor/tasks.json",
+      "sha256": "2372feb598c352d4e61a50ecd7f80114c42f04819bb7f0ce8a1a074e3fa386a9",
+      "bytes": 4771
+    },
+    {
+      "path": ".cursorrules",
+      "sha256": "2b0f0ddf4a167a24cc56e3b944ff860b65c308459e3171f4157cc78c4f60054b",
+      "bytes": 1841
+    },
+    {
+      "path": ".depot.json",
+      "sha256": "2eeb92de0be3ab64196b06bab4698bfe6187a202610d92865b13eb4db5be7da7",
+      "bytes": 143
+    },
+    {
+      "path": ".dockerignore",
+      "sha256": "3b15ee520ac943d9f0bff3d6ab1a835c3f014b2a70fb30d05b7a6181d06bb79a",
+      "bytes": 161
+    },
+    {
+      "path": ".env.example",
+      "sha256": "4116e4114d77cc15ec9a26a05de810bdc2f5beb03d83b0c671093294054e1529",
+      "bytes": 708
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "569f9e18c110ee3887f286d9192c9736af61ffe0b694c8da70397112ca7e9a7d",
+      "bytes": 655
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "sha256": "1e748be4648a61131dab26828b3900421ef1d5597287e55c651746650e72585c",
+      "bytes": 371
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "ea5aa192b9e53dbe9bd7c3eda9c5fc8b0e7d51028e12e0e54084c11676dd0017",
+      "bytes": 192
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "7a366150f018ae225c812e0f235434e09d9db2f7934ad7a0cb6a85e02312005e",
+      "bytes": 2116
+    },
+    {
+      "path": ".mcpbignore",
+      "sha256": "8ce771bad3e4a2ae279629bb650863ddb14da033e74d29cdf979ef0350dbed9b",
+      "bytes": 574
+    },
+    {
+      "path": ".opencode/skills/blender-mcp/SKILL.md",
+      "sha256": "e525fdd1d1be7d1ddb189b34742c989768a8898357d533b653bb8a54c1ce20fb",
+      "bytes": 24774
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "sha256": "e0cb9c4d1a0135df18ff8a2bca58ffd7989bb668eb1e1fc70749a1861d287914",
+      "bytes": 1188
+    },
+    {
+      "path": ".python-version",
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+      "bytes": 5
+    },
+    {
+      "path": ".snapshots/config.json",
+      "sha256": "062cb76690bb6fc4a32b799b36968458628854b650937e90d91e2163f43a76b7",
+      "bytes": 2855
+    },
+    {
+      "path": ".snapshots/readme.md",
+      "sha256": "0ab695ae4c6c2bae966a796fa9c1c29fce82c4381dc5ca6fad2cdf38f5f8af64",
+      "bytes": 409
+    },
+    {
+      "path": ".snapshots/sponsors.md",
+      "sha256": "b255d6d45f4f0f2476c5294f04a2f5681a7e9bf7259b4e3f1f0899f12759bbc3",
+      "bytes": 2391
+    },
+    {
+      "path": ".windsurfrules",
+      "sha256": "7277823fcf2a5a9394f940e72829f0d77549015d36456c940ea43795e526ac9b",
+      "bytes": 385
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "8a5162cd0b9e4fdec79a3e0274c57f7943e61be6f0288e8fd821f3a294698598",
+      "bytes": 310
+    },
+    {
+      "path": "ASSESSMENT.md",
+      "sha256": "f858acdad3ce395c90fa375c2ea94a080672fb34eca5c5f66927c61033931b45",
+      "bytes": 11096
+    },
+    {
+      "path": "BUILD_LOG.md",
+      "sha256": "b5e893b237db6e8de917a9de71b6aa3eb0ef74d6bd13b3deebda9b7c4756d335",
+      "bytes": 1675
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "dcedd2b33c650879777868bcf329b24570bd159ae0568b36310cbd6b746e022a",
+      "bytes": 24847
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "185e59e045fc58fce5dd96c5be4778639bf2861332870edc24ca8a8f4424f61e",
+      "bytes": 935
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "0b733009bed69fbc5cc9c6411527f8dfcfe8a374e6b9d7fde1b57c960c8b3544",
+      "bytes": 329
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "0e4b5928348d2505512241d3d9b76b9b7b3e8412556813072d90c9a80308661c",
+      "bytes": 2153
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "f5a8953b65303fe11800fa042eca45310c2c85e092363c5e1ab7c388248e1d52",
+      "bytes": 8095
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "756884de873100d112c59ae46e6db049486ea874dcb18aac9591292d96e20ff4",
+      "bytes": 1071
+    },
+    {
+      "path": "Makefile",
+      "sha256": "bf1765345de55a3f1bdce37a6cf4058638e3ef63f2802c61c3a645f3f39576e1",
+      "bytes": 4841
+    },
+    {
+      "path": "README.md",
+      "sha256": "af29ef667b902fded4223f1e24102e3016bce109559b6fa9e8da75c10fd2d333",
+      "bytes": 7971
+    },
+    {
+      "path": "README_NEW.md",
+      "sha256": "e9634bbc233430c22bc59a0d14f15ccb6b08995a5c4ac98d5337c19752fee035",
+      "bytes": 7460
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "408805450603e44d01158011adb7278bd4469ca7fd6900a17a3d5bc08ea0359c",
+      "bytes": 679
+    },
+    {
+      "path": "TODO.md",
+      "sha256": "771155daad77c60fe51b64ada2f812285b60073b493f21a1f1877f6aebaf0066",
+      "bytes": 116
+    },
+    {
+      "path": "_llm_test_scripts/test_fastmcp.py",
+      "sha256": "331255b8dbcb04deac49c1cd678c5b15b93fee38c85b8e8a576dbbd495099572",
+      "bytes": 1389
+    },
+    {
+      "path": "addon/README.md",
+      "sha256": "2b7de33bd5b77df6e2af2ee097c4ecf6b7c111314128189e88a0de6c52b1e172",
+      "bytes": 773
+    },
+    {
+      "path": "addon/blender_bridge_addon.py",
+      "sha256": "c575e6ae9f4acfd6f69453f44543ea4e3dda8a55878d722c05f0fe6257f28c97",
+      "bytes": 17778
+    },
+    {
+      "path": "assets/icon.svg",
+      "sha256": "1eeee62a2b83543fd6b8d9aadf7ece968095198ca634aa32572697d155aef877",
+      "bytes": 2172
+    },
+    {
+      "path": "assets/prompts/3d_creation_assistant.md",
+      "sha256": "3d44e20a0fe5ea20aab320c8fae779cc577efb66561bc8a34d746b587076848e",
+      "bytes": 3334
+    },
+    {
+      "path": "assets/prompts/examples.json",
+      "sha256": "9ebccd17c60d6bfc040c3a7ebf84ebb62594fff3dc8becca7a7d22befc449e5f",
+      "bytes": 28015
+    },
+    {
+      "path": "assets/prompts/system.md",
+      "sha256": "632b983bcc37bc7a4ac77a2ef100be19777c3e14a7f5c9c3618a79980db637e7",
+      "bytes": 7936
+    },
+    {
+      "path": "assets/prompts/user.md",
+      "sha256": "9254cdd2445c527e38c6d1d8abfa6550d1fd87565f95ceafe84697bc6c6657ae",
+      "bytes": 5731
+    },
+    {
+      "path": "blender-mcp-backend.spec",
+      "sha256": "68b774be4b7b1f0aec3c8cf3c18ee1df29bfbe3abf4d6ba894fb10e5d19f230b",
+      "bytes": 2283
+    },
+    {
+      "path": "build.ps1",
+      "sha256": "7525bc96e0130c19634699df1ecf5edc26a1cfd5cfc811ea79760213c1361736",
+      "bytes": 759
+    },
+    {
+      "path": "check_result.py",
+      "sha256": "80954d06f9624de90dc2208c261729b9764a836a25c02c7dbb11a410fa26a99b",
+      "bytes": 575
+    },
+    {
+      "path": "claude_download_guide.txt",
+      "sha256": "f6c29b046c97e38fc9f310d3098f0612ed130cf9c3c92b3b22e69de7b69e3ee1",
+      "bytes": 2245
+    },
+    {
+      "path": "data/scripts/demos.json",
+      "sha256": "27b61c6ed7eb6859f472a61d8753a4b6d1e306689debab66f2c6fe9f700c8ee1",
+      "bytes": 17050
+    },
+    {
+      "path": "data/scripts/furniture.json",
+      "sha256": "6f53251c248eca1a7d300bd4f501c5ae4029644942e7342e5544e68439ab3e2f",
+      "bytes": 5800
+    },
+    {
+      "path": "data/scripts/houses.json",
+      "sha256": "0badd05e54f548d4b82ee8d3ed6be65cf99a533d45a62a2fec18f6815537ab26",
+      "bytes": 3860
+    },
+    {
+      "path": "data/scripts/nature.json",
+      "sha256": "3cbd7512b54a56c83cbf7a8d73b483b83b7218f509e50333d67038afc1f582cc",
+      "bytes": 8979
+    },
+    {
+      "path": "data/scripts/procedural.json",
+      "sha256": "58f3178fc9a74a795afba88deefd7401e918a91f46a2b18e9f47fc5a853e2971",
+      "bytes": 27767
+    },
+    {
+      "path": "data/scripts/robots.json",
+      "sha256": "4c2e7e97e5b4e6728c8616cb7c2af2d46005112325e5877edd2d56000c1f3228",
+      "bytes": 6044
+    },
+    {
+      "path": "data/scripts/rooms.json",
+      "sha256": "e4805360c5a9870485ff99d8e64168c8748641ce0396bf0cdb109d4e8687dd65",
+      "bytes": 4036
+    },
+    {
+      "path": "data/scripts/vehicles.json",
+      "sha256": "26e8d997bd2f7a9f133292105dda59c38242b1ca77405c70236abd5b5e1ac4b1",
+      "bytes": 3356
+    },
+    {
+      "path": "docker-compose.yml",
+      "sha256": "c176c19779103118b2672eb864ef01b5321456978ef73c96914240c9df05d3f4",
+      "bytes": 2973
+    },
+    {
+      "path": "docs-private/TRIPLE_INITIATIVES_GUIDE.md",
+      "sha256": "d0ba3d9e912389326b5978b6b3f72e682794aec279a154f34e557d0a3509a6ae",
+      "bytes": 3889
+    },
+    {
+      "path": "docs/ADDONS_MESH_SPLAT.md",
+      "sha256": "5322fe4cce4642d52f47c59b3f27119506700392891f0b290020456eeb094440",
+      "bytes": 5065
+    },
+    {
+      "path": "docs/AI_CONSTRUCTION_ASSESSMENT.md",
+      "sha256": "85a62dd2917e1a05f7e1ddec2ebeae4b58f18a06d3e68d91c44dcdb30f7e2862",
+      "bytes": 11723
+    },
+    {
+      "path": "docs/AI_CONSTRUCTION_ECOSYSTEM.md",
+      "sha256": "07eda385d32b7fe4446e181393519bfb7e7707c2b0aab2338e2e2c20d1609a90",
+      "bytes": 10667
+    },
+    {
+      "path": "docs/API.md",
+      "sha256": "7a6915b47c6deddfcd6d2b6022fb0a9ea85c6c07f76e0295537c3958943fa19e",
+      "bytes": 12117
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "a628a86079e96a25a6a72a2c2a96093f4581e896b0a1cf94a51074d9449adb24",
+      "bytes": 10167
+    },
+    {
+      "path": "docs/BLENDER_BRIDGE_ADDON.md",
+      "sha256": "6a6a922e6fb03c6b68ce0c43f5be115a6342c57613a7337ec26dc3a896e515e8",
+      "bytes": 536
+    },
+    {
+      "path": "docs/BLENDER_COMMS.md",
+      "sha256": "a79fba021e3293a668b657f7bc24b7aafed800861193bb84c5d60281da20f309",
+      "bytes": 2269
+    },
+    {
+      "path": "docs/CLAUDE-CODE-WORKTREES.md",
+      "sha256": "f9a9b8bca53f50a9787de54888541b1bd781c7389acc52cd5f43ae25b3434e2a",
+      "bytes": 13458
+    },
+    {
+      "path": "docs/COMPETITIVE_ANALYSIS.md",
+      "sha256": "785aa37070c5168e5aab97e9fbbbc57bc05a654ac617c0e936b515b916b961f0",
+      "bytes": 4357
+    },
+    {
+      "path": "docs/COMPLETE_DOCUMENTATION_STRUCTURE.md",
+      "sha256": "c243c19e4eb338c2af6d1af3f1e91d981346ca416a725cb506b464b85ddc0ac5",
+      "bytes": 15672
+    },
+    {
+      "path": "docs/CONFIGURATION.md",
+      "sha256": "1748ec4f0da24789e718f5bb9516da5f319b62367efbcdcda4f1b131a2843ba5",
+      "bytes": 3367
+    },
+    {
+      "path": "docs/CROSS_MCP_EXPORT_SYSTEM.md",
+      "sha256": "8b040d3c3dde433a9545d0459d9e383dd8342416801925a5ffee44c598f7675e",
+      "bytes": 13442
+    },
+    {
+      "path": "docs/DEVELOPMENT.md",
+      "sha256": "b6038e7230fec625f096f748217c91128f0a65397d107b1a7709d9d3c850b7e6",
+      "bytes": 2885
+    },
+    {
+      "path": "docs/DOCKER.md",
+      "sha256": "5eb5333ac29601b7de583500d07aac1723b6faf90a6940b418d58881b5e6660a",
+      "bytes": 1762
+    },
+    {
+      "path": "docs/DOCUMENTATION_INDEX.md",
+      "sha256": "d26e35ca6b63005ee0c47fb35d6d27ae86e771be69b3f7d4e785747db82db715",
+      "bytes": 21179
+    },
+    {
+      "path": "docs/EXAMPLES.md",
+      "sha256": "771620587b6ef54726863e7a382e3cd6ee91b9b07dc935ddcf12880f592b3044",
+      "bytes": 4388
+    },
+    {
+      "path": "docs/FEATURES.md",
+      "sha256": "732d910a4cee675f0d1f43ded7847e07cb282149827617d376553becdd23e151",
+      "bytes": 10129
+    },
+    {
+      "path": "docs/GAUSSIAN_SPLATS_ADDON.md",
+      "sha256": "d7531f9de3af778f31e3e92b8433766dffe3a633591e1f12a6c86e91582325bb",
+      "bytes": 742
+    },
+    {
+      "path": "docs/LLMs.txt Standard.md",
+      "sha256": "86d82f6a314ab5268861dcdfd077df3a53de3da6a969ac276185e80bfbbcd750",
+      "bytes": 7037
+    },
+    {
+      "path": "docs/MCP_PRODUCTION_CHECKLIST.md",
+      "sha256": "017661500604b47f0a501e10e2ba878166325acafb9d1144cacc8ccfb11799b9",
+      "bytes": 8779
+    },
+    {
+      "path": "docs/MONITORING.md",
+      "sha256": "d3a7ccaf3d9294ff27952f7c73c49d0b4366abfcfbc527f4f683a8e35273ac11",
+      "bytes": 2538
+    },
+    {
+      "path": "docs/ONBOARDING.md",
+      "sha256": "21e2f8a46d1cc5ffc514af2714f265faf2e67ec82269e44d51d417cd10af08ad",
+      "bytes": 1951
+    },
+    {
+      "path": "docs/ORGANIZATION_SUMMARY.md",
+      "sha256": "15c8daf9fe58eb139d6ae09c0b2d17e6457b4aface206677ce2fab805be7c488",
+      "bytes": 9602
+    },
+    {
+      "path": "docs/PRD.md",
+      "sha256": "794007411ba00c924e96c1c26d46f5c7a9583a8a460ce66ba5518b632f87add1",
+      "bytes": 12517
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "sha256": "56aa5d2a532ca7fe833d2d0aee713042bfa82294d343a20d772716848a494c90",
+      "bytes": 3116
+    },
+    {
+      "path": "docs/TOOLS.md",
+      "sha256": "971f77cb8a8867dba7774e17f7dd3bc34ecd4ea1240dd9d01c508d6f7e6d0cec",
+      "bytes": 2293
+    },
+    {
+      "path": "docs/TOOLS_AND_REALTIME.md",
+      "sha256": "178c657e5fe0f2f4d2c7552d7ecad3e2ed5ee9da436192a1a274d88f611896a2",
+      "bytes": 3627
+    },
+    {
+      "path": "docs/TOOL_DOCSTRING_MIGRATION.md",
+      "sha256": "7d510c6376c439d947e8e17f386581bd16d182391caa9978d90856c12c787b97",
+      "bytes": 7858
+    },
+    {
+      "path": "docs/TOOL_DOCSTRING_STANDARD.md",
+      "sha256": "846ca3af8bef7b24513e828cf99676ce99bac2bb2f719c098b65ac054aebf93e",
+      "bytes": 13606
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "sha256": "8de539a2f0386a7839a40bbaec0c254dc364e2029f6e091039cd2ff2ba23487e",
+      "bytes": 9011
+    },
+    {
+      "path": "docs/USAGE.md",
+      "sha256": "84c1fe50dc0b25558eeec332a86396e4dfa67676430f2465661fa3510b57ad76",
+      "bytes": 6726
+    },
+    {
+      "path": "docs/VRM_PIPELINE.md",
+      "sha256": "9f1d97fecfb8fad81636f9aac93b38afe05d80f25f04387a296465ad8d07535c",
+      "bytes": 1690
+    },
+    {
+      "path": "docs/assess-reports/2026-07-14.md",
+      "sha256": "d5f2d719ce374a274d01a4ed8b147d293b246f6cbb2125591e975caac60e2f83",
+      "bytes": 4547
+    },
+    {
+      "path": "docs/assess-reports/2026-10-02.md",
+      "sha256": "f573cbfe7cd4299d6e659ea9f6bf486d55bcf0a4acd31e111747485298d4d42e",
+      "bytes": 4898
+    },
+    {
+      "path": "docs/assess-reports/2026-10-09.md",
+      "sha256": "8e74b7cc96677e12b05c1b9c065075be3ada93a0aab4537752fc5451fb6d7130",
+      "bytes": 10602
+    },
+    {
+      "path": "docs/blender/ASSET_REPOSITORIES.md",
+      "sha256": "7b011907eef2aadbbfdf752e217259f59d6e10ebca3e3ba46b13cf763566dddf",
+      "bytes": 9058
+    },
+    {
+      "path": "docs/blender/BLENDERKIT_GUIDE.md",
+      "sha256": "95e9b8358986b8757b171cca3de2018dcd0eaaac4630faee7e6b621db997385c",
+      "bytes": 11195
+    },
+    {
+      "path": "docs/blender/BLENDER_MCP_FUNCTIONALITY_PLAN.md",
+      "sha256": "db3bf911a55eeea9fc61f8e17596fada551b760e3a525f7391958361e1f2acec",
+      "bytes": 14803
+    },
+    {
+      "path": "docs/blender/BLENDER_MCP_FUNCTIONALITY_PLAN_NEW.md",
+      "sha256": "91f61875a14eab8a7ce869923ffbeffca86534e9e96baae473ed49bb6ee48a51",
+      "bytes": 11403
+    },
+    {
+      "path": "docs/blender/FREE_ASSETS_GUIDE.md",
+      "sha256": "01fe53e834da175cf3b68f8c0416dde0258647b068435feb2b016825d3bc1332",
+      "bytes": 9831
+    },
+    {
+      "path": "docs/blender/GUI_MODE.md",
+      "sha256": "48965b7275293e2a191676d5bcc3c7c9a70762193fe03e4f585f78aba9eb2c18",
+      "bytes": 6100
+    },
+    {
+      "path": "docs/blender/README.md",
+      "sha256": "a81c5b404f1341351c1d4f40589ced4952ce8a4257f661e0f43ecd95e32122b2",
+      "bytes": 5607
+    },
+    {
+      "path": "docs/blender/TOOL_REFERENCE.md",
+      "sha256": "c57cbce6ba6032f780f2f8af5c6ea728d55cfdb8451813fa5a4cffe2e987af58",
+      "bytes": 25241
+    },
+    {
+      "path": "docs/blender/VSE_GUIDE.md",
+      "sha256": "45aa2bc4ce0a1cf3baad28928ffbf00a3344c6d60de441b2fe93569e4c436e10",
+      "bytes": 7611
+    },
+    {
+      "path": "docs/blender_bridge_addon.py",
+      "sha256": "c575e6ae9f4acfd6f69453f44543ea4e3dda8a55878d722c05f0fe6257f28c97",
+      "bytes": 17778
+    },
+    {
+      "path": "docs/development/AI_DEVELOPMENT_RULES.md",
+      "sha256": "31fcc75875c4f4d43e49bc595135805624bbc01941deb5dbde1d406676f604f5",
+      "bytes": 29414
+    },
+    {
+      "path": "docs/development/AI_DEVELOPMENT_TOOLS_COMPARISON.md",
+      "sha256": "3b77f51e6a9ee8b085893b24321c149f55cb15a4c0973e2b201baba54749350b",
+      "bytes": 14763
+    },
+    {
+      "path": "docs/development/BULLETPROOF_MCP_GUIDE.md",
+      "sha256": "ad73db3d5ea44a02083f23e712db3e1ad3ae0d9cc19e656b83a880ea3952b2c8",
+      "bytes": 19805
+    },
+    {
+      "path": "docs/development/DEBUGGING_LESSONS_LEARNED.md",
+      "sha256": "c16934c4140594a1597a3b2c925ca0c286137f71be4e5b371758525869c184c2",
+      "bytes": 16809
+    },
+    {
+      "path": "docs/development/DEVELOPMENT_PAIN_POINTS.md",
+      "sha256": "464c0d26f3a9fcc06ce6d5e082630452fd1644b3c03066e49ad2bb59b84f4d1b",
+      "bytes": 17275
+    },
+    {
+      "path": "docs/development/FILE_VALIDATION_COMPLETE.md",
+      "sha256": "82d7843d28561954d09a17a49588b845a147fb4cafccd99dad66ef89c73af144",
+      "bytes": 10147
+    },
+    {
+      "path": "docs/development/FILE_VALIDATION_GUIDE.md",
+      "sha256": "c824fa05fbb0bc91f90c5674407ea9c89965d9d54fa93714e7a1b19461ab5c75",
+      "bytes": 11386
+    },
+    {
+      "path": "docs/development/LOGURU_LOGGING_GUIDE.md",
+      "sha256": "c6823fa1883816c6b45eb08f380a3f15d25a30417a26baf8ec8705965c383f2e",
+      "bytes": 10470
+    },
+    {
+      "path": "docs/development/MCP_SYNC_DEBUGGING_GUIDE.md",
+      "sha256": "3368f2d26e02d78f5b8648bc1571253357dda1d85e90e746dcd1b9a1bce3b920",
+      "bytes": 13975
+    },
+    {
+      "path": "docs/development/PYTHON_DEPENDENCY_HELL_FIX.md",
+      "sha256": "25551ed1314b01102d2e6908f23c8c0011614fcd0f67a3bce8142b70298abe6e",
+      "bytes": 12587
+    },
+    {
+      "path": "docs/development/PYTHON_SNIPPETS_USAGE_GUIDE.md",
+      "sha256": "d7ddf95d05e830df2742c15b0f94d92c353a29bac3a33864e117e8169bd8d8e5",
+      "bytes": 16220
+    },
+    {
+      "path": "docs/development/README.md",
+      "sha256": "320327cdaecc7bd575727c1d3947774c08c83f50fe6879802f6851e49c8ebcb0",
+      "bytes": 5203
+    },
+    {
+      "path": "docs/development/SYNC_HEALTH_IMPROVEMENTS_SUMMARY.md",
+      "sha256": "c5b92132e92aa96a5d49671eac81338ab8b4172d43604eb04cac7508c50398c2",
+      "bytes": 10214
+    },
+    {
+      "path": "docs/development/SYNC_HEALTH_INTEGRATION.md",
+      "sha256": "747fce9e702511e20e99bf8a47caae4ff0d194c51121bf479cf1bad1afbd8ab9",
+      "bytes": 8993
+    },
+    {
+      "path": "docs/development/SYSTEMATIC_PROJECT_UPDATES.md",
+      "sha256": "eda6106b19becf3749ecf8bab5c2e4b8acde9209c9ced8a2f34b54f80b65f628",
+      "bytes": 16588
+    },
+    {
+      "path": "docs/development/mcp-prompt-templates-vs-docstrings.md",
+      "sha256": "32e3d27527b97ef7247458e85b459b81f200958961ac182af1c63e60408a7e49",
+      "bytes": 17410
+    },
+    {
+      "path": "docs/development/mcp-tool-docstring-best-practices.md",
+      "sha256": "f436bcfe3566a1c8912a11e5e30b72df48b11f348de4d17a1278271127dfc4f9",
+      "bytes": 12952
+    },
+    {
+      "path": "docs/development/mcp-tool-documentation-standards.md",
+      "sha256": "ac563374150e85bfdae035da137935933b98e0502e9700a20a13464b5ab2b921",
+      "bytes": 37699
+    },
+    {
+      "path": "docs/docsviewer/README.md",
+      "sha256": "9991386a02df48d375dbfe3938aac5db1b0ddea026661c8b9ec8edf0d915e8af",
+      "bytes": 10403
+    },
+    {
+      "path": "docs/docsviewer/configuration.md",
+      "sha256": "c6f822e78ca55e0b063f14470bb5d5294043ce14083bd1e9d1ab085be3b952a2",
+      "bytes": 10188
+    },
+    {
+      "path": "docs/docsviewer/download_tools.md",
+      "sha256": "dd4bc2adb63ce56e93ee22bf7f1e2652001f5d622dfbabc4161dd6fef93ae783",
+      "bytes": 9175
+    },
+    {
+      "path": "docs/docsviewer/index.md",
+      "sha256": "b727068ccc6f633cc3ec7e810c8ee750c6e77ae214a4b590b987669276e694f8",
+      "bytes": 7659
+    },
+    {
+      "path": "docs/docsviewer/installation.md",
+      "sha256": "e72be5037b49bda12d47b377239aaa8d8fb313faa9a466ffb93d30e022a3091f",
+      "bytes": 8148
+    },
+    {
+      "path": "docs/docsviewer/log_tools.md",
+      "sha256": "beaa857dcaf8341b86f95d52e4327caa114f5daf9c88ef9e4bfbbc2a7ad80205",
+      "bytes": 8225
+    },
+    {
+      "path": "docs/docsviewer/mkdocs.yml",
+      "sha256": "09d1b331c286e09cfc971294893bac5ce359bf29eda417813a2683122498b39f",
+      "bytes": 6408
+    },
+    {
+      "path": "docs/docsviewer/quickstart.md",
+      "sha256": "5d0575a3448f3fb9875f1ed3d67c61225cdc93aaa83e4b3c054cb9722205a13d",
+      "bytes": 5419
+    },
+    {
+      "path": "docs/docsviewer/serve_docs.ps1",
+      "sha256": "d82816d6d74ef5df87adb980c36fa2c490927ae656c4144db3028c9dc850a011",
+      "bytes": 1048
+    },
+    {
+      "path": "docs/docsviewer/serve_docs.sh",
+      "sha256": "8a5b2868e9f14f4eace995f3d86afe48600b84d894ad5c8eed3e39b078ded1a9",
+      "bytes": 784
+    },
+    {
+      "path": "docs/github/COMPLETE_SETUP_GUIDE.md",
+      "sha256": "4c3eed08a976d2ce67e092999eeb3fda14dc53fe57af956c74df30322113e330",
+      "bytes": 17773
+    },
+    {
+      "path": "docs/github/COMPLETE_TYPE_FIX_GUIDE.md",
+      "sha256": "487c82d35e4922ddc956e987e1dc3186e6a20525ef1fe2548ac70d0794d2d677",
+      "bytes": 12831
+    },
+    {
+      "path": "docs/github/DEPENDENCY_MANAGEMENT.md",
+      "sha256": "170c0b407266ba53eef0db613b17b2c28a9d6e0f31a48ecee346ad3eaeb95e3e",
+      "bytes": 9567
+    },
+    {
+      "path": "docs/github/README.md",
+      "sha256": "195da09b6fef59e5fde546fc02e7e5b656820f0e70ca38126ab6f4e81ae21158",
+      "bytes": 11448
+    },
+    {
+      "path": "docs/github/RELEASE_CHECKLIST.md",
+      "sha256": "5ede510793c8d52afa9513a0ebefd0e645178d759e6776feab3ca1394530f069",
+      "bytes": 10002
+    },
+    {
+      "path": "docs/github/SECURITY_HARDENING.md",
+      "sha256": "ea8d555aa54f71c585b1c2d68e1485fe8f6a26c8d0fcfb0d035a191a655f9fa4",
+      "bytes": 16534
+    },
+    {
+      "path": "docs/github/TROUBLESHOOTING.md",
+      "sha256": "b6ddf0e680e44b3d401de7dfc9172ccc22473f20e6a84e9e78345cb929f01928",
+      "bytes": 16462
+    },
+    {
+      "path": "docs/github/WORKFLOWS.md",
+      "sha256": "112aad43498787d70629897f93bddc79ec3d212e04469adc2a1fb68b3242ae41",
+      "bytes": 18887
+    },
+    {
+      "path": "docs/glama/GLAMA_AI_REQUIREMENTS.md",
+      "sha256": "5f769b8691ea49dea7aa6a2536882f7da045e74dd166aea50c071f6c7f0ae570",
+      "bytes": 5302
+    },
+    {
+      "path": "docs/glama/GLAMA_AI_RESCAN_GUIDE.md",
+      "sha256": "24d82d979b94badaec96feb1012badedb511896ecc44d0ff9bb2ca427c2d9ad9",
+      "bytes": 1841
+    },
+    {
+      "path": "docs/glama/GLAMA_INTEGRATION.md",
+      "sha256": "cdf68e24196ef9a91589549a15b37a3cfeb0b8cabf50eb324530bb12828f73c6",
+      "bytes": 1534
+    },
+    {
+      "path": "docs/glama/README.md",
+      "sha256": "ab821acd76ecefebb5bf4174f84987e1af7a005fd8337910f16b8e21b1d45c75",
+      "bytes": 7387
+    },
+    {
+      "path": "docs/glama/platform/CI_CD_GLAMA_OPTIMIZATION_GUIDE.md",
+      "sha256": "ee4c467fbff4a378de22c14c1ebf1d0130cd5bc1f2733b2c172d3de40de5b1e4",
+      "bytes": 23305
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_AI_CRITICISM_ANALYSIS.md",
+      "sha256": "141339d63bbc1ab9992b520010654d4fe96d51b58c12343ada13e5f5871fe135",
+      "bytes": 7564
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_AI_OPTIMIZATION_SUMMARY.md",
+      "sha256": "6d82bd6d1fcfd4aa1c1c2664b44ea4fc814503a76559424af9902e5f3dac8c83",
+      "bytes": 7887
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_AI_PLATFORM.md",
+      "sha256": "18dcc9eaa749d3cd94b7356dd1643d9c47e6eb0065d9b52ed4dc20d120fe134a",
+      "bytes": 7206
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_AI_RESCAN_GUIDE.md",
+      "sha256": "411ebf24b8afdad72230ef43dac6ec3255c7949d0c98f4dbc12573f92bc3be50",
+      "bytes": 6457
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_GITHUB_APP_SETUP.md",
+      "sha256": "899f710c7442c78f5b4274296eb45b658968cd635292fdd4cc71ea5ec6a82ac0",
+      "bytes": 6513
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_INTEGRATION.md",
+      "sha256": "7b8edac3445940dfe078b7a461b2ac6231d3e98837350765503e3011fef82fe4",
+      "bytes": 5765
+    },
+    {
+      "path": "docs/glama/platform/GLAMA_RESCAN_EMAIL.txt",
+      "sha256": "238cac60bf70fce5f6e5a965ce02a9bbdf820ed9060188a9b4d8bbcc2e313856",
+      "bytes": 1738
+    },
+    {
+      "path": "docs/glama/platform/GOLD_STATUS_ACHIEVEMENT.md",
+      "sha256": "7a34cdf965cd43b74c895b0e54e0e0257005e1cc79ba4963ec10b83bebb49a5c",
+      "bytes": 7655
+    },
+    {
+      "path": "docs/glama/platform/GOLD_STATUS_UPDATE_2025_10_08.md",
+      "sha256": "518b1bb1fb5ab1a19900a725431ae3246f7b4ea52afece7a242cf96be8b12a6d",
+      "bytes": 11995
+    },
+    {
+      "path": "docs/glama/platform/README.md",
+      "sha256": "6fe8a9ef8d820a622b6431d99d9b2a134a443db4f02fdfe6b8b3402b9cfdf356",
+      "bytes": 15409
+    },
+    {
+      "path": "docs/grease_pencil.md",
+      "sha256": "90e0a31d34ef25d8e1c31a2e6f54aafeb4cc9cf0e1acd8c2dbba2aff47f0460c",
+      "bytes": 3296
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "2480c7b3904d050be423fa444dddb6574392fc6fa3cc9b9ebeeb1f740e41a92c",
+      "bytes": 883
+    },
+    {
+      "path": "docs/mcp-technical/CLAUDE_DESKTOP_DEBUGGING.md",
+      "sha256": "1927e264e59ad8606a3f9fdd8c2e8470e59fd17d6019acfdc8aa92f196f68880",
+      "bytes": 15416
+    },
+    {
+      "path": "docs/mcp-technical/CONTAINERIZATION_GUIDELINES.md",
+      "sha256": "dbb01555163247b61d9a637db60dd6be9213c06d40e4677eaae8e0ede3668437",
+      "bytes": 21711
+    },
+    {
+      "path": "docs/mcp-technical/MCP_PRODUCTION_CHECKLIST.md",
+      "sha256": "892ff5367953fb3249b1a1d7415f37b07f48314bd18b6538e130a9dbefd69bf0",
+      "bytes": 7046
+    },
+    {
+      "path": "docs/mcp-technical/MONITORING_STACK_DEPLOYMENT.md",
+      "sha256": "2e63f8d59354caca8cd7c7007c9118f62e0864c04d1047ae58dbe70370006f58",
+      "bytes": 16068
+    },
+    {
+      "path": "docs/mcp-technical/README.md",
+      "sha256": "078d46354e795ab3766dedc580b3808741747438830d978de4653eb750ba62bf",
+      "bytes": 6424
+    },
+    {
+      "path": "docs/mcp-technical/TROUBLESHOOTING_FASTMCP_2.12.md",
+      "sha256": "fef858cae90b95df0ba2f80bd731e6fbdaddd460c2c4a9b18b39fdb46d2dbb5a",
+      "bytes": 18789
+    },
+    {
+      "path": "docs/mcpb-packaging/MCPB_BUILDING_GUIDE.md",
+      "sha256": "d6c987de4953c68a0936b6b11eb049f5389e52961cd54624d1dc2bb481b68024",
+      "bytes": 52494
+    },
+    {
+      "path": "docs/mcpb-packaging/MCPB_IMPLEMENTATION_SUMMARY.md",
+      "sha256": "4dc5bbe33d8ce65625929b1ab8d535fc0912565f36293fbd0889a9cf5c4e87d5",
+      "bytes": 9629
+    },
+    {
+      "path": "docs/mcpb-packaging/PYPI_PUBLISHING_GUIDE.md",
+      "sha256": "4aff869c07f0cff8280cda30deff63d1af61becd695dd9960c887d3d59da5ddd",
+      "bytes": 18261
+    },
+    {
+      "path": "docs/mcpb-packaging/README.md",
+      "sha256": "a4265428fc971bb00d2708c77bdf1ac469ad613675da31907fba26890709b100",
+      "bytes": 9389
+    },
+    {
+      "path": "docs/repository-protection/BACKUP_AND_RECOVERY_GUIDE.md",
+      "sha256": "0a8150a315cd7856c033142b8f8c8140d4fc87581daf4861d912d8a0050f62b6",
+      "bytes": 10779
+    },
+    {
+      "path": "docs/repository-protection/BRANCH_PROTECTION_SETTINGS.md",
+      "sha256": "d6d54c19abd0134caa6ac437e4bce90a4435e1464b46a43cda7dbd55c60ba3c9",
+      "bytes": 5472
+    },
+    {
+      "path": "docs/repository-protection/BRANCH_STRATEGY_AND_AI_WORKFLOW.md",
+      "sha256": "79e18b6f146821b5306ee5fa1f1f080f7b19a36e021eaaf5564dc888db2cf59a",
+      "bytes": 14012
+    },
+    {
+      "path": "docs/repository-protection/README.md",
+      "sha256": "4718ddafef3d2b4e53c30c1d72cf389e3f7ef15d7ad3ac6fd7fa5eee4bede1bb",
+      "bytes": 8543
+    },
+    {
+      "path": "docs/serena/SERENA_COPY_TO_OTHER_REPOS.md",
+      "sha256": "ccaa3db9d4c0cb8790642e4849532cb85062334ead51c2ab90c6ac9026e8bfac",
+      "bytes": 3515
+    },
+    {
+      "path": "docs/serena/SERENA_GUIDE.md",
+      "sha256": "660b9b0bdbeca5b4895dfe7f1e05b24f70f5543ec7b9d5bd9e56d8a7fd06bd5c",
+      "bytes": 13868
+    },
+    {
+      "path": "docs/serena/SERENA_INSTALL_AND_TEST.md",
+      "sha256": "2d37c4b11b22e03bed30ed45cd379809fae9243ef12daaec986bc5496bf7db95",
+      "bytes": 12607
+    },
+    {
+      "path": "docs/serena/SERENA_NEXT_STEPS.md",
+      "sha256": "5ce2d7274b0d7ebb99d342abdb6323be454dcebdd6ed28807115b1b6c512ce61",
+      "bytes": 7062
+    },
+    {
+      "path": "docs/serena/SERENA_QUICK_INSTALL.md",
+      "sha256": "d07f5ac0243c8ca82d2a66becaef3ec007a2bd61028080ce13e82bb11c9bf09b",
+      "bytes": 3462
+    },
+    {
+      "path": "docs/testing/MEGATEST_CONCEPT.md",
+      "sha256": "0849ec25e8f2932e65182b999dff8864c761ffda4f86004dc57cd066fd39214e",
+      "bytes": 30979
+    },
+    {
+      "path": "docs/testing/MEGATEST_FRAMEWORK_COMPLETE.md",
+      "sha256": "1cd14f644c455e16a20354da86d31c83eb89907ab8d7b236633ddded32ebbfed",
+      "bytes": 19183
+    },
+    {
+      "path": "docs/testing/MEGATEST_LOCATION_AND_CLEANUP.md",
+      "sha256": "fb2e8817613a2328bb72fd579e63ee08d3e58b7945cfe1ffc29b0d1675639b11",
+      "bytes": 24257
+    },
+    {
+      "path": "docs/testing/MEGATEST_QUICK_REFERENCE.md",
+      "sha256": "c63bb16bc37d9637f586a01115b3f6e9aa3f59cbf9b27a58680b6e8eb3588d8d",
+      "bytes": 16127
+    },
+    {
+      "path": "docs/testing/MEGATEST_SAFETY_GUARANTEES.md",
+      "sha256": "caa3c859deed3b1b6face1319ecc5c8350fcbbb4cfe0756e64370575c4ddc53a",
+      "bytes": 19210
+    },
+    {
+      "path": "docs/testing/MEGATEST_THREE_USE_CASES.md",
+      "sha256": "95ca76861ce49c4c0c26d2e6b532502f93ec7023902d84e1edf6305ed7aaa006",
+      "bytes": 28939
+    },
+    {
+      "path": "docs/testing/UNIVERSAL_MCP_MEGATEST_GUIDE.md",
+      "sha256": "525b8e444a9230fbe5fd716a415b80e8fb5858a539d04712be16b89c1b72d420",
+      "bytes": 29362
+    },
+    {
+      "path": "docs/vse.md",
+      "sha256": "50d816c7f88186881ffefddb2c64074767a684b53085a3078e9bfc6e58932bd1",
+      "bytes": 4517
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "a514f4965859e8d62fb23bdf7c1bdf6f34e9a96562bbb14269626abb5c5924c8",
+      "bytes": 2627
+    },
+    {
+      "path": "examples/asset_repositories_example.py",
+      "sha256": "6b31c0158b49e809b3bcd7f80b46655fe91a3e0e954572389046d8f4e1ac3b68",
+      "bytes": 5714
+    },
+    {
+      "path": "examples/basic_client.py",
+      "sha256": "aca91d0b3b5e282cbfcfeca2af9749a4e7916adc246be0e8a0388b3c6ec02e16",
+      "bytes": 4575
+    },
+    {
+      "path": "examples/download_example.py",
+      "sha256": "21648d56da281483c1f09c71d2b008a978e9c271102027e42312633d3bd03618",
+      "bytes": 2779
+    },
+    {
+      "path": "examples/gui_mode_example.py",
+      "sha256": "332d10daa4d00e153692834d7cd48a58cdec5a0ef93cd23d5822f4023970c72f",
+      "bytes": 5307
+    },
+    {
+      "path": "examples/requirements.txt",
+      "sha256": "917ebe982c6f2f69829e21ce9da17d8bde111a4c2b4cb38ef51c0ad0b7badb66",
+      "bytes": 80
+    },
+    {
+      "path": "extension.toml",
+      "sha256": "7177a75400e4f1ca2c63755157d42c0bdd2d4cdae2ced1238f60e79c0869eaaf",
+      "bytes": 306
+    },
+    {
+      "path": "extension.wasm",
+      "sha256": "a8a530d2ecf9f608bc877bffdd1b1c984ff80a475128b428c110aeb89e8c099e",
+      "bytes": 498851
+    },
+    {
+      "path": "fleet-start.config.ps1",
+      "sha256": "8faf88bab68e22cd0047b932ba30e9e4cd2df45316e7289fde5610a648b82863",
+      "bytes": 663
+    },
+    {
+      "path": "glama.json",
+      "sha256": "6ebd857bbe0104f7d7ec536cc38fa36e13d25f117575d699384827ebb4390fd8",
+      "bytes": 2018
+    },
+    {
+      "path": "hooks/hooks.json",
+      "sha256": "2f180f5ac9cea8f01d294f7ffaeb155a57ac466f320239f2315ec2266062ff73",
+      "bytes": 521
+    },
+    {
+      "path": "install.ps1",
+      "sha256": "08f369daafa28d94a089a23879146fa09b310c49e868ed02a15cdc7b3d3a1ff4",
+      "bytes": 2635
+    },
+    {
+      "path": "justfile",
+      "sha256": "2aa3265b03238f0682b150d9ed700c3381a5af84e2d5e5ce124024bb6749ac65",
+      "bytes": 2908
+    },
+    {
+      "path": "llms-full.txt",
+      "sha256": "30d69154825ddb9a98fc18874f2d0eb64c9ce0482b55c62f656e1655d03aa44d",
+      "bytes": 107999
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "ce19b7c497526a5dce57625ad4ddcd15391cc962959ba6b3b2ddd85059e14177",
+      "bytes": 787
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "64c0086b96dff03cf87b2c80eb86a1e417f239143dbbdf89cca4dd2b927a48f9",
+      "bytes": 650
+    },
+    {
+      "path": "mcpb-packaging/README.md",
+      "sha256": "2129f604ce0f0fea6a03ccf12116f16dbb28168f04092e68e92f2b5e552bb380",
+      "bytes": 10079
+    },
+    {
+      "path": "mcpb-packaging/manifests/mcpb_manifest.json",
+      "sha256": "3ddaceba5a88834f110713d9b9ea41f49c063b8737e1b4b33cf9e80429fec96a",
+      "bytes": 26952
+    },
+    {
+      "path": "mcpb-packaging/prompts/advanced_workflow_templates.md",
+      "sha256": "132dc8f00384b8a10602c7eda3202b6af0dc07ef39c381ad77fcf88e63cb68f4",
+      "bytes": 15639
+    },
+    {
+      "path": "mcpb-packaging/prompts/quick_start_templates.md",
+      "sha256": "65d157b825b38d062bf7484d6c82c3e6ede1259bf9c91976750b02f9a6d5ecb6",
+      "bytes": 9136
+    },
+    {
+      "path": "mcpb-packaging/scripts/build-mcpb-package.ps1",
+      "sha256": "2837193e471e92792fc46d37e85c2d4c5d2b2d5b5798cb3cb3243a64513d3efc",
+      "bytes": 8781
+    },
+    {
+      "path": "mcpb-packaging/scripts/test-mcpb-installation.ps1",
+      "sha256": "0dfe046f6eab19cb60da3342d19429190716c70a107f8cd1b22d45d92d911e1f",
+      "bytes": 10884
+    },
+    {
+      "path": "mcpb-packaging/scripts/validate-mcpb-package.ps1",
+      "sha256": "66a3bfd1643de1c5b59a933301a9a971dee4b8609a6230691fd255c518a78804",
+      "bytes": 10142
+    },
+    {
+      "path": "mcpb.json",
+      "sha256": "45b3c819e86dc9a43fb3cdecd2ce7132b27f3a1eb0f0c6f83b99c6743f0869ff",
+      "bytes": 678
+    },
+    {
+      "path": "mcpb/.mcpbignore",
+      "sha256": "8ce771bad3e4a2ae279629bb650863ddb14da033e74d29cdf979ef0350dbed9b",
+      "bytes": 574
+    },
+    {
+      "path": "mcpb/assets/addon/blender_bridge_addon.py",
+      "sha256": "c575e6ae9f4acfd6f69453f44543ea4e3dda8a55878d722c05f0fe6257f28c97",
+      "bytes": 17778
+    },
+    {
+      "path": "mcpb/assets/icon.svg",
+      "sha256": "1eeee62a2b83543fd6b8d9aadf7ece968095198ca634aa32572697d155aef877",
+      "bytes": 2172
+    },
+    {
+      "path": "mcpb/assets/prompts/3d_creation_assistant.md",
+      "sha256": "3d44e20a0fe5ea20aab320c8fae779cc577efb66561bc8a34d746b587076848e",
+      "bytes": 3334
+    },
+    {
+      "path": "mcpb/assets/prompts/examples.json",
+      "sha256": "9ebccd17c60d6bfc040c3a7ebf84ebb62594fff3dc8becca7a7d22befc449e5f",
+      "bytes": 28015
+    },
+    {
+      "path": "mcpb/assets/prompts/system.md",
+      "sha256": "b39ec2821895e2f3ff0c9a2a8bfba77c1b3871b6db7a95bb1ba3b184ec3e1472",
+      "bytes": 7935
+    },
+    {
+      "path": "mcpb/assets/prompts/user.md",
+      "sha256": "9254cdd2445c527e38c6d1d8abfa6550d1fd87565f95ceafe84697bc6c6657ae",
+      "bytes": 5731
+    },
+    {
+      "path": "mcpb/manifest.json",
+      "sha256": "64c0086b96dff03cf87b2c80eb86a1e417f239143dbbdf89cca4dd2b927a48f9",
+      "bytes": 650
+    },
+    {
+      "path": "mcpb/requirements.txt",
+      "sha256": "ae748f6fe4c9d48067ba7f1bf11c50f0b9d028fd43f9eb46e9d2bea3b703aa1f",
+      "bytes": 52
+    },
+    {
+      "path": "mcpb/server/main.py",
+      "sha256": "d8e5cacb6b69040c7def1f6d0e4535965f820b4e1cd0e8b994e01e39878e2fbb",
+      "bytes": 472
+    },
+    {
+      "path": "mcpb/verify_pack.py",
+      "sha256": "023344401111527e3349cc4fc99d324790ca34e08cb4fdedd23b23eaff4d8ca6",
+      "bytes": 4994
+    },
+    {
+      "path": "monitoring/grafana/dashboards/blender-mcp-overview.json",
+      "sha256": "c6f0663a15d7c8c5d6435072f2c65f55bf0f2eea0629732ad7242b511482bf48",
+      "bytes": 993
+    },
+    {
+      "path": "monitoring/grafana/provisioning/dashboards/dashboards.yml",
+      "sha256": "35ea606b89c587ef58c6f6a765eb4615b02ef61da379fbe4e7be81cd2fad1666",
+      "bytes": 210
+    },
+    {
+      "path": "monitoring/grafana/provisioning/datasources/datasources.yml",
+      "sha256": "9f7ddd48e615b7bd6850998bb2a957a436aeb2beb3513559ab42291d46577614",
+      "bytes": 214
+    },
+    {
+      "path": "monitoring/loki/loki.yml",
+      "sha256": "7eb6e6d0dd8a32cb76575e7a3a8e5f5a22a5fcd7b327b73f74cf969fa8723efd",
+      "bytes": 501
+    },
+    {
+      "path": "monitoring/prometheus/prometheus.yml",
+      "sha256": "7c92caccb09da9e4312d2324be9bf805963e3f73dbbb4cf291903c1e177cf557",
+      "bytes": 315
+    },
+    {
+      "path": "monitoring/promtail/promtail.yml",
+      "sha256": "9870c4a9843256fb6c7eb0badd1650d0250e66d5e193b6933b4cf0467b616f9a",
+      "bytes": 586
+    },
+    {
+      "path": "native/.gitignore",
+      "sha256": "1e02e415ea2da0320fc15a760954acbef60f16bae1852cc35ad902de5b5f4398",
+      "bytes": 23
+    },
+    {
+      "path": "native/Cargo.toml",
+      "sha256": "28b8d71f0e94408aec3c9dee8de521b18220aa6924b6ea92d77c3b969202aa8b",
+      "bytes": 560
+    },
+    {
+      "path": "native/build.ps1",
+      "sha256": "578ad32b0b7c1ccdcd9f7bdf7de1cb6bde51d1bc1fd5044999cb34cd2eb5b152",
+      "bytes": 6460
+    },
+    {
+      "path": "native/build.rs",
+      "sha256": "487059eaf8a947b80f20a9aacac038a5047b2ad69d2401b827376c67d6fe847f",
+      "bytes": 39
+    },
+    {
+      "path": "native/capabilities/default.json",
+      "sha256": "fac7c70f4e44333c76a261c04355b0893307a92347c79ecee061c84775cc6fcc",
+      "bytes": 276
+    },
+    {
+      "path": "native/resources/.env.example",
+      "sha256": "4116e4114d77cc15ec9a26a05de810bdc2f5beb03d83b0c671093294054e1529",
+      "bytes": 708
+    },
+    {
+      "path": "native/src/backend.rs",
+      "sha256": "9c6b55eeaf0780227f7da81841d688a119fe461ebc9d0d268fab3f9d1f9aab58",
+      "bytes": 6141
+    },
+    {
+      "path": "native/src/main.rs",
+      "sha256": "0c304289f20acb4b99f89b1a98ff5845e3c70d39cca6b0ae4a4546dcde684e0b",
+      "bytes": 3371
+    },
+    {
+      "path": "native/tauri.conf.json",
+      "sha256": "6ac4fce268a1ee76c70e86076a36d57f2762876328b402d08cf7cf410101a402",
+      "bytes": 1202
+    },
+    {
+      "path": "native/windows/hooks.nsh",
+      "sha256": "c92686449899af1c0208b8eff0fc4ee4bbb9104c0bae61d3a9e7b1ca64565232",
+      "bytes": 1162
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "90a2c2a6356b8a397b7e7887890e3381f272d9addb97f56e3ae2ea31dfa7b361",
+      "bytes": 6391
+    },
+    {
+      "path": "renovate.json",
+      "sha256": "7cc1d88c963116e08838b6ab6efea53fd1cd4c8c53f74195b5793f53ed06e208",
+      "bytes": 368
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "1b44165bf8679b883cd4571b240ef881cc0b8f95e4b690a14d80cf0bfd97b5b8",
+      "bytes": 227
+    },
+    {
+      "path": "restart.bat",
+      "sha256": "e2ffac72efa127f8820cc918c4c2683fae3cd87b3b9d7270903ece4968c70d86",
+      "bytes": 271
+    },
+    {
+      "path": "run_server.py",
+      "sha256": "3baed5ca734e39ad062534ebfa9c07d6969bd002bbc948bda2ae85e06a128abf",
+      "bytes": 285
+    },
+    {
+      "path": "scripts/FleetStartMode.ps1",
+      "sha256": "6b3a5d453d52c1d9981e84a91029233e7ef58401d1bfd4240192b9727c576d1c",
+      "bytes": 15283
+    },
+    {
+      "path": "scripts/PortHelpers.ps1",
+      "sha256": "42411e11c7495605525ea13263137530a00c03574ea36eea64f1847179a22eb1",
+      "bytes": 2611
+    },
+    {
+      "path": "scripts/cua-nsis-config.json",
+      "sha256": "cf068f4eaa6de8b3ba3caa5b15d83535934a95fb420eece7e11869a303181956",
+      "bytes": 971
+    },
+    {
+      "path": "scripts/cua-smoke.py",
+      "sha256": "428802e667259484b6f095655194034def09341b97c59bfeb286ef11cc9702d3",
+      "bytes": 33642
+    },
+    {
+      "path": "scripts/cua-webapp-test.py",
+      "sha256": "3b7dffd9ffb28fbc695fb1dfa657dd4caeef23b51615d859a7874c6a9749be57",
+      "bytes": 17211
+    },
+    {
+      "path": "scripts/just/cua-nsis-test.ps1",
+      "sha256": "313dc3b6445ae274afae882fd1d90792f2cc957b67b3a861d7ac7781ff5b622e",
+      "bytes": 440
+    },
+    {
+      "path": "scripts/just/cua-webapp-test.ps1",
+      "sha256": "e773a87eff60d84b8849a1de1951a880779ede013bc036cdb72a7a4bd721966a",
+      "bytes": 454
+    },
+    {
+      "path": "scripts/just/emojibuster.ps1",
+      "sha256": "6df80d755222ae65d085990904a68ea050d7c06a8fcd6605ea86fbf88dbd310b",
+      "bytes": 781
+    },
+    {
+      "path": "scripts/just/fleet.just",
+      "sha256": "a694394da950b682a53e14d3b1e8938c1890d506d12da79365abd4623b5c2ec0",
+      "bytes": 4081
+    },
+    {
+      "path": "scripts/mcpb-pack.ps1",
+      "sha256": "a22cae893b906341b58a5d23df482126b6a08afeb5b971d6f3e03c639cdce12a",
+      "bytes": 353
+    },
+    {
+      "path": "scripts/pre-commit-biome.ps1",
+      "sha256": "2fc08499ede2282dced90b99e9dc41a43187a99141d2c091037e364eb2da0841",
+      "bytes": 845
+    },
+    {
+      "path": "scripts/smoke_test.py",
+      "sha256": "f79a02a1ded24d9a82905747c034309c7da99dbb6d2502b7e9c41793995bbf0f",
+      "bytes": 2692
+    },
+    {
+      "path": "setup.py",
+      "sha256": "899dde09c706e1a009ec63be328ece9c26c2ace59b9b6fa6998d468bc3621dc0",
+      "bytes": 1403
+    },
+    {
+      "path": "skills/autonomous-modeling/SKILL.md",
+      "sha256": "da33d9a76916fea4f52edf04b8e8f917462acd7180e5e15e1cf5302c75943b22",
+      "bytes": 3130
+    },
+    {
+      "path": "skills/blender-expert/SKILL.md",
+      "sha256": "f11a867bec144dde5c83f34ad40403fa77929465893819872329751e98e38eca",
+      "bytes": 6476
+    },
+    {
+      "path": "skills/pipeline-automation/SKILL.md",
+      "sha256": "473c2ec93a0d18f2cddce598591eb2130d98e44bed954ecee22bfa68f3e0bc3f",
+      "bytes": 2651
+    },
+    {
+      "path": "src-tauri/.gitignore",
+      "sha256": "20e12cfd9c51624d6499bf5eaf76a94e5b50a77ee3be03c8866e174ed4aff88c",
+      "bytes": 43
+    },
+    {
+      "path": "src-tauri/Cargo.toml",
+      "sha256": "14a617e3ba3079350388eba7846610521cce599d2437e868ccaf4215507ce86c",
+      "bytes": 489
+    },
+    {
+      "path": "src-tauri/build.ps1",
+      "sha256": "50164e296ed00963b89dada8d8ba6d8ff40955b6d4103b3f44719272186f7dfc",
+      "bytes": 3639
+    },
+    {
+      "path": "src-tauri/build.rs",
+      "sha256": "056a51c06dc223d06896cdc9611aec38afe0fb62520555b2393d9425b8f3d31b",
+      "bytes": 38
+    },
+    {
+      "path": "src-tauri/capabilities/default.json",
+      "sha256": "bd868d1d92557c0de26591e93a173f8d278cff255ad6f2745b53f59ebbe631f1",
+      "bytes": 317
+    },
+    {
+      "path": "src-tauri/src/backend.rs",
+      "sha256": "26ea49b26436f56e108cd0dd3adfeefcd3738ba3da4656179300dc7c9c4e3695",
+      "bytes": 5700
+    },
+    {
+      "path": "src-tauri/src/backend.rs.template",
+      "sha256": "fb371fd49209b71534cbb268bf3604626a57f48180f7b0e4b12ded71ece2e9a1",
+      "bytes": 5705
+    },
+    {
+      "path": "src-tauri/src/main.rs",
+      "sha256": "3e1f5c02b9ea123294096cdbc6681bed4ffbc9aa27e3c0fd782da02e933e4518",
+      "bytes": 1624
+    },
+    {
+      "path": "src-tauri/src/main.rs.template",
+      "sha256": "c74964f9180d49daaccd390f40628165b9fa68edb271371aad915df02439cb4d",
+      "bytes": 1623
+    },
+    {
+      "path": "src-tauri/tauri.conf.json",
+      "sha256": "5115274145a166827632c14c6c97bb6a7a9eb230df6fa8473780b0bce805b308",
+      "bytes": 1269
+    },
+    {
+      "path": "src-tauri/windows/hooks.nsh",
+      "sha256": "fdc45d40e4dfbac014b198fc1c39e160cd7393a6b4dc28abbd72dae8ae7d9a78",
+      "bytes": 1171
+    },
+    {
+      "path": "src-tauri/windows/hooks.nsh.template",
+      "sha256": "8abffbbc576360140fdd33bffca02b289b432821dfb68c6412c8a68bb9fa9ea0",
+      "bytes": 1139
+    },
+    {
+      "path": "src/blender_mcp/__init__.py",
+      "sha256": "f2267544350a434239ecf63fc302ddce485bdd7c3c940a910b62f66b2734a0a6",
+      "bytes": 303
+    },
+    {
+      "path": "src/blender_mcp/__main__.py",
+      "sha256": "7eefe27db72daf1a117b48fbc9625aa5e14fa9f915f134164cdf3c344a7ac2a0",
+      "bytes": 143
+    },
+    {
+      "path": "src/blender_mcp/agentic.py",
+      "sha256": "66ef6c80a475a4b66d80f41e64269bb94423ca50e242d2892aa48b9fa304ddea",
+      "bytes": 19065
+    },
+    {
+      "path": "src/blender_mcp/app.py",
+      "sha256": "97c8d5a13db65670f6f2b04dc17218311ffbb64370bd7e2d47613bc4a92453c6",
+      "bytes": 17606
+    },
+    {
+      "path": "src/blender_mcp/cli.py",
+      "sha256": "aaf686a81e488f28a9372f442d7d53f54cafa2dbca3a82141b6eb5e1ed73d38f",
+      "bytes": 9786
+    },
+    {
+      "path": "src/blender_mcp/compat.py",
+      "sha256": "52aeaacf6bcdce604a148110243b4ee2b87c72d0ca585d129eda1124e7a91d31",
+      "bytes": 1353
+    },
+    {
+      "path": "src/blender_mcp/config.py",
+      "sha256": "b5336ca626ae7e179bb479fcb58fc100ab519749d9e0a29556ef0ac0d981fb4d",
+      "bytes": 2862
+    },
+    {
+      "path": "src/blender_mcp/decorators.py",
+      "sha256": "70ce5b68ce44f406ed27b066ffe6ac0b6dd233054cd596f205abdc6c1a1eeec1",
+      "bytes": 5182
+    },
+    {
+      "path": "src/blender_mcp/exceptions.py",
+      "sha256": "d2ab1ff543f270d6997bf0c27e575dfc150c7cfc93a36f3d098b0b8c995f09f4",
+      "bytes": 3132
+    },
+    {
+      "path": "src/blender_mcp/handlers/__init__.py",
+      "sha256": "52fd7aee4595b481bab2872f874aaed0654d6bb8a9cbef399867b5b0f538b72c",
+      "bytes": 6419
+    },
+    {
+      "path": "src/blender_mcp/handlers/addon_handler.py",
+      "sha256": "07a1fedc4728c30f8f9ff603138ba610be86ccdf223d27975039f51b79a389be",
+      "bytes": 8501
+    },
+    {
+      "path": "src/blender_mcp/handlers/ai_generate_handler.py",
+      "sha256": "df64d9dad50607313183be70955b1317a36f00e684577a78d8592787c17eb0a6",
+      "bytes": 3823
+    },
+    {
+      "path": "src/blender_mcp/handlers/animation_handler.py",
+      "sha256": "63ad7e91f50c3289ee94e94005e9b1383d1695680920de86bf22f97c1193bf45",
+      "bytes": 21528
+    },
+    {
+      "path": "src/blender_mcp/handlers/asset_repository_handler.py",
+      "sha256": "7b916d59030487477eb7a22804b25ad170cf19e4b38db0679c0381af7629a8bf",
+      "bytes": 19912
+    },
+    {
+      "path": "src/blender_mcp/handlers/atlasing_handler.py",
+      "sha256": "c2a3687f63c7f9066efa2bd5539e0f495c73395abc9e120ab676910e7b8d233e",
+      "bytes": 17181
+    },
+    {
+      "path": "src/blender_mcp/handlers/batch_handler.py",
+      "sha256": "3aeb0d459d664829974367495285ea1bf76bd6a7ba71f9036787cb3ce5971d63",
+      "bytes": 5366
+    },
+    {
+      "path": "src/blender_mcp/handlers/camera_handler.py",
+      "sha256": "2f57bc4fb38eb419b96035d97b47b2643960be3f82e81680f378b0290431278d",
+      "bytes": 5024
+    },
+    {
+      "path": "src/blender_mcp/handlers/compositor_handler.py",
+      "sha256": "b5ce107881035ba2d4962c4fce2beec33a03e646c6021f5f3998372658167ed0",
+      "bytes": 11270
+    },
+    {
+      "path": "src/blender_mcp/handlers/core/__init__.py",
+      "sha256": "33a576827b88cc6fe6f8ce09e8e8b3bcdee2121f1d1cd1549ef8993442618d13",
+      "bytes": 1300
+    },
+    {
+      "path": "src/blender_mcp/handlers/export_handler.py",
+      "sha256": "8076f10fefac5f913152847bd123a2551f05bf932c98c1b370af3e7ffff326bd",
+      "bytes": 14553
+    },
+    {
+      "path": "src/blender_mcp/handlers/export_presets_handler.py",
+      "sha256": "bc870bdae010701069d292f8c7baed7cca26efe1ea439b44b1f84a78a3b8ecc5",
+      "bytes": 15321
+    },
+    {
+      "path": "src/blender_mcp/handlers/file_io_handler.py",
+      "sha256": "2c66b7cd041c8ecbdf36f2e5ce3a124e4d9e0faca74aa6028920f24f74a2b92e",
+      "bytes": 4200
+    },
+    {
+      "path": "src/blender_mcp/handlers/furniture_creation_handler.py",
+      "sha256": "b7fa706bed75879410bf4aee43b5557f709c327dc35c6c8a3341c3c8c93646c5",
+      "bytes": 34595
+    },
+    {
+      "path": "src/blender_mcp/handlers/furniture_handler.py",
+      "sha256": "554c507be48c9f76820c5f44a1f82eb66afbe5da272b5c63bc0b904aaed8270a",
+      "bytes": 66603
+    },
+    {
+      "path": "src/blender_mcp/handlers/geonodes_handler.py",
+      "sha256": "46fcdf638364a9c7fc381185b01f2b0ca2ba84285b4149fe58f61040f5349867",
+      "bytes": 6385
+    },
+    {
+      "path": "src/blender_mcp/handlers/grease_pencil_handler.py",
+      "sha256": "e6f1d5e104cc565e0c2319c013792481f06e73ff8649c56f509a03d1acce8bb2",
+      "bytes": 25259
+    },
+    {
+      "path": "src/blender_mcp/handlers/import_handler.py",
+      "sha256": "d4effda99b4e72920eb735d9776dd7931310c3d83ad395f00acc0d3caa23a0bf",
+      "bytes": 12899
+    },
+    {
+      "path": "src/blender_mcp/handlers/lighting_handler.py",
+      "sha256": "0c295f43d043bcc4cfbb16a5205bdac8070404a144311a5505dc758238083801",
+      "bytes": 9614
+    },
+    {
+      "path": "src/blender_mcp/handlers/material_handler.py",
+      "sha256": "dcae9d4809fed9f556ac164fa21a59bdc665bfc12f0506867474aeb1f0f64528",
+      "bytes": 53767
+    },
+    {
+      "path": "src/blender_mcp/handlers/materials_baking_handler.py",
+      "sha256": "bcbf770884753f9aebd20185f9aa3724395a1118660040c4430dc9732edd2249",
+      "bytes": 8992
+    },
+    {
+      "path": "src/blender_mcp/handlers/mesh_edit_handler.py",
+      "sha256": "886d364c278d7c45724d66335444a62bc815412ff323863628d241f227149e93",
+      "bytes": 7214
+    },
+    {
+      "path": "src/blender_mcp/handlers/mesh_handler.py",
+      "sha256": "fd6f492f58d87baeeccd285b00224fc47d798a5cd4a4d0566346635b6056b2d9",
+      "bytes": 8806
+    },
+    {
+      "path": "src/blender_mcp/handlers/mesh_validation_handler.py",
+      "sha256": "77afede0f7d11222846fb774ff3ef24fa50c89dfe9dbcac8b9f44d9fa028a549",
+      "bytes": 4874
+    },
+    {
+      "path": "src/blender_mcp/handlers/modifier_handler.py",
+      "sha256": "afd97d7d83e6d62f2a44e34e28f3d8bd22c3e182a8b978e64c5371c4456a2562",
+      "bytes": 9348
+    },
+    {
+      "path": "src/blender_mcp/handlers/particle_handler.py",
+      "sha256": "26afca5f9e27db806b8ec7ccb2105033e7366ed023334937a0dbdf71beb0deae",
+      "bytes": 3986
+    },
+    {
+      "path": "src/blender_mcp/handlers/physics_handler.py",
+      "sha256": "c57abf86a116e35ecbd5ee316025d8dc50ea2d5e68f042d32b532b2b17cda9b1",
+      "bytes": 46809
+    },
+    {
+      "path": "src/blender_mcp/handlers/render_handler.py",
+      "sha256": "97852fce5783587c9833cc58627a1b4bf1062f618e57faca74b0ff95d20283d6",
+      "bytes": 15199
+    },
+    {
+      "path": "src/blender_mcp/handlers/rendering_handler.py",
+      "sha256": "675cd6026f32f5766d9e0adea7de11b09f12ccc6a8b5256010443ea177d13de4",
+      "bytes": 24566
+    },
+    {
+      "path": "src/blender_mcp/handlers/rigging_handler.py",
+      "sha256": "9d2ae9f690e11e4724326d14f25ce63dc62e5a457a8e28ef32146913db9d177a",
+      "bytes": 25889
+    },
+    {
+      "path": "src/blender_mcp/handlers/scene_handler.py",
+      "sha256": "38fe269cc34b5f0864a503548e1816affe6f8b3a1c37a0e12914f664a9e52d86",
+      "bytes": 11743
+    },
+    {
+      "path": "src/blender_mcp/handlers/scripting_handler.py",
+      "sha256": "19f40d0a33625c47302602301c474b62b3e82226d613a581175b8178e5a7420d",
+      "bytes": 14373
+    },
+    {
+      "path": "src/blender_mcp/handlers/sculpt_handler.py",
+      "sha256": "09ad56bc83dd4b0b4e6f9254b62a75605bc20c4961301201990277131108dc12",
+      "bytes": 7057
+    },
+    {
+      "path": "src/blender_mcp/handlers/selection_handler.py",
+      "sha256": "44dfeca8bb364506c039060074f5407a02b7082b2b5d0089da06ba7c4e44f474",
+      "bytes": 9199
+    },
+    {
+      "path": "src/blender_mcp/handlers/shader_handler.py",
+      "sha256": "6adeb2df776425714f22db5d2c89a082c994b07e69734284b4867ed846d51792",
+      "bytes": 18255
+    },
+    {
+      "path": "src/blender_mcp/handlers/shapekeys_handler.py",
+      "sha256": "5a2262e82abb542f06431d7bbd520b14403023db756c3b2653975577701435d6",
+      "bytes": 19879
+    },
+    {
+      "path": "src/blender_mcp/handlers/simulation_handler.py",
+      "sha256": "b81b473a5780c94e4c061ce9cb198ed1037a657e5556da280242294676688074",
+      "bytes": 16659
+    },
+    {
+      "path": "src/blender_mcp/handlers/splatting_handler.py",
+      "sha256": "adb168398306c17638389e3884c225789f99566e3d7b6914ef4c4e397636b840",
+      "bytes": 10701
+    },
+    {
+      "path": "src/blender_mcp/handlers/texture_handler.py",
+      "sha256": "cf0580259512921e7ccedf95e982a7093a85d7f5e85802167ec90fbab295d462",
+      "bytes": 13443
+    },
+    {
+      "path": "src/blender_mcp/handlers/transform_handler.py",
+      "sha256": "c988dd5b43cc2dc7702288a38467cfaa23bac0064d50673a1edb1c9ac7089fd2",
+      "bytes": 4448
+    },
+    {
+      "path": "src/blender_mcp/handlers/uv_handler.py",
+      "sha256": "592211c789828783f1937a7afa07d0730b27152924783237c0e55e4b4480c6f5",
+      "bytes": 10673
+    },
+    {
+      "path": "src/blender_mcp/handlers/validation_handler.py",
+      "sha256": "4280634ca9646e134bbf043b3a4024455ee3daffd74a7670e7aa1dd16869600a",
+      "bytes": 18584
+    },
+    {
+      "path": "src/blender_mcp/handlers/vision_refine_handler.py",
+      "sha256": "bef579ec5e97b5e0903dc6caf272cb721f2e7e2eb3aec9f16f7fc89fcdbb4baf",
+      "bytes": 5023
+    },
+    {
+      "path": "src/blender_mcp/handlers/vrm_metadata_handler.py",
+      "sha256": "f6f34217f0f6c8f0359633a4cdd69cdf4697d624ed8d5ed21d125f7277356c4e",
+      "bytes": 15516
+    },
+    {
+      "path": "src/blender_mcp/handlers/vse_handler.py",
+      "sha256": "c96fafa2adf0c02e864672ee3b9f71014bfb74f1fd77cb33fe21ad1d5c6498b0",
+      "bytes": 26854
+    },
+    {
+      "path": "src/blender_mcp/help.py",
+      "sha256": "7039c0089a303b92e789259e2e26123d6e6698bfb6023482f2a0640d0febcbc9",
+      "bytes": 35012
+    },
+    {
+      "path": "src/blender_mcp/prompts.py",
+      "sha256": "1fb29968113a582bafdc3c24aa4454e92eb8d462f9aee8a4bf9a9c4cf5bb65fa",
+      "bytes": 3167
+    },
+    {
+      "path": "src/blender_mcp/server.py",
+      "sha256": "97177288777711747c7c938e66efe8b97c00af0be9c6f85c4025b300d561a8d5",
+      "bytes": 15319
+    },
+    {
+      "path": "src/blender_mcp/services/__init__.py",
+      "sha256": "e0f12ec05eb6a03f400c7cc7e58894754ad2c4bc592f84b5cbd38478f41b2b43",
+      "bytes": 65
+    },
+    {
+      "path": "src/blender_mcp/services/asset_fetch.py",
+      "sha256": "3c150d8b660a759b5f51fa1388072bf5c6f231cf12beab916c10da6be1468ab1",
+      "bytes": 1353
+    },
+    {
+      "path": "src/blender_mcp/services/polyhaven_api.py",
+      "sha256": "05e3972e4e85909aff2d3cc198eb70671c50a8c0aa82aa3abfaa46b62a6126db",
+      "bytes": 5982
+    },
+    {
+      "path": "src/blender_mcp/services/sketchfab_api.py",
+      "sha256": "b84904b6198819deca3b3c304469d82bea72ecb16c25b5ab7330e6a52c67cae0",
+      "bytes": 2094
+    },
+    {
+      "path": "src/blender_mcp/tools/__init__.py",
+      "sha256": "abc488fdd3caf096d25d9f41ff43148651a859551be942074bb50e6978a09ebf",
+      "bytes": 7986
+    },
+    {
+      "path": "src/blender_mcp/tools/addon_tools.py",
+      "sha256": "5aa6717a329f1302c0eb56683a3037f76ba66c26073188cf94994404e200efef",
+      "bytes": 2795
+    },
+    {
+      "path": "src/blender_mcp/tools/addons/__init__.py",
+      "sha256": "d0474c9e1de9f6ff07ffc105aaf01c143adc25a59a04c452ec06b5820140787c",
+      "bytes": 167
+    },
+    {
+      "path": "src/blender_mcp/tools/addons/addon_tools.py",
+      "sha256": "bcc633e66ca37b567391c535d9762a350b8bc11296053aabad665a2eb17c7cc9",
+      "bytes": 7236
+    },
+    {
+      "path": "src/blender_mcp/tools/ai_generate_tools.py",
+      "sha256": "db4cff762dcb61c5a50637f7d7339c4e3477391d5afa0b9f50e405cbd76b2766",
+      "bytes": 3287
+    },
+    {
+      "path": "src/blender_mcp/tools/animation/__init__.py",
+      "sha256": "3a03273adef49abdf54624358baf6b267f04b64dae50d3a48bf6fe6567200558",
+      "bytes": 202
+    },
+    {
+      "path": "src/blender_mcp/tools/animation/animation_tools.py",
+      "sha256": "df378f0caceb6376a9b61ed3b3ba188b7cc350c0fd3caca97f0c54d273c3bdbe",
+      "bytes": 18629
+    },
+    {
+      "path": "src/blender_mcp/tools/api_docs_tools.py",
+      "sha256": "ab7dd244aa9c3e1d45688d9a70abb768b10ffc6018187eb377b295b0ba412afb",
+      "bytes": 2055
+    },
+    {
+      "path": "src/blender_mcp/tools/asset_library_tools.py",
+      "sha256": "bfde03e0ed383ccec5f52e4169efc9c4edc343aa336b53ec146c435b5fbd74e3",
+      "bytes": 14434
+    },
+    {
+      "path": "src/blender_mcp/tools/atlasing_tools.py",
+      "sha256": "29131217c762bb87c0d7783fc48408ecead49b910b59d8419f1ae8de212f3984",
+      "bytes": 8513
+    },
+    {
+      "path": "src/blender_mcp/tools/batch_tools.py",
+      "sha256": "fd5700b9b480dd914f1a68efbb454794d88152bd760ed240db049c0e3396c783",
+      "bytes": 3247
+    },
+    {
+      "path": "src/blender_mcp/tools/camera/__init__.py",
+      "sha256": "c0531601c76298da7b0ade6f63c0ee27e572ac66bc5868b38c6a6261cb100ef2",
+      "bytes": 185
+    },
+    {
+      "path": "src/blender_mcp/tools/camera/camera_tools.py",
+      "sha256": "088d6ef54b9b4043de50702aefe6a8c9397d52de599b64ad5bbacb2bed840548",
+      "bytes": 5019
+    },
+    {
+      "path": "src/blender_mcp/tools/chat_tools.py",
+      "sha256": "bae82c6106b4ea76a60f2f20a6d67629f4f49a8aaebaa5d9932ce6f307abca98",
+      "bytes": 3898
+    },
+    {
+      "path": "src/blender_mcp/tools/compositor_tools.py",
+      "sha256": "8ca5be1a14aca8444f1a42b5de2aa3b210ddca1fd8fbf3665b9327dbdf815eab",
+      "bytes": 3755
+    },
+    {
+      "path": "src/blender_mcp/tools/config_tools.py",
+      "sha256": "91cb09211472ec8b42ee98c67e6916e5dd85d42611acd9455ecb4e14e8a5015a",
+      "bytes": 2273
+    },
+    {
+      "path": "src/blender_mcp/tools/construct_tools.py",
+      "sha256": "2a46be20ed3356332f9b0cc7dd4286c459cf862ff5dfd4ed01e8c8dbddd4d66c",
+      "bytes": 27351
+    },
+    {
+      "path": "src/blender_mcp/tools/download_tools.py",
+      "sha256": "6bbb0eac601cee7d00205204abadd90f50a1d10145a9d53b6344f2c7b158699d",
+      "bytes": 10470
+    },
+    {
+      "path": "src/blender_mcp/tools/export/__init__.py",
+      "sha256": "b9722258282683bb7f9231a5e4022323dd72b56566fd7476561c9033a1490e1e",
+      "bytes": 171
+    },
+    {
+      "path": "src/blender_mcp/tools/export/export_tools.py",
+      "sha256": "b1eb802e863db18ddc326d68cf8d45da81f2ca84373839ba707babb9226bf941",
+      "bytes": 4528
+    },
+    {
+      "path": "src/blender_mcp/tools/export_presets_tools.py",
+      "sha256": "fcf599f4cd0e0139f9df0fe91f5d64616db9b00f613897c16d7c0a3a4c412e3d",
+      "bytes": 10947
+    },
+    {
+      "path": "src/blender_mcp/tools/export_tools.py",
+      "sha256": "259e8eb6144586a499058f2a1c1eabf623d3e456175a52b0e9f42bdd8502acee",
+      "bytes": 8374
+    },
+    {
+      "path": "src/blender_mcp/tools/furniture/__init__.py",
+      "sha256": "dc52cdc84c230a3a4e36c1f730e9044ca35542a3bdb3f92246c043cbe5870b28",
+      "bytes": 222
+    },
+    {
+      "path": "src/blender_mcp/tools/furniture/furniture_tools.py",
+      "sha256": "6d16884e9e3a94c67a6dc6af96fde571c4e7205c2730a8bf80d4a7fb926c4baf",
+      "bytes": 7936
+    },
+    {
+      "path": "src/blender_mcp/tools/geonodes_tools.py",
+      "sha256": "1815edf5aa871f1da1d81b1c749ca1861f9010d10fa79b31d5be747c3a560289",
+      "bytes": 4993
+    },
+    {
+      "path": "src/blender_mcp/tools/grease_pencil_tools.py",
+      "sha256": "a61ad5217005429436f5d0e218c9c747ff4be6a654a3fdbb595d7953fcc185df",
+      "bytes": 9265
+    },
+    {
+      "path": "src/blender_mcp/tools/help_tools.py",
+      "sha256": "34d3ab9025f29de3fb1b00df8024f07431e9ee51fed8e18f1014b4f2f988e1d4",
+      "bytes": 9347
+    },
+    {
+      "path": "src/blender_mcp/tools/import_tools/__init__.py",
+      "sha256": "9424791d9eb9e639e1ba67e8f4e4968ae72093c5d32496f7792daf8541ec3dd5",
+      "bytes": 165
+    },
+    {
+      "path": "src/blender_mcp/tools/import_tools/import_tools.py",
+      "sha256": "1cff1be5a5e01f9cc1dffb035d0ee4552c4708c3e052b4de6f8b3507799be7e2",
+      "bytes": 9484
+    },
+    {
+      "path": "src/blender_mcp/tools/job_tools.py",
+      "sha256": "112fae0286a1594c91146c7d3053a8854f4329a9476b626460f399103de6b5bb",
+      "bytes": 3289
+    },
+    {
+      "path": "src/blender_mcp/tools/lighting/__init__.py",
+      "sha256": "df19a17c0ece45d915fcf525f82c9f539baa4cdabc9cda7df249a6a7e4218894",
+      "bytes": 185
+    },
+    {
+      "path": "src/blender_mcp/tools/lighting/lighting_tools.py",
+      "sha256": "5975f69f84b5c9dbc5ff5926f8c4cb119b5a6b95f0e5c895bcd962fc5984ab4b",
+      "bytes": 10196
+    },
+    {
+      "path": "src/blender_mcp/tools/llm_discovery.py",
+      "sha256": "f5c8134c32a29bd314b0cc7af7f569902d26530be6763998164b821f67e871c4",
+      "bytes": 7445
+    },
+    {
+      "path": "src/blender_mcp/tools/log_tools.py",
+      "sha256": "3ff6ebd040f0d08cf6bca8305fca4a6dbe641cea82a40cef40719f867f468332",
+      "bytes": 6875
+    },
+    {
+      "path": "src/blender_mcp/tools/material_tools.py",
+      "sha256": "700557d6002ce531d87773941049f5f0cf6fb183d87514f486bdd72e30ffa88a",
+      "bytes": 5832
+    },
+    {
+      "path": "src/blender_mcp/tools/materials/__init__.py",
+      "sha256": "613c28386dc9341483afa97e6c5f1aeb9ffdfdebd46e16a6f983262fae56e147",
+      "bytes": 288
+    },
+    {
+      "path": "src/blender_mcp/tools/materials/material_tools.py",
+      "sha256": "e64d96c9500c6e19a75ed8ad3edda6855a9d4c13b2b68ccc342e9998fa8f3471",
+      "bytes": 7615
+    },
+    {
+      "path": "src/blender_mcp/tools/materials_baking_tools.py",
+      "sha256": "a39aaddbe91902495bc1b23e97ee8c4a7b5dc514984868c47e948c900c7f06cb",
+      "bytes": 8338
+    },
+    {
+      "path": "src/blender_mcp/tools/mesh/__init__.py",
+      "sha256": "0431f28d3118bd5bd45365b8faf144e2c486852f2e31bdc37b22cf83b5f5de85",
+      "bytes": 228
+    },
+    {
+      "path": "src/blender_mcp/tools/mesh/mesh_tools.py",
+      "sha256": "9eb71ee1eb6662c23393fcaa2192cc0e62e30ffd820421934671a4fe386b0928",
+      "bytes": 13269
+    },
+    {
+      "path": "src/blender_mcp/tools/modifiers/__init__.py",
+      "sha256": "5660af16d23816b2da482e2ff67048ee304732d7d7546d5c3d80edc15ccc7a44",
+      "bytes": 175
+    },
+    {
+      "path": "src/blender_mcp/tools/modifiers/modifier_tools.py",
+      "sha256": "f5ddb98a2ea4f0157395d81d86e391dd99032f1b17580d30b558a4b8ebc1fc4b",
+      "bytes": 5495
+    },
+    {
+      "path": "src/blender_mcp/tools/particles/__init__.py",
+      "sha256": "7a5392cd8c46693a802ff0321f2027e48736acfee95c5e005fce3a5fba7a714d",
+      "bytes": 167
+    },
+    {
+      "path": "src/blender_mcp/tools/particles/particle_tools.py",
+      "sha256": "256c13e5d2405cf7b309800b9786ef44a204f0f90a78f4c7f293b3b8f78cdca4",
+      "bytes": 5919
+    },
+    {
+      "path": "src/blender_mcp/tools/physics/__init__.py",
+      "sha256": "79a423e6b78a913de9e24775cb2d00bd038d358da1fd46f214d52f964e215d06",
+      "bytes": 180
+    },
+    {
+      "path": "src/blender_mcp/tools/physics/physics_tools.py",
+      "sha256": "4a865e89ce9d8ccae122cc3827504e64ecaa5dbf86b36df0009958c8baf4c743",
+      "bytes": 6328
+    },
+    {
+      "path": "src/blender_mcp/tools/physics_advanced.py",
+      "sha256": "f42c75365c843bc0719f1251117f8ffd4abd8c553b412bc0797992f48ae54c28",
+      "bytes": 9725
+    },
+    {
+      "path": "src/blender_mcp/tools/render/__init__.py",
+      "sha256": "54b5c3a4647a400d5b7644564ba23e082e8458f907d4b7cda025a648cd6a272f",
+      "bytes": 166
+    },
+    {
+      "path": "src/blender_mcp/tools/render/render_tools.py",
+      "sha256": "ab537fbc476d993750d9e642dfcb8fc28b367646feeaefa55e0ee4b5f1ab9df9",
+      "bytes": 6773
+    },
+    {
+      "path": "src/blender_mcp/tools/repository_tools.py",
+      "sha256": "3061a1724dfac8da125b144e501887f37716f31717cfdd7f7016762ec8bc84b2",
+      "bytes": 46607
+    },
+    {
+      "path": "src/blender_mcp/tools/rigging/__init__.py",
+      "sha256": "f92c57e9e0c30312a8653cfd5a542b0bf7d85a94df9d581bb3cdcfbf4d16c95a",
+      "bytes": 177
+    },
+    {
+      "path": "src/blender_mcp/tools/rigging/rigging_tools.py",
+      "sha256": "a4e15bca7d6f1b6e1b3b98c7215611b392f915d3fbc571f62dfb6c1d7bef5303",
+      "bytes": 22018
+    },
+    {
+      "path": "src/blender_mcp/tools/scene/__init__.py",
+      "sha256": "e6cd45c141e3a090f14370d8deced7e67cde64b074377d15bc680243f8ad0b32",
+      "bytes": 227
+    },
+    {
+      "path": "src/blender_mcp/tools/scene/scene_tools.py",
+      "sha256": "3b0181aa30ee4bc1ffa73af6b07960d433957ec1ca51826452fa3da42559f534",
+      "bytes": 6956
+    },
+    {
+      "path": "src/blender_mcp/tools/scene_tools.py",
+      "sha256": "0d700a2e5cccfc4d43e52134c3c00b9a5f827373777e4985f4139e5f11de5aa4",
+      "bytes": 13928
+    },
+    {
+      "path": "src/blender_mcp/tools/scripting_tools.py",
+      "sha256": "82850bed37ac2e3d54aecf0c7979e22a973afbe31c1b40922108f95b806439d5",
+      "bytes": 2237
+    },
+    {
+      "path": "src/blender_mcp/tools/sculpt_tools.py",
+      "sha256": "c2cac121b75f38480216168bd281d724b5a205b0dd6c50b968b6e0e2b7d76d72",
+      "bytes": 4529
+    },
+    {
+      "path": "src/blender_mcp/tools/selection/__init__.py",
+      "sha256": "ed434f72724173f8ad1256414f067f2e7ed8bbeb3291111eb9567de3b4c58cb6",
+      "bytes": 189
+    },
+    {
+      "path": "src/blender_mcp/tools/selection/selection_tools.py",
+      "sha256": "ca796ea36576c0068d099317d7f7321e7941206441033e22e6ce51b54bf5ed57",
+      "bytes": 5247
+    },
+    {
+      "path": "src/blender_mcp/tools/session_tools.py",
+      "sha256": "a99591e4a7072f00a3f83d279fc4b96c1caa78bcef4a5e7fe30b866aed2778f6",
+      "bytes": 10428
+    },
+    {
+      "path": "src/blender_mcp/tools/shader_tools.py",
+      "sha256": "4198e7bb3a3abbf880d017c66ace6869957883b4180b5ee6d568ac119788dcbb",
+      "bytes": 4934
+    },
+    {
+      "path": "src/blender_mcp/tools/shapekeys_tools.py",
+      "sha256": "a3678d94faad1cdc1c25c40e73776be9ec30a2cf17f751b6864877cc92c5d82c",
+      "bytes": 11022
+    },
+    {
+      "path": "src/blender_mcp/tools/splatting_tools.py",
+      "sha256": "0a8f0cafa7e0429886287f44245876ad62b026bc8600a0df71ef68837457f87d",
+      "bytes": 9834
+    },
+    {
+      "path": "src/blender_mcp/tools/status_tools.py",
+      "sha256": "c95fe769bc9e02ffde65e892b0da6d85463fc5c8d073fa19bd7e0ec0ba0907dd",
+      "bytes": 14442
+    },
+    {
+      "path": "src/blender_mcp/tools/textures/__init__.py",
+      "sha256": "6d3b96612c56d5112185312a17be71c52c7da45313bfb9a9a405682fea12a7d3",
+      "bytes": 191
+    },
+    {
+      "path": "src/blender_mcp/tools/textures/texture_tools.py",
+      "sha256": "28e723d7938b66d3a9e16fe4eb7d9d80ff8228084632de14049bf5f098a4e91e",
+      "bytes": 3438
+    },
+    {
+      "path": "src/blender_mcp/tools/transform/__init__.py",
+      "sha256": "39a7d65224927c6f93ae53557f01dbdd138ba4c58f68faf17e2adb2517c7e808",
+      "bytes": 179
+    },
+    {
+      "path": "src/blender_mcp/tools/transform/transform_tools.py",
+      "sha256": "6df4754c0820adbdedaeb789cf4237fe148f11730c5451712dda1a8743bbd177",
+      "bytes": 6389
+    },
+    {
+      "path": "src/blender_mcp/tools/uv_tools/__init__.py",
+      "sha256": "cd671b85dd8e475e452cb2871f83b9d6967e2bd1223b8379c0e31dcc3d668759",
+      "bytes": 152
+    },
+    {
+      "path": "src/blender_mcp/tools/uv_tools/uv_tools.py",
+      "sha256": "889800f49e80014793067dabbecc2caae7b09fd60c3f4ab3ab9b6a0ecc40ac76",
+      "bytes": 3954
+    },
+    {
+      "path": "src/blender_mcp/tools/validation_tools.py",
+      "sha256": "f4dc20bdbcb25ad4fc09851774ecad82fdee38432fe99286f655a6cefb8cb96d",
+      "bytes": 9517
+    },
+    {
+      "path": "src/blender_mcp/tools/vision_refine_tools.py",
+      "sha256": "73d0ff5e09dfe2da52a4428cd7ba951533376fee7b13fa623d36f9eb6db91324",
+      "bytes": 3148
+    },
+    {
+      "path": "src/blender_mcp/tools/vrm_metadata_tools.py",
+      "sha256": "ccdeaebad5f9d83bfeca7fcc9bae6809f2031c0f8942d072a7d6cdb3f075bbc7",
+      "bytes": 9279
+    },
+    {
+      "path": "src/blender_mcp/tools/vse/__init__.py",
+      "sha256": "62599e51a078e23eeced323bed36539204562936da8458a174a4fdcec9e1b7db",
+      "bytes": 184
+    },
+    {
+      "path": "src/blender_mcp/tools/vse/vse_tools.py",
+      "sha256": "e0ec75c305e7e16cebaf750fb482f7a983f2ae8b7c728b7ce7c152a0aaa7b6c3",
+      "bytes": 16614
+    },
+    {
+      "path": "src/blender_mcp/tools/workflow/__init__.py",
+      "sha256": "81fb87cc86a5ad9c9f66d625bf0aa9dcd9ddb7f8cea51c063964076db8dd77b1",
+      "bytes": 177
+    },
+    {
+      "path": "src/blender_mcp/tools/workflow/workflow_tools.py",
+      "sha256": "bfbb4345f64b046f574439b148bb48eb08f82327515b57e53f20983b33f9a961",
+      "bytes": 12435
+    },
+    {
+      "path": "src/blender_mcp/transport.py",
+      "sha256": "ffd55c07614a5a4c9bfb14775740bc3ea46c113265e80a365bc3b42c8f38670d",
+      "bytes": 9282
+    },
+    {
+      "path": "src/blender_mcp/utils/__init__.py",
+      "sha256": "63bb0c6f86336197f18979871e1e5d19b56d36738fd447fc2d94d0ed1709614d",
+      "bytes": 151
+    },
+    {
+      "path": "src/blender_mcp/utils/ai_mesh_backends.py",
+      "sha256": "c64aa2e0fc1c11c54c9937df7d34a9d499d30b21224770ff331b47ffdb160a6f",
+      "bytes": 10715
+    },
+    {
+      "path": "src/blender_mcp/utils/blender_executor.py",
+      "sha256": "7a294beb68efeac9af92d2135111b48fc194d2ed0c96b0c8a4a24a46707fc555",
+      "bytes": 24373
+    },
+    {
+      "path": "src/blender_mcp/utils/blender_runtime.py",
+      "sha256": "a338521aeed25b3c99ee7cf54e946656442649d47c5ae5db5fd4607c88eefe91",
+      "bytes": 7518
+    },
+    {
+      "path": "src/blender_mcp/utils/bpy_api_docs.py",
+      "sha256": "2f8a761646a98cc72ce0d9062aa5aa458800d4bf65f80f1cd2bb46c91bc4c0db",
+      "bytes": 2466
+    },
+    {
+      "path": "src/blender_mcp/utils/error_handling.py",
+      "sha256": "bb9ddcb4bd2cb9e841ace926152febe793eaaad0cf7c0c2a72c9ad7fd01e90c9",
+      "bytes": 3754
+    },
+    {
+      "path": "src/blender_mcp/utils/job_queue.py",
+      "sha256": "9d2a6b5f9c3e390baacb8113f4ea240f0b19cd2327897f82673fcfe8d3e57916",
+      "bytes": 4413
+    },
+    {
+      "path": "src/blender_mcp/utils/structured_logging.py",
+      "sha256": "935e802f1e904a4572b0d61e92a4919a3440df66e6a4b49cb7f4ef4df2cf927e",
+      "bytes": 1235
+    },
+    {
+      "path": "src/blender_mcp/utils/telemetry.py",
+      "sha256": "ad5abd539ff610c3b52f7ed9a6f9d3fd22a2aff66eef30e0bd605ad6268b5fb0",
+      "bytes": 5238
+    },
+    {
+      "path": "src/blender_mcp/utils/validation.py",
+      "sha256": "c91ab76197d7c362719ae9d539386ef2d06867b11a365c4c5e4420b8c5fdbdc0",
+      "bytes": 4474
+    },
+    {
+      "path": "src/lib.rs",
+      "sha256": "4a1eb76ca9b5d3c3bb569b6b6842a538c2cf66e3d066b6f616e4fc9dd7f9e0db",
+      "bytes": 738
+    },
+    {
+      "path": "start.bat",
+      "sha256": "d061008bbe66c0e778d2ae10e5b853bab6c1f87eff4676003aec07ae62dbfcb3",
+      "bytes": 85
+    },
+    {
+      "path": "start.ps1",
+      "sha256": "a1264c3e284dbbeb3e5a70ed2bf8d69f6b36ac197ef5f1d6a1550507a8ccf77a",
+      "bytes": 4332
+    },
+    {
+      "path": "stop.bat",
+      "sha256": "a8ecc2cfdb809647a13ced389d9cceeb5a91803f06014815a276ff001333dc76",
+      "bytes": 144
+    },
+    {
+      "path": "systemd/blender-mcp-http.service",
+      "sha256": "67defd29a9d4a644e6e16bb69cb47a541e2c53c1bd2588321a03e9a5cc279530",
+      "bytes": 1161
+    },
+    {
+      "path": "systemd/blender-mcp.service",
+      "sha256": "2de9a6dcabc9fb89c8c624583863f15c420ea7782f46193e5965d759ff9704bb",
+      "bytes": 1040
+    },
+    {
+      "path": "test_data/megatest/temp/run_1760569292/test_test_temp_directory_creation/test_write.txt",
+      "sha256": "6ae8a75555209fd6c44157c0aed8016e763ff435a19cf186f76863140143ff72",
+      "bytes": 12
+    },
+    {
+      "path": "test_data/megatest/temp/run_1760569427/test_test_temp_directory_creation/test_write.txt",
+      "sha256": "6ae8a75555209fd6c44157c0aed8016e763ff435a19cf186f76863140143ff72",
+      "bytes": 12
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "4c602dbde8e812294d67ab63c6f1949f989f1016b647e703c71369640e4103ae",
+      "bytes": 4048
+    },
+    {
+      "path": "tests/test_addon_handler.py",
+      "sha256": "78cdfb611de5859a3e989741b7ccc6fd5ae29d2a933f8b9b46186778b8774e82",
+      "bytes": 5306
+    },
+    {
+      "path": "tests/test_construct_tools.py",
+      "sha256": "ce5130369e9d42fd57938119780fd48422d78f5cc749aab5c0cf8c3b9cc6a477",
+      "bytes": 16388
+    },
+    {
+      "path": "tests/test_fixes_0_4_1.py",
+      "sha256": "0374ac93e968f758db40fa58fd4a820eeb5b04de2aba12a3f3d66743ca4bc938",
+      "bytes": 9494
+    },
+    {
+      "path": "tests/test_llm_discovery.py",
+      "sha256": "3c2904d7cf36592ce52788e27937aa2db78316cf0230e14c38e92758a4d1f96d",
+      "bytes": 2286
+    },
+    {
+      "path": "tests/test_phase1_tools.py",
+      "sha256": "5d7ac5aa581b5c028557a8a4e4d0b48b135e84f4ed37d3e88d6f463fd847513b",
+      "bytes": 3467
+    },
+    {
+      "path": "tests/test_phase2_tools.py",
+      "sha256": "e5114d97675fb547e099bde3dbe2bb2ac92b1ac5d30157789f9d5b643445995e",
+      "bytes": 1650
+    },
+    {
+      "path": "tests/test_phase3_tools.py",
+      "sha256": "edd27f4db85739e551428c4637a66643227bc1524f38375eee9d68ce5ecd66a1",
+      "bytes": 2850
+    },
+    {
+      "path": "tests/test_phase4_tools.py",
+      "sha256": "d662967f94b425fcb5f3548c6b7ce22e14a5f1020586a7bd1dd2074e67165c76",
+      "bytes": 1745
+    },
+    {
+      "path": "tests/test_phase5_tools.py",
+      "sha256": "3b1337b01c29184fcd3d77471676a0a717ada5cbb465b68e53fcbc0563868c47",
+      "bytes": 2103
+    },
+    {
+      "path": "tests/test_polyhaven_api.py",
+      "sha256": "4453001d2bb7cf3ecbb43ccde7b019e807cb03881a0fa5fff78d3f263dab36d7",
+      "bytes": 2263
+    },
+    {
+      "path": "tests/test_repository.py",
+      "sha256": "119d6b5115b6bba8ae22b0755ed9bb8d5ccfa22b803cb79578f406d8c4c3d616",
+      "bytes": 13151
+    },
+    {
+      "path": "tests/test_session_tools.py",
+      "sha256": "ed5ce892fdf7d36bdb2d72457bb95b66ac495099eb959a457e88acfe97644c6d",
+      "bytes": 10811
+    },
+    {
+      "path": "tests/test_splatting.py",
+      "sha256": "cd27e01a67a080f5d5573eb7e120f106a1f2aae1341431ee9bdb175da4cbf1ca",
+      "bytes": 6425
+    },
+    {
+      "path": "tests/test_status_tools.py",
+      "sha256": "2cb5834d10639e5dfed9286b9d72ab89f47c8c68336b8aa8422bf6b78c88f0bf",
+      "bytes": 7096
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "267cd55dc7a3655010f933bc722faef0925c033ce0357ca0e567ad6ab79140da",
+      "bytes": 347938
+    },
+    {
+      "path": "verify_tools.py",
+      "sha256": "18e7bf0d539b7e7cf4983a8026b1f27d0025e81c32a6e67e2c1fd6f18e929f80",
+      "bytes": 1722
+    },
+    {
+      "path": "webapp/backend/scripts/backup-repo.ps1",
+      "sha256": "5c708fbc3f45d13d3308ac2526b005b9e0fbddb72521e739f19a477a8483dfc5",
+      "bytes": 32509
+    },
+    {
+      "path": "webapp/backend/scripts/build-mcpb.ps1",
+      "sha256": "299e2b69816a762af227faee1d4159b616e021813dcfc4e36bcdf4375cb3f0ee",
+      "bytes": 10212
+    },
+    {
+      "path": "webapp/backend/scripts/check-repo-standards.ps1",
+      "sha256": "09e08cc5387a9750d978c50a4024fb5157adca9272a93fefbb2f98b44a15e2ca",
+      "bytes": 23407
+    },
+    {
+      "path": "webapp/backend/scripts/install-systemd.sh",
+      "sha256": "8ba11808feaf0a512d7fb98ff703c3674498371ecf3f8aed0fc06fff2688672c",
+      "bytes": 6316
+    },
+    {
+      "path": "webapp/backend/scripts/sync-sota.ps1",
+      "sha256": "3499a15f6fc8b4e3311d2d11874b4918a37c10581b042d3c7cab0385d8e825ba",
+      "bytes": 3546
+    },
+    {
+      "path": "webapp/backend/tests/README.md",
+      "sha256": "6fc5db8f912f479092c06c1550a1be6d3c1c5521a77d4d5e738823e5d4751537",
+      "bytes": 7515
+    },
+    {
+      "path": "webapp/backend/tests/__init__.py",
+      "sha256": "9211f0d667601782770a65ddb6b3b56798054666640a92950e724a3a4d16451d",
+      "bytes": 31
+    },
+    {
+      "path": "webapp/backend/tests/conftest.py",
+      "sha256": "58ea66398d8d10792784b9854ca72fc8890006fe17bac7705ef020fcca8c3480",
+      "bytes": 2343
+    },
+    {
+      "path": "webapp/backend/tests/integration/__init__.py",
+      "sha256": "79c25cea71619e2cbca14b4f7ddce4c73999452d616140d2ee7890953bed5ceb",
+      "bytes": 253
+    },
+    {
+      "path": "webapp/backend/tests/integration/test_blender_executor.py",
+      "sha256": "0039a83c7463b22fd5f7f36eb6bd52253551991ab5b5e70cbedfd87cb67d9f44",
+      "bytes": 9472
+    },
+    {
+      "path": "webapp/backend/tests/integration/test_mcpb_integration.py",
+      "sha256": "c1382d09cc3c24ccc1f704f515c3df81581e82dd4f7ff4bbc9cd3b4e8d068930",
+      "bytes": 3020
+    },
+    {
+      "path": "webapp/backend/tests/integration/test_server_startup.py",
+      "sha256": "70e3997b449cad3dbd797f54bc1f9b8395d74f358c0535b27161cd41658497e5",
+      "bytes": 7222
+    },
+    {
+      "path": "webapp/backend/tests/megatest/__init__.py",
+      "sha256": "c2181bfcda4862d782c35e3f45c9298eb7e723c49bf937e015aab92aed9a850b",
+      "bytes": 1613
+    },
+    {
+      "path": "webapp/backend/tests/megatest/conftest.py",
+      "sha256": "86585979a3796c45eb676c3b38edc1f753311a3f78c7c593f242f2662c2f5469",
+      "bytes": 10460
+    },
+    {
+      "path": "webapp/backend/tests/megatest/level1_smoke/test_smoke.py",
+      "sha256": "d26fece485160dfee33bda2ea89ed7eb2bda18493033cd3ab51db03ba9a41dd1",
+      "bytes": 5319
+    },
+    {
+      "path": "webapp/backend/tests/pytest.ini",
+      "sha256": "2fb0580464ae9329dd910ba3cebd968c79389c31431611c3e751a779f139d378",
+      "bytes": 1221
+    },
+    {
+      "path": "webapp/backend/tests/run_tests.py",
+      "sha256": "ef3ef235dcdd1eba014af59a05c9e94b0d126fb007d70e76a7d87a67f6e6c7eb",
+      "bytes": 6233
+    },
+    {
+      "path": "webapp/backend/tests/unit/__init__.py",
+      "sha256": "4f8118f6512e696f5831904b3c26e082b7dea3d72266f90316b37a9e880bc010",
+      "bytes": 208
+    },
+    {
+      "path": "webapp/backend/tests/unit/test_app.py",
+      "sha256": "92de6b1838c78efd53fbedf6605e9e4921d7c72b490e3831f99945da299310b4",
+      "bytes": 6339
+    },
+    {
+      "path": "webapp/backend/tests/unit/test_config.py",
+      "sha256": "a7aa294931efeacc9688f126f129f03cd3cceae550cb26ebc8c87ec0c63cd5a5",
+      "bytes": 3030
+    },
+    {
+      "path": "webapp/backend/tests/unit/test_exceptions.py",
+      "sha256": "11572d8ce752f39d052837cab5704c8fcdd3cec02b8ee5a9c9f5431f6b35a9ef",
+      "bytes": 6348
+    },
+    {
+      "path": "webapp/backend/tests/unit/test_server.py",
+      "sha256": "2cf2dbd5fb9ab98ddad87f0f9c4030faf33dfe4494c967456c7ea57a81ba8766",
+      "bytes": 2498
+    },
+    {
+      "path": "webapp/backend/tests/unit/test_utils.py",
+      "sha256": "4185dd33444f854c120a00c8ee6b681d48206a2b13aa05d8f718555a49efde4a",
+      "bytes": 5433
+    },
+    {
+      "path": "webapp/frontend/biome.json",
+      "sha256": "1033116d64d0c129e7a7f0447afe2650e8ffbb3e1497dc3f33757daf61b4a4c8",
+      "bytes": 1020
+    },
+    {
+      "path": "webapp/frontend/e2e/smoke.spec.ts",
+      "sha256": "68c8ca37ac2aaf98f0303e0e2d0e3b8794a348bb638ab954dd855e08e991c872",
+      "bytes": 528
+    },
+    {
+      "path": "webapp/frontend/index.html",
+      "sha256": "50ac7c477017840782786f8bf267a0fdf21f00a89612e8eac46dc3882414d3c9",
+      "bytes": 668
+    },
+    {
+      "path": "webapp/frontend/package-lock.json",
+      "sha256": "038a220d85fefbb51970556696a965320bf5031fdfe5eb32648bf09dcaab17d5",
+      "bytes": 107933
+    },
+    {
+      "path": "webapp/frontend/package.json",
+      "sha256": "cfc4ef337b327eba106c28bdcc7ea5c9ebb87a283d14819df0da70074e06cac2",
+      "bytes": 1187
+    },
+    {
+      "path": "webapp/frontend/playwright.config.ts",
+      "sha256": "f0782506c592c272944ee486ca88ff355e0fb74722dfdedae62bd7a76b4fff22",
+      "bytes": 787
+    },
+    {
+      "path": "webapp/frontend/postcss.config.js",
+      "sha256": "e32657baf631d7c5f4dc67b4b2ee0ec8e7d5b3c41860e09cddce7c0377cd80bc",
+      "bytes": 81
+    },
+    {
+      "path": "webapp/frontend/src/App.tsx",
+      "sha256": "81318081a163b88c040ebbb199b1b841263c4ce5f096e552748642d6c565a22b",
+      "bytes": 12004
+    },
+    {
+      "path": "webapp/frontend/src/api/mcp.ts",
+      "sha256": "da3a9e58954305ce778f70c1e0ff3e0a3d36b4f95467aca090dc12c2da4ad371",
+      "bytes": 10082
+    },
+    {
+      "path": "webapp/frontend/src/common/FleetCard.tsx",
+      "sha256": "632f48ba5c176846697ead2e372802ba87f2901865dbcb9a3305dbe97af188bc",
+      "bytes": 6264
+    },
+    {
+      "path": "webapp/frontend/src/common/apps-catalog.ts",
+      "sha256": "d0bc4c07fd1446694236cc0e835d73b1968415198903e83e00c2fa067add77e2",
+      "bytes": 3832
+    },
+    {
+      "path": "webapp/frontend/src/common/mcp-client.ts",
+      "sha256": "205481162569c82c1eb3102b45da600c26e9f9b11c99d3422e0cda44e5f0eaa4",
+      "bytes": 1387
+    },
+    {
+      "path": "webapp/frontend/src/hooks/useTauri.ts",
+      "sha256": "b1f5bc2d2c40e50cdc91aaad7e9c33096cd7c1698077045fb34f98ef973f79ee",
+      "bytes": 8298
+    },
+    {
+      "path": "webapp/frontend/src/hooks/useZoom.ts",
+      "sha256": "233f614ea0b8c71db5a460a2749b91876652f34cf92b97bf08d890a1026a516f",
+      "bytes": 1662
+    },
+    {
+      "path": "webapp/frontend/src/index.css",
+      "sha256": "15b18d1090dbf786e3cfbf3a190e694f02db3ea57a76ea3f3aa0514ff913f89d",
+      "bytes": 1616
+    },
+    {
+      "path": "webapp/frontend/src/main.tsx",
+      "sha256": "3fbca5408428a8443f9a19a90e6d49193f91e92f16547f27be775d2ac31b93fa",
+      "bytes": 657
+    },
+    {
+      "path": "webapp/frontend/src/pages/addon-manager.tsx",
+      "sha256": "8b3776dfbaf39143bf3b8c895c0d6e72e8632eff2eb2e410b30c2defd5804914",
+      "bytes": 13670
+    },
+    {
+      "path": "webapp/frontend/src/pages/agent-tools.tsx",
+      "sha256": "4155855c558193c069bd695fe7dec304f881cc5eb319fe85d8ff2d535a3c50a4",
+      "bytes": 20456
+    },
+    {
+      "path": "webapp/frontend/src/pages/ai-constructor.tsx",
+      "sha256": "aa5c5ceaf198de18e55018165e2b13afb9313cee928502210e56bf02c2e1383e",
+      "bytes": 4978
+    },
+    {
+      "path": "webapp/frontend/src/pages/animation-2d.tsx",
+      "sha256": "d07db9457152f6af42402ffa82e42939518a90dc574141ecd2052931364b0fd9",
+      "bytes": 8601
+    },
+    {
+      "path": "webapp/frontend/src/pages/apps.tsx",
+      "sha256": "3df794d8866a6998f8f59ac764cd32542d1ee34460d5a2dd90024405da7c7b7d",
+      "bytes": 1528
+    },
+    {
+      "path": "webapp/frontend/src/pages/chat.tsx",
+      "sha256": "27da8662656ecc73b3ae167884d286111e0e307253b9d4e4940dd8b33e9cb7df",
+      "bytes": 12174
+    },
+    {
+      "path": "webapp/frontend/src/pages/construct.tsx",
+      "sha256": "dcd7c55c3e390d8f1fe279447e2c132e1eb4643c16f00dc32720dbb171bc7484",
+      "bytes": 11247
+    },
+    {
+      "path": "webapp/frontend/src/pages/dashboard.tsx",
+      "sha256": "c3b6ca257de13e65ecc55f903ab30a774dc2350bcc14eafbb882a88405217bfa",
+      "bytes": 11230
+    },
+    {
+      "path": "webapp/frontend/src/pages/grease-pencil.tsx",
+      "sha256": "d0a9169418a2d4a52ce9b0294a60a7b5d5f157e5a13fd06e4c2dcc0e7a2d02f7",
+      "bytes": 9847
+    },
+    {
+      "path": "webapp/frontend/src/pages/help.tsx",
+      "sha256": "301bb5c0882572d544d29280f1fe2939c41fe00bb1f67fffbfe860eac2dcd06a",
+      "bytes": 12749
+    },
+    {
+      "path": "webapp/frontend/src/pages/logs.tsx",
+      "sha256": "170ba2f4c649152f46063a5c3deb73cf49de1e74cbd436f3eee0b7c9464490a2",
+      "bytes": 10888
+    },
+    {
+      "path": "webapp/frontend/src/pages/material-store.tsx",
+      "sha256": "9a8ffe261a49cb028491720043b04ff7f4f178370d028616dd5c25cebb6c9c8a",
+      "bytes": 6360
+    },
+    {
+      "path": "webapp/frontend/src/pages/mesh-collider-splat.tsx",
+      "sha256": "3ea77450d0551653ede6ec35585b2dc4885731e669742cb02f693c1f6e4d7698",
+      "bytes": 12754
+    },
+    {
+      "path": "webapp/frontend/src/pages/repository.tsx",
+      "sha256": "80bb6ce5d683ae8eaf6a751d84d93d02d2803853ade15832abcde9ffff54e421",
+      "bytes": 15112
+    },
+    {
+      "path": "webapp/frontend/src/pages/scene-explorer.tsx",
+      "sha256": "07cb7544e216aeca2e36dd81a53755b44b21b3e8b699a2f6c6196236addcc668",
+      "bytes": 6492
+    },
+    {
+      "path": "webapp/frontend/src/pages/script-console.tsx",
+      "sha256": "0bcb71e99f958fb47bbbb63f5e20f62314cbcf89a62889455a7fd83ca8d083cc",
+      "bytes": 4361
+    },
+    {
+      "path": "webapp/frontend/src/pages/settings.tsx",
+      "sha256": "e3d6d9af10d46da0b528dd7148d14fb373882feacaeb37964a17ba36a8d5a096",
+      "bytes": 26302
+    },
+    {
+      "path": "webapp/frontend/src/pages/skills.tsx",
+      "sha256": "f8c512dfd0f4239f19d00147eba9d38247db062dac6339dc6eabc260316e110d",
+      "bytes": 3390
+    },
+    {
+      "path": "webapp/frontend/src/pages/status.tsx",
+      "sha256": "ad0946aa4ffd007b482a89112feafbd877ccb8d902d74789e57f74910f57ff6e",
+      "bytes": 4997
+    },
+    {
+      "path": "webapp/frontend/src/pages/storyboard.tsx",
+      "sha256": "f02153141446dc73fdcd38f1252ac3922530523d2054df2cfa81c25b3fedb679",
+      "bytes": 5894
+    },
+    {
+      "path": "webapp/frontend/src/pages/video-editor.tsx",
+      "sha256": "3c86b3634715849628468369e84efc549313ea5afc37c5ff47eec01ee299569d",
+      "bytes": 12461
+    },
+    {
+      "path": "webapp/frontend/src/pages/vr-pipeline.tsx",
+      "sha256": "21709f28d3e60cda8dc233f2a30bafe815288daf65c3f4401780bc939b61fec0",
+      "bytes": 5290
+    },
+    {
+      "path": "webapp/frontend/src/store/connection.ts",
+      "sha256": "758eb168f50ac301302cdf7028ea47d36673a08df037f0a42557d45a3f8b1b7b",
+      "bytes": 310
+    },
+    {
+      "path": "webapp/frontend/src/vite-env.d.ts",
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+      "bytes": 38
+    },
+    {
+      "path": "webapp/frontend/tailwind.config.js",
+      "sha256": "29805af704869b2937356c6406578cb4399feb4af4d4084e6734f2c46c2038ed",
+      "bytes": 1391
+    },
+    {
+      "path": "webapp/frontend/tsconfig.app.json",
+      "sha256": "dcaa15f53af6718c47fd6fcd50654b454d168f4f56ae1f26ffa8eaa9e7700907",
+      "bytes": 989
+    },
+    {
+      "path": "webapp/frontend/tsconfig.json",
+      "sha256": "17eda9f869a43f26a6d93e8848a20f1c527d59b310574ff59747597ec1d22e11",
+      "bytes": 122
+    },
+    {
+      "path": "webapp/frontend/tsconfig.node.json",
+      "sha256": "fd2161203594860257fc422706556a8f063861d335cdaa0fcce9742f10fa71f2",
+      "bytes": 700
+    },
+    {
+      "path": "webapp/frontend/vite.config.ts",
+      "sha256": "451f22de3a8e74c1cc43cd8c35a9911211016bc168f9dade9a2a9d716cbc4d35",
+      "bytes": 1034
+    },
+    {
+      "path": "webapp/start.bat",
+      "sha256": "d061008bbe66c0e778d2ae10e5b853bab6c1f87eff4676003aec07ae62dbfcb3",
+      "bytes": 85
+    },
+    {
+      "path": "webapp/start.ps1",
+      "sha256": "2aede32d49a2b1ba37c4eb795a206828674ff736ac61cc623182b429a552329c",
+      "bytes": 4759
+    },
+    {
+      "path": "webapp/stop.ps1",
+      "sha256": "efae2c84f4ff3dcb6e55d3ce0b41993985fe5d6fba224f1b19cfd058bddd8697",
+      "bytes": 390
+    }
+  ],
+  "omitted": [
+    {
+      "path": "assets/icon.png",
+      "bytes": 71,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "mcpb/assets/icon.png",
+      "bytes": 71,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "native/icons/128x128.png",
+      "bytes": 442,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "native/icons/128x128@2x.png",
+      "bytes": 906,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "native/icons/256x256.png",
+      "bytes": 906,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "native/icons/32x32.png",
+      "bytes": 158,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "native/icons/icon.ico",
+      "bytes": 766,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "scripts/backup-repo.ps1",
+      "bytes": 0,
+      "reason": "Archive link or special file; inspect explicitly before use"
+    },
+    {
+      "path": "src-tauri/icons/icon.ico",
+      "bytes": 1907,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "src-tauri/icons/icon.png",
+      "bytes": 2203,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

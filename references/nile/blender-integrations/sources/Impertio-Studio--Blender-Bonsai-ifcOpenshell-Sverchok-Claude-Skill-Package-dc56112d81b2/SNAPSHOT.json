@@ -1,0 +1,2013 @@
+{
+  "repository": "Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package",
+  "commit": "dc56112d81b25b64d3e1c7b765673a035981543f",
+  "url": "https://github.com/Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package",
+  "captured_at": "2026-12-04T04:11:43.033572+00:00",
+  "archive_url": "https://codeload.github.com/Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package/tar.gz/dc56112d81b25b64d3e1c7b765673a035981543f",
+  "archive_sha256": "5ae0178b4fa60b54aaf1464d9655e7e18d503f980c0bcfbed39a483de5612eb9",
+  "files": [
+    {
+      "path": ".claude/settings.json",
+      "sha256": "742cad57cc435548474bccf2ac5440c221b71fbfb77ae9cdee0013713d304131",
+      "bytes": 227
+    },
+    {
+      "path": ".claude/skills/CLAUDE.md",
+      "sha256": "2f2c05c254620741cc5a1380e0bbfdb5da14697ce00055883dc864f672bdaaf1",
+      "bytes": 8911
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "sha256": "fad27027b243a9bc4c73f48de3951fabc6cb6ad1224885b8c2b5860b94a8cd98",
+      "bytes": 48
+    },
+    {
+      "path": ".github/workflows/auto-assign-issues.yml",
+      "sha256": "18a5e9cc200e61d1ef4c212b5a5dee0ddcffd7460102ac7d0677ca6e4d5a5202",
+      "bytes": 481
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "4c2d2ea574313d20b5132093bf041c727b3f9e6cb5b14ba193ee751a7d19505d",
+      "bytes": 391
+    },
+    {
+      "path": ".mcp.json",
+      "sha256": "cc594537460d5fffa6d809d93ccbe16263ad8366398981103a2436d720a46145",
+      "bytes": 195
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "839fa0b1b546374325c4c3bf82522a8dd0a3b1c99af6cceab43825f75eb75888",
+      "bytes": 2786
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "5e286bb05249d180b5c5f9c34e5bd1058fb6f7d7416a749edc17952881133cfe",
+      "bytes": 14239
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "8d42a1a81043c196a3fdbe84bba60ad9de196055c52dc6a357626ebc91b66cf4",
+      "bytes": 2186
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "d540b84bc856626ef8ba916f5099dd3902be9c2384e6eb4208f42ddeaafd860d",
+      "bytes": 10356
+    },
+    {
+      "path": "INDEX.md",
+      "sha256": "d4b54081e7a3a7cc59c06194860a580a2adcd1cf97497798c7730ad6d9648ad8",
+      "bytes": 23817
+    },
+    {
+      "path": "LESSONS.md",
+      "sha256": "908c60b1894eedb28e0736ef6fd4d23f7f442e362a2ff43f260d92aa0f70b0e5",
+      "bytes": 10123
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "200f2d85a78cf27244dc1f0301a583336c3f39ed53bfe7c1691b283be0c48d83",
+      "bytes": 1075
+    },
+    {
+      "path": "README.md",
+      "sha256": "89671af8a9df7102f2992bf20d383a503ce0932fac03ea8f7e0542dc038c21a6",
+      "bytes": 10202
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "sha256": "938255790a99a525fbf0af2fa3fffa0635937a3dc0ae3aa359255870d1f53aed",
+      "bytes": 6370
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "2723971b3ffc73c69ce384722063e4d67de4b57556c242229718511dde04d432",
+      "bytes": 9806
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "aae22b230223c2285ac8aab2e3d132e83d58fba62763a22dc9fa9cc0a1e813e7",
+      "bytes": 1091
+    },
+    {
+      "path": "SETUP.md",
+      "sha256": "dc0573c88af3e08e4a05f5f410c930239857c86b83f509018001377422afb596",
+      "bytes": 9689
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "c71308f4d9febfcd8596d9926618b332c8767f0f029434baaed3fc4eef67c9cf",
+      "bytes": 17564
+    },
+    {
+      "path": "WAY_OF_WORK.md",
+      "sha256": "5eda62b55182c67f97618bc7a68608c185e379bbc583569de7d369e17b313927",
+      "bytes": 5886
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "05e901498924f06c065190b5a2049b39b3a738a0725db1a9c0d74a8acbbd404d",
+      "bytes": 259
+    },
+    {
+      "path": "docs/masterplan/briefing-blender.md",
+      "sha256": "2cd65426c0c9b12843cecaa1af2c68ba8e8ca4efa2fcd115624da1f05586dcf1",
+      "bytes": 25427
+    },
+    {
+      "path": "docs/masterplan/briefing-bonsai.md",
+      "sha256": "69cfe206f314aeb0531b9ef6eae518fd5a4056aee7f516a5a7b9bb74b1effde9",
+      "bytes": 21659
+    },
+    {
+      "path": "docs/masterplan/briefing-cross-tech.md",
+      "sha256": "fdfb3628224d93c510bc7dff7dce3a53f68dfa207486dcdb12f4cc121c0357d5",
+      "bytes": 23233
+    },
+    {
+      "path": "docs/masterplan/briefing-ifcopenshell.md",
+      "sha256": "a1477e5666edc71e495083bf014c50fd6053bac8fb4ca8ff6f4fc1db2578310b",
+      "bytes": 28061
+    },
+    {
+      "path": "docs/masterplan/masterplan.md",
+      "sha256": "e3b51b78099e5283dc057130c7b1373d32c9fdf05591c55cd41fb9d0cac1ce39",
+      "bytes": 91738
+    },
+    {
+      "path": "docs/masterplan/raw-masterplan.md",
+      "sha256": "15cd222b292360c2989d8ee4c2f39804b9ec0ffdb8f29dd802431919d6e5b6b0",
+      "bytes": 9814
+    },
+    {
+      "path": "docs/masterplan/review-completeness.md",
+      "sha256": "93710841eb29b2fedd7a39ace9fa5350084e5bb4379cd0b21d298df625d414d7",
+      "bytes": 14363
+    },
+    {
+      "path": "docs/masterplan/review-quality.md",
+      "sha256": "92172824103dcb9c74d2bf458506b8d83ba2b52fb5024ff327304b62bba4ee4a",
+      "bytes": 21959
+    },
+    {
+      "path": "docs/masterplan/review-research-coverage.md",
+      "sha256": "08731c6d35d518507a9c370992dffaf3a83e9b9457ae7402c04c15bae6853b93",
+      "bytes": 23622
+    },
+    {
+      "path": "docs/masterplan/session-prompts.md",
+      "sha256": "f348bd5c9791ef729424c8ecfc743b4afec1670416ba3ebc2fc15b3f8f6f9bb9",
+      "bytes": 32484
+    },
+    {
+      "path": "docs/masterplan/sverchok-masterplan-raw.md",
+      "sha256": "04319c1decf228650359fedc33ab6128b8daba655da8d21c174c7be71f508741",
+      "bytes": 24474
+    },
+    {
+      "path": "docs/masterplan/sverchok-masterplan.md",
+      "sha256": "5eb0cf4d32323f1c2765ff4492d770fdcecb99bafaadd7ae4ca70e4e622d8521",
+      "bytes": 35726
+    },
+    {
+      "path": "docs/masterplan/sverchok-review-practical.md",
+      "sha256": "e37b37c4e1d2e05303b43cc6fe028f731e49b3f5cf41ec4e2c95f93e6f07d3a9",
+      "bytes": 22051
+    },
+    {
+      "path": "docs/masterplan/sverchok-review-technical.md",
+      "sha256": "12415872134978baba65a81809b45f8df3d2bfe0f2d565be6190b1be695fae4e",
+      "bytes": 16087
+    },
+    {
+      "path": "docs/research/INDEX.md",
+      "sha256": "faa8c6eb6ed10777ce3e36ce1c07875e49fd8d2e41f72464fc91afbb932f5c9f",
+      "bytes": 3922
+    },
+    {
+      "path": "docs/research/archive/agent-prompts-f/prompt-f1-openaec-code.md",
+      "sha256": "89aa6fbeb3b8cd07bf42f0cbbafb0ff0dadb151789e21529a6db35ae5c3e03ce",
+      "bytes": 2054
+    },
+    {
+      "path": "docs/research/archive/agent-prompts-f/prompt-f2-openaec-ifc.md",
+      "sha256": "cb14bb0cc42b19bd0266767dbc43455dbab4d5b80b2413960cf2b57076892070",
+      "bytes": 1824
+    },
+    {
+      "path": "docs/research/archive/agent-prompts-f/prompt-f3-claude-platform.md",
+      "sha256": "0a1850987b65db6ff26d20add7e922e00225e71de965c1b9a514f39a610cf9a3",
+      "bytes": 2370
+    },
+    {
+      "path": "docs/research/archive/agent-prompts-f/prompt-f4-synthesis.md",
+      "sha256": "0370ba7356d668ab807196c70a9414d3a7bd5f0e14526c2562ac1fedbbee3a13",
+      "bytes": 2032
+    },
+    {
+      "path": "docs/research/archive/worker-output/a2/a2-openaec-patterns.md",
+      "sha256": "2073fa4c65f496c0d4652fa3ed609671064dd80f421d3af9c87704f38bbe3ad9",
+      "bytes": 11049
+    },
+    {
+      "path": "docs/research/archive/worker-output/a2/a2-version-additions.md",
+      "sha256": "1919efe37deca9aa1007121738ff57784987607c2161fdc18587cfb86a989d12",
+      "bytes": 16096
+    },
+    {
+      "path": "docs/research/archive/worker-output/a2/result.md",
+      "sha256": "c91f592a161435fc760a55390696228f80fa5f9bd9f5ca0c40ba48b114313d1a",
+      "bytes": 2607
+    },
+    {
+      "path": "docs/research/archive/worker-output/a3/a3-bsdd-integration.md",
+      "sha256": "c781dafddc1f318aecee8ab4671d8de9a1791d845e5cc5a0147f5cd2a0258844",
+      "bytes": 22019
+    },
+    {
+      "path": "docs/research/archive/worker-output/a3/a3-crossrefs.md",
+      "sha256": "c8268332a24d8fb90c6dff57749231d183402a0906dacff6b54d18040ec57e4c",
+      "bytes": 20318
+    },
+    {
+      "path": "docs/research/archive/worker-output/a3/a3-openaec-patterns.md",
+      "sha256": "f19720efc217fefd001afad03f2bcb1078ade87c9e16e425fb0f44627db74c42",
+      "bytes": 17313
+    },
+    {
+      "path": "docs/research/archive/worker-output/a3/result.md",
+      "sha256": "798eb0d9b591a048c2879e4f373dbc4a64bf181cfd106ce30b86bd340af4b1b1",
+      "bytes": 4753
+    },
+    {
+      "path": "docs/research/fragments/ecosystem-claude-platform.md",
+      "sha256": "03d6e9af3bf328c36a0d9af385948d47028ac16c1ba69cf02877e3039e3e51a3",
+      "bytes": 20149
+    },
+    {
+      "path": "docs/research/fragments/ecosystem-openaec-code.md",
+      "sha256": "967706567adcb9d6d64d107626dd0a12b8b3dccd72e102744a59f0272e412063",
+      "bytes": 21266
+    },
+    {
+      "path": "docs/research/fragments/ecosystem-openaec-ifc.md",
+      "sha256": "1c64a67591bd478743c8bdea29634532c500f9db153509968a630cc4643314e4",
+      "bytes": 26984
+    },
+    {
+      "path": "docs/research/fragments/ifcos-api-categories.md",
+      "sha256": "a4110e70e5bd8ea75f6943c6dc12c2d8cf8f489aea2050943c353d080d30fa47",
+      "bytes": 42682
+    },
+    {
+      "path": "docs/research/fragments/ifcos-core-operations.md",
+      "sha256": "942a4ac84ee7dbd3a6c3be22efa9cac9fe2db2b96501b595b3c781a8208f81b9",
+      "bytes": 31753
+    },
+    {
+      "path": "docs/research/fragments/ifcos-errors-performance.md",
+      "sha256": "fffe56baf1b7a125f41f40393eae4e7dcf242191e2966d6b420dfbdf1992a51e",
+      "bytes": 37930
+    },
+    {
+      "path": "docs/research/fragments/ifcos-schema-versions.md",
+      "sha256": "98f98ee441832ab60548f703b2caef66cda124d3c23e6da1b9f7e79c5f1ec0a9",
+      "bytes": 35618
+    },
+    {
+      "path": "docs/research/fragments/oa-improvements-report.md",
+      "sha256": "d16c824613db7153953f3194f7b6c8f8d7d4945270d625aadc8de82f87b1dec0",
+      "bytes": 10895
+    },
+    {
+      "path": "docs/research/fragments/sverchok-core-architecture.md",
+      "sha256": "45c77c841f1e5d3b93fc8ddee0ea65edf5e9ddbf9db2a7bfe3af56c36850dc27",
+      "bytes": 39667
+    },
+    {
+      "path": "docs/research/fragments/sverchok-coverage-gap-analysis.md",
+      "sha256": "b06da689742e7fcc205a05e8b2ed9a26e63a633a1c1a76783c25802990ec0bdc",
+      "bytes": 20718
+    },
+    {
+      "path": "docs/research/fragments/sverchok-extensions-ifcsverchok.md",
+      "sha256": "7113613e638a98120fe01d670e23a046ad12d946006856076e692702f1b0c05e",
+      "bytes": 39565
+    },
+    {
+      "path": "docs/research/fragments/sverchok-python-integration.md",
+      "sha256": "478f9f1ba90e4624b78c8af6735d415d999dc19893013ee45217feefcd96915e",
+      "bytes": 36812
+    },
+    {
+      "path": "docs/research/fragments/sverchok-validation-report.md",
+      "sha256": "a40a02c328262fcd92ec8bbf7da9612359810ec302645db304ec7eb8e9d0c65c",
+      "bytes": 11595
+    },
+    {
+      "path": "docs/research/fragments/tmp-verification-report.md",
+      "sha256": "95260730417c3e381a19b9ea40eb0f469f55196b1f739c17f78b7418758c91a3",
+      "bytes": 5290
+    },
+    {
+      "path": "docs/research/research-blender-mcp.md",
+      "sha256": "1fd77812b1641c744d890736daee80e4917cbea3ebb274394c9ed3e580b2abe4",
+      "bytes": 21459
+    },
+    {
+      "path": "docs/research/research-claude-md-and-mcp.md",
+      "sha256": "c7cc515006eca6ad61a9b8c7a31108d33f5eb13d43ae4326dab0e1a964a1bcc9",
+      "bytes": 24170
+    },
+    {
+      "path": "docs/research/scope-analysis.md",
+      "sha256": "1168dabd320f94b8f4a3c77e23c75a3ec3981aa1e19479e175cf8fbfe724c57d",
+      "bytes": 24080
+    },
+    {
+      "path": "docs/research/supplementary-blender-gaps.md",
+      "sha256": "afbd62c52ec87586fcfad730f3a4006066788658599105897d0941eea5b4bebf",
+      "bytes": 76001
+    },
+    {
+      "path": "docs/research/supplementary-bonsai-gaps.md",
+      "sha256": "22a4eb2637c12bc6caa4d1313228c640589c424eb5834fbe603aacdbeef45e61",
+      "bytes": 64362
+    },
+    {
+      "path": "docs/research/supplementary-ifcos-gaps.md",
+      "sha256": "8f5bdfa5431de038996758ffd6bdba7b54fd15f47b306b748f8cc46b3a5308c2",
+      "bytes": 61956
+    },
+    {
+      "path": "docs/research/topic-research/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/research/topic-research/ifcos-core-operations.md",
+      "sha256": "295efb3f5028d49b176c03dff79573e96a88bccda4857cd4ae2baf8197a8a920",
+      "bytes": 49112
+    },
+    {
+      "path": "docs/research/topic-research/ifcos-errors-performance-research.md",
+      "sha256": "92e7a123b74b94a969c4fa73c37643d657b770e5e53c9d737636905d2943095d",
+      "bytes": 50973
+    },
+    {
+      "path": "docs/research/topic-research/ifcos-schema-version-comparison.md",
+      "sha256": "5401c53b6e0d424f5f5a317705807faac273cef9b26bb290c7f234d575801dc8",
+      "bytes": 53652
+    },
+    {
+      "path": "docs/research/vooronderzoek-blender.md",
+      "sha256": "6ecb35727fe8023298735aa19855d58be8aa2a650b97533ad23130ce494474a3",
+      "bytes": 74764
+    },
+    {
+      "path": "docs/research/vooronderzoek-bonsai.md",
+      "sha256": "9839a6e1a209e4e52712477265408773685cbef896f666b508b7bf0b54aa1b89",
+      "bytes": 54908
+    },
+    {
+      "path": "docs/research/vooronderzoek-ecosystem-sources.md",
+      "sha256": "a9187d2de60970b66831ef463938584114d3366721c258bd1a0b95679b1d1009",
+      "bytes": 76185
+    },
+    {
+      "path": "docs/research/vooronderzoek-ifcopenshell.md",
+      "sha256": "2622dd89f717ee50067eebcf02c8dcaa83ced0734cbd1305ddf89d9a97ef9e87",
+      "bytes": 90080
+    },
+    {
+      "path": "docs/research/vooronderzoek-sverchok.md",
+      "sha256": "9dc8398ffce68009812f05e33c65beaacba93d3e30aea3d4e661d0fe47546639",
+      "bytes": 77840
+    },
+    {
+      "path": "docs/social-preview-banner.html",
+      "sha256": "7eda6037fa7e986d2b98a5708dc97e683ad9db64c6fbc3cff216490a633ad1cd",
+      "bytes": 7523
+    },
+    {
+      "path": "docs/validation/validation-phase6-content.md",
+      "sha256": "25db2d61f1306473254dbda5e0393b25d9262f6c005989d52b372f20b40ac447",
+      "bytes": 6710
+    },
+    {
+      "path": "docs/validation/validation-phase6-structure.md",
+      "sha256": "0a1213f482eeca6eb5b04f12c5a8077b359a3534ec9303cb1ebe33daf012179c",
+      "bytes": 6847
+    },
+    {
+      "path": "docs/workflow/skill-package-workflow.md",
+      "sha256": "31afd0537128e42a2cb1252e91e4d237b03f9f56f96d964d6cd49348ba3be686",
+      "bytes": 19077
+    },
+    {
+      "path": "hero-banner.html",
+      "sha256": "37b75c5e48a0a4206fef26b5556bb70a32b2b9727b07b81d84c091c34fa5ca12",
+      "bytes": 6722
+    },
+    {
+      "path": "package.json",
+      "sha256": "90f172e795f72e69b0a40b8c4fd5e6f07fdd09c37d777e218d6ee4a7b3ddc6f9",
+      "bytes": 8064
+    },
+    {
+      "path": "skills/CLAUDE.md",
+      "sha256": "1367d1bc507e3f3edb705d9f772a91f1c5611ee7baad870a3f64629f04f9171d",
+      "bytes": 5984
+    },
+    {
+      "path": "skills/aec-cross-tech/agents/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/aec-cross-tech/agents/aec-agents-workflow-orchestrator/SKILL.md",
+      "sha256": "c9a35e5939456d1966ac82f0d1edc131338c912ac2367aa1d87d076400cf7aad",
+      "bytes": 16608
+    },
+    {
+      "path": "skills/aec-cross-tech/agents/aec-agents-workflow-orchestrator/references/anti-patterns.md",
+      "sha256": "541f90202e36ada86266de71e3e93e8309ab42ed580972c0c256412098ccff94",
+      "bytes": 14175
+    },
+    {
+      "path": "skills/aec-cross-tech/agents/aec-agents-workflow-orchestrator/references/examples.md",
+      "sha256": "e76bcb3965eedc434db657d686ca1071e5f50ca39b19c3457c9013c841e653ee",
+      "bytes": 21021
+    },
+    {
+      "path": "skills/aec-cross-tech/agents/aec-agents-workflow-orchestrator/references/methods.md",
+      "sha256": "101a4f3e4fde789097c1fa240395275b5623b2bbc236c74db58ae91d8afb3fb1",
+      "bytes": 10806
+    },
+    {
+      "path": "skills/aec-cross-tech/core/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/aec-cross-tech/core/aec-core-bim-workflows/SKILL.md",
+      "sha256": "2952277d8eef2c625a754df2de180ec5e5441739cebba7b87326d1308b8c4152",
+      "bytes": 20609
+    },
+    {
+      "path": "skills/aec-cross-tech/core/aec-core-bim-workflows/references/anti-patterns.md",
+      "sha256": "3e5d604f4f45514d395da1a16ace77674f827e69cf732546486a794c8ad68eea",
+      "bytes": 15520
+    },
+    {
+      "path": "skills/aec-cross-tech/core/aec-core-bim-workflows/references/examples.md",
+      "sha256": "fd443d505cbe9dd23570f51fdfe0d40716bb5557f061153f5bb3b2b8169f090f",
+      "bytes": 22143
+    },
+    {
+      "path": "skills/aec-cross-tech/core/aec-core-bim-workflows/references/methods.md",
+      "sha256": "fae39422e3e901e792d8bc4a14f37c2c3cc59975a252a21f62c74872e7f00b56",
+      "bytes": 14491
+    },
+    {
+      "path": "skills/blender/agents/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-code-validator/SKILL.md",
+      "sha256": "f4aded45322b49bf38f905f77ffb862ac22d2c2477c8984bf89e9e5cba2049a0",
+      "bytes": 14890
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-code-validator/references/anti-patterns.md",
+      "sha256": "bae9ceac2096469a44e84f8e59e9164359ac7ff32b382bbd1f82966ac4f8d788",
+      "bytes": 14329
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-code-validator/references/examples.md",
+      "sha256": "69786093301b2723e6b424b8cf7a17bd412715482ba85bc45edac8f5df2b8e52",
+      "bytes": 15817
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-code-validator/references/methods.md",
+      "sha256": "0a59a70a0b2e9e3a53c684ba6c44bc7c7cca6b0a9b905fc402b13aab86b956f1",
+      "bytes": 11763
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-version-migrator/SKILL.md",
+      "sha256": "1fee6eabb52d4f7d1f8645c243815c2be9c8b1fc7264b938cd95f0e89d007086",
+      "bytes": 14985
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-version-migrator/references/anti-patterns.md",
+      "sha256": "4d36b63b7babb9124993b821928215604efd904269b8f9b865a6aad0138cab73",
+      "bytes": 9484
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-version-migrator/references/examples.md",
+      "sha256": "ebd47bbe1d1c8bafcd1228edd2d464a7e761fb9542cea441b64e3c7297e3b8ab",
+      "bytes": 14544
+    },
+    {
+      "path": "skills/blender/agents/blender-agents-version-migrator/references/methods.md",
+      "sha256": "1029d422e290e39b0cd8d255e048353a5143e74684a7b20ea63f971cef7e9688",
+      "bytes": 12471
+    },
+    {
+      "path": "skills/blender/core/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/blender/core/blender-core-api/SKILL.md",
+      "sha256": "378ca451abe8caf261c4a0d95efe5e86d5cda043eda4d63916707b4636de3957",
+      "bytes": 8749
+    },
+    {
+      "path": "skills/blender/core/blender-core-api/references/anti-patterns.md",
+      "sha256": "7ac15fbf4347e70ca54a41de8049fa48130af696792990b0f75ea45f9b8998df",
+      "bytes": 15830
+    },
+    {
+      "path": "skills/blender/core/blender-core-api/references/examples.md",
+      "sha256": "122b38ed69cd96868501d3c805df53791076a85788b7a26963da0b695d239d35",
+      "bytes": 9671
+    },
+    {
+      "path": "skills/blender/core/blender-core-api/references/methods.md",
+      "sha256": "ba42c70104b8096fe87fb25a4691235d1df0c34854d42955e2e953aab966416f",
+      "bytes": 14490
+    },
+    {
+      "path": "skills/blender/core/blender-core-gpu/SKILL.md",
+      "sha256": "cf957d4d5c242499b33d5fa7e5c06a1bf315bed08b3fff91299cee2935038f2e",
+      "bytes": 13320
+    },
+    {
+      "path": "skills/blender/core/blender-core-gpu/references/anti-patterns.md",
+      "sha256": "2999084b86fab68b4d4887d88228efa6f57e69a538f0328d848c0ea44f989b4b",
+      "bytes": 11834
+    },
+    {
+      "path": "skills/blender/core/blender-core-gpu/references/examples.md",
+      "sha256": "41fc44fdc7bf0f4030c6ef4e1d8c96524c63f5f8f0ae34aad52a88eaa5c10a83",
+      "bytes": 15843
+    },
+    {
+      "path": "skills/blender/core/blender-core-gpu/references/methods.md",
+      "sha256": "fc6d9ffe26d1d880cc5ce066605aca0cdf4db9e6f8f9ddac1ff0d551a739a342",
+      "bytes": 12679
+    },
+    {
+      "path": "skills/blender/core/blender-core-runtime/SKILL.md",
+      "sha256": "e24c99efbf76294c8c423c554da91187dc70841750a2fe7a28e964796b19b330",
+      "bytes": 12087
+    },
+    {
+      "path": "skills/blender/core/blender-core-runtime/references/anti-patterns.md",
+      "sha256": "615f54938010dc2e5745df0bf553f858f11e7f7f3238676fc72b48ed4393be64",
+      "bytes": 15174
+    },
+    {
+      "path": "skills/blender/core/blender-core-runtime/references/examples.md",
+      "sha256": "2b71214c7e6a28c4b4baea7611dc5c3c9cb503153e6c1f10804a5d857d40267d",
+      "bytes": 16605
+    },
+    {
+      "path": "skills/blender/core/blender-core-runtime/references/methods.md",
+      "sha256": "3e4f0da4fc69c7a17ac8f63adaae82b76e75e473c9a372df76acf9b73ec587f8",
+      "bytes": 14549
+    },
+    {
+      "path": "skills/blender/core/blender-core-versions/SKILL.md",
+      "sha256": "cdceb0409f99aea684445b2df3c9f5f70c7f32175a7e61b68931853965dfa4d1",
+      "bytes": 14025
+    },
+    {
+      "path": "skills/blender/core/blender-core-versions/references/anti-patterns.md",
+      "sha256": "eac7b6eb413f92c5cd314cfe6cb2dc83f14dcaaf3271a2939a84df708cb5382a",
+      "bytes": 10291
+    },
+    {
+      "path": "skills/blender/core/blender-core-versions/references/examples.md",
+      "sha256": "73a70ea43e682f5a410fa17d06bbe7bc6a75c92679d7748d97d20a78a1f77b50",
+      "bytes": 17632
+    },
+    {
+      "path": "skills/blender/core/blender-core-versions/references/methods.md",
+      "sha256": "d5aadcb1771f4b2bcc6cea948c9ea474bf152d96c791413729def81c7d44479b",
+      "bytes": 4789
+    },
+    {
+      "path": "skills/blender/errors/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-context/SKILL.md",
+      "sha256": "10e01ade9355c0d1f4ce30f6a1103a563268d056bb4359d56bd8b669ac6b166e",
+      "bytes": 13973
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-context/references/anti-patterns.md",
+      "sha256": "c34834adaef7d1e4ebd091a41eba62ed4a2616e898a65a91f949422709a41fe1",
+      "bytes": 10398
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-context/references/examples.md",
+      "sha256": "5cefa5b23742191f1d50998038855f4c8c47b1816c5754ffd996fed5d8d341b2",
+      "bytes": 9801
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-context/references/methods.md",
+      "sha256": "f1b000df5fe025f94d887adfe94312e5faede883add620f1db2bad8e26a2ea3b",
+      "bytes": 7632
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-data/SKILL.md",
+      "sha256": "0f1caf82dfabc86f60e0e6263bf5f9af6cb9075f3b48809c169e20585afca452",
+      "bytes": 12954
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-data/references/anti-patterns.md",
+      "sha256": "55b9fa099d688b6ae50723bda50a7882b02eeae2b7141010a451eb1ba8f77891",
+      "bytes": 10017
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-data/references/examples.md",
+      "sha256": "b6e12c06cb0457f1913d9e6d9f2883cd78d4591835822d77660e53fc3eeb501a",
+      "bytes": 10575
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-data/references/methods.md",
+      "sha256": "e24cfce8faca7f5486148ad31189588f33ff8067efffdb7ccde25cd2be75eed0",
+      "bytes": 8591
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-version/SKILL.md",
+      "sha256": "6b4ec2e9bcf1d3eb92889692e41e7b33bedf2bfe49981f2547cb4a27cac8f241",
+      "bytes": 14544
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-version/references/anti-patterns.md",
+      "sha256": "86b165fab28f24069e2118486fb86f61a39c29e5e982ba66db2c5f439caa44bc",
+      "bytes": 14611
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-version/references/examples.md",
+      "sha256": "7e1efd78c515111b145c20beaf3477968e8998d1d98014b66590d651460b936c",
+      "bytes": 18653
+    },
+    {
+      "path": "skills/blender/errors/blender-errors-version/references/methods.md",
+      "sha256": "68309a16856dcdbb5e32dca31256b84720452d1b62f87f4f0113f375bc194916",
+      "bytes": 14364
+    },
+    {
+      "path": "skills/blender/impl/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-addons/SKILL.md",
+      "sha256": "cd81a37f25349722f7c13e8b0623a49562ee107f2fff2f4d2f8303d0aead9b29",
+      "bytes": 15734
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-addons/references/anti-patterns.md",
+      "sha256": "b70ffcd9f2c832bb75cc19f1ed13891b655f216ed2dddef29af9d4cdf72286cc",
+      "bytes": 9859
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-addons/references/examples.md",
+      "sha256": "e9385921db28fed88be9b88176ea7c0753b5f613dcd0f85f9c0b58c2babf48f6",
+      "bytes": 13477
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-addons/references/methods.md",
+      "sha256": "1e5339de6c4cb1a8e7e8f2979d826aba027f8aa44b686bec14ff373e5fd3116b",
+      "bytes": 9630
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-animation/SKILL.md",
+      "sha256": "c6b3aaae8ce42d0a2224c03cac4247e49fcf5ba9b7e37f40e33de591b22e9c6b",
+      "bytes": 17554
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-animation/references/anti-patterns.md",
+      "sha256": "e9b0af841ca5fd582b53da8d0361bb50b99d3f03b5fd918385d1f095b1e8568a",
+      "bytes": 11505
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-animation/references/examples.md",
+      "sha256": "66ebe2e8379301bc982927a5c46834584b04fb616ed3bf72f9005572ddabacca",
+      "bytes": 18157
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-animation/references/methods.md",
+      "sha256": "201962ebeae1c13159ae520a835dc5bfe493cba92a00d712d62d1e99b6eeaa7a",
+      "bytes": 10237
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-automation/SKILL.md",
+      "sha256": "d0c7e70c11306a8af1245e550564adf4eb0c114192381905c59cc59a0d03cf81",
+      "bytes": 11347
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-automation/references/anti-patterns.md",
+      "sha256": "b3c349cee2818958b0de1389b741d866a77de945c99eb0611129eea32a21ce5e",
+      "bytes": 9139
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-automation/references/examples.md",
+      "sha256": "cfd282746f469c4cacb25fedcea54f7143469b44e55887cc19122fc100b8c074",
+      "bytes": 23603
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-automation/references/methods.md",
+      "sha256": "7b25ee852299a6e259bc3d495bf976e9f473e564b259e2d034da0661b2464553",
+      "bytes": 18213
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-mesh/SKILL.md",
+      "sha256": "5e0ebf733da578e9e5d9da299a1d83c4182272ec3baf7d4bc281c20477b6f8c3",
+      "bytes": 13755
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-mesh/references/anti-patterns.md",
+      "sha256": "85777d5cfe18b95bb50f009fe72a43095b10992239ad38d7d3df14da25896990",
+      "bytes": 8901
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-mesh/references/examples.md",
+      "sha256": "6a5c30f8f1788403dfa4e1f8c1ac0ea6863ba661dad243e219eaba2bfbcc09d2",
+      "bytes": 21627
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-mesh/references/methods.md",
+      "sha256": "847916d2bd1b62d193571636700ec48518fa24a62a0f2683fe21ca4dd4ddeb88",
+      "bytes": 13971
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-nodes/SKILL.md",
+      "sha256": "ab69ba931f8ec80c64b818997f8a0831e96a8488c9038339b464121b927a2309",
+      "bytes": 15767
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-nodes/references/anti-patterns.md",
+      "sha256": "847a2aa26a5dab143d162fea8964ce8eaf501f5c76c0faeeefd36730755d0c63",
+      "bytes": 14333
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-nodes/references/examples.md",
+      "sha256": "a711976a1f4dad8fe14ac64f372b29778e71a0794924736de9fe9a67bed98f53",
+      "bytes": 25493
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-nodes/references/methods.md",
+      "sha256": "4f479a9900921bc9a945d249f2d1cfa01301d4c00ebcdb3f67e8b895ea4c05b1",
+      "bytes": 14865
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-operators/SKILL.md",
+      "sha256": "b30747104f3ddb66a36a264a39a94973983e66b76556a9f6a3ed6ca06c8106e4",
+      "bytes": 17623
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-operators/references/anti-patterns.md",
+      "sha256": "114af5f4f1d3ed3293545771c1051333393bf84455bd3615a29a2fdcaad67929",
+      "bytes": 12999
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-operators/references/examples.md",
+      "sha256": "9b35ec5e7b5dc88cd1135e2f3571b8e7e4a66323f3b708f9a91bd0078c1a9132",
+      "bytes": 17852
+    },
+    {
+      "path": "skills/blender/impl/blender-impl-operators/references/methods.md",
+      "sha256": "9bf2033b021d8b5f90019772ea53defab9408e5c8ebd200bcad871941f471527",
+      "bytes": 8518
+    },
+    {
+      "path": "skills/blender/syntax/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-addons/SKILL.md",
+      "sha256": "bb63532cae47a4b4fd384eddd916a1a0be2f7f9b9f94ea2ac31f012db201a9f1",
+      "bytes": 13727
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-addons/references/anti-patterns.md",
+      "sha256": "1908f53d3a89b12b99b6462abd0d6f7aae6178bd650ec5dc314d1b83b90bafb9",
+      "bytes": 8650
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-addons/references/examples.md",
+      "sha256": "98f315a764ca54f16770e67b8ebe38e01349c9a537e4503f83072c928ba64979",
+      "bytes": 15049
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-addons/references/methods.md",
+      "sha256": "ba708fbcc026b8ebd544f9c3867d7511d4dc64bceb6af6f469b1609bc8ddd79d",
+      "bytes": 8946
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-animation/SKILL.md",
+      "sha256": "99a558e85148afbf0002fa2e784938bb64fd27a814837c878a3a3119cbfbff15",
+      "bytes": 13378
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-animation/references/anti-patterns.md",
+      "sha256": "d39f855281395029f42ce74d1f9e9b372cc391bf2cd62cbe002ba3b2b43c45bc",
+      "bytes": 6742
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-animation/references/examples.md",
+      "sha256": "0b56bf0338a3ada47863d7fb0888cbf52c55299a2e14fb5d1897858f62900d2d",
+      "bytes": 16463
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-animation/references/methods.md",
+      "sha256": "8f963ab91460a01ffdb99a99e6ddea31dc821d88622de8ec23bf36ecbf4c2aa0",
+      "bytes": 21308
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-data/SKILL.md",
+      "sha256": "94285b3907e859f33b71161e77be0562c8c49612a644b346061ac8132ab18ce5",
+      "bytes": 15225
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-data/references/anti-patterns.md",
+      "sha256": "b737c5d415a478ab4b9eaab3a81da5c7637fdeb180659cf69bfc86a8ac591304",
+      "bytes": 11885
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-data/references/examples.md",
+      "sha256": "4634234e679a3fd312d1d300b4eb062d6376418efe05218cfd409539ac73de8d",
+      "bytes": 16219
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-data/references/methods.md",
+      "sha256": "a47acdd1d5ed56135e5f207ff9db7e43e84ae70e898a1ac4fc7f95d97add7cb4",
+      "bytes": 12364
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-materials/SKILL.md",
+      "sha256": "cf2d5d517c09976706592178bfefc48cd2fad242e7b278ab846928de49a0f9d2",
+      "bytes": 13104
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-materials/references/anti-patterns.md",
+      "sha256": "f93d130c640e383794fdf64b11dd64a79c5065efa545562fd27d0da81fe46675",
+      "bytes": 14203
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-materials/references/examples.md",
+      "sha256": "e246928fbefd849de96b8908bc0ce778883e784701fd9df417ecc643b57f09ed",
+      "bytes": 13544
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-materials/references/methods.md",
+      "sha256": "07abc64f8eb6b4d37355f4b3cb33c2a7332966a2d53772f1aa6362cdcf84a28a",
+      "bytes": 13435
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-mesh/SKILL.md",
+      "sha256": "1c4602c2b6bc97f86ff151a7d3e8facab3c6b234a2fa648943b33bcf1474a549",
+      "bytes": 14066
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-mesh/references/anti-patterns.md",
+      "sha256": "21d158d735c2a298d66db271e2260d75320817534abbe4f8c315b4080c28e04a",
+      "bytes": 12048
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-mesh/references/examples.md",
+      "sha256": "cb518e9c88aba092b08684688b0f1d4cbcfcfb9d767303b047de96bf39ab96ae",
+      "bytes": 14336
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-mesh/references/methods.md",
+      "sha256": "1220ce07ae157ce689bab81506eea4ca8ee67afac601e429b69e852816ef4928",
+      "bytes": 17149
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-modifiers/SKILL.md",
+      "sha256": "c9a6a516651650096e521ac7f5c55297a30783e610bb4ee0e0cbc8f92322ae32",
+      "bytes": 12148
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-modifiers/references/anti-patterns.md",
+      "sha256": "9178e17c0e789a088909117316943cb9a62408f7bde1ec9266d5023a005f078f",
+      "bytes": 7570
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-modifiers/references/examples.md",
+      "sha256": "f116e1a36485fba22f37b7f4d688a28ccab0901c21ccf4cb7b4534864ab78310",
+      "bytes": 12468
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-modifiers/references/methods.md",
+      "sha256": "a38c3e064632a1be657fc13b2fa59c6341b4fd5db2c076db08a340357d3f389c",
+      "bytes": 13542
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-nodes/SKILL.md",
+      "sha256": "a0a2b9679dc148be969c571cd71407537ce38b93b845c75811018f48290b1259",
+      "bytes": 13433
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-nodes/references/anti-patterns.md",
+      "sha256": "dceec359107e4b1fe6d2a8c576a63ac5e7a0a93f4f1101a40f6e9d8906e83fe3",
+      "bytes": 13823
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-nodes/references/examples.md",
+      "sha256": "ef9d6ebc96a3b23b49280f405e4ab8fb198681359601194d8cc69ba478a3c78d",
+      "bytes": 16835
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-nodes/references/methods.md",
+      "sha256": "627f99d6a3728b9b8763755347a89c75fe6613f2bfc75107c9ed045cc1fe140d",
+      "bytes": 13249
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-operators/SKILL.md",
+      "sha256": "588c2e93a75b53562ca031f98ea42895a8cdae451c6789959691ee21cc1c0443",
+      "bytes": 14463
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-operators/references/anti-patterns.md",
+      "sha256": "2307e6cce410713d74c47cd89e763716f1462afec70bd1cd031afc94c7d01b53",
+      "bytes": 15076
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-operators/references/examples.md",
+      "sha256": "d9ae6900bc47164a062e3ed2719ab7b2da3a318e4dd61aa3fb2fb40f1b55faf4",
+      "bytes": 14245
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-operators/references/methods.md",
+      "sha256": "89cbad02b945c3b4229e4128a8356b52ad682b41f4713d3d1e79e1938dc97dc6",
+      "bytes": 12661
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-panels/SKILL.md",
+      "sha256": "53ae197ae8c983e375a09b44f33ea4ed57c530467d02af3ea675ffe5d10619a9",
+      "bytes": 15305
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-panels/references/anti-patterns.md",
+      "sha256": "04c2d7ad3ec9d3d11ad45f3aada079805ea9302c7ab7a579744bbd8f947e8fdb",
+      "bytes": 16766
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-panels/references/examples.md",
+      "sha256": "ae1cd3cd93cb515caa10accab11a374c778032153d3cf16d89b0a02471190c40",
+      "bytes": 20368
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-panels/references/methods.md",
+      "sha256": "d33c3a8aa3306962af4bde17ff1b041113d4ec8ea720689221a1b107f3ef3cc7",
+      "bytes": 17071
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-properties/SKILL.md",
+      "sha256": "fbb05d780424e8ad2b00d00ed74576c28aa1d3d3539922149a3b246ae97f7c18",
+      "bytes": 14339
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-properties/references/anti-patterns.md",
+      "sha256": "8c831982547d345cae0eaf51436a1944400bd209c9d560bea11802f4bb2381ac",
+      "bytes": 12949
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-properties/references/examples.md",
+      "sha256": "8c9c80ad46929077e90881be140886e8ae261da6da063d1a03e688b52dbf3973",
+      "bytes": 20755
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-properties/references/methods.md",
+      "sha256": "ed461c23cf5b4cfe88a373da7dcb51e71446b928e2e0a5de5273d885791c934a",
+      "bytes": 15013
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-rendering/SKILL.md",
+      "sha256": "25ff2b3c26bdc8d05e76a822d9f82023e47799aac18716304a854626b3307b03",
+      "bytes": 10491
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-rendering/references/anti-patterns.md",
+      "sha256": "a4f963752cefae5d42c106a363b21d6cc8cd376173d36a431ce32ba01e70b180",
+      "bytes": 8884
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-rendering/references/examples.md",
+      "sha256": "1a63f867bcb028c75d263a4abde15fba7cd65d2ff8dcd4420fbab1efd6240f25",
+      "bytes": 10016
+    },
+    {
+      "path": "skills/blender/syntax/blender-syntax-rendering/references/methods.md",
+      "sha256": "d831ee2b00ae24a95bf2763b869d3c0f9082b3de0a7c95a06a1ba1690f81d672",
+      "bytes": 10596
+    },
+    {
+      "path": "skills/bonsai/agents/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/bonsai/agents/bonsai-agents-ifc-validator/SKILL.md",
+      "sha256": "c4855ef9c4ff50a1c21e9a81693d4630f28dc246330ac2d608d260a54db11284",
+      "bytes": 17879
+    },
+    {
+      "path": "skills/bonsai/agents/bonsai-agents-ifc-validator/references/anti-patterns.md",
+      "sha256": "5a2e39d0623ec6193aa2508df0722b0266c4acca7f39df770f89226b260e1b17",
+      "bytes": 12781
+    },
+    {
+      "path": "skills/bonsai/agents/bonsai-agents-ifc-validator/references/examples.md",
+      "sha256": "1e913ac958a7bf75fef715ff2264df3c00d1d3b9e1f5200e9979c8ca44cc4451",
+      "bytes": 19249
+    },
+    {
+      "path": "skills/bonsai/agents/bonsai-agents-ifc-validator/references/methods.md",
+      "sha256": "a0ee942bcf27a4604a30d3a3740243c18e7aa262ff670d07073157500fe58a0f",
+      "bytes": 10852
+    },
+    {
+      "path": "skills/bonsai/core/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/bonsai/core/bonsai-core-architecture/SKILL.md",
+      "sha256": "cc06d91e6c75a1b5b341b557fff91efe5b5f9132f55a038e653f151ce3915c6c",
+      "bytes": 14905
+    },
+    {
+      "path": "skills/bonsai/core/bonsai-core-architecture/references/anti-patterns.md",
+      "sha256": "19d57e98031a457f3096bd70c22e562f353a28de0a23f966edf18c733536a262",
+      "bytes": 14188
+    },
+    {
+      "path": "skills/bonsai/core/bonsai-core-architecture/references/examples.md",
+      "sha256": "50f8fae78550501b0dd3de4efbf0857ed27ca0a1bca5401fd773acbf1999f4e1",
+      "bytes": 13894
+    },
+    {
+      "path": "skills/bonsai/core/bonsai-core-architecture/references/methods.md",
+      "sha256": "366bc694f6a2e64bab66ea01523ddc947e27858d926a5241f54b8b59a887077a",
+      "bytes": 11077
+    },
+    {
+      "path": "skills/bonsai/errors/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/bonsai/errors/bonsai-errors-common/SKILL.md",
+      "sha256": "ca63fd77b7c210134c4db1e9ae6731b8573793a64e80b927fd8068b9be3643da",
+      "bytes": 17545
+    },
+    {
+      "path": "skills/bonsai/errors/bonsai-errors-common/references/anti-patterns.md",
+      "sha256": "518b7b102d7d4c9432a98bc01947e85fadb504397625e4d9af4f45c1293187ff",
+      "bytes": 14345
+    },
+    {
+      "path": "skills/bonsai/errors/bonsai-errors-common/references/examples.md",
+      "sha256": "78c0257b67917ad6627d6cf3a985560f2f25e0327637c84cfeafda5c1f72d376",
+      "bytes": 14538
+    },
+    {
+      "path": "skills/bonsai/errors/bonsai-errors-common/references/methods.md",
+      "sha256": "af2bbda47f474d2413b812a6e288dce09765fa33ff5f18d35a146ab2f4b6a34c",
+      "bytes": 9439
+    },
+    {
+      "path": "skills/bonsai/impl/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-bcf/SKILL.md",
+      "sha256": "0803ad5a20286f19179b84444727efb9809be4fdcff2cfd02260dc1fc59930ad",
+      "bytes": 16394
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-bcf/references/anti-patterns.md",
+      "sha256": "cd2d6f71b2a22ec7fdd88a89c1488ddeac3649467b5f693e3732bf6ae3d2b9ae",
+      "bytes": 9882
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-bcf/references/examples.md",
+      "sha256": "be150a5ba3e897aec455180cc88aed6bb7cfe73f86c0aedcd2d7f3597e571f4d",
+      "bytes": 12759
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-bcf/references/methods.md",
+      "sha256": "b84c0b24633324f556d0a3410a05084ae35a3f4c8243cad981abc1e4c7c4ae38",
+      "bytes": 14762
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-clash/SKILL.md",
+      "sha256": "2ecb7ef11e2ca6078ee76c7e049d068bce8139f29494873ec21e713126ac7514",
+      "bytes": 14186
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-clash/references/anti-patterns.md",
+      "sha256": "9146d75719b2799b81c2a4db3ec3ebb9304cce11ebd45c365fe3ff7dface531f",
+      "bytes": 11476
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-clash/references/examples.md",
+      "sha256": "d216d90d652144f1f616da2158d7e7e041f1d111a67de222d0917fdd6ed47271",
+      "bytes": 10544
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-clash/references/methods.md",
+      "sha256": "eb7f691264a815c7b2189bed57e40245006d66361325782e5e4c9b8fce7a454b",
+      "bytes": 14984
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-classification/SKILL.md",
+      "sha256": "5e0767b6e8dbb3f87fa0f97d43555c740816049406376120254f2608994dd0ab",
+      "bytes": 13208
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-classification/references/anti-patterns.md",
+      "sha256": "383d06ae2868935f5076c1625459852a0890f29beaf38e207d8da5cb61df1492",
+      "bytes": 10436
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-classification/references/examples.md",
+      "sha256": "1b188a50bf6578db90e26c61a6869ed8c2fd66139a23548945b8d114e8039784",
+      "bytes": 12017
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-classification/references/methods.md",
+      "sha256": "96cedec97569eab113df9db366127c6d3d1b782abeca0b5dec80853bc72e546d",
+      "bytes": 12848
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-drawing/SKILL.md",
+      "sha256": "ed2009fbf93d8f9a129b2f1ec56d53060618b09aeac038da8abbe9b5a2bfbc68",
+      "bytes": 12332
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-drawing/references/anti-patterns.md",
+      "sha256": "eed991cf2e034fa475b81582af033f07326e15d4b2eec9edebd782dcafb0f035",
+      "bytes": 8044
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-drawing/references/examples.md",
+      "sha256": "815f724f4d067429e461796beb3d81a30db016c78f30d4ad335bbae452248a7a",
+      "bytes": 7094
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-drawing/references/methods.md",
+      "sha256": "bd61f5a0be187dbf81089f04107138efbc060b4ca469f12b0d7fdf1ebccbc363",
+      "bytes": 10839
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-modeling/SKILL.md",
+      "sha256": "eeab51f75030389d0615e90e760af6d2cb3e9288c40f8216af9f10f4f9224a6a",
+      "bytes": 15100
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-modeling/references/anti-patterns.md",
+      "sha256": "788e00821d4f7789504a095b05428aaaa4cb6c87d68a7fc6dff9948948f2df4b",
+      "bytes": 10387
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-modeling/references/examples.md",
+      "sha256": "e2b264c7bb33967dcd30c5f4b8848a1cd1a863f01b8eebb28e5abea65649fa61",
+      "bytes": 19969
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-modeling/references/methods.md",
+      "sha256": "26579a7019813532857f7f5a8d7fc10485a4723c96af54ec3a3c8b01b9a0d7b3",
+      "bytes": 15533
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-project/SKILL.md",
+      "sha256": "fc3891fc82b837adda73384346fa5a8402ccabeadcbc06ce5352f3f2e980e042",
+      "bytes": 16095
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-project/references/anti-patterns.md",
+      "sha256": "57898d888265725484cde7a11d4dce17b139cd6f003ebe6df44230508df518cc",
+      "bytes": 11637
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-project/references/examples.md",
+      "sha256": "5d8ff8938593439558f9f915b14e9be816790f629bcddcaec447693f1af5a819",
+      "bytes": 15305
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-project/references/methods.md",
+      "sha256": "554ad5d1bb57f11fe5d047e4559d73cf23dae6930884e4ef1f275511126f378f",
+      "bytes": 18331
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-qto/SKILL.md",
+      "sha256": "c099d73cd251ab2b2fd245b82630bf12efb61113e387f0ddf86c2f3204918e64",
+      "bytes": 12145
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-qto/references/anti-patterns.md",
+      "sha256": "74b7c48722ce0cac2fb928a8a87f6e152e521db3d0acc748c4fd5d9585bb38aa",
+      "bytes": 8767
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-qto/references/examples.md",
+      "sha256": "6e52dadc24ace485c2b2be2b70e8340d7cb071848dcf3bdbf1a25b5e903106df",
+      "bytes": 8209
+    },
+    {
+      "path": "skills/bonsai/impl/bonsai-impl-qto/references/methods.md",
+      "sha256": "fb8192ae379ae2a0409c6c17d2789a77dd37afc63c3b3b0bd87d153fb48fdb39",
+      "bytes": 11658
+    },
+    {
+      "path": "skills/bonsai/syntax/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-elements/SKILL.md",
+      "sha256": "8e6de3603f4f0061abb7ecb2fa6868a56632820f477d756fff3cba6b88c82206",
+      "bytes": 17053
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-elements/references/anti-patterns.md",
+      "sha256": "1976879877bc20ca950f8ff2760b8dc34200527bc269140fcc946564452bbdee",
+      "bytes": 10593
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-elements/references/examples.md",
+      "sha256": "93aaa3f536a8d0bcf0d29cf955b170ced14af50093b34c878e6d244c8ac63bf1",
+      "bytes": 13118
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-elements/references/methods.md",
+      "sha256": "c199996138cfdd7946080e22fc52246979c0bf6d5caa99537a60d6bc1a070513",
+      "bytes": 10577
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-geometry/SKILL.md",
+      "sha256": "a1ba16951da18f56e0eb1d317ab176453d42726dc6cf653da827c2dc7c08e47b",
+      "bytes": 13980
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-geometry/references/anti-patterns.md",
+      "sha256": "88974306b6c8272069f7c83fc63483d796b20f66fec771e8b853a57ec225fc26",
+      "bytes": 10156
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-geometry/references/examples.md",
+      "sha256": "d5758e91cd448b51c1fcccbab189d2d8326ce1a3af7ec108b7f9ece72b261f8d",
+      "bytes": 16865
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-geometry/references/methods.md",
+      "sha256": "265d9d0d61c206f2d1ec87b99660bd5efd16e3e3add0ad6849e7bd375018bd1e",
+      "bytes": 20191
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-properties/SKILL.md",
+      "sha256": "d5742157407c5d9f76479a1af27ffcb4ee48301b6983cec1b1773f7f29d75f19",
+      "bytes": 14203
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-properties/references/anti-patterns.md",
+      "sha256": "a960895710ca2b55461d8603b46a98d10baa1380ca25dea614f5003206c53141",
+      "bytes": 11146
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-properties/references/examples.md",
+      "sha256": "afe2a76d0e59125160f40dd0f9435639d02ecd56c89d12e5f2caa7c1fe0dce39",
+      "bytes": 15633
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-properties/references/methods.md",
+      "sha256": "9ceaf3fd8daa9f37923ac1ccf23d45c8c0ca72d4607880d754d666e8933704b2",
+      "bytes": 16980
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-spatial/SKILL.md",
+      "sha256": "d0788b40b19854eff5e41ac9d7620e006d9702e38df70fced6a8862ec66194b0",
+      "bytes": 14544
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-spatial/references/anti-patterns.md",
+      "sha256": "3c2f3e2677535524f108d33899d90f1d62d7d9d754d1874418e751bda976ce6b",
+      "bytes": 10161
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-spatial/references/examples.md",
+      "sha256": "55babf7176bdd917c6c54335d98ff1b41da8b98831c28ab8fdf67f5f874969b0",
+      "bytes": 13638
+    },
+    {
+      "path": "skills/bonsai/syntax/bonsai-syntax-spatial/references/methods.md",
+      "sha256": "03842096feaaf8d7bd2255649cf1cc98eb233b7fb5361bfb404dc1d225a72fe8",
+      "bytes": 17258
+    },
+    {
+      "path": "skills/ifcopenshell/agents/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/ifcopenshell/agents/ifcos-agents-code-validator/SKILL.md",
+      "sha256": "861de6677a5fb256ee8020103c8887a66c0293c8f0ef953a2e6c0064b14c3be8",
+      "bytes": 15935
+    },
+    {
+      "path": "skills/ifcopenshell/agents/ifcos-agents-code-validator/references/anti-patterns.md",
+      "sha256": "1f5418db23e454e1252d403ff2f5cd01f34ac253c0eb9b8f5647c85ab4b942f5",
+      "bytes": 16503
+    },
+    {
+      "path": "skills/ifcopenshell/agents/ifcos-agents-code-validator/references/examples.md",
+      "sha256": "12707295a1176c2feaf8ad7df493a2a872e7c4f3ff22504b1a21a57bee54b8e6",
+      "bytes": 15683
+    },
+    {
+      "path": "skills/ifcopenshell/agents/ifcos-agents-code-validator/references/methods.md",
+      "sha256": "010204b8272dbf150d6e978cee31a50aebcd36d0ce277a728f514ae7da926bb3",
+      "bytes": 15875
+    },
+    {
+      "path": "skills/ifcopenshell/core/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-concepts/SKILL.md",
+      "sha256": "4ad72e57c629dc3b6aaa799a58c0b37b056727bf3f2695661e0fa4bb6146dcf9",
+      "bytes": 15102
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-concepts/references/anti-patterns.md",
+      "sha256": "a4280de7467381cbf665b0562b5d7a925132823995c35fdee33a7f0ad3d9a628",
+      "bytes": 11883
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-concepts/references/examples.md",
+      "sha256": "7ee7713d53776a10724c1e901549c6fe7c63a1e2b3195fd504e1a6afdc110dd0",
+      "bytes": 14354
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-concepts/references/methods.md",
+      "sha256": "ca0068628da0b87ffe41e15a971b16f0bf4a207bfda41777bf3d93ee8654cec5",
+      "bytes": 12540
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-runtime/SKILL.md",
+      "sha256": "4521759d32fcb17b612f436784d793de91a1773a725da4b562c351aa813d52ff",
+      "bytes": 12748
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-runtime/references/anti-patterns.md",
+      "sha256": "473aab1884f2ea85554931c116b46375378e2bbef59771868fd280afa206048d",
+      "bytes": 10032
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-runtime/references/examples.md",
+      "sha256": "3a58a0514335538824d99091b400ce63bdeea738a76cea4d8dbb06fc62f44cd0",
+      "bytes": 8362
+    },
+    {
+      "path": "skills/ifcopenshell/core/ifcos-core-runtime/references/methods.md",
+      "sha256": "67753cb8e7ed694763f17220e2ee089f3655d596d40f5b7329d23d34f2c0d8f4",
+      "bytes": 8229
+    },
+    {
+      "path": "skills/ifcopenshell/errors/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-patterns/SKILL.md",
+      "sha256": "3380620e6fa9eb1e640acc47d3edaea693865d996ae4603eb86eb9a1f7b14599",
+      "bytes": 16763
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-patterns/references/anti-patterns.md",
+      "sha256": "bd53918c51e4744defd3c9a601845e47f500e383ecb58648e8d15b2714fb6d87",
+      "bytes": 13686
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-patterns/references/examples.md",
+      "sha256": "64f90cc62c589e80c816b3bcc1936dc73a5786104028f84d34bb33d038784bf0",
+      "bytes": 14609
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-patterns/references/methods.md",
+      "sha256": "dbf6f1657c63438ee566dc71e87678727d4ba11dd8c4b3dc2e292019223b229e",
+      "bytes": 7791
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-performance/SKILL.md",
+      "sha256": "08c4d8dfac47ce164f7973a8b11459bd1264c738c18e5f28178d836a076db7ba",
+      "bytes": 13908
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-performance/references/anti-patterns.md",
+      "sha256": "16d7eeb69c1538a7e1f63e92339aafcbfc52f4ced55a47a427f2b6e90ce46090",
+      "bytes": 14763
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-performance/references/examples.md",
+      "sha256": "d88edb179d4ddf780fc2d92b750bb0972e9928514141ce24f8cbcb011804624c",
+      "bytes": 14135
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-performance/references/methods.md",
+      "sha256": "4cfb6ae5b556b4ac4fa6942e86e8cc4da135c31dcc21f7807545bbd9deda0bd8",
+      "bytes": 9586
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-schema/SKILL.md",
+      "sha256": "852ee8bed3fa3b88ae7d7b4919cab11bae82ab1d22dfb91b97f845e0133198a7",
+      "bytes": 15137
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-schema/references/anti-patterns.md",
+      "sha256": "cd61f136cecd27486e44a5a4a2fde0670557556b24d691e5db55ec47b6a0f6b0",
+      "bytes": 10999
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-schema/references/examples.md",
+      "sha256": "9c0f8c830645ed931195b690da5fc8f8e8b4aaef6405110db8100fb68a5d2026",
+      "bytes": 11672
+    },
+    {
+      "path": "skills/ifcopenshell/errors/ifcos-errors-schema/references/methods.md",
+      "sha256": "3120e5b8e3b60e9672614657dc18f6c6264ad11ff6b1ce09db8e9e6d07cd0340",
+      "bytes": 8590
+    },
+    {
+      "path": "skills/ifcopenshell/impl/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-cost/SKILL.md",
+      "sha256": "53b5c1a61238e70fe4494a42c1c142be29b7ea4565873e4efb3410fd5f66a64e",
+      "bytes": 16870
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-cost/references/anti-patterns.md",
+      "sha256": "a328fb6061f6d3ff93e4688809bef9c6c2dbfec8015d1716fbbf1d13ca7f2341",
+      "bytes": 10503
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-cost/references/examples.md",
+      "sha256": "625f0e12a8921564682fb021dc0d4e588e6cc73513f5a4f332ac86b51a2b1ca3",
+      "bytes": 16667
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-cost/references/methods.md",
+      "sha256": "d0fd0a4fdf55aed8916e44aeab53d3903e7d7e27c24f66b94419ce9bae29a24b",
+      "bytes": 8748
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-creation/SKILL.md",
+      "sha256": "cd5a6dec944569b9d975218a59c3bc93f6659c3ed6a1525cf26ec84ef524ec01",
+      "bytes": 19763
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-creation/references/anti-patterns.md",
+      "sha256": "72e9f9c1d584c3e52cfbd93cb69afdf9f844e64db0a953eca0f5a5bd588940c7",
+      "bytes": 9983
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-creation/references/examples.md",
+      "sha256": "438f4ed63011b7f9c6e197058a3496196a518711be58cb719891cbac2e362bc9",
+      "bytes": 16758
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-creation/references/methods.md",
+      "sha256": "321d1922365bec81679e3cd1b73740db65c821d1c3b55b9b84421783bfb914ce",
+      "bytes": 18657
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-geometry/SKILL.md",
+      "sha256": "fc35509f995775642ac6bbdf879e87185ad20db2411112b1d9e9dacff6378318",
+      "bytes": 13281
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-geometry/references/anti-patterns.md",
+      "sha256": "176a5b5fd2830f4bba2c49b371dac16b8bab1e2e8c6966d8deb6f35838052735",
+      "bytes": 5872
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-geometry/references/examples.md",
+      "sha256": "e6a00789582a4eaef31f9af57e4131f1430e685fee3a68e3f9bc392fab539218",
+      "bytes": 5702
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-geometry/references/methods.md",
+      "sha256": "3d0708f3fcf6ea125a0e731b9405f8c5f334c9738e3d389148549bf9bb2854f7",
+      "bytes": 18373
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-materials/SKILL.md",
+      "sha256": "7b4532d02ec66960f8454c62278fe16d7be901a79f3acb72575478c424f36165",
+      "bytes": 14827
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-materials/references/anti-patterns.md",
+      "sha256": "c380797e51c7d1a1bea825d7cbb1e6f5ca4c34505602b505016a87e686a77b3d",
+      "bytes": 12951
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-materials/references/examples.md",
+      "sha256": "944b26aa00ffd958b6289f990c17c1eb0a72b0964d38f24fab517a07c6ee11a6",
+      "bytes": 24882
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-materials/references/methods.md",
+      "sha256": "5334baf8a5f76767c8559b8a5eedf8ffca7fbd167c15151721299f6a73588048",
+      "bytes": 17469
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-mep/SKILL.md",
+      "sha256": "e7c7c84641bdc4d489d712cbb49c98acf4b6aa847c42bf7e3fea63d9d07cd8de",
+      "bytes": 19593
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-mep/references/anti-patterns.md",
+      "sha256": "eb32b3919cba9176ccbf28e2b738d5bad9520932c2268ea6f741a763aa22843d",
+      "bytes": 12107
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-mep/references/examples.md",
+      "sha256": "b5f7948c1bc78cc83ce6309d566ea2a68484034fcaef8c2dc000b2dc26f63163",
+      "bytes": 18978
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-mep/references/methods.md",
+      "sha256": "b30c6692b93353f8bad371110576d0041e59afff287f13b7eac64be623dea8cc",
+      "bytes": 9886
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-profiles/SKILL.md",
+      "sha256": "2fc418899057e60a2006721d24ffc9da04708542ecc104fad5eb5f326b82d21f",
+      "bytes": 14896
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-profiles/references/anti-patterns.md",
+      "sha256": "4eeb46f0c2c2355f0dc6c478d5aa2b42568d3aecaafa1ce6c27159701cef4a06",
+      "bytes": 15323
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-profiles/references/examples.md",
+      "sha256": "b82036699e9db83faba9942d37fee5dd9cfb9b78278f6a3b30da430f1607c051",
+      "bytes": 21562
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-profiles/references/methods.md",
+      "sha256": "32ff43f574354fa521cfb51aec824adeb050b8b71181ea04b1857df5e7784c2d",
+      "bytes": 14215
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-relationships/SKILL.md",
+      "sha256": "cbc150d2e3390ff9aa89dde561156515db45d6b3b6a53f23199233001258b987",
+      "bytes": 14910
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-relationships/references/anti-patterns.md",
+      "sha256": "651b134af761cb2889e4e5224ccc8f7d50107e64dcc9c860f15b8f83351b22b5",
+      "bytes": 9613
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-relationships/references/examples.md",
+      "sha256": "bd98b2cf33e333090cc4dc6d41a3e669b0cc5a4da10231125f5c3e9912d9950d",
+      "bytes": 12257
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-relationships/references/methods.md",
+      "sha256": "7a6c14b340da9f7f971d2e9cb6cb0e52d19c6b95418f8e18d2330cd6ef4bce74",
+      "bytes": 17323
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-sequence/SKILL.md",
+      "sha256": "8da63452994bae9fb60cbbf54a8ea4715043f240d29cde6eedc21e5a786fa48b",
+      "bytes": 16666
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-sequence/references/anti-patterns.md",
+      "sha256": "6cb9db3b3ac04ad3af43d279266a3845930c1608eee5e1d12ae05d65e4a4983e",
+      "bytes": 12136
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-sequence/references/examples.md",
+      "sha256": "0198ff7ef9ca77c509e9d7d402766804852f4e8cf8721826d6e46ae46f4c66c9",
+      "bytes": 18783
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-sequence/references/methods.md",
+      "sha256": "3583d16a92b0799d07734204f52547beef38b432b99f41e6ec96d62ca18e48de",
+      "bytes": 13523
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-validation/SKILL.md",
+      "sha256": "47e3e1e1c504d271e6392fd41465b31b2dd620ee6a0483c141af0109f893ccc3",
+      "bytes": 15750
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-validation/references/anti-patterns.md",
+      "sha256": "165e5d67812aac461edd0d642ac0b6b3a01fa8abb73d374298da88c4e36b979d",
+      "bytes": 11140
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-validation/references/examples.md",
+      "sha256": "7e062e5f80c522715109d3fcc6cfc63894117fc5f9344cd028d56e8c839ddad5",
+      "bytes": 19640
+    },
+    {
+      "path": "skills/ifcopenshell/impl/ifcos-impl-validation/references/methods.md",
+      "sha256": "7247275965ef4968e6fd70a118f8895d82a87d87c774a816ea6dbc93b1cb0a92",
+      "bytes": 13051
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-api/SKILL.md",
+      "sha256": "e1f600c6f62d316dc3bfbf55baf64acd76fce5373cd308b7af230eb3ca1f5c9e",
+      "bytes": 17647
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-api/references/anti-patterns.md",
+      "sha256": "ef0f1e743fa090b49a66d1c8dd9b5e45bee09a97b51952a17d69fd6d174428db",
+      "bytes": 14242
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-api/references/examples.md",
+      "sha256": "6672a104a6fdac8a1be01a975369dc79863429d6790bd779648dc157b166a7f8",
+      "bytes": 22978
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-api/references/methods.md",
+      "sha256": "59b8f9b8aad59b5c18081688bcaede3156779bfa01378c84b8f68e074f5dab50",
+      "bytes": 28001
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-elements/SKILL.md",
+      "sha256": "1c75584becd93b700f0e4b9170bd3077b3028c165a952dc32cff7afdcb3ef4c7",
+      "bytes": 12250
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-elements/references/anti-patterns.md",
+      "sha256": "ee36c475ea6fe01348c47100eaf92b40553f58f675b41b82a338edb939ab1947",
+      "bytes": 9903
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-elements/references/examples.md",
+      "sha256": "d9306a014c71cf2c27ef151874858209acec5da404df28609d0168f70093f6b6",
+      "bytes": 12148
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-elements/references/methods.md",
+      "sha256": "6a391df3fde1ec045eec20d6a1ecc9dcb12eb77d68d0dfea49cc42b1ec1f3b9a",
+      "bytes": 11191
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-fileio/SKILL.md",
+      "sha256": "ce56ffedf6b5b80101dfc47b9ebb4768bfbd1b24ac8d364bd7d64d8a430a6801",
+      "bytes": 9567
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-fileio/references/anti-patterns.md",
+      "sha256": "ba539134f1065e7aa5032257d760ea7b3501009c59a1054a1a63d94addae992a",
+      "bytes": 10034
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-fileio/references/examples.md",
+      "sha256": "ddbcfe9f7f8ab53ec8ab2f2d6bb2970d7ad5840ca18a9a6081ac1fcfec730788",
+      "bytes": 9895
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-fileio/references/methods.md",
+      "sha256": "b05143ed3e53a03a5872495e4879dc2a650bbf2564d75f38d448e3cd624b9699",
+      "bytes": 8660
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-util/SKILL.md",
+      "sha256": "43015cef8f967403918c04cbc266531214f214a34e3d10453e7f850188cc46c5",
+      "bytes": 16588
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-util/references/anti-patterns.md",
+      "sha256": "67872176952ff2c2f468471104a72fbc97626194ebf0db0c2adc2c2fa1f5d26d",
+      "bytes": 14762
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-util/references/examples.md",
+      "sha256": "ac43e919443b1b111448917f128e2ec5683aa89fce2d3625b76016c6806790b4",
+      "bytes": 19559
+    },
+    {
+      "path": "skills/ifcopenshell/syntax/ifcos-syntax-util/references/methods.md",
+      "sha256": "1336f7991cc4756adc94e673e1c63763df65b06d282cfc4258a438807c0c9def",
+      "bytes": 17538
+    },
+    {
+      "path": "skills/sverchok/agents/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/sverchok/agents/sverchok-agents-code-validator/SKILL.md",
+      "sha256": "801212b5c17b7bbb5d259c7d04ae6c77f81deec7a88e42a5bb2959166ca77581",
+      "bytes": 16026
+    },
+    {
+      "path": "skills/sverchok/agents/sverchok-agents-code-validator/references/anti-patterns.md",
+      "sha256": "a137572a234495edec6a2084b1b6ec27b0a5ec1118c982179e7ddd6a4bc1f681",
+      "bytes": 9287
+    },
+    {
+      "path": "skills/sverchok/agents/sverchok-agents-code-validator/references/examples.md",
+      "sha256": "12a718b69d0f587a0e18bcd6a82ee81d5c380073b04c1147de12f9def256d966",
+      "bytes": 8826
+    },
+    {
+      "path": "skills/sverchok/agents/sverchok-agents-code-validator/references/methods.md",
+      "sha256": "2c0111fe2e38bcd8559eba587d8a3bcfb9b81c5e4b5d39cb6fa32f464fb92f7e",
+      "bytes": 8163
+    },
+    {
+      "path": "skills/sverchok/core/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/sverchok/core/sverchok-core-concepts/SKILL.md",
+      "sha256": "36fea27f8b601540663b2be07129cd8f6e47fda351a2d30ceb4fac59585c2335",
+      "bytes": 13108
+    },
+    {
+      "path": "skills/sverchok/core/sverchok-core-concepts/references/anti-patterns.md",
+      "sha256": "bbcfd0c0bd4e2c319cd08f168e2fdd14273b2c1e08577b92a80ec65f1d58a296",
+      "bytes": 12336
+    },
+    {
+      "path": "skills/sverchok/core/sverchok-core-concepts/references/examples.md",
+      "sha256": "630da72c31a4cc4f0d476d37c074c7c74a16a93e606894c5f7a5c319967298ac",
+      "bytes": 11012
+    },
+    {
+      "path": "skills/sverchok/core/sverchok-core-concepts/references/methods.md",
+      "sha256": "c776f8b6a44943f989e1dc38a9b9ce60cf1f987a21269adc183cd11f71319a2a",
+      "bytes": 12085
+    },
+    {
+      "path": "skills/sverchok/errors/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/sverchok/errors/sverchok-errors-common/SKILL.md",
+      "sha256": "c6d88885dbffb6b3b2eb08904e127b362464be95c4faa5d4c2e547743989de02",
+      "bytes": 14097
+    },
+    {
+      "path": "skills/sverchok/errors/sverchok-errors-common/references/anti-patterns.md",
+      "sha256": "aa8d12395c7707486ae1e820de2a2a471323908e63ee6479c6677504fd5f1593",
+      "bytes": 11007
+    },
+    {
+      "path": "skills/sverchok/errors/sverchok-errors-common/references/examples.md",
+      "sha256": "fefb645093e34748d3b4e931e36208a03d12348e84052439ebe97a0fc716bd02",
+      "bytes": 9092
+    },
+    {
+      "path": "skills/sverchok/errors/sverchok-errors-common/references/methods.md",
+      "sha256": "dba1420f4b14bf56a80070b9f22e45d37d82eab17ab8282d56d4b8d00471b89a",
+      "bytes": 6898
+    },
+    {
+      "path": "skills/sverchok/impl/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-custom-nodes/SKILL.md",
+      "sha256": "7234b954eb8b09bb2f8d38cbf7b742528101dc7429e05541d2c9a4804ebcf00b",
+      "bytes": 16302
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-custom-nodes/references/anti-patterns.md",
+      "sha256": "8aac843ca57f9adfe36230056db193d77dcf8879ff27fcbaacca0492b8d5f86e",
+      "bytes": 9462
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-custom-nodes/references/examples.md",
+      "sha256": "9699d9480c06bb280c97dd8708fb8ea5c8c985d98133c52439ea8c5fe31a00f7",
+      "bytes": 14457
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-custom-nodes/references/methods.md",
+      "sha256": "1d108af979de790dd918676a0896498d7d153b3789f331ef5f55d1c1259f80b0",
+      "bytes": 9507
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-extensions/SKILL.md",
+      "sha256": "0d62491d232b9daa9250637c74ce3fca25d9d687e6fb61ed0344c433f5b4b99e",
+      "bytes": 19156
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-extensions/references/anti-patterns.md",
+      "sha256": "fb3ec0c227f6aeee850cb18e7ae8764ef093cf96d099de266c18dd399b5816f2",
+      "bytes": 12959
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-extensions/references/examples.md",
+      "sha256": "501424e8b76b440ba0d329cbbfd4b3e8a2db1bc3c1cebd69dc5bb7ee556ff151",
+      "bytes": 14858
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-extensions/references/methods.md",
+      "sha256": "9b3f45c1ab7ef60e004826220076b9476f9ad2deab39efe4f342e68ae96955b0",
+      "bytes": 10384
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-ifcsverchok/SKILL.md",
+      "sha256": "567ba5173d7242243119f8d5019417ef74ae96102d2b552f2986d38534254f32",
+      "bytes": 17310
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-ifcsverchok/references/anti-patterns.md",
+      "sha256": "3de29598f93981406696908e4694033e6505b957b6037dec294ee55b3a61a937",
+      "bytes": 9531
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-ifcsverchok/references/examples.md",
+      "sha256": "e9c29688e0a99df17d68850795f7a73b894480cc7f10e04040ad2a333aaf8bca",
+      "bytes": 12440
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-ifcsverchok/references/methods.md",
+      "sha256": "73a7ad78a8d05c4b2d46cdd2c1f1d00fadbb68da3a42140782ca31a2adfea988",
+      "bytes": 12793
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-parametric/SKILL.md",
+      "sha256": "54cb651fca6c486624a14fddd42451e79f288840e695876eaa7dbf6b5f1f4cf0",
+      "bytes": 15957
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-parametric/references/anti-patterns.md",
+      "sha256": "86402fe14d0230b2436166e8513c5af8baca9445ce888032a42eb4df1f33e5cc",
+      "bytes": 11433
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-parametric/references/examples.md",
+      "sha256": "64c83143f5c14432b535b57be6e2695f8b24d6b6b821e62a8607f15e42b6ed14",
+      "bytes": 14595
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-parametric/references/methods.md",
+      "sha256": "06239b03729e5c5624a1c1e124a977ad7dbd5e39d8ffd42b81fa33c1d6840865",
+      "bytes": 8552
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-topologic/SKILL.md",
+      "sha256": "73f0598a25d7ccdec78623f4c313de414fe579dc76130c543f0e0b04a6b88024",
+      "bytes": 13454
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-topologic/references/anti-patterns.md",
+      "sha256": "f8cd2a4d51c265e648478bccdae0e9b56bf8b08f5a56ad20680c586f6e36fad6",
+      "bytes": 16367
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-topologic/references/examples.md",
+      "sha256": "adb67b228bccfe2c873270c712426521260db9d73648d4063512d91f3f25ddaf",
+      "bytes": 15592
+    },
+    {
+      "path": "skills/sverchok/impl/sverchok-impl-topologic/references/methods.md",
+      "sha256": "6c1c38a82d4b6348212b7005b101b90d06ccf8800308acc625e21880edbef69e",
+      "bytes": 25156
+    },
+    {
+      "path": "skills/sverchok/syntax/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-api/SKILL.md",
+      "sha256": "5c62efec9ee2d05487bc03993be7542ed44cf853de685cab0992bcf28dc56c7c",
+      "bytes": 13109
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-api/references/anti-patterns.md",
+      "sha256": "9ec916f21e8b5d6d99287aba8c5f3784af7684a7ef417afb9d3a418ef31a821e",
+      "bytes": 9900
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-api/references/examples.md",
+      "sha256": "014d0706f6498339eddd34dd21f85b4185d8aa2319fdc25843e30a297572ea10",
+      "bytes": 11904
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-api/references/methods.md",
+      "sha256": "469223ef3aa9dbfb2d2f9264184000e4196eb695b0b0c9aac9ed9437e1311d3a",
+      "bytes": 11076
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-data/SKILL.md",
+      "sha256": "3c64074276ec183bdd7477797a3d4c26e3628143400ab70d8fae2719d79342bf",
+      "bytes": 15918
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-data/references/anti-patterns.md",
+      "sha256": "e70ec7acbfb908030fe7399a500a5507fd6ae44459263b074d912ed64787117a",
+      "bytes": 15357
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-data/references/examples.md",
+      "sha256": "fea0dbeaf6f750eff3afbb8ee8ac7c8408edc24bd8c6fde40ea30194cb9e8d30",
+      "bytes": 19973
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-data/references/methods.md",
+      "sha256": "099773366fd87ec511aaa9d955e3c4bc4a09cb9db6701f0ef87c08f377051517",
+      "bytes": 31493
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-scripting/SKILL.md",
+      "sha256": "43bf255622741c809f51ca50f51ef2087fec57f9427a0669074774f6daa3d786",
+      "bytes": 13605
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-scripting/references/anti-patterns.md",
+      "sha256": "9b1b0c22f795a733f3f6ee4e274999a228b4bfbeba493d0d570aa52c3fdc02f8",
+      "bytes": 7854
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-scripting/references/examples.md",
+      "sha256": "13ca6f2ca5eefe6ade4f874f7175ee84046e898317114b5b5d53c87b979c701b",
+      "bytes": 7286
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-scripting/references/methods.md",
+      "sha256": "db5182e325bf9ad0d1cf3e8bd79a259fb474879dc293fd6d27749ba35b8feee0",
+      "bytes": 8416
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-sockets/SKILL.md",
+      "sha256": "8b974d9a6d4335a80950e330553459ab3f7d5b3e9904929289a248b6f7807deb",
+      "bytes": 15614
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-sockets/references/anti-patterns.md",
+      "sha256": "aff382ba46b5e7be9b9d6615d981a871ace921cf3c525339196ec10472de1079",
+      "bytes": 10444
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-sockets/references/examples.md",
+      "sha256": "9d248e904e778a2705aa702605e082993cb1dd696fb8fd2cf0b7d89e20ee08fc",
+      "bytes": 10596
+    },
+    {
+      "path": "skills/sverchok/syntax/sverchok-syntax-sockets/references/methods.md",
+      "sha256": "0162b2a4f649dd9836a259dd4818d26ff9df6aa660986f249ee96d6c12137bf0",
+      "bytes": 14455
+    }
+  ],
+  "omitted": [
+    {
+      "path": "Screenshot_uitwerking1.png",
+      "bytes": 698611,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "Screenshot_uitwerking2.png",
+      "bytes": 731017,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/social-preview.png",
+      "bytes": 72470,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

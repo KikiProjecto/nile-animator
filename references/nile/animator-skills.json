@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "scope": "Relevant installed local skills; not an exhaustive internet catalog",
-  "distinct_sources": 399,
-  "named_entries": 406,
+  "distinct_sources": 428,
+  "named_entries": 435,
   "skills": [
     {
       "slug": "9router",
@@ -375,6 +375,146 @@
       "access": "Instructions available; check runtime and licensing per task"
     },
     {
+      "slug": "blender-addon-development",
+      "category": "3D, characters, cameras and engines",
+      "description": "Write Blender 5.3 add-ons as extensions - blender_manifest.toml, operators/panels/menus/property groups/preferences, bpy.props rules after 5.0, undo/redo, modal and timer patterns, gpu drawing (no bgl), bundling Python wheels, CLI validate/build/install, testing headless, extensions platform publishing. Use when creating or fixing a Blender add-on, tool, or UI.",
+      "workspace_path": ".agents/skills/blender-addon-development/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-addon-development/SKILL.md",
+      "alias_of": null,
+      "sha256": "a403767c213489b6c0c37b1e94acd44e3f26c006da33dfc966d26bbb644a7388",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-animation",
+      "category": "3D, characters, cameras and engines",
+      "description": "Animation in Blender 5.3 - slotted/layered actions and the channelbag API, Python keyframing, F-curves, game loops with pop/hitch checks, NLA clips, pose library, mocap/BVH/Mixamo retargeting with auto bone maps, baking control rigs to export skeletons, root motion, per-clip export. Use for any keyframe, action, NLA, mocap, or animation-export task.",
+      "workspace_path": ".agents/skills/blender-animation/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-animation/SKILL.md",
+      "alias_of": null,
+      "sha256": "f2ec65cdf89f36dbf4066223a68e29990d031f1f9bc3a99ec72f14b51c0861d5",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-asset-qa",
+      "category": "3D, characters, cameras and engines",
+      "description": "Mandatory review gate for any mesh or asset created or edited in Blender. Detects z-fighting, floating/detached parts, inverted or inconsistent normals, non-manifold/open geometry, degenerate faces, duplicate verts, n-gons, unapplied scale, UV problems, bad skin weights, material/texture errors, and renders multi-angle review sheets. Use before calling any modeling, export or delivery task done.",
+      "workspace_path": ".agents/skills/blender-asset-qa/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-asset-qa/SKILL.md",
+      "alias_of": null,
+      "sha256": "968e4435eeba040f0952cc335c8e9e7182e1d7008aa4295f202ddb836fa49ec9",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-character-rigging",
+      "category": "3D, characters, cameras and engines",
+      "description": "Character rigging in Blender 5.3 - Rigify metarig fit/generate, bone naming/roll/collections, DEF/MCH/control layers, IK/FK, robust skinning (heat + proxy fallback), weight-painting rules, correctives, engine game skeletons (Unity, Unreal, Roblox R15), rig validation and deformation stress tests. Use for armature, skinning or weights tasks.",
+      "workspace_path": ".agents/skills/blender-character-rigging/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-character-rigging/SKILL.md",
+      "alias_of": null,
+      "sha256": "c10ccac932b023af9c3252e2a46b0bb9c8bb2cd706ecfcad0ae3ac8eba0a1a3d",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-clothing",
+      "category": "3D, characters, cameras and engines",
+      "description": "Game clothing in Blender 5.3 - garments from body regions (ease offset, thickness), skin-weight transfer, hiding covered body faces, cloth-sim draping for folds, body-morph shape keys on garments, layered clothing, pose-aware poke-through checks, sim-to-game-mesh cleanup. Use for shirts, pants, armor, outfits, layered or swappable clothing.",
+      "workspace_path": ".agents/skills/blender-clothing/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-clothing/SKILL.md",
+      "alias_of": null,
+      "sha256": "90d6d9704addb022b3f002eeec74c737ecf76d077c84a86b20d5d87ba411c85f",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-core",
+      "category": "3D, characters, cameras and engines",
+      "description": "Foundation for any Blender 5.2+ task an agent drives - running bpy via MCP (live) or headless CLI, context overrides, locale-safe node lookup, enum discovery, 5.x API changes, verification. Use first for any Blender, bpy, .blend or 3D-asset request; routes to the specialized blender-* skills.",
+      "workspace_path": ".agents/skills/blender-core/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-core/SKILL.md",
+      "alias_of": null,
+      "sha256": "4711d36bc680e36ece22e19f2c55b3bd34592fa3ea417e50f649412618581f00",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-environment-kits",
+      "category": "3D, characters, cameras and engines",
+      "description": "Game environments in Blender 5.3 - terrain from noise or heightmaps (erosion, terraces, play areas, slope/height materials, 16-bit heightmaps + splat maps for UE/Unity), biome scatter by slope/height/mask with Poisson spacing, modular kit metrics and validation (grid, pivots, seams, texel density). Use for levels, landscapes, forests, modular buildings, dungeons.",
+      "workspace_path": ".agents/skills/blender-environment-kits/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-environment-kits/SKILL.md",
+      "alias_of": null,
+      "sha256": "11dbeb81d04722bee6413b796546da87761c7460299ab2fb8ae1027e35ec510a",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-export-pipelines",
+      "category": "3D, characters, cameras and engines",
+      "description": "Export from Blender 5.3 with verified presets - Roblox (FBX/glTF, cages, R15, SurfaceAppearance), Unity (FBX, Humanoid), Unreal (FBX skeletal, Nanite, UCX), Godot/web (GLB, meshopt/Draco, WebP), USD. Scale/axes, smoothing, tangents, leaf bones, clips, batch export, post-export verification. Use whenever an asset leaves Blender.",
+      "workspace_path": ".agents/skills/blender-export-pipelines/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-export-pipelines/SKILL.md",
+      "alias_of": null,
+      "sha256": "300f2f9d0632744ea73ce68eccd2fbdb485febef0d1743a773b34d2f13080c16",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-facial-shapekeys",
+      "category": "3D, characters, cameras and engines",
+      "description": "Facial rigs and shape keys in Blender 5.3 - ARKit 52 blendshapes, visemes for lip-sync, sculpting expressions, splitting symmetric shapes into Left/Right, mirroring, corrective and combination shapes, drivers and control rigs, bone+blendshape hybrids, export to engines (Unity, Unreal, Roblox dynamic heads, VRM/web). Use for faces, expressions, lip-sync, or any shape-key work.",
+      "workspace_path": ".agents/skills/blender-facial-shapekeys/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-facial-shapekeys/SKILL.md",
+      "alias_of": null,
+      "sha256": "8d86473487e06ddc97a745baa794573a2cc36319c28a426079fd328e0c35b7ea",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-game-optimization",
+      "category": "3D, characters, cameras and engines",
+      "description": "Optimize Blender assets for real-time engines - triangle/material/texture/bone budgets per platform (mobile, Roblox, web, VR, console, PC), LOD chains, decimation modes, mesh cleanup, draw-call reduction (material merging, atlases, trim sheets), instancing, vertex-split costs, collision proxies, texture memory. Use when an asset is too heavy, before export, or when targeting a platform budget.",
+      "workspace_path": ".agents/skills/blender-game-optimization/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-game-optimization/SKILL.md",
+      "alias_of": null,
+      "sha256": "15c900a72556e1a638c95ff78e03021601affa315d710bbdb55429247ffd9b96",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-geometry-nodes",
+      "category": "3D, characters, cameras and engines",
+      "description": "Geometry Nodes in Blender 5.3 - fields, domains, attributes, instancing, zones (simulation/repeat/for-each), closures/bundles, lists, SDF grids, node tools, baking, plus a JSON-to-node-tree builder and socket inspector. Use for scattering, procedural assets/environments, parametric tools and modifier inputs.",
+      "workspace_path": ".agents/skills/blender-geometry-nodes/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-geometry-nodes/SKILL.md",
+      "alias_of": null,
+      "sha256": "64cf885688c36a25ae00d8cf7bed2a0ae4c1641f46a16f5904856fbd67818b06",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-hair-grooming",
+      "category": "3D, characters, cameras and engines",
+      "description": "Hair and fur in Blender 5.3 - hair curves on a surface, guides + interpolated children with the bundled hair node assets (clump, curl, noise, droop), density masks, Principled Hair BSDF (melanin), Curves Sculpt combing, 5.2 node Hair Dynamics, game hair cards with a rendered strand atlas, Alembic/USD groom export. Use for hair, fur, beards, eyebrows, grass tufts.",
+      "workspace_path": ".agents/skills/blender-hair-grooming/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-hair-grooming/SKILL.md",
+      "alias_of": null,
+      "sha256": "4708ab11848b8f3a7fbf2ec887174d0db2a1756a2db718dee831c6e7236569a9",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-hardsurface-modeling",
+      "category": "3D, characters, cameras and engines",
+      "description": "Hard-surface and prop modeling in Blender 5.3 - blockout-to-detail flow, non-destructive modifier stacks (Mirror, Boolean Exact/Manifold, Bevel, Weighted Normal, Smooth by Angle), mid-poly vs subdivision vs high-to-low workflows, shading/custom normals, cylinder segment budgets, edge attributes from Python. Use for weapons, vehicles, props, architecture, mechanical parts.",
+      "workspace_path": ".agents/skills/blender-hardsurface-modeling/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-hardsurface-modeling/SKILL.md",
+      "alias_of": null,
+      "sha256": "558d18dc0641975d45f80f48c9371c2c0bef1f3c087a2da38cd2738a9659498f",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-lighting-lookdev",
+      "category": "3D, characters, cameras and engines",
+      "description": "Lighting, cameras and look-dev in Blender 5.3 - studio 3-point and product lighting, HDRI environments, sun/sky exteriors, interiors, light linking, physically based light units, camera focal lengths/composition/DOF, cyclorama backdrops, looping turntables for asset presentation. Use when presenting assets, setting up scenes for rendering, or judging materials under consistent light.",
+      "workspace_path": ".agents/skills/blender-lighting-lookdev/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-lighting-lookdev/SKILL.md",
+      "alias_of": null,
+      "sha256": "adce74e508559230cd078bf658374a66ed1faa8a975eccfa196ea6d5a59e1e54",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
       "slug": "blender-motion-state-inspection",
       "category": "3D, characters, cameras and engines",
       "description": "Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
@@ -382,6 +522,156 @@
       "resolved_path": "/home/kiki/.claude/skills/blender-motion-state-inspection/SKILL.md",
       "alias_of": null,
       "sha256": "85f6ad9b0a54de1e4f6ff93ae0d681da25ffcdfe1fc67b9e3261fe1b6da11ee5",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-pbr-materials",
+      "category": "3D, characters, cameras and engines",
+      "description": "Physically based materials in Blender 5.3 - metal/roughness rules, Principled BSDF inputs, color spaces (sRGB vs Non-Color), measured albedo/F0 values, texture-set auto-wiring, ORM channel packing, DirectX vs OpenGL normals, alpha modes, displacement, view transforms (AgX, Khronos PBR Neutral), engine-ready material rules. Use when creating, fixing, or exporting materials and textures.",
+      "workspace_path": ".agents/skills/blender-pbr-materials/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-pbr-materials/SKILL.md",
+      "alias_of": null,
+      "sha256": "6c02bc13dc33e71d816dc6b498bf38312ed7e17aa2bfcc57446a45efc7c1f318",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-pipeline-automation",
+      "category": "3D, characters, cameras and engines",
+      "description": "Automate Blender 5.3 at scale - headless CLI flags, batch convert/inventory/run-any-skill-script over folders of .blend/.fbx/.glb/.obj/.usd, sharding, bpy pip module, library linking, path management, render-farm and CI patterns. Use for batch jobs, format conversion, library maintenance and pipeline tooling.",
+      "workspace_path": ".agents/skills/blender-pipeline-automation/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-pipeline-automation/SKILL.md",
+      "alias_of": null,
+      "sha256": "1b59d80395ebb270347c64f3e148f873a782c2ff68c64e2239720517c15e8abb",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-rendering",
+      "category": "3D, characters, cameras and engines",
+      "description": "Render with Blender 5.3 Cycles/EEVEE/Workbench - quality presets, GPU setup, adaptive sampling, denoising, light paths, color management (AgX, Khronos PBR Neutral, ACES), PNG/EXR/MP4 output, passes, the 5.0 compositor API, CLI and multi-camera batch rendering. Use for any still, animation or turntable render.",
+      "workspace_path": ".agents/skills/blender-rendering/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-rendering/SKILL.md",
+      "alias_of": null,
+      "sha256": "0c1a3b2c9537868dda84d981f26060eeeb159d26769c6344f608641ac6fc1b6f",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-retopology-uv",
+      "category": "3D, characters, cameras and engines",
+      "description": "Retopology and UVs in Blender 5.3 - auto retopo (Quadriflow, Decimate, planar), deformation edge flow, seams, unwrap (Angle Based, Minimum Stretch, Smart), pixel-margin packing, texel density measure/set, lightmap UV2, UDIMs, mirrored UVs. Use to turn sculpts/scans/AI meshes into game meshes or prep UVs for texturing/baking.",
+      "workspace_path": ".agents/skills/blender-retopology-uv/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-retopology-uv/SKILL.md",
+      "alias_of": null,
+      "sha256": "54c4ff16de9873c819ff4ab60dee3b10a2e0bf2c29301a1b2ff1575b5abd7e06",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-scene-setup",
+      "category": "3D, characters, cameras and engines",
+      "description": "Set up and audit Blender scenes the way studios do - units and real-world scale, collection layout, naming conventions (SM_/SK_/T_/M_), origins, linking vs appending, library overrides, asset libraries and catalogs, collection exporters, orphan/path cleanup. Use when starting a project, organizing a .blend, or before handoff/export.",
+      "workspace_path": ".agents/skills/blender-scene-setup/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-scene-setup/SKILL.md",
+      "alias_of": null,
+      "sha256": "fbfc9b4fb42fd3434d4112700eeda86049908cd65e5f9d939f043e5358d69a25",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-sculpting",
+      "category": "3D, characters, cameras and engines",
+      "description": "Sculpting in Blender 5.3 - base-to-detail workflow, voxel remesh, dyntopo, multires, 5.x brush types, masks/face sets, symmetry, plus headless-safe procedural ops for agents (remesh, symmetrize, multires, inflate, noise detail, smooth) and the sculpt-to-game handoff. Use for organic models, characters, creatures, rocks and bake sources.",
+      "workspace_path": ".agents/skills/blender-sculpting/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-sculpting/SKILL.md",
+      "alias_of": null,
+      "sha256": "cc5fe10def24140f78a0911b5338c87c489cf38fe6c735385c64330705e1c738",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-simulation",
+      "category": "3D, characters, cameras and engines",
+      "description": "Physics in Blender 5.3 - rigid bodies (density mass, shapes, bake to keys), classic cloth presets and pinning, new node-based Cloth/Hair Dynamics (XPBD, Collider, effectors), Mantaflow fluids, hair curves, GN simulation zones, headless baking. Use for destruction, drapes, flags, falling objects, liquids, smoke, hair motion.",
+      "workspace_path": ".agents/skills/blender-simulation/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-simulation/SKILL.md",
+      "alias_of": null,
+      "sha256": "b4c80843a7bbc5e6e31266837f16cab973ed7d4cab45d204d8a7dedb9114f5ce",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-stylized-npr",
+      "category": "3D, characters, cameras and engines",
+      "description": "Stylized / NPR looks in Blender 5.3 - toon and cel shading (bands, shadow tint, rim, hard specular), anime faces with custom normals, inverted-hull outlines with smoothed outline normals for game engines, Line Art and Freestyle lines, Grease Pencil drawing, unlit export. Use for anime, cartoon, comic, cel-shaded or outlined styles.",
+      "workspace_path": ".agents/skills/blender-stylized-npr/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-stylized-npr/SKILL.md",
+      "alias_of": null,
+      "sha256": "78042e1fbfc1e095767e6c84657668c6e051014ab544d595e12016451e8746dd",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-texture-baking",
+      "category": "3D, characters, cameras and engines",
+      "description": "Bake texture maps in Blender 5.3 Cycles - high-to-low normal maps with cage/extrusion, AO, curvature, ID, thickness, base color/roughness/metallic from procedurals, ORM packing, OpenGL vs DirectX, margins, GPU baking, fixing skewing/waviness/seams. Use when transferring sculpt or high-poly detail to game meshes or converting procedural materials to textures.",
+      "workspace_path": ".agents/skills/blender-texture-baking/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-texture-baking/SKILL.md",
+      "alias_of": null,
+      "sha256": "bf94f8054b6a9483214d2ceb3e160e44d2593b51154c553defa190272431ccb4",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-texturing",
+      "category": "3D, characters, cameras and engines",
+      "description": "Texture authoring in Blender 5.3 - smart-material layers (edge wear, cavity grime, dust, rust, roughness breakup) from curvature/AO masks, z-fight-safe decal and sticker placement, trim sheets, tiling + vertex-color blends, texture painting, baking the look to game texture sets. Use when a material needs wear, dirt, a decal, trims or hand painting, not just wiring.",
+      "workspace_path": ".agents/skills/blender-texturing/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-texturing/SKILL.md",
+      "alias_of": null,
+      "sha256": "d1df25354626165849dbaa8905715192318f6044bcdb82381aa4355d602e655d",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-time-of-day",
+      "category": "3D, characters, cameras and engines",
+      "description": "Time of day and atmosphere in Blender 5.3 - measured sky + sun for dawn, morning, noon, golden hour, sunset, blue hour, overcast, night/moonlight with stars and city glow, exposure balance, height fog from visibility, god rays, Cycles vs EEVEE volumes, compositor grade, stylized moods (cyberpunk neon, horror, underwater, desert). Use for any day/night, sunset, foggy or mood lighting scene.",
+      "workspace_path": ".agents/skills/blender-time-of-day/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-time-of-day/SKILL.md",
+      "alias_of": null,
+      "sha256": "f85d1ca60f764cdab11845679fda5cb22190ea1353bf09a03256fb8b8ca6d7f9",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-video-editing",
+      "category": "3D, characters, cameras and engines",
+      "description": "Video in Blender 5.3 - Video Sequencer edits from Python (clips, image sequences, crossfades, titles, music fades, proxies, color management, H.264/AAC output) and motion tracking (feature detection, camera solve, scene orientation, tripod and plane tracking, stabilization) for VFX shots. Use to cut renders/footage together or match-move a camera.",
+      "workspace_path": ".agents/skills/blender-video-editing/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-video-editing/SKILL.md",
+      "alias_of": null,
+      "sha256": "aa8c6d53e47b17666383f91497ba1564b5b2537dbca71880619c9ff81e0b82b4",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-weather-fx",
+      "category": "3D, characters, cameras and engines",
+      "description": "Weather effects in Blender 5.3 - looping Geometry Nodes rain, snow, dust, ash and embers with ground hits and splashes, wet surfaces, puddles with animated ripples, wall streaks, snow cover (shader + real snow geometry), storm lightning with multi-stroke flashes and bolts, engine-ready weather masks. Use for rain, storm, snow, wet street, puddle, dust or ember scenes.",
+      "workspace_path": ".agents/skills/blender-weather-fx/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-weather-fx/SKILL.md",
+      "alias_of": null,
+      "sha256": "7fa1633e5cfa5f183a6d5a451f9b021a305c53e5d14071708a503ecdac687dc7",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-workflow",
+      "category": "3D, characters, cameras and engines",
+      "description": "Select and combine Nile's pinned Blender production skills and optional MCP bridges for modeling, rigs, animation, cameras, materials, geometry nodes, simulation, rendering, export and measured asset review. Use for Blender integration planning or Blender production; inspect the current runtime before claiming readiness.",
+      "workspace_path": ".agents/skills/blender-workflow/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/.agents/skills/blender-workflow/SKILL.md",
+      "alias_of": null,
+      "sha256": "3315817e2c7e6d1c9ac140797c72f61f430e0226fef96d3cd3ca116e22d6d16c",
+      "access": "Instructions available; check runtime and licensing per task"
+    },
+    {
+      "slug": "blender-workflow-recipes",
+      "category": "3D, characters, cameras and engines",
+      "description": "End-to-end Blender 5.3 playbooks chaining the blender-* skills with QA gates - game props (mid-poly, high-to-low), game characters (sculpt/AI mesh to rigged, animated export), Roblox props/accessories/avatars, AI or downloaded asset cleanup, procedural environments, web/AR assets, product turntables, mood/weather shots (night, rain, snow, fog). Use for complete multi-stage asset requests.",
+      "workspace_path": ".agents/skills/blender-workflow-recipes/SKILL.md",
+      "resolved_path": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/skills/blender-workflow-recipes/SKILL.md",
+      "alias_of": null,
+      "sha256": "94de00b0a0a7284cd9d997924478be5cc7a8c7e4d26cbdac56adc86634d15324",
       "access": "Instructions available; check runtime and licensing per task"
     },
     {

@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 Scenario Inc.
+# SPDX-License-Identifier: GPL-3.0-or-later
+blank_issues_enabled: true
+contact_links:
+  - name: Email support instead
+    url: https://github.com/scenario-labs/blender-plugin/blob/main/SUPPORT.md#account-billing-credits-api-keys-and-security
+    about: Same report, private channel. The right place for anything you would rather not publish, including team and project ids.
+  - name: Account, billing, credits or a security report
+    url: https://app.scenario.com
+    about: Anything tied to your account is private. Use in-app support or support@scenario.com, not a public issue.
+  - name: User guide
+    url: https://github.com/scenario-labs/blender-plugin/blob/main/docs/USER_GUIDE.md
+    about: Install, lanes, troubleshooting.
+  - name: Scenario Knowledge Base
+    url: https://help.scenario.com
+    about: How the platform, models and credits work.
+  - name: Scenario API documentation
+    url: https://docs.scenario.com
+    about: The REST API the plugin talks to.

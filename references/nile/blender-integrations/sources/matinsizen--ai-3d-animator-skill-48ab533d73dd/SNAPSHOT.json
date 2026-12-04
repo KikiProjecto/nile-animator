@@ -1,0 +1,283 @@
+{
+  "repository": "matinsizen/ai-3d-animator-skill",
+  "commit": "48ab533d73dd52b87483abdfb843f6d270313970",
+  "url": "https://github.com/matinsizen/ai-3d-animator-skill",
+  "captured_at": "2026-12-04T04:11:54.476380+00:00",
+  "archive_url": "https://codeload.github.com/matinsizen/ai-3d-animator-skill/tar.gz/48ab533d73dd52b87483abdfb843f6d270313970",
+  "archive_sha256": "30ffdd58d2f1774727307b988396af683f93017e556ac92df5d768a1a94c5706",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "5cd0df10f0dccad5426e1829830ce0fca11ae25d101ac03d9aa7eab58a0885a5",
+      "bytes": 231
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f214e9f1e87dcf0953be4405600c770abdbb9dc876f58ab11f359a320b099ed2",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha256": "26cbb98298d5a5a7621c7d014e7e1cd82e2855aa6e13dc9aa3daa65253cd99c1",
+      "bytes": 20695
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "a44458f7e79e58b6116aa31227a209a86d3d611109073b3ff047ad81a4fb32c2",
+      "bytes": 12296
+    },
+    {
+      "path": "assets/templates/blender-starter.py",
+      "sha256": "5a63f4f33a73b0c4714753c2df8051467f9ce9f6129a7f31001f7ff9c36d24cb",
+      "bytes": 10545
+    },
+    {
+      "path": "assets/templates/threejs-starter.html",
+      "sha256": "f2d1dae9408b064b005fdd312d08e5be455d07821ad30473040daecdc5d56b59",
+      "bytes": 17606
+    },
+    {
+      "path": "docs/demos/car/index.html",
+      "sha256": "62f3c1f55b9134785e984f9a5092410ab080c31dbe11273e78ec6d4956e1417a",
+      "bytes": 6718
+    },
+    {
+      "path": "docs/demos/cat/index.html",
+      "sha256": "0574d8c121ac37633af99a752b74ac8c9e6c3b184cebaea99d7428edfc37dc95",
+      "bytes": 6709
+    },
+    {
+      "path": "docs/demos/human/index.html",
+      "sha256": "4a51d46b71897c3c6d0bd74577e66ccb235a9df1e1bf101634319713ec1fad0a",
+      "bytes": 6768
+    },
+    {
+      "path": "docs/demos/jet/index.html",
+      "sha256": "650482a8bb2e53c33a95bb0ae536afc9364b53722ca34dd50f43ed96322e1ff9",
+      "bytes": 6506
+    },
+    {
+      "path": "docs/demos/robot/index.html",
+      "sha256": "894801cc3f14cc5f5f400e3b63784ecd96f023cfbd99a7d44fe47891bca8c6a0",
+      "bytes": 6723
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "bab330f73565759146e5ca2ffb04260e266df65d9d59a6dd91fec8a8eea34dd9",
+      "bytes": 5195
+    },
+    {
+      "path": "docs/models/car.js",
+      "sha256": "8496798efec77e4559c09277130ab7a65931e87edde00d6f8b67a660d320a54d",
+      "bytes": 7248
+    },
+    {
+      "path": "docs/models/cat.js",
+      "sha256": "cb4085a5bcd36173a17e944cdb668eb6d6e5da6771177d26168e5141b554445a",
+      "bytes": 9143
+    },
+    {
+      "path": "docs/models/human.js",
+      "sha256": "787b0051970ae425b461e97fe9b5f9a6836a1f29a98243902f0fa0c6773fdd94",
+      "bytes": 12656
+    },
+    {
+      "path": "docs/models/jet.js",
+      "sha256": "412d9b89bbd416312e67e6a0a64a4ece9f223dff56f12e04a23af97127be6574",
+      "bytes": 8876
+    },
+    {
+      "path": "docs/models/robot.js",
+      "sha256": "48e74d68287c9c469527cb4801df7c267eaf01f8266357506b256485b6944381",
+      "bytes": 9434
+    },
+    {
+      "path": "docs/style-lab/index.html",
+      "sha256": "c8f84fa663885cc9c44a2fea40769a07da34ca76a423d99944d0d9b67e5a2032",
+      "bytes": 16533
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "8908205b8550f9f72cb19402a66777792e4521582a140b338b1a01c40fd04692",
+      "bytes": 3323
+    },
+    {
+      "path": "examples/assemble-video.sh",
+      "sha256": "3374abc4c521bfdd51f5ddb9c1343b571111dd5a959e4cc3e17a200707746d72",
+      "bytes": 1138
+    },
+    {
+      "path": "examples/fluffy-cat/README.md",
+      "sha256": "e6a76cf1304402397a55feb898ecc1522a5c1c1b2a3e11ee9a23d7dd8aaaf3b5",
+      "bytes": 1419
+    },
+    {
+      "path": "examples/fluffy-cat/blender-cat.py",
+      "sha256": "c426e449f4f1ae09ab68531fd47db21242d7262ed34f35bf0ff225019c4ab029",
+      "bytes": 8308
+    },
+    {
+      "path": "examples/fluffy-cat/threejs-cat.js",
+      "sha256": "cb4085a5bcd36173a17e944cdb668eb6d6e5da6771177d26168e5141b554445a",
+      "bytes": 9143
+    },
+    {
+      "path": "examples/human-character/README.md",
+      "sha256": "79f46a090149e001ffee70cb7cf1c463af6d0aa7c8a3940edefb4110dd18522d",
+      "bytes": 2199
+    },
+    {
+      "path": "examples/human-character/blender-human.py",
+      "sha256": "cd91943773bb7ade85de10d774f3710109bd67e03a3a3ba1979bc0c4cdb0f204",
+      "bytes": 11249
+    },
+    {
+      "path": "examples/human-character/threejs-human.js",
+      "sha256": "787b0051970ae425b461e97fe9b5f9a6836a1f29a98243902f0fa0c6773fdd94",
+      "bytes": 12656
+    },
+    {
+      "path": "examples/jet-fighter/README.md",
+      "sha256": "45413b2be1a1763322c606f5fb5b8faaf5d0c37c0fd5d439c4739e4fdb572f5b",
+      "bytes": 1560
+    },
+    {
+      "path": "examples/jet-fighter/blender-jet.py",
+      "sha256": "6c6bf4d844fabf9b96b5713b237b0dfbfaf06940fd5d42f43f8048fa545c1229",
+      "bytes": 8921
+    },
+    {
+      "path": "examples/jet-fighter/threejs-jet.js",
+      "sha256": "412d9b89bbd416312e67e6a0a64a4ece9f223dff56f12e04a23af97127be6574",
+      "bytes": 8876
+    },
+    {
+      "path": "examples/render-frames.mjs",
+      "sha256": "16b33dd319a40551388ec9469a6c5324d6e92f12a950a34ced50fb83425939e6",
+      "bytes": 2331
+    },
+    {
+      "path": "examples/robot-mech/README.md",
+      "sha256": "afb36f13d61d8623d072f57a4daf9d901a258814d7c4c4400bd0d6f437f13076",
+      "bytes": 1298
+    },
+    {
+      "path": "examples/robot-mech/blender-robot.py",
+      "sha256": "0338e9e8dd560acc0e752e25b1dd742ce8ca6a8ad6aa9ed927b780957ee83fdb",
+      "bytes": 9445
+    },
+    {
+      "path": "examples/robot-mech/threejs-robot.js",
+      "sha256": "48e74d68287c9c469527cb4801df7c267eaf01f8266357506b256485b6944381",
+      "bytes": 9434
+    },
+    {
+      "path": "examples/sports-car/README.md",
+      "sha256": "f26a739c2f1968ee160e66b1d903dfcdf15dc7c0a9cc25cbbabdf8f8e8f1c536",
+      "bytes": 1386
+    },
+    {
+      "path": "examples/sports-car/blender-car.py",
+      "sha256": "8a9cbb9c08f9476087719c83f49d4c208baba4dd32be14f5c7c1ee1640972a6c",
+      "bytes": 9755
+    },
+    {
+      "path": "examples/sports-car/threejs-car.js",
+      "sha256": "8496798efec77e4559c09277130ab7a65931e87edde00d6f8b67a660d320a54d",
+      "bytes": 7248
+    },
+    {
+      "path": "references/animation-principles.md",
+      "sha256": "672bc692ecd032725d3f24a60d584f55a893ccc3b263ee1aa53be33ac068a488",
+      "bytes": 12237
+    },
+    {
+      "path": "references/art-styles.md",
+      "sha256": "ba0762d351b77076f6bf78716baa29b7247b3a7982e12e9b95cde15d8c4c0d5a",
+      "bytes": 25353
+    },
+    {
+      "path": "references/intake.md",
+      "sha256": "95cf7374b905072edb4fecf87bac620596ef9b486aaad9a00fb578e4f3f703a5",
+      "bytes": 3428
+    },
+    {
+      "path": "references/pipeline-blender.md",
+      "sha256": "473f36d6ddcb841079e2cdfbcb8266251b7fd977beb0ca754ff83ce5b8c7306c",
+      "bytes": 11863
+    },
+    {
+      "path": "references/pipeline-threejs.md",
+      "sha256": "1922c0525ccec0d33fb56e353cd36110d11688c6ae646f4fae46867b3d5256ff",
+      "bytes": 9787
+    },
+    {
+      "path": "references/qa-checklist.md",
+      "sha256": "6d7e8206a583d6c3f135f08d47e5e318d260df0ca1ef53f15a07f2f7c2d791bf",
+      "bytes": 3183
+    },
+    {
+      "path": "references/sound-design.md",
+      "sha256": "25e786c0623bbf17b33c5984b3c65c0bce8ab6e1464a1ca95d791f678fc60508",
+      "bytes": 10939
+    },
+    {
+      "path": "scripts/gen_demos.py",
+      "sha256": "27ac493643d036a3f88d29dcae8e8104e04908bb356a1a04a47e3ce06567b6b9",
+      "bytes": 10246
+    },
+    {
+      "path": "scripts/screenshot.mjs",
+      "sha256": "a2d9d914739fcf5535d7587a31938856c222075325dad7fe80be0fd9c236d3d2",
+      "bytes": 1023
+    }
+  ],
+  "omitted": [
+    {
+      "path": "docs/human-walk.gif",
+      "bytes": 540545,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview-car.png",
+      "bytes": 52937,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview-cat.png",
+      "bytes": 80656,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview-human.png",
+      "bytes": 66888,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview-jet.png",
+      "bytes": 37714,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview-robot.png",
+      "bytes": 78435,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview.gif",
+      "bytes": 2533323,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/preview.png",
+      "bytes": 114215,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/style-matrix.png",
+      "bytes": 398507,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

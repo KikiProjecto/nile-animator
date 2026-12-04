@@ -60,5 +60,15 @@
     "dependency_manifest": "references/nile/creative-effects/runtime/package.json",
     "dependency_lock": "references/nile/creative-effects/runtime/package-lock.json",
     "installed_dependencies_not_included": true
+  },
+  "blender_integrations": {
+    "registry": "references/nile/blender-integrations/registry.json",
+    "readiness": "references/nile/blender-integrations/readiness.json",
+    "source_repositories": 40,
+    "bundled_licensed_repositories": 37,
+    "canonical_methods": 366,
+    "local_blender_version": "5.3.0",
+    "persistent_server_activation": false,
+    "dependencies_not_bundled": true
   }
 }

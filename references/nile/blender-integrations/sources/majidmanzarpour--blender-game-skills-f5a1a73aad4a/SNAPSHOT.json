@@ -1,0 +1,102 @@
+{
+  "repository": "majidmanzarpour/blender-game-skills",
+  "commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+  "url": "https://github.com/majidmanzarpour/blender-game-skills",
+  "captured_at": "2026-12-04T04:11:44.630747+00:00",
+  "archive_url": "https://codeload.github.com/majidmanzarpour/blender-game-skills/tar.gz/f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+  "archive_sha256": "531d307e75efd38e07640a29a303ce24ff99a361deca91909c3460d436bbb2e2",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "0fd9d5d9d8faf7ba4249fd9f2adee67961c9e99226683fc91af9d0206ce7dafd",
+      "bytes": 1240
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "306512561953da83863404efe11ba8845c6a7cf47a8744321c7cbd67f9944304",
+      "bytes": 1073
+    },
+    {
+      "path": "README.md",
+      "sha256": "521bf33cfa99d595d646e70006ddf74168ce493bfcd92759e1d53b5f0970317c",
+      "bytes": 20409
+    },
+    {
+      "path": "skills/blender-image-to-3d/SKILL.md",
+      "sha256": "d96993e47584b51cf1887856de043b58316502d8e59003e6e49563dc8c73250c",
+      "bytes": 22609
+    },
+    {
+      "path": "skills/blender-image-to-3d/assets/build_template.py",
+      "sha256": "32720898ce7e5054a55eb2f6b96f69208abc0aae853f2bbd4979359dbffb69cf",
+      "bytes": 21424
+    },
+    {
+      "path": "skills/blender-image-to-3d/evals/evals.json",
+      "sha256": "dbb8a693858cd7af82250b512a200c52c6fd30a1746062494e1b295640db9aac",
+      "bytes": 3108
+    },
+    {
+      "path": "skills/blender-image-to-3d/references/blender-5-notes.md",
+      "sha256": "59605d3bf6d7fe786b84b28f4f85663eb2ee3bd628d8110d74e40e868bc2b065",
+      "bytes": 4308
+    },
+    {
+      "path": "skills/blender-image-to-3d/references/categories.md",
+      "sha256": "54365b47b9ae2f58bd7181c1c0f45dc82d0d602f27e964d599b5ca4715b9ea18",
+      "bytes": 18192
+    },
+    {
+      "path": "skills/blender-image-to-3d/references/delivery-and-acceptance.md",
+      "sha256": "4cd269a2959fa85c7fe6eb9692cf404f40b9f75a1382c7820bf1de13a048b633",
+      "bytes": 9230
+    },
+    {
+      "path": "skills/blender-image-to-3d/references/rigging-animation.md",
+      "sha256": "6c05a72bbba4eb140a8692a45831047c9c7c20e01d26849d8b0782bdac162b08",
+      "bytes": 10353
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/bake_maps.py",
+      "sha256": "df1e7e656fb237887eb88e55a84e88be96346fef58dd8b629b206479f7ca7110",
+      "bytes": 15537
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/compose_review.py",
+      "sha256": "baecad27a2b3c4df115effae121254b24951113347ec2e8159154f418a90b379",
+      "bytes": 7330
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/export_delivery.py",
+      "sha256": "1f317eaa2ebddda6a8d632fa6e7f5f3f12942c7bbd9f1041aaf353186d79083b",
+      "bytes": 11368
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/init_master.py",
+      "sha256": "cd4ef8f086567babd6403d9a0e61004685ec8d3572fd6c86cd62121c2539e43e",
+      "bytes": 8768
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/review_render.py",
+      "sha256": "afb1d9633fef198e2bf3059c759893bc6ac5c84db58f7930a4948e6579473301",
+      "bytes": 15124
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/roundtrip.py",
+      "sha256": "64b3e969e70e3eda6975390ce3a20f40c048641acc0a502b145b0f802f6d34f6",
+      "bytes": 7348
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/validate.py",
+      "sha256": "f68ce7332eddaca02ae4813a715f3db6e1bf2b3ac5a5721b3cb9ceef70a691c3",
+      "bytes": 10976
+    },
+    {
+      "path": "skills/blender-image-to-3d/scripts/world_gate.py",
+      "sha256": "d7c4d50df6f49d59f496d8c84a5aec38586105cb1ee5dc41cfb2d54c3b932693",
+      "bytes": 7769
+    }
+  ],
+  "omitted": [],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

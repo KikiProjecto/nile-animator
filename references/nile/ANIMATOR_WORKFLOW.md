@@ -20,7 +20,7 @@ For writing, cinematography, performance and 3D quality, use [creative-direction
 | Complete narrated video | `motion-animation-style`, `motion-video-director` | One renderer, one coherent visual style, captions and sound |
 | Stickman stories, explainers and directed style references | `directing-stickman-videos` | Read [STICKMAN_VIDEO_DIRECTOR.md](STICKMAN_VIDEO_DIRECTOR.md), choose the relevant A/B style, then retain Nile's proof, full soundtrack, measured captions and final-file checks |
 | Real 3D or Minecraft/voxel | `threejs-scene-setup`, `threejs-animation`, `minecraft` or `low-poly` | `threejs-lighting`, `camera-systems`, `breakdown`, `map-route`, `zach-d-films` |
-| Character rigs or Blender | `blender-motion-state-inspection` | Relevant `scenario-blender-*` knowledge; verify the local Blender API and available tooling |
+| Blender modeling, rigs, animation, cameras, nodes, rendering or MCP setup | `blender-workflow`, `blender-core` | Read [BLENDER_WORKFLOW.md](BLENDER_WORKFLOW.md); choose pinned domain skills and `blender-asset-qa`, add `blender-motion-state-inspection` for motion/contact and preserve current `scenario-blender-*` variants |
 | React video | `remotion-best-practices`, `remotion-create` | `remotion-markup`, `remotion-captions`, `remotion-elements`, `remotion-render` |
 | HTML/GSAP video | `hyperframes`, `hyperframes-cli` | `hyperframes-registry`, `media-use`, `style-sampling` |
 | Motion graphics or logos | `motion-graphics`, `pixel2motion` | `choreograph`, `animation-principles`, `text-to-lottie` |

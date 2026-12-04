@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.runtime/
+.test-output/
+*.blend1
+*.blend2
+/local_tests/
+/docs/local

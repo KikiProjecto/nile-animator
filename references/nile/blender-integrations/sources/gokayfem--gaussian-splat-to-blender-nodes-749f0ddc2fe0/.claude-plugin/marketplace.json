@@ -1,0 +1,25 @@
+{
+  "name": "gaussian-splat-to-blender-nodes",
+  "description": "World to World Mapping: project-independent Blender node reconstruction and optional calibrated capture-texture mapping, with multi-view validation.",
+  "owner": {
+    "name": "gokayfem",
+    "url": "https://github.com/gokayfem"
+  },
+  "plugins": [
+    {
+      "name": "gaussian-splat-to-blender-nodes",
+      "source": "./",
+      "description": "World to World Mapping: project-independent Blender node reconstruction and optional calibrated capture-texture mapping, with multi-view validation.",
+      "category": "development",
+      "tags": [
+        "agent-skills",
+        "blender",
+        "gaussian-splatting",
+        "geometry-nodes",
+        "procedural",
+        "shader-nodes",
+        "texture-projection"
+      ]
+    }
+  ]
+}

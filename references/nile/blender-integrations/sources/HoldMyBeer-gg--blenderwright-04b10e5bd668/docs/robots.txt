@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blenderwright.holdmybeer.gg/sitemap.xml

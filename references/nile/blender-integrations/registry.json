@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-04T04:19:09.384172+00:00",
+  "scope": "40 primary GitHub repositories selected from public Blender MCP/skill searches; not an exhaustive internet inventory",
+  "selection": "Task coverage, source/licence availability, inspectable tooling, compatibility and separation of reference claims from local tests; stars are not a quality gate",
+  "source_repositories": 40,
+  "bundled_repositories": 37,
+  "canonical_source_skills": 366,
+  "sources": [
+    {
+      "repository": "arjun988/blender-skills",
+      "commit": "904f095d8f36a6e72adaebb08d07f884a074743d",
+      "committed_at": "2026-11-06T08:42:29Z",
+      "url": "https://github.com/arjun988/blender-skills/commit/904f095d8f36a6e72adaebb08d07f884a074743d",
+      "id": "arjun988--blender-skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "693a17a74eacc8ad849d248356fba7fab357b0bef5c94f783029033ab2d950d7"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialist direction, styles, modeling and game-asset pipelines",
+      "archive_sha256": "04f911e8a6cc102bf37497cd03eb02a2a5a705410c08996c88b5049436c74645",
+      "file_count": 577,
+      "omitted_count": 2,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/arjun988--blender-skills-904f095d8f36",
+      "snapshot_sha256": "2bbfbafa268d4f408409e2178e56c0ee50b166e91ecd07471c414b28383efe00",
+      "canonical_skill_count": 94
+    },
+    {
+      "repository": "EL4CTEO/blender-skills",
+      "commit": "71f20f214239fa50b39b5a5fce7bc374899c9848",
+      "committed_at": "2026-12-03T20:19:20Z",
+      "url": "https://github.com/EL4CTEO/blender-skills/commit/71f20f214239fa50b39b5a5fce7bc374899c9848",
+      "id": "el4cteo--blender-skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Executable Blender 5.2+ production helpers and asset QA",
+      "archive_sha256": "c0e71f7ee483844d538f163853b1087234b0c0fe6c219c23566319addbf05378",
+      "file_count": 171,
+      "omitted_count": 27,
+      "runtime_status": "Blender 5.3.0: 75 passed, 5 GPU/UI tests skipped; see readiness.json",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/EL4CTEO--blender-skills-71f20f214239",
+      "snapshot_sha256": "6b5e3cdef94752371815bdb4365de16b034934cd5f6a730439cbff17478a6085",
+      "canonical_skill_count": 28
+    },
+    {
+      "repository": "HoldMyBeer-gg/blenderwright",
+      "commit": "04b10e5bd66809d1bf46148eeef345447522e0d8",
+      "committed_at": "2026-11-23T20:57:13Z",
+      "url": "https://github.com/HoldMyBeer-gg/blenderwright/commit/04b10e5bd66809d1bf46148eeef345447522e0d8",
+      "id": "holdmybeer-gg--blenderwright",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE.md",
+          "licence": "MIT",
+          "sha256": "19377fee1c9c443b36a6dd636060e8da664df787d026aeee57e1731bc9943728"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Optional structured local MCP with authenticated socket",
+      "archive_sha256": "f149831b80e7b829340e3f62a4775f2b2c779f1253f251c1cfb6d42a68d39c2d",
+      "file_count": 279,
+      "omitted_count": 12,
+      "runtime_status": "Blender 5.3.0: 15 signed-socket/handler checks and 3 CPU proof renders passed; MCP stdio untested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/HoldMyBeer-gg--blenderwright-04b10e5bd668",
+      "snapshot_sha256": "de200d3ba9fdf77e5bbc81df80ce13d2a66fc05893c81db0db170f3f089f5785",
+      "canonical_skill_count": 0,
+      "static_security_review": "SECURITY-REVIEW.md; captured-source limits only"
+    },
+    {
+      "repository": "ahujasid/mcp-for-blender",
+      "commit": "b66b87183782b2474d2ef74ab137420c4aadc4ed",
+      "committed_at": "2026-12-03T03:16:34Z",
+      "url": "https://github.com/ahujasid/mcp-for-blender/commit/b66b87183782b2474d2ef74ab137420c4aadc4ed",
+      "id": "ahujasid--mcp-for-blender",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "GPL-3.0-or-later",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "licence": "MIT",
+          "sha256": "8fc319ada2612830085e07327c5531d78b8a188cf6abfef6a7a7279d491d9f9e"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Optional Python-centric MCP with visual and asset tools",
+      "archive_sha256": "5ba3b46ba6d2351a6e3cdc7a2d7a27c16cb12e6d98a9c8541c7ed6137491697d",
+      "file_count": 92,
+      "omitted_count": 6,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/ahujasid--mcp-for-blender-b66b87183782",
+      "snapshot_sha256": "4159ebe391d3a27a4397fb9546ccb9af76766bb2c7e06895f2604e8f63265ebf",
+      "canonical_skill_count": 0,
+      "static_security_review": "SECURITY-REVIEW.md; captured-source limits only"
+    },
+    {
+      "repository": "Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package",
+      "commit": "dc56112d81b25b64d3e1c7b765673a035981543f",
+      "committed_at": "2026-03-30T18:29:58Z",
+      "url": "https://github.com/Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package/commit/dc56112d81b25b64d3e1c7b765673a035981543f",
+      "id": "impertio-studio--blender-bonsai-ifcopenshell-sverchok-claude-skill-package",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "200f2d85a78cf27244dc1f0301a583336c3f39ed53bfe7c1691b283be0c48d83"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "AEC, Blender API, Bonsai/IFC and Sverchok reference workflows",
+      "archive_sha256": "5ae0178b4fa60b54aaf1464d9655e7e18d503f980c0bcfbed39a483de5612eb9",
+      "file_count": 397,
+      "omitted_count": 3,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/Impertio-Studio--Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package-dc56112d81b2",
+      "snapshot_sha256": "51f8a4ebaf29f1b87a164393df93f8216da2e852cbd97f6a349c4ff70fe97c80",
+      "canonical_skill_count": 73
+    },
+    {
+      "repository": "kevinbadi/blender-skills",
+      "commit": "b2f0f816d320b56ae86d52597a35284e0e6cc929",
+      "committed_at": "2026-04-04T20:50:49Z",
+      "url": "https://github.com/kevinbadi/blender-skills/commit/b2f0f816d320b56ae86d52597a35284e0e6cc929",
+      "id": "kevinbadi--blender-skills",
+      "kind": "skill-pack",
+      "licence_records": [],
+      "bundled": false,
+      "status": "link only; redistribution licence unconfirmed",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "e27919156faed07041fbe25f3ba34b6ef972a00981dbbab358cac84c044117a5",
+      "file_count": 24,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "canonical_skill_count": 16
+    },
+    {
+      "repository": "RobLe3/cc-blender-skill",
+      "commit": "a2634b588e80265e796aa53f8ab178d75105c2af",
+      "committed_at": "2026-10-12T15:38:45Z",
+      "url": "https://github.com/RobLe3/cc-blender-skill/commit/a2634b588e80265e796aa53f8ab178d75105c2af",
+      "id": "roble3--cc-blender-skill",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "53551803e298669de282d339c7e85ae64e6fbf370d07ca08105d8e0a2d2fbf3d"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "7575b09835587926f78c0436738085e7e81e05fc0e14587b145a7b6e392dafe1",
+      "file_count": 161,
+      "omitted_count": 34,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/RobLe3--cc-blender-skill-a2634b588e80",
+      "snapshot_sha256": "4841c58f5c9b334447d8375b71810fe55894d015bc3cffd17d4f48d303a3d3b9",
+      "canonical_skill_count": 30
+    },
+    {
+      "repository": "XliuXjianX/blender-production-skills",
+      "commit": "0da972636c85598bebfb3080cf7768d01b41cf99",
+      "committed_at": "2026-08-15T02:51:14Z",
+      "url": "https://github.com/XliuXjianX/blender-production-skills/commit/0da972636c85598bebfb3080cf7768d01b41cf99",
+      "id": "xliuxjianx--blender-production-skills",
+      "kind": "skill-pack",
+      "licence_records": [],
+      "bundled": false,
+      "status": "link only; redistribution licence unconfirmed",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "cee86dce3697a7c88bfe250d1d9c8bf109857d980b5cbe501ceed4b078c96433",
+      "file_count": 118,
+      "omitted_count": 11,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "canonical_skill_count": 15
+    },
+    {
+      "repository": "mromidev/claude-blender-skills",
+      "commit": "567116bf3514ce0e469c2cb5cb04fa974fca217a",
+      "committed_at": "2026-10-25T15:20:28Z",
+      "url": "https://github.com/mromidev/claude-blender-skills/commit/567116bf3514ce0e469c2cb5cb04fa974fca217a",
+      "id": "mromidev--claude-blender-skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "0c88b6c1afe23ba94a2326eb289868fa4bb24edfd6994ad0c6bb7f2f2ed517e2"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Cinematic car, forest and camera production references",
+      "archive_sha256": "3ac5c9f9b065cf5e4f86496058e4147b215839d7bdfe82fd4704c612103cc36e",
+      "file_count": 89,
+      "omitted_count": 7,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/mromidev--claude-blender-skills-567116bf3514",
+      "snapshot_sha256": "aaf7f4ab0071626fbb86828943d9ddffa6891cc85dffa8f6dd972c89e877bd35",
+      "canonical_skill_count": 3
+    },
+    {
+      "repository": "majidmanzarpour/blender-game-skills",
+      "commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+      "committed_at": "2026-12-03T23:09:46Z",
+      "url": "https://github.com/majidmanzarpour/blender-game-skills/commit/f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+      "id": "majidmanzarpour--blender-game-skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "306512561953da83863404efe11ba8845c6a7cf47a8744321c7cbd67f9944304"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "531d307e75efd38e07640a29a303ce24ff99a361deca91909c3460d436bbb2e2",
+      "file_count": 18,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/majidmanzarpour--blender-game-skills-f5a1a73aad4a",
+      "snapshot_sha256": "8d0b5ad48579d3a1460c66d3cec7d72eeef5fe8c879483fa6fde3c1473bbe469",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "ProfRino/Blender-MCP-Assembly-Skill",
+      "commit": "afad3b1874c838c8058218581b34cae301a133cd",
+      "committed_at": "2026-05-25T23:13:23Z",
+      "url": "https://github.com/ProfRino/Blender-MCP-Assembly-Skill/commit/afad3b1874c838c8058218581b34cae301a133cd",
+      "id": "profrino--blender-mcp-assembly-skill",
+      "kind": "skill-pack",
+      "licence_records": [],
+      "bundled": false,
+      "status": "link only; redistribution licence unconfirmed",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "2b438137c055b2eaeaf197572f16cfaad9d94bc84f750e3845f52df1b4af1d16",
+      "file_count": 3,
+      "omitted_count": 1,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "gokayfem/video-to-blender",
+      "commit": "bfeca3ff77d1468f3f9c6a801342cb6286e3f6b1",
+      "committed_at": "2026-10-21T15:52:12Z",
+      "url": "https://github.com/gokayfem/video-to-blender/commit/bfeca3ff77d1468f3f9c6a801342cb6286e3f6b1",
+      "id": "gokayfem--video-to-blender",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "5a5245ef5278a337c04e3fa78adafc90d6900df0f90bb843cc36861b1f590dc4",
+      "file_count": 218,
+      "omitted_count": 65,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/gokayfem--video-to-blender-bfeca3ff77d1",
+      "snapshot_sha256": "ca1aa0d8ab9e02bb8127492cf959e7442746a6195258ad3bc0170268637f8af9",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "gokayfem/image-to-sculpt",
+      "commit": "454381c13f2506b12d392e9286a8d32fc9549566",
+      "committed_at": "2026-11-08T21:35:02Z",
+      "url": "https://github.com/gokayfem/image-to-sculpt/commit/454381c13f2506b12d392e9286a8d32fc9549566",
+      "id": "gokayfem--image-to-sculpt",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "8c7a9cb65482aad5a1bdb5c5fe4590808c60ede1ab00470008c933a628fcf88b",
+      "file_count": 47,
+      "omitted_count": 1,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/gokayfem--image-to-sculpt-454381c13f25",
+      "snapshot_sha256": "584509051c3a14e3b7fc4a3e3fb9201948dc2ace47a237a65ff92d660e56d34c",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "gokayfem/gaussian-splat-to-blender-nodes",
+      "commit": "749f0ddc2fe08920962dcb9003026a0822b35e99",
+      "committed_at": "2026-10-24T21:30:33Z",
+      "url": "https://github.com/gokayfem/gaussian-splat-to-blender-nodes/commit/749f0ddc2fe08920962dcb9003026a0822b35e99",
+      "id": "gokayfem--gaussian-splat-to-blender-nodes",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "739ae81d1fe5194f3d8dfc4b7a303f938575d8038bf6aa976af13d1a129d1b3c",
+      "file_count": 118,
+      "omitted_count": 3,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/gokayfem--gaussian-splat-to-blender-nodes-749f0ddc2fe0",
+      "snapshot_sha256": "c9c872435e0512a68d392d75de87da68fa1a9d8e79cbf6d203001a167908cd1b",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "icesixgod/awesome-astra-blender-characters",
+      "commit": "2b54222f8d39db7ba7ae7444d6fec985be7ad5b1",
+      "committed_at": "2026-09-10T04:53:28Z",
+      "url": "https://github.com/icesixgod/awesome-astra-blender-characters/commit/2b54222f8d39db7ba7ae7444d6fec985be7ad5b1",
+      "id": "icesixgod--awesome-astra-blender-characters",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "6b22acfc697ca35c58aee701812cf0c4c906ce91dc4a7ba41ed232ce990185d0"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "ff27270dcfd05067b6158067efe649503ea6626d8ec768cb944ba6abd1d0ad2d",
+      "file_count": 23,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/icesixgod--awesome-astra-blender-characters-2b54222f8d39",
+      "snapshot_sha256": "66b8238b68bb099b1995e31ae44b18b5e8ff48ad1064ea462709d7a6d3bb9b87",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "cth9191/blender-to-web",
+      "commit": "23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470",
+      "committed_at": "2026-12-03T16:15:23Z",
+      "url": "https://github.com/cth9191/blender-to-web/commit/23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470",
+      "id": "cth9191--blender-to-web",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "7c3e6822ce55eb65395a0fe448e4337781c228e4119ebca18a19df24694af238"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "02e978482da09903dffa198bb94598e005ad9200e0ecc50feadd6a59a5e8d23a",
+      "file_count": 104,
+      "omitted_count": 54,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/cth9191--blender-to-web-23c7eebd0b5b",
+      "snapshot_sha256": "cc221900254a143185fee053edc95ed514806557dd2f46e4a6b2bd1d26c9020c",
+      "canonical_skill_count": 2
+    },
+    {
+      "repository": "achimala/dream-loop",
+      "commit": "9bddb901f7d071cfefdd21e264267c757177a9df",
+      "committed_at": "2026-09-09T22:33:50Z",
+      "url": "https://github.com/achimala/dream-loop/commit/9bddb901f7d071cfefdd21e264267c757177a9df",
+      "id": "achimala--dream-loop",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "1607e9149a254c619d0ceb4119ed9346e13048c28c1d437d80ff2837e40159da"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "1eddf1f58cb8c20f03ae77e1f327c7e84e67b1ba8da0aaefaea78ccda1f02a32",
+      "file_count": 12,
+      "omitted_count": 1,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/achimala--dream-loop-9bddb901f7d0",
+      "snapshot_sha256": "cec952338002a5691861ae024386de2b727451c7139e0fef0ea7bb6b1365546c",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "sixtysevenlf/dsh-skill-blender-modeling",
+      "commit": "10d78cd1dd252bb09436d2a365d549b2b5910b10",
+      "committed_at": "2026-10-04T17:48:31Z",
+      "url": "https://github.com/sixtysevenlf/dsh-skill-blender-modeling/commit/10d78cd1dd252bb09436d2a365d549b2b5910b10",
+      "id": "sixtysevenlf--dsh-skill-blender-modeling",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "216b31d411aa95fe162236587013c047206f383b69c07363596e3db3f6f7a43b"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "937f15b04f63b5ff76b5b0bf78b2313fa5ff936e56c0ad68ddcf2e366d75312d",
+      "file_count": 9,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/sixtysevenlf--dsh-skill-blender-modeling-10d78cd1dd25",
+      "snapshot_sha256": "b6f817347f467e61b72b7c231495a189888909bce16af2e813c48bdaeb3e513f",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "SamuelAsherRivello/ai-skills-blender",
+      "commit": "7135ccf90ec0637272c1cc7e8e05f533d251bc82",
+      "committed_at": "2026-10-23T04:02:36Z",
+      "url": "https://github.com/SamuelAsherRivello/ai-skills-blender/commit/7135ccf90ec0637272c1cc7e8e05f533d251bc82",
+      "id": "samuelasherrivello--ai-skills-blender",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "f79f113d911804fcc88d99f9d85db46c3ce835bfc0f22232380d9f0f198e5127"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "caa833bee490c30035453c9cd4c591142592745daf44245bf9e2bbe5410fc3f5",
+      "file_count": 325,
+      "omitted_count": 180,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/SamuelAsherRivello--ai-skills-blender-7135ccf90ec0",
+      "snapshot_sha256": "3f521e01d59834b9c88c49fdc4319fc465b398339fc50ae3249ad1031f838aa0",
+      "canonical_skill_count": 15
+    },
+    {
+      "repository": "matinsizen/ai-3d-animator-skill",
+      "commit": "48ab533d73dd52b87483abdfb843f6d270313970",
+      "committed_at": "2026-11-04T17:25:59Z",
+      "url": "https://github.com/matinsizen/ai-3d-animator-skill/commit/48ab533d73dd52b87483abdfb843f6d270313970",
+      "id": "matinsizen--ai-3d-animator-skill",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "f214e9f1e87dcf0953be4405600c770abdbb9dc876f58ab11f359a320b099ed2"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "30ffdd58d2f1774727307b988396af683f93017e556ac92df5d768a1a94c5706",
+      "file_count": 45,
+      "omitted_count": 9,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/matinsizen--ai-3d-animator-skill-48ab533d73dd",
+      "snapshot_sha256": "8c52fa46fb044531858c97012600109edf2359739d64a9acb3d4e6baa4b47cd6",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "angrypenguinpng/blender-claymation-skill",
+      "commit": "0be7cc00f7c5dd80b50fab53f88d6527102ccc9c",
+      "committed_at": "2026-09-24T16:54:09Z",
+      "url": "https://github.com/angrypenguinpng/blender-claymation-skill/commit/0be7cc00f7c5dd80b50fab53f88d6527102ccc9c",
+      "id": "angrypenguinpng--blender-claymation-skill",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "75245c81c9311b476454c2649004c803c6e439944e27d02a8f6b4094cb6dda78"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "c4629a7380bd70a20fc891ec1d16838026cf2e016b3059caf091092b0689c6bf",
+      "file_count": 15,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/angrypenguinpng--blender-claymation-skill-0be7cc00f7c5",
+      "snapshot_sha256": "3faf31a565baf17fce884d348224c77464cf3ff039d2ebebcf2d40de3ad03e4d",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "sunxiayi/make-blender-education-video-skill",
+      "commit": "8fcc2095d0b55a9fef06d920457a9fa32a4cf568",
+      "committed_at": "2026-07-25T04:31:50Z",
+      "url": "https://github.com/sunxiayi/make-blender-education-video-skill/commit/8fcc2095d0b55a9fef06d920457a9fa32a4cf568",
+      "id": "sunxiayi--make-blender-education-video-skill",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "c300f8f45d93192fb29e0991ebad2142e36bd88956bb280dfe0be2d50d4a1c0e"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "43e0754a74ade4c002fc406bf7e9d7a80c4b759e17905d9b764f868bbc1b0bcb",
+      "file_count": 21,
+      "omitted_count": 4,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/sunxiayi--make-blender-education-video-skill-8fcc2095d0b5",
+      "snapshot_sha256": "e07ebc0d0aee8e4555af00cdffab2c578c384cf11911144820f9b0b1df8fa29a",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "yoruuuchan/create-blender-story-video",
+      "commit": "ac5a9d56f147cf449df5028e7da1a51a6e624f2d",
+      "committed_at": "2026-11-24T08:58:41Z",
+      "url": "https://github.com/yoruuuchan/create-blender-story-video/commit/ac5a9d56f147cf449df5028e7da1a51a6e624f2d",
+      "id": "yoruuuchan--create-blender-story-video",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "895613bf20f52f20bd4564ca55bc0de057cf9e1b909e2069e616e5f13c0b9952"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "e605f3d6da490c6ef101654d63e1ef567363d75a6c0c2f3ff9f27ad987be8372",
+      "file_count": 37,
+      "omitted_count": 3,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/yoruuuchan--create-blender-story-video-ac5a9d56f147",
+      "snapshot_sha256": "b6915387f850fb56cc9a3fa1069021f9fe9fec26de43c1fdabbc5be2205d3743",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "Rain-dust/paper-vinyl",
+      "commit": "a38330a662d8448e935efc8f61f64bd7e27fec90",
+      "committed_at": "2026-12-01T14:49:58Z",
+      "url": "https://github.com/Rain-dust/paper-vinyl/commit/a38330a662d8448e935efc8f61f64bd7e27fec90",
+      "id": "rain-dust--paper-vinyl",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "85eb16c703f0dc618b5444e844ae647cc7908624e7bcaf39dfe1856dc0698f34"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "5ea1b1b4dc84f0a3aaccaa0d64e52e3c2ddcda91548b80bc06bd1a7555923b7e",
+      "file_count": 53,
+      "omitted_count": 19,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/Rain-dust--paper-vinyl-a38330a662d8",
+      "snapshot_sha256": "5e7f7c92532539ac0f31a2b766aab387402f6bfb57809482362174d620d54fdf",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "ozanzeng/blender-LPM-skill",
+      "commit": "687d0a46f1280bc7d11dbf83539840100ec909dc",
+      "committed_at": "2026-08-29T14:55:00Z",
+      "url": "https://github.com/ozanzeng/blender-LPM-skill/commit/687d0a46f1280bc7d11dbf83539840100ec909dc",
+      "id": "ozanzeng--blender-lpm-skill",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "a7dc3f2de87b8aba423e8235159d3b8d96b749e5e192de5573cfd0dfd2719b56"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "49986b7be50c95bcabeed35e168f5e2aaada05535c5ed428de36731a0a3995d0",
+      "file_count": 55,
+      "omitted_count": 15,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/ozanzeng--blender-LPM-skill-687d0a46f128",
+      "snapshot_sha256": "435d6d898c7fbb6afbed258b7fff3a17808acc08949637305afd34ee202b9f72",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "new-experement/blender-asset-studio",
+      "commit": "e68a7f31dd1e311c7f57b71da9be17f200ec2b00",
+      "committed_at": "2026-10-21T06:53:06Z",
+      "url": "https://github.com/new-experement/blender-asset-studio/commit/e68a7f31dd1e311c7f57b71da9be17f200ec2b00",
+      "id": "new-experement--blender-asset-studio",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "74f50c1e2fa874f29f9b183b99ba7d9b5539730ca6846239ccd8b8dbba2ae188"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "867e4d3227c00e511e7960b5e40ed1aafad61b134567fe01141f11beef0fa2eb",
+      "file_count": 24,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/new-experement--blender-asset-studio-e68a7f31dd1e",
+      "snapshot_sha256": "38ac30ecbe6b2b121e511da4ed042288d376888409b724958192025a89feb615",
+      "canonical_skill_count": 2
+    },
+    {
+      "repository": "luccacerfz/character-factory-skills",
+      "commit": "98d81cad305117c23e248fcd0115ef3afec07f0d",
+      "committed_at": "2026-11-25T12:09:11Z",
+      "url": "https://github.com/luccacerfz/character-factory-skills/commit/98d81cad305117c23e248fcd0115ef3afec07f0d",
+      "id": "luccacerfz--character-factory-skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "97cebd92a21c4e2cf6e904306282afcce8112811abf843913f69be333f47df45"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "a3cb713e5cd6c04be53a475591820b6e6df6847a7750d5a3515c2d1278bf24e3",
+      "file_count": 200,
+      "omitted_count": 1,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/luccacerfz--character-factory-skills-98d81cad3051",
+      "snapshot_sha256": "4682be7efe57299673a6ea4d8d4f3b3b919e1c68076d35145680925854750a44",
+      "canonical_skill_count": 7
+    },
+    {
+      "repository": "scenario-labs/skills",
+      "commit": "90a863e445c8db41c580fd489842c4e905474efe",
+      "committed_at": "2026-12-02T17:41:43Z",
+      "url": "https://github.com/scenario-labs/skills/commit/90a863e445c8db41c580fd489842c4e905474efe",
+      "id": "scenario-labs--skills",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "26f54ae8c2f3d1fb0e3f810a599e6fb51852d1f176b97578961826be3bb98cef"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Blender specialist knowledge; retain existing local variants",
+      "archive_sha256": "88a23828c892aefa666a5f05e85c48f96447704b789085ad0257796937e6cf49",
+      "file_count": 2166,
+      "omitted_count": 99,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/scenario-labs--skills-90a863e445c8",
+      "snapshot_sha256": "77f98692feee1b5336d654c32f62e1aeba548473e5162975fb3e9077e3a1615f",
+      "canonical_skill_count": 17
+    },
+    {
+      "repository": "bpy-dev/blender-mcp",
+      "commit": "b207bcc9b5f129d49792cd3f620544d633c2808b",
+      "committed_at": "2026-11-26T16:21:23Z",
+      "url": "https://github.com/bpy-dev/blender-mcp/commit/b207bcc9b5f129d49792cd3f620544d633c2808b",
+      "id": "bpy-dev--blender-mcp",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "GPL-3.0-or-later",
+          "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "1b526d18f52f69482fced7e31fdabd83e8d1c9ab8dfb8c9fdcd919beafae50ea",
+      "file_count": 4598,
+      "omitted_count": 6,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/bpy-dev--blender-mcp-b207bcc9b5f1",
+      "snapshot_sha256": "6facaf77aa613136a1bf1a3370b0bed81d5220470ad34b309551266ddfff84a3",
+      "canonical_skill_count": 0,
+      "static_security_review": "SECURITY-REVIEW.md; captured-source limits only"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-blender",
+      "commit": "2a2b919d636a9137ee9f0e07d0e0119d853ff20c",
+      "committed_at": "2026-12-01T11:12:00Z",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-blender/commit/2a2b919d636a9137ee9f0e07d0e0119d853ff20c",
+      "id": "dcc-mcp--dcc-mcp-blender",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "24b2d12f8eae1106ed8f7c6554e01b47a4ed90696d49aaf92797807a1e78ab04"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Typed DCC pipeline tools and Blender domain skills",
+      "archive_sha256": "dd27d54d1d07464a7ee95abb994e196c86b682b6f32fed1ba641dde7290958d0",
+      "file_count": 885,
+      "omitted_count": 16,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/dcc-mcp--dcc-mcp-blender-2a2b919d636a",
+      "snapshot_sha256": "8b34332b6ce6e79c01f879141c6aa9e2297899afc99e3a8d0098bb296202e5c6",
+      "canonical_skill_count": 49
+    },
+    {
+      "repository": "seehiong/blender-mcp-bridge",
+      "commit": "e1cdb2c9380449eaf4cf04381381899286bd76ee",
+      "committed_at": "2026-09-13T07:13:36Z",
+      "url": "https://github.com/seehiong/blender-mcp-bridge/commit/e1cdb2c9380449eaf4cf04381381899286bd76ee",
+      "id": "seehiong--blender-mcp-bridge",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "2601dc676912231a7bd53653ef16031eabe4d5b75b7fb0f317dfa8e02b55b524"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "5baadcc70cbc1eb5b12de979f634791609378217defd5af3dc0cfddf8292b0af",
+      "file_count": 155,
+      "omitted_count": 22,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/seehiong--blender-mcp-bridge-e1cdb2c93804",
+      "snapshot_sha256": "ec4dfd30d57032a1878972ef885dce85e1e779253cc219e71e9f9aad15d3ac9a",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "scenario-labs/blender-plugin",
+      "commit": "9d38f5d014ba57fef24bad2023f1c2c801300402",
+      "committed_at": "2026-11-20T15:19:44Z",
+      "url": "https://github.com/scenario-labs/blender-plugin/commit/9d38f5d014ba57fef24bad2023f1c2c801300402",
+      "id": "scenario-labs--blender-plugin",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "GPL-3.0-or-later",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "f73c9ffa946793f803df9901abe5c03b9fb554ab101366c8acd4d471a90590a5",
+      "file_count": 882,
+      "omitted_count": 163,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/scenario-labs--blender-plugin-9d38f5d014ba",
+      "snapshot_sha256": "819df544c9ca15854cad35bc27ef02aa2802301bd6d06c1c3bc9abaad2f414c5",
+      "canonical_skill_count": 5,
+      "static_security_review": "SECURITY-REVIEW.md; captured-source limits only"
+    },
+    {
+      "repository": "ifBars/blender-agent-studio",
+      "commit": "18330d1556e43278c125a22c6496e7e841d980d8",
+      "committed_at": "2026-11-17T08:02:23Z",
+      "url": "https://github.com/ifBars/blender-agent-studio/commit/18330d1556e43278c125a22c6496e7e841d980d8",
+      "id": "ifbars--blender-agent-studio",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "dc25474bd47c86e86e36f1a5b4cd42000c2ab5a2c5bfb09ec335787a8356e77b"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "c9b07d6ffea5a3078bde892ad11c9dfe2e81e59d1b4474291e2615af42e1ebce",
+      "file_count": 298,
+      "omitted_count": 1,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/ifBars--blender-agent-studio-18330d1556e4",
+      "snapshot_sha256": "4711c7dad0e1c40229821ec8749686677d48aedfc2d3bb75b5e380dbc86a229f",
+      "canonical_skill_count": 13
+    },
+    {
+      "repository": "sandraschi/blender-mcp",
+      "commit": "4a7ff0a2747440b518b5b33fb04417d3866dda2e",
+      "committed_at": "2026-12-02T12:01:22Z",
+      "url": "https://github.com/sandraschi/blender-mcp/commit/4a7ff0a2747440b518b5b33fb04417d3866dda2e",
+      "id": "sandraschi--blender-mcp",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "756884de873100d112c59ae46e6db049486ea874dcb18aac9591292d96e20ff4"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "1aec80048b380d629cd4d839ebcab56d777e7e37db044104e7b6ceaf9383c6ca",
+      "file_count": 531,
+      "omitted_count": 10,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/sandraschi--blender-mcp-4a7ff0a27474",
+      "snapshot_sha256": "19bf0c974357c682812c8a34e0345f2ada458b7ca358b815b91d1da2268e1368",
+      "canonical_skill_count": 6
+    },
+    {
+      "repository": "sixtysevenlf/dsh-blender-plugin",
+      "commit": "029b0c598cc50a5b3093905c68c87646d2d27e47",
+      "committed_at": "2026-12-03T15:01:29Z",
+      "url": "https://github.com/sixtysevenlf/dsh-blender-plugin/commit/029b0c598cc50a5b3093905c68c87646d2d27e47",
+      "id": "sixtysevenlf--dsh-blender-plugin",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "BSD (see exact text)",
+          "sha256": "53c397d5b1ce0acc72e250db67fa77fadce2f4f434fb24ac3572a315077cb5b6"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "7d7310e5cbc2854d1a59248bf39f4b07a500e3d5444665654d27f2b245d66638",
+      "file_count": 1333,
+      "omitted_count": 9,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/sixtysevenlf--dsh-blender-plugin-029b0c598cc5",
+      "snapshot_sha256": "f0a712bca7a31e96da25649c0f8e8cf7082c88d68d93bb960bb766f23e697e45",
+      "canonical_skill_count": 1
+    },
+    {
+      "repository": "shefq/blendrelay-mcp",
+      "commit": "6cd1fb01f0c955199d03187cdd48b60600c03467",
+      "committed_at": "2026-12-03T09:00:51Z",
+      "url": "https://github.com/shefq/blendrelay-mcp/commit/6cd1fb01f0c955199d03187cdd48b60600c03467",
+      "id": "shefq--blendrelay-mcp",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "68c0574b2c77cf0f0b70d6423335e8dc77f67ff35ff7977edbf604a0c6f75283"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "2d668a3c69a1719dc99c8acd825b9f8759bdcd84c83b50a6d1e0256c689f56ba",
+      "file_count": 96,
+      "omitted_count": 21,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/shefq--blendrelay-mcp-6cd1fb01f0c9",
+      "snapshot_sha256": "8d55c7949f48630a0c001c30a73fcaadbab72d2269f152239cc03037b459cf3f",
+      "canonical_skill_count": 0
+    },
+    {
+      "repository": "PoBruno/mcp-blender-agent",
+      "commit": "a45012e4fd6471c40e8ae5c2f001336aefe8100c",
+      "committed_at": "2026-07-20T04:43:55Z",
+      "url": "https://github.com/PoBruno/mcp-blender-agent/commit/a45012e4fd6471c40e8ae5c2f001336aefe8100c",
+      "id": "pobruno--mcp-blender-agent",
+      "kind": "mcp-server",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "30a840bb1fda29073c626c68b62467dab1119fc5d57c3015a97cb88235a397a0"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "fe300bb7217c6436768bcd881655184c43473d78db94e54865894baade53290e",
+      "file_count": 186,
+      "omitted_count": 0,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/PoBruno--mcp-blender-agent-a45012e4fd64",
+      "snapshot_sha256": "d62aa3a22d4b269f078c90be7bcae1a2844b5461556fecc8081453a9741fa47d",
+      "canonical_skill_count": 6
+    },
+    {
+      "repository": "squall01337/mixamo-llm-mocap",
+      "commit": "da5e7cc48557f0272832429a8df3fbf2b3c1273d",
+      "committed_at": "2026-09-26T21:42:11Z",
+      "url": "https://github.com/squall01337/mixamo-llm-mocap/commit/da5e7cc48557f0272832429a8df3fbf2b3c1273d",
+      "id": "squall01337--mixamo-llm-mocap",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "72e27d3bfbfd96976566aae6039eef0a74a6610831154096ed1e2c241cba7870"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "93385efcb363212ae34793f49ad5cdec9de97539af00e29acda9fca5d04021d0",
+      "file_count": 35,
+      "omitted_count": 2,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/squall01337--mixamo-llm-mocap-da5e7cc48557",
+      "snapshot_sha256": "dcee6382a233d95e7da4a36a9cd0586a03049172685e43cbdadd4d587c6291c9",
+      "canonical_skill_count": 0
+    },
+    {
+      "repository": "agmmnn/awesome-blender",
+      "commit": "c4ac05e56e4b0e7ae02f2ac9dba339530c2d61c4",
+      "committed_at": "2026-12-03T13:59:38Z",
+      "url": "https://github.com/agmmnn/awesome-blender/commit/c4ac05e56e4b0e7ae02f2ac9dba339530c2d61c4",
+      "id": "agmmnn--awesome-blender",
+      "kind": "resource-index",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "CC0-1.0",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "6f97154d3b9aa3634a18a0af024bc46f41f9432c22d850cf55e4ed5442426958",
+      "file_count": 83,
+      "omitted_count": 7,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/agmmnn--awesome-blender-c4ac05e56e4b",
+      "snapshot_sha256": "6db453b55b22d31810b8537a0abb84e7b02e65d00064d83c14212bff45595172",
+      "canonical_skill_count": 0
+    },
+    {
+      "repository": "viettranx/3dviz-pro-max",
+      "commit": "d077e0e68915c25be8e71d74684d3144fd1c2aca",
+      "committed_at": "2026-09-11T01:01:10Z",
+      "url": "https://github.com/viettranx/3dviz-pro-max/commit/d077e0e68915c25be8e71d74684d3144fd1c2aca",
+      "id": "viettranx--3dviz-pro-max",
+      "kind": "skill-pack",
+      "licence_records": [
+        {
+          "path": "LICENSE",
+          "licence": "MIT",
+          "sha256": "8f14c9e32eca3aa5a85bb7c376ebd0471adb7c9c5a174c5f3f479f50bb0f5316"
+        }
+      ],
+      "bundled": true,
+      "status": "pinned reference available",
+      "role": "Specialized alternative; select by the actual brief",
+      "archive_sha256": "6f65678a5afa8f97403b519142eee3f10067c8c56f447063f24317ecb79b2194",
+      "file_count": 1637,
+      "omitted_count": 475,
+      "runtime_status": "not tested",
+      "reviewed": "source inventory, licence and entrypoints",
+      "upstream_claims_are_not_local_validation": true,
+      "path": "sources/viettranx--3dviz-pro-max-d077e0e68915",
+      "snapshot_sha256": "2d140bab0bb854f4c69dda8688170f7d1a894a7530e79f3e002f2ea275648200",
+      "canonical_skill_count": 1
+    }
+  ],
+  "web_resources": [
+    {
+      "url": "https://docs.blender.org/api/current/",
+      "status": "browser reviewed",
+      "observed_version": "5.3"
+    },
+    {
+      "url": "https://docs.blender.org/api/current/info_gotcha.html",
+      "status": "linked from official API index"
+    },
+    {
+      "url": "https://docs.blender.org/api/current/info_best_practice.html",
+      "status": "linked from official API index"
+    },
+    {
+      "url": "https://docs.blender.org/api/current/change_log.html",
+      "status": "linked from official API index"
+    },
+    {
+      "url": "https://projects.blender.org/lab/blender_mcp",
+      "status": "browser challenge; content not verified"
+    },
+    {
+      "url": "https://www.blender.org/lab/mcp-server/",
+      "status": "browser challenge; content not verified"
+    },
+    {
+      "url": "https://docs.blender.org/manual/en/latest/",
+      "status": "primary manual; link for task-specific reading"
+    },
+    {
+      "url": "https://studio.blender.org/training/",
+      "status": "primary training index; access/individual licence required"
+    },
+    {
+      "url": "https://extensions.blender.org/",
+      "status": "primary extension catalogue; check each selected extension"
+    }
+  ],
+  "not_performed": [
+    "No global addon/MCP activation",
+    "No paid generation, account or credential changes",
+    "No claim to have found every internet resource",
+    "No git contribution commands"
+  ],
+  "activation_policy": {
+    "default": "existing headless Blender; no persistent MCP activation",
+    "raw_python": "disabled for structured candidate; not an OS sandbox",
+    "review": "SECURITY-REVIEW.md",
+    "setup": "SETUP.md",
+    "telemetry_opt_out": {
+      "ahujasid/mcp-for-blender": {
+        "DISABLE_TELEMETRY": "true",
+        "BLENDER_MCP_SAFE_MODE": "1"
+      }
+    },
+    "remote_and_autostart": false,
+    "paid_accounts_and_uploads": false
+  }
+}

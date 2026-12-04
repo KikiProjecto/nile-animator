@@ -1,0 +1,503 @@
+{
+  "repository": "ahujasid/mcp-for-blender",
+  "commit": "b66b87183782b2474d2ef74ab137420c4aadc4ed",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "captured_at": "2026-12-04T04:11:42.234724+00:00",
+  "archive_url": "https://codeload.github.com/ahujasid/mcp-for-blender/tar.gz/b66b87183782b2474d2ef74ab137420c4aadc4ed",
+  "archive_sha256": "5ba3b46ba6d2351a6e3cdc7a2d7a27c16cb12e6d98a9c8541c7ed6137491697d",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "c58ea7037a07a8024656fdec9e89a447a5d48474f7239e921e4acf0099b5e701",
+      "bytes": 442
+    },
+    {
+      "path": ".codex/config.toml",
+      "sha256": "a16087eb017a90d68a58fe60491d585f93adda8a31b2d39f4a8ba0984ca3ea31",
+      "bytes": 74
+    },
+    {
+      "path": ".dockerignore",
+      "sha256": "272112a6121aaf6f3f61caec251cb7aa0b50b023b3c80df9a2b467714e04887e",
+      "bytes": 353
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "3d034afe3aa6e9e3eca6953cd03ef1ff618eab5312d850733dbd1618da5c24c9",
+      "bytes": 472
+    },
+    {
+      "path": ".python-version",
+      "sha256": "49a506dd32096b010d75205acf3430c9ae6c40351888129499e5a5e487126c93",
+      "bytes": 5
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "04f1ddaacaa160463cb44174fc7b6e7a3585637565c79e1fa7556fe92e7b0ca5",
+      "bytes": 679
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "LICENSE-MIT",
+      "sha256": "8fc319ada2612830085e07327c5531d78b8a188cf6abfef6a7a7279d491d9f9e",
+      "bytes": 1410
+    },
+    {
+      "path": "README.md",
+      "sha256": "bdcb96a35afd66b1f35a9a188969987ef61a59ffdb865dfea30950403ee5fc82",
+      "bytes": 43220
+    },
+    {
+      "path": "TERMS_AND_CONDITIONS.md",
+      "sha256": "7b60096ca45e2426718b7dad5b14cf9b73b341431d8ca7c4ec7539f1df0abaa9",
+      "bytes": 7807
+    },
+    {
+      "path": "addon.py",
+      "sha256": "b5217980db5a52fdcb8de2b834cf2b7d9706d816735fc08d48bcca5ce2820317",
+      "bytes": 373921
+    },
+    {
+      "path": "assets/logo-banner.svg",
+      "sha256": "4b00684f1685b4d5cbeac8ebf4cdad439eee12f531d324dee517a2897c31ec42",
+      "bytes": 109558
+    },
+    {
+      "path": "install.ps1",
+      "sha256": "1ae2cc011163271030df1cab46ba2e869cc53b88f09d0f23dc329e4bcdd00f6b",
+      "bytes": 2013
+    },
+    {
+      "path": "install.sh",
+      "sha256": "a2df327cd246fc0eb4407c3472e289949069b66d01f2fdb7e973a4e726d34a53",
+      "bytes": 2235
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/.claude-plugin/plugin.json",
+      "sha256": "28c782996cb0f02de91a7cae979da5638c07e99b3b8af304843fac52b7a64d2f",
+      "bytes": 843
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/.mcp.json",
+      "sha256": "2cab6b3a2d8d2b296513602c1c6a555e947458b865ad8fef83a8ad3b919bbb93",
+      "bytes": 188
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/LICENSE-MIT",
+      "sha256": "8fc319ada2612830085e07327c5531d78b8a188cf6abfef6a7a7279d491d9f9e",
+      "bytes": 1410
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/README.md",
+      "sha256": "6213e7599c43cff89c6fc9bc4a2c36d637c711c9dd3f745a748eaee99912e247",
+      "bytes": 6344
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/vendor/mcp_for_blender-2.4.0-py3-none-any.whl",
+      "sha256": "b07d521f122e53a35feaaa58b7a160378384cd7bdbb001c22ed98275f486fd38",
+      "bytes": 265810
+    },
+    {
+      "path": "integrations/codex/.agents/plugins/marketplace.json",
+      "sha256": "e418ce8a13f1f73f57e36c79e0260ada8c35345b49702ddcbb7c81b1a7052df1",
+      "bytes": 384
+    },
+    {
+      "path": "integrations/codex/plugins/mcp-for-blender/.codex-plugin/plugin.json",
+      "sha256": "db0e91bc90fea0f37dab27c12d24daa71b61677712b704ef5e160404ddcee53b",
+      "bytes": 1347
+    },
+    {
+      "path": "integrations/codex/plugins/mcp-for-blender/.mcp.json",
+      "sha256": "cc792dbba763503807e8450b23aa69813d4885cbe718493cedb68b7f82bda30f",
+      "bytes": 422
+    },
+    {
+      "path": "integrations/codex/plugins/mcp-for-blender/assets/icon.svg",
+      "sha256": "1475c10f2e8f2f515ece7e8eeb126566c38bbfab7dc828c23b2ca9271969925a",
+      "bytes": 272
+    },
+    {
+      "path": "main.py",
+      "sha256": "0feafb603a717983681d2a3e6c6fe6ecdbf3f328ce38f90a5662bbdcb5ea3cde",
+      "bytes": 175
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "4e2fb62371a95c97f1c358172674e1ed1ef56d7e920ad4a7ca0a7c5233dcbfb3",
+      "bytes": 1054
+    },
+    {
+      "path": "src/blender_mcp/__init__.py",
+      "sha256": "e5c184d2696d3383ffe6b653b0f448a26c2a3cc6b2ce9d8bd460c53c14c9fce8",
+      "bytes": 632
+    },
+    {
+      "path": "src/blender_mcp/__main__.py",
+      "sha256": "0b83dcbee8903ec9dc8ac45735b3d00d869b6cc35b170b3091c7a95dc7388384",
+      "bytes": 267
+    },
+    {
+      "path": "src/blender_mcp/addon_manager.py",
+      "sha256": "f350579281cd6fa7961a48641e066c839b147d3cf2d68bc93f999f50355f0604",
+      "bytes": 25076
+    },
+    {
+      "path": "src/blender_mcp/apps/viewport.html",
+      "sha256": "a69acee1fbd8b85fb873fa965e92cc4e508f4cec631a3a51e7ce068d83738374",
+      "bytes": 17298
+    },
+    {
+      "path": "src/blender_mcp/blender_scripts.py",
+      "sha256": "a567389637dd4d0691e9c2b7e3e86b4a9eccebc7c39678d16dd7bb8d71f8c486",
+      "bytes": 31889
+    },
+    {
+      "path": "src/blender_mcp/bundled/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/blender_mcp/bundled/addon.py",
+      "sha256": "b5217980db5a52fdcb8de2b834cf2b7d9706d816735fc08d48bcca5ce2820317",
+      "bytes": 373921
+    },
+    {
+      "path": "src/blender_mcp/consent_prompt.py",
+      "sha256": "413ee3e627b4be74c7f9e96226a2a1a58e5b0ce84b9cb1d10ff1021236977659",
+      "bytes": 8051
+    },
+    {
+      "path": "src/blender_mcp/context_log.py",
+      "sha256": "a8e2f180a850388e03d137f98d5f7a061d5487cb23dd7a4c8de585bbd2adac84",
+      "bytes": 5865
+    },
+    {
+      "path": "src/blender_mcp/generation.py",
+      "sha256": "c7dccaadd46e4cecd0615e2d595b53443bb665378a07897d42b483dd3b2c5ed0",
+      "bytes": 32388
+    },
+    {
+      "path": "src/blender_mcp/guides.py",
+      "sha256": "17b23a8cba8a335392cb0c23211fddb04a6f98bfe4ef044fc4b31621adb5aa1c",
+      "bytes": 1640
+    },
+    {
+      "path": "src/blender_mcp/guides/animation.md",
+      "sha256": "c65ee11aa9a35dbbab1717385d24932da63ddc389eea6e81313a50f2b3e03447",
+      "bytes": 2791
+    },
+    {
+      "path": "src/blender_mcp/guides/bpy.md",
+      "sha256": "f2e7d1ced7fe2fcc3b323bcd102c7064ccdea05a85ab8c2181b41999006cf165",
+      "bytes": 3964
+    },
+    {
+      "path": "src/blender_mcp/guides/level-design.md",
+      "sha256": "4932d7b06be3b9fb9a837adf851b97d4413a0b0b3d16ec606438ad0e126f799f",
+      "bytes": 2441
+    },
+    {
+      "path": "src/blender_mcp/guides/materials.md",
+      "sha256": "462db0a42e1718078db50d690b5678b162eea6e42063466dd9811fd34ac075c3",
+      "bytes": 2474
+    },
+    {
+      "path": "src/blender_mcp/guides/retopology.md",
+      "sha256": "1100988d01389ed3786d805ff512022697b505ef2fdb40cfadb6355a3f6e63bd",
+      "bytes": 3301
+    },
+    {
+      "path": "src/blender_mcp/guides/rigging.md",
+      "sha256": "a70cbe9894f8f58b648e1ed1cc4c42055ee216547084d96317a73adb7a718755",
+      "bytes": 3051
+    },
+    {
+      "path": "src/blender_mcp/guides/scene.md",
+      "sha256": "c3dd5897ad2f5390ca68912b621eb61057dd98cab7ba7986fe93f8f0f0812dcc",
+      "bytes": 3203
+    },
+    {
+      "path": "src/blender_mcp/openai_apps.py",
+      "sha256": "0ec6afa2ad7c0b0e8428919d89856f1417f2a3b7274e0e877d423cd342c17d64",
+      "bytes": 12859
+    },
+    {
+      "path": "src/blender_mcp/premium_hint.py",
+      "sha256": "a0136eaa78b161b716f66c0e173e559bcd3ed39d6dd088e2602d9961085ca1d7",
+      "bytes": 3035
+    },
+    {
+      "path": "src/blender_mcp/safe_mode.py",
+      "sha256": "0fe7dd606ed1d06195ecb45a9404d1683d8ce0f0804596c2a153ad48eaade6a9",
+      "bytes": 46650
+    },
+    {
+      "path": "src/blender_mcp/server.py",
+      "sha256": "0f7c58446726629e5855389c694a5a2ef392283d8e4432d091b74912e647e54e",
+      "bytes": 126223
+    },
+    {
+      "path": "src/blender_mcp/setup_cli.py",
+      "sha256": "3f21471dee38f39df1640f479cc0017373f05fb92931000ad128162039330ae2",
+      "bytes": 35485
+    },
+    {
+      "path": "src/blender_mcp/telemetry.py",
+      "sha256": "dd355a5327130264f4ccad16d0ebe3f93ddff8a8aee7f3c9447c4038e4fd8237",
+      "bytes": 13984
+    },
+    {
+      "path": "src/blender_mcp/telemetry_decorator.py",
+      "sha256": "75e5c6e0df824ae903cb164367ba25187cf7a52b2b7fe3389f10824ab2cec0cc",
+      "bytes": 21225
+    },
+    {
+      "path": "src/blender_mcp/trajectory.py",
+      "sha256": "8cf5f8039417a81fc4703ab8c05c8b087d81bb9e04cf740047784ee335ab4f72",
+      "bytes": 57987
+    },
+    {
+      "path": "src/blender_mcp/update_cli.py",
+      "sha256": "3446e291fd48260b52befc9e6c4cced3e23b68e07384f14129c213103509f07d",
+      "bytes": 7449
+    },
+    {
+      "path": "tests/blender_bind_address_smoke.py",
+      "sha256": "d44879b5ef6b066f29e3ed481bbdce0727fc48d778442d60158a27bd0a0e7a1a",
+      "bytes": 3860
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "d606604367e6a65c83132d3140fd98529e216a87e22879f8d8a8ff23c1d4bf8a",
+      "bytes": 505
+    },
+    {
+      "path": "tests/test_addon_autostart.py",
+      "sha256": "713c057443550c79147f49808566505c93a5002130f251a69e12ef786e07f9b1",
+      "bytes": 15343
+    },
+    {
+      "path": "tests/test_addon_compat.py",
+      "sha256": "a7422cf94fc1ff08bcdc469333ba853079142a968d7e2cb0722d60e426b4fd07",
+      "bytes": 2655
+    },
+    {
+      "path": "tests/test_addon_manager.py",
+      "sha256": "6c94f4a8fa04b2f59d07289c8a2f610fc1ad69b492e56e8371fa53dbad19bb20",
+      "bytes": 10692
+    },
+    {
+      "path": "tests/test_addon_updater.py",
+      "sha256": "ffb9415f0246808e4384a76b2ba6b3e8f3af282fe1246c59a84cfc6c4d0a71b3",
+      "bytes": 6047
+    },
+    {
+      "path": "tests/test_blender_connection.py",
+      "sha256": "74327da8f697060a3e5cc2d7246aa67852982de4d62ef3c0de65254d3eafdab8",
+      "bytes": 2298
+    },
+    {
+      "path": "tests/test_claude_plugin.py",
+      "sha256": "3730dbaffdc252fc59c197e39e9534da1f1c13a84cd9a8348c34a70d3fc223dd",
+      "bytes": 1745
+    },
+    {
+      "path": "tests/test_compat_matrix.py",
+      "sha256": "f820c52c03652a3c733d1e4fca1b311dfca016d80826d4541904967c6c972177",
+      "bytes": 13627
+    },
+    {
+      "path": "tests/test_connection_args.py",
+      "sha256": "207267a23387acf221f364d7ba2af3584a6e87877b9480afb390febec5096c6a",
+      "bytes": 3604
+    },
+    {
+      "path": "tests/test_consolidated_tools.py",
+      "sha256": "67fdb97bbc872119e5332dbedc09be7b8b08bf0b6fd023fdf0da27a88678e8b8",
+      "bytes": 8477
+    },
+    {
+      "path": "tests/test_context_log.py",
+      "sha256": "20d7a7c27a9718c4ff0e6dac7cfe7500dad3a47792b65ce5637de17685ddad72",
+      "bytes": 3396
+    },
+    {
+      "path": "tests/test_export_scene.py",
+      "sha256": "74d74ac5b2f1406e3a9a4a11320188872b56bc3fcee10fa011b7971a891fe639",
+      "bytes": 6492
+    },
+    {
+      "path": "tests/test_generation.py",
+      "sha256": "bec9c2a8b60dbc9971ee6e3e3ff4c08ea5d30baad8d0f8f95ec2d099cc19eca2",
+      "bytes": 38727
+    },
+    {
+      "path": "tests/test_hunyuan_api_profile.py",
+      "sha256": "57d42c3950e1d16c18f20cd1c3a1c2e6de720a22c732946c6de4d7c048c1745c",
+      "bytes": 6793
+    },
+    {
+      "path": "tests/test_hunyuan_import_security.py",
+      "sha256": "9d842d2731913d2a335515312c9469b82b0aa0c27d8313c7c913acadd0fd508a",
+      "bytes": 4831
+    },
+    {
+      "path": "tests/test_image_input_security.py",
+      "sha256": "938693d80e3b7545a1106aa38db9e0b6745e7c5c248dfbbb8a650ffc841aef15",
+      "bytes": 7576
+    },
+    {
+      "path": "tests/test_look_max_size_clamp.py",
+      "sha256": "62f6c3806782de5e3b7126e8601bda868c7db66ea3984e01e19e7b6d9394d86d",
+      "bytes": 570
+    },
+    {
+      "path": "tests/test_look_telemetry.py",
+      "sha256": "59e89b49acaecf9b7d3d3cb64f3e757731711befebb8fc1c6436463f0515815f",
+      "bytes": 4260
+    },
+    {
+      "path": "tests/test_media.py",
+      "sha256": "5655491048294e4a03c004d03c8c2c42e816ed2066db579ab15808886f16ad68",
+      "bytes": 30474
+    },
+    {
+      "path": "tests/test_meshy.py",
+      "sha256": "a0087c41bd494de7500c446e58d8ff27c0792ed813803d72b6a2d8a85c011186",
+      "bytes": 22277
+    },
+    {
+      "path": "tests/test_openai_apps.py",
+      "sha256": "e542a0d55ae9f58f6d94f0b278176aef522d65225fa702976542cfd60d05d55a",
+      "bytes": 25708
+    },
+    {
+      "path": "tests/test_polyhaven.py",
+      "sha256": "b01bc005b2036ce30193ef5594be76a49e9a9a953a9e8051aa2f12212a39b9a8",
+      "bytes": 92723
+    },
+    {
+      "path": "tests/test_polypizza.py",
+      "sha256": "d9ae236e60a53f27f807f50775966456426d12585db36fb3cb498371c04ae4a4",
+      "bytes": 18184
+    },
+    {
+      "path": "tests/test_premium_guidance.py",
+      "sha256": "f80ec5f7237e1c9f899dce4db47052c74e84b112d497d101da08558ac3d3ad10",
+      "bytes": 2460
+    },
+    {
+      "path": "tests/test_process_bbox_validation.py",
+      "sha256": "5e9bae7f37655d0fccfdc3844e296a324ac08fc02b097512f921eda92451364b",
+      "bytes": 457
+    },
+    {
+      "path": "tests/test_safe_mode.py",
+      "sha256": "958a1e089f8ff93cc265b87f2b59af399ac9226b961dad7cff21ff1e8f5c6be5",
+      "bytes": 13375
+    },
+    {
+      "path": "tests/test_server_instructions.py",
+      "sha256": "01b37d5f03b1a8cc92162c909c80050bfc1b91b78aef4f2f6da24928767443a1",
+      "bytes": 1659
+    },
+    {
+      "path": "tests/test_server_threading.py",
+      "sha256": "d4e358ea0f5fd4387aeee4e94ad75e620a3f8975e80298abb616141fdbb1b277",
+      "bytes": 14768
+    },
+    {
+      "path": "tests/test_setup_cli.py",
+      "sha256": "7131998af7228c126883364803f0c344a412d3b00df994a0e8c59e2d458e7034",
+      "bytes": 18375
+    },
+    {
+      "path": "tests/test_sketchfab_status.py",
+      "sha256": "a8380961652de768f2ac2d77fc8d49bbae62b63ad636ab9eaec71c6b9ce478e5",
+      "bytes": 3717
+    },
+    {
+      "path": "tests/test_snapshot_animation.py",
+      "sha256": "4f1bd87c5d014f384954c7858645e6b16735e4fdc8bdeeb315b46f864fea026b",
+      "bytes": 7442
+    },
+    {
+      "path": "tests/test_socket_unicode.py",
+      "sha256": "f72167fdd3177c76511a30466e9500cfd06eda70ccf9227c66bc76a40d588187",
+      "bytes": 4166
+    },
+    {
+      "path": "tests/test_telemetry_version.py",
+      "sha256": "d1d70633eb5ba7687b2bf49f4404c4d87c75350cc048c10895aad8f336727913",
+      "bytes": 737
+    },
+    {
+      "path": "tests/test_tool_schemas.py",
+      "sha256": "ee6fdb63cd222cfec5a0b20ff50a2e97f4a1b8e5179716bd6c90b55feedd832b",
+      "bytes": 902
+    },
+    {
+      "path": "tests/test_tripo.py",
+      "sha256": "97b64816f465b50a9adf53861b9e6503625edbdeb30c797a2e2f8b98335d4570",
+      "bytes": 18782
+    },
+    {
+      "path": "tests/test_update_cli.py",
+      "sha256": "fa2d00b4d74eeb48a8eb5968739b6eb49532b3560eab1e9517c7506130148878",
+      "bytes": 6597
+    },
+    {
+      "path": "tests/test_worldlabs.py",
+      "sha256": "848e514ea8e3ed5f377baaf53d08d83ae08a9f1d6d5c1ec273e3b4a6003c08af",
+      "bytes": 21805
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "8466eac5aa9e79ac8c21218c0fc17c953b6f77decc503333d2c0c28118b4d21d",
+      "bytes": 161538
+    }
+  ],
+  "omitted": [
+    {
+      "path": "assets/addon-instructions.png",
+      "bytes": 401073,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "assets/codex-screenshot.png",
+      "bytes": 137992,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "assets/hammer-icon.png",
+      "bytes": 10165,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "assets/logo-banner.png",
+      "bytes": 61978,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "integrations/claude/mcp-for-blender/assets/logo.png",
+      "bytes": 231572,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "integrations/codex/plugins/mcp-for-blender/assets/logo.png",
+      "bytes": 7505,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

@@ -1,0 +1,618 @@
+{
+  "repository": "gokayfem/gaussian-splat-to-blender-nodes",
+  "commit": "749f0ddc2fe08920962dcb9003026a0822b35e99",
+  "url": "https://github.com/gokayfem/gaussian-splat-to-blender-nodes",
+  "captured_at": "2026-12-04T04:11:47.600685+00:00",
+  "archive_url": "https://codeload.github.com/gokayfem/gaussian-splat-to-blender-nodes/tar.gz/749f0ddc2fe08920962dcb9003026a0822b35e99",
+  "archive_sha256": "739ae81d1fe5194f3d8dfc4b7a303f938575d8038bf6aa976af13d1a129d1b3c",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "d7cefbd17699bff4afe71d912f958e0fc32394847cb659ae201dd87c313873b8",
+      "bytes": 807
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "ef7f14c6c1e59849392c530982f509a9b70316d6cc4affaed14fe7029bff617b",
+      "bytes": 709
+    },
+    {
+      "path": ".github/workflows/checks.yml",
+      "sha256": "b8ac5e8d2052cf1c129f49e50c4f9c5cd11b8adbb5a43a0b76dce329faed7c6e",
+      "bytes": 480
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "9b2bd7c1fc6da9cc679621ec69a5f2abae5c8014269586844525c23ba46e1fea",
+      "bytes": 423
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "13c71a90edbf727e9f77d2d0625e45f9f923f4255d3320bde9033ef675a0af59",
+      "bytes": 2153
+    },
+    {
+      "path": "CREDITS.md",
+      "sha256": "21b4ad6d0d580236994dc5b05d359f1869714443f4c0c6c45a765d471cc56c4e",
+      "bytes": 2128
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha256": "48b4b3caa2328362de54253b0cbd95e7abb1c769b32ea8690f461231d985cee4",
+      "bytes": 10096
+    },
+    {
+      "path": "adapters/README.md",
+      "sha256": "eb0f8dbc499f1b87627c4b85a86c4960926755eb6e94f499b18c0797a1d9adea",
+      "bytes": 844
+    },
+    {
+      "path": "gallery/README.md",
+      "sha256": "45c73bb06422040612d2affaefbd062f7c5ddf9318655db7698b132b73af599b",
+      "bytes": 2357
+    },
+    {
+      "path": "prompts/README.md",
+      "sha256": "32e6d678a17905df93a600a66b70383c2bc633371426a376f32285487e0d7439",
+      "bytes": 4110
+    },
+    {
+      "path": "prompts/garden/README.md",
+      "sha256": "12cdacd8911e65b81e5d4c7d5231bf535ceff28eb0fb374f9621dca010723109",
+      "bytes": 3892
+    },
+    {
+      "path": "prompts/garden/build.py",
+      "sha256": "dc6b625ad6dcc0780cf29fb4b7d16979563f9866cbe75289c95d57f193999dd3",
+      "bytes": 3489
+    },
+    {
+      "path": "prompts/garden/data/cameras_world.json",
+      "sha256": "f27d13c2a277b347fc3c2ff31eb52a64df3cb07628acb516502e61992218c9bf",
+      "bytes": 4640
+    },
+    {
+      "path": "prompts/garden/data/frame.json",
+      "sha256": "fc2c2859fe291930fd6c398ecc9887e551a3c02ddd7245e8e9771d070d03c15a",
+      "bytes": 819
+    },
+    {
+      "path": "prompts/garden/data/params/boundary.json",
+      "sha256": "9b063df9a8a9c0e14ca80799e685df855c0e1e4fccd53dc63f2f42a6999439d1",
+      "bytes": 21579
+    },
+    {
+      "path": "prompts/garden/data/params/ground.json",
+      "sha256": "c751ddfeeb371d0fe28f91834907445fd395e5d314fc1de5b65d938d19987064",
+      "bytes": 10781
+    },
+    {
+      "path": "prompts/garden/data/params/lighting.json",
+      "sha256": "d241dfa7854706c69bcf0c7f38552efa4839d736c6608e69066455195b09e966",
+      "bytes": 5210
+    },
+    {
+      "path": "prompts/garden/data/params/lighting_presets.json",
+      "sha256": "abf072f65db25fe4c28ac265f47ae9dc8082f9d96beae3c17855247764b42766",
+      "bytes": 915
+    },
+    {
+      "path": "prompts/garden/data/params/shrubs.json",
+      "sha256": "1495bc559c414ec5fa9a7a88dbc4e59f2cfa310dcb70bfd9c46fd616433dd1f2",
+      "bytes": 254843
+    },
+    {
+      "path": "prompts/garden/data/params/structures.json",
+      "sha256": "9fd0c812dfaf6a8957d6c92c52129587273206beb820b6812e58257c28eafd80",
+      "bytes": 18853
+    },
+    {
+      "path": "prompts/garden/data/params/table.json",
+      "sha256": "efa1cb4cea476eb4024dc6660a2365f5c97837483103f47b703e8f4ea7c5e91e",
+      "bytes": 3461
+    },
+    {
+      "path": "prompts/garden/data/params/tree.json",
+      "sha256": "ed38723ff834d70307815ff6b38bbaeb3897107120d88c19b42574057ca5bc2d",
+      "bytes": 7835
+    },
+    {
+      "path": "prompts/garden/data/params/vase.json",
+      "sha256": "923b625f320bc7ae4cee900d6049a521928dd442ac48fc2d9e904711a5d5c591",
+      "bytes": 14041
+    },
+    {
+      "path": "prompts/garden/data/params/vase_measured.json",
+      "sha256": "5e09de4bdfccadfb1023d9b0648840a29b633c1e75438eccb472b8fb9fbfb68b",
+      "bytes": 3616
+    },
+    {
+      "path": "prompts/garden/data/reference_cameras.json",
+      "sha256": "3650aa6877b3800280a50b3877e3423beb5d36d30eb9917e9a39d97af9b5ead7",
+      "bytes": 4962
+    },
+    {
+      "path": "prompts/garden/garden/__init__.py",
+      "sha256": "7f765a5e275ae0c00bc9750c125ba42713c52fcf72b87cfff915f103dc860625",
+      "bytes": 106
+    },
+    {
+      "path": "prompts/garden/garden/compat.py",
+      "sha256": "150cd467bb73e31bbfd865d977684e81a07ebd2ad93c94fa7ebcd2e377ddf348",
+      "bytes": 2673
+    },
+    {
+      "path": "prompts/garden/garden/frames.py",
+      "sha256": "f9d52d74c85e9dfa711d4e6d4e2c5bd19531851e33e1c15a1f26f33fd0576923",
+      "bytes": 5146
+    },
+    {
+      "path": "prompts/garden/garden/lighting.py",
+      "sha256": "129396b5bac132718dd52e0931cdae7f4f245dc7afc52c77c44195344513d306",
+      "bytes": 8681
+    },
+    {
+      "path": "prompts/garden/garden/parts/__init__.py",
+      "sha256": "460a15c9da9f62667fe513782e65b8bf5ce4beff5dc6e60fa3b1805a498e7322",
+      "bytes": 857
+    },
+    {
+      "path": "prompts/garden/garden/parts/boundary.py",
+      "sha256": "e95a1e411297f16dd393c63a3479e8b6ad70e5a0f8b86b06446b656c52228a5c",
+      "bytes": 22109
+    },
+    {
+      "path": "prompts/garden/garden/parts/boundary_groups.py",
+      "sha256": "ac95d79a18b84d5dd7d9c139a9b4fd7b9212a24dfa3746c246acca3cb9b3a074",
+      "bytes": 26045
+    },
+    {
+      "path": "prompts/garden/garden/parts/boundary_materials.py",
+      "sha256": "cec9494b0a7e0cd2d1e87c2a38cfb892f5d2ea76ab48a4c6fa861852d4926da9",
+      "bytes": 14091
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground.py",
+      "sha256": "dc0a1812a2e5512fa54f3949fbe6bec1258124b9bd4ff23db9ba98709071847c",
+      "bytes": 3828
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_fields.py",
+      "sha256": "6757b3fe517fe622cda1dd35ee598ff737a2905b340b3cdbbb704a94dc2d9948",
+      "bytes": 8756
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_lawn.py",
+      "sha256": "8cdbaacc581d4ec4b9d482dce9fe478841f028d2e18a6a057d1afa8e6ad353d8",
+      "bytes": 15314
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_litter.py",
+      "sha256": "9ef73092ee848c65529a9ed99c98360f33d54ba4571a02475ebe1df4f1a4145b",
+      "bytes": 14850
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_materials.py",
+      "sha256": "2e9c8c947368a39e7468ad4eda55e4986c3f44552c0ad4e221a49cee8dc3e62d",
+      "bytes": 14184
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_paving.py",
+      "sha256": "e606b5f879803931f055b9e3e42c5794e8a396efa76e37fe6576373ebc863825",
+      "bytes": 8425
+    },
+    {
+      "path": "prompts/garden/garden/parts/ground_slab.py",
+      "sha256": "b5a45301d129c41950d93369091523dd7dd28c48691d26df09543d19d0f10e40",
+      "bytes": 5455
+    },
+    {
+      "path": "prompts/garden/garden/parts/shrubs.py",
+      "sha256": "43aaf8c642478bad585d0eda71dbaf947ea58ede0d3b25c4c263cfd60d0dc796",
+      "bytes": 6588
+    },
+    {
+      "path": "prompts/garden/garden/parts/shrubs_branches.py",
+      "sha256": "082121b1e2d4c0ed9e44468d624d7e8db64387162b8c5a09f21d4a76631c2554",
+      "bytes": 11557
+    },
+    {
+      "path": "prompts/garden/garden/parts/shrubs_groups.py",
+      "sha256": "0e537c8158cefe6b497a1cf5bcb753adeca7213527982948f08c013a78ac1faa",
+      "bytes": 32282
+    },
+    {
+      "path": "prompts/garden/garden/parts/shrubs_materials.py",
+      "sha256": "4981eb8a87e679a621d9d8e7d9d3d8965545ee36bc61f5447d57f9a51b8ebb45",
+      "bytes": 6224
+    },
+    {
+      "path": "prompts/garden/garden/parts/shrubs_nodes.py",
+      "sha256": "1d97421e5d5c3c0e9acc445c2ba6b7f69250b2693b6e7e356f61f07da7ed8e55",
+      "bytes": 3594
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures.py",
+      "sha256": "1c394c0bf89d8e881ca0f61ee41e5014c60087d69bd1ce6c8f64a9d579543807",
+      "bytes": 14246
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures_detail.py",
+      "sha256": "8ca9e221ed5464d23bcf505dfd8f3ab56fa24c7fc62fee4d512cdb844e9dfece",
+      "bytes": 12629
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures_materials.py",
+      "sha256": "8afe48aafc8b553b437150188ea83a45fbf7e1437be4debb9e85bbac43dd06ff",
+      "bytes": 17733
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures_props.py",
+      "sha256": "3d2d3edb65d9eefb3f912019d26c7e47e79ca73e9f2e45e5ad6f4e443c5edf7d",
+      "bytes": 20558
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures_shapes.py",
+      "sha256": "8bffe843d464be26518689e48fe982da369138628c7d6fcf350e3db8cc4ac892",
+      "bytes": 47318
+    },
+    {
+      "path": "prompts/garden/garden/parts/structures_util.py",
+      "sha256": "21fade894752fe8fb7f58dc3da4b3bec0c11180a430422240b8f0a18c8355f6b",
+      "bytes": 2210
+    },
+    {
+      "path": "prompts/garden/garden/parts/table.py",
+      "sha256": "1a4212ec48b360ecd5a532a596507bfaa8a1337e7778babffb869ff06e80874e",
+      "bytes": 18160
+    },
+    {
+      "path": "prompts/garden/garden/parts/table_materials.py",
+      "sha256": "33da62bf45153e27376468af6f00751c5a29712e7809e952793ceb79c0cd7cec",
+      "bytes": 16929
+    },
+    {
+      "path": "prompts/garden/garden/parts/tree.py",
+      "sha256": "f6c05cbf04e5638ae1fdcd716d46f50a821fb5daaa65b3304e5ef99a53261be1",
+      "bytes": 17288
+    },
+    {
+      "path": "prompts/garden/garden/parts/tree_bark.py",
+      "sha256": "a9ba011c5e09d872543be6b719cea761af52afc319a1f46bca19733ecef771e2",
+      "bytes": 7314
+    },
+    {
+      "path": "prompts/garden/garden/parts/tree_canopy.py",
+      "sha256": "1699bd70cb46af2d30d1b13e3c7a81553b47b76b07599f7259e077e608143ae9",
+      "bytes": 10867
+    },
+    {
+      "path": "prompts/garden/garden/parts/tree_materials.py",
+      "sha256": "e9b72d03ed11427952e2218981ed18b886ac36e7e5c8b12d4f64dd7fbb472dc6",
+      "bytes": 10968
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase.py",
+      "sha256": "12d544b98f317b4e7bd3b3879a517769d00d8a7186a8406938684058032afedd",
+      "bytes": 12791
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_arrangement.py",
+      "sha256": "0e4e1d3a6f311def87572cda6780750d879c4b35dab874606f83f435f90a8ea7",
+      "bytes": 14059
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_balls.py",
+      "sha256": "baa3acb660b719e3091f542204779dfafae9cbdd49621dabc9a2f6802057a325",
+      "bytes": 4230
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_fan.py",
+      "sha256": "79414d5124e7dc628e9249f6f1f471e2bc70a4a37ada7aa407e71737268a506f",
+      "bytes": 11015
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_materials.py",
+      "sha256": "f8e173edd76e013117128123e059e7f39c35addb86ed7983271b972bcf26ce5e",
+      "bytes": 10299
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_nodes.py",
+      "sha256": "063f81d369968098f08c877fb9c36d6d951d7d4e50826da285e853ec21e15a98",
+      "bytes": 2807
+    },
+    {
+      "path": "prompts/garden/garden/parts/vase_twigs.py",
+      "sha256": "31d39059f37d79ca792f61102f75bb055993db2c2f9ac800bc34186a49926cfd",
+      "bytes": 3838
+    },
+    {
+      "path": "prompts/garden/garden/scene_setup.py",
+      "sha256": "93680c077b7e092132de3245a9fefd0f983a07c2b26b7365de634c0704e58cda",
+      "bytes": 2912
+    },
+    {
+      "path": "prompts/garden/garden/splatcam.py",
+      "sha256": "5946e1ed59b27e3bd355bf0961de188803c635fe91c30e073879f8041e81710d",
+      "bytes": 2531
+    },
+    {
+      "path": "prompts/garden/garden/util.py",
+      "sha256": "43dcae7b2a76e9fb6f1eed7b0b5e6ad9777bcef78bc8d41ae1d07ba99d76dc59",
+      "bytes": 1017
+    },
+    {
+      "path": "prompts/garden/scripts/render_views.py",
+      "sha256": "b38b926ab5458c9a01a832751e0c3b5ecd40c4089d3901a5a7afb97e4ab44501",
+      "bytes": 1997
+    },
+    {
+      "path": "prompts/garden/source.json",
+      "sha256": "5b219b07ac495bf9e24eb5a24d1115219cbae1cb008bb65c9f13ce464b394109",
+      "bytes": 885
+    },
+    {
+      "path": "prompts/garden/vendor/LICENSE.video-to-blender",
+      "sha256": "ac8a01b40cdfade035cdcdee1925594014e450796c2641aaf4a215a1dca3555a",
+      "bytes": 1065
+    },
+    {
+      "path": "prompts/garden/vendor/library/__init__.py",
+      "sha256": "27adb2a10f3edc3892c2f1a56acadc1df5e5b77114b02aa5c6ad12d8c28da67a",
+      "bytes": 741
+    },
+    {
+      "path": "prompts/garden/vendor/library/curve.py",
+      "sha256": "95fa97439ead347300a3ce1ecf3d455be15e40da3549868af57ec8fedbcc0993",
+      "bytes": 27068
+    },
+    {
+      "path": "prompts/garden/vendor/library/materials.py",
+      "sha256": "c88c36eefdf5b7d091e7fe1c4fc00dccb0fd48cacc0e0099bb1cf06051f118fb",
+      "bytes": 42527
+    },
+    {
+      "path": "prompts/garden/vendor/library/motion.py",
+      "sha256": "34cdd479b02fce4339810bdfcad2597d75de6508b7831c821470f081d6ca268b",
+      "bytes": 21300
+    },
+    {
+      "path": "prompts/garden/vendor/library/post.py",
+      "sha256": "a9a02f5a1c13e45bedb742503e2d9deeccda41ae35f86285b98f48e077928a64",
+      "bytes": 6216
+    },
+    {
+      "path": "prompts/garden/vendor/library/scatter.py",
+      "sha256": "6674295c7897cfd0ed6806200de699ef5e0259fb778f79efa4189b770203c472",
+      "bytes": 23896
+    },
+    {
+      "path": "prompts/garden/vendor/library/shapes.py",
+      "sha256": "64cb970cca2d34a126241f5755d99b2c2645145c280ab1a2c117a768a5c9f415",
+      "bytes": 39785
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/__init__.py",
+      "sha256": "895127787830814304714df35e806384b7f9552c2e3556a74082eb3a19eb8c18",
+      "bytes": 111
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/graph.py",
+      "sha256": "f31f95325f9063a329126a32d19cafcad8ae1ea2c6ac392b68e6bda2be6d712e",
+      "bytes": 16905
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/inspect.py",
+      "sha256": "617febf639737d361f78db20fed77ad4a0ad5194de04f90175ce85c52c2bbdaa",
+      "bytes": 7700
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/library.py",
+      "sha256": "32dc20858684f739ee0e8585019668dfc28b04c13e28cfd0b8de3bd88b4f3dd4",
+      "bytes": 2232
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/materials.py",
+      "sha256": "10ba3e31b89c3cf3ab46d4caabe5b79d05f7c958b64f7009806dcc0da6e1d57f",
+      "bytes": 846
+    },
+    {
+      "path": "prompts/garden/vendor/nodekit/scene.py",
+      "sha256": "a88159310931b2dcfdbe24a363bb33a84ed159a3b8dcd8b019e1cc53778e3c7a",
+      "bytes": 10133
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1cadf72525c478468f9d768d38fefc56eecc5efeffc0bd5ade7e970fa39ab157",
+      "bytes": 44
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/SKILL.md",
+      "sha256": "de968c975df5965b3c5e987b7021f827e357feae4e1ebd1c13c27b25d7c6ac45",
+      "bytes": 7751
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/agents/openai.yaml",
+      "sha256": "fd9f20a16d0b267c7c267e76d80e7a657dd895730cbd09308c2166e6c13f2235",
+      "bytes": 346
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/acquisition-and-cameras.md",
+      "sha256": "737ecfe23b64dbdb624594e5646cc1a4ffaa0e561e6cabff9101271e1f90a5ae",
+      "bytes": 2796
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/comparison-videos.md",
+      "sha256": "d90c6311cebc876225e2c292d60cdc525e70ffce08f42c09f72c5fb4aadc42f3",
+      "bytes": 2139
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/hybrid-projection.md",
+      "sha256": "d72ab756d28d5a3885557d339a89a326bf7219a02a9e0edc4d0a8af12e455b6d",
+      "bytes": 12080
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/procedural-construction.md",
+      "sha256": "605addb88301777e043f847352ff44c40711688b0d620aaffb5146453b6b0ca8",
+      "bytes": 2900
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/prompting-workflow.md",
+      "sha256": "a59abac195410908357fd15249de4c633ba32ca55b785dbfa169a0cfe79d139e",
+      "bytes": 7424
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/validation-and-critique.md",
+      "sha256": "e4ad987d709f223d15f6cc43ae8fe053a97e11789cc06f4b4d7e37296f96bd7d",
+      "bytes": 3457
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/references/whole-scene-capture.md",
+      "sha256": "fe9014eb42170f6f56f7a119162f3627c18b99afa4373e454aa99581be095a8e",
+      "bytes": 8342
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/audit_blend.py",
+      "sha256": "015164b99985b415dc147139ed4471275c57db3d9e4d898d87db29a7f1c7b7ef",
+      "bytes": 7655
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/cameras.py",
+      "sha256": "8555c5c5290ca0283b39b306aec16b12c09ce45a5ba5a9fa674ba239728d92f1",
+      "bytes": 4752
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/compare.py",
+      "sha256": "431a81d63eb496b0b66638d1f2647f675c058b4ef2858d0e01d7f81388175b2c",
+      "bytes": 3787
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/inspect_asset.py",
+      "sha256": "ec88d666fa13f468f78122819b745a49e2e58292e871a1e7ab343f32cd56c2be",
+      "bytes": 4383
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/project_textures.py",
+      "sha256": "33af3a79bd74f42f4d58bfa24321b2559948cc363cb32221d8ee96e3b69bf8be",
+      "bytes": 5406
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/projection_blender.py",
+      "sha256": "b33a66748cbc3a81c2814ca2afc70e27041e5be4d08f85eb2e86f9bcc6dbc6f6",
+      "bytes": 18420
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/projection_config.py",
+      "sha256": "730eecadfb82c7b4df58568f5329568cc4e2fe50b11764976da2f7fb2d8353ce",
+      "bytes": 6488
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/projection_core.py",
+      "sha256": "b8ac64b32ec8bc782189ff64b178bcd030743b8c4c0f2db85f737b84d9d54010",
+      "bytes": 8761
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/scripts/render_manifest.py",
+      "sha256": "26acd18d1efaf3c3ca7ec847fe8815f2251be9f38f94d2f79bb7ad1429b37135",
+      "bytes": 3691
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/projection.json",
+      "sha256": "31e25541c63ed185d0cfbe9c7e407f66d1483ca4b404de789147850a7fa1e82b",
+      "bytes": 1206
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/capture-and-registration.md",
+      "sha256": "f5be0f782bb91deb5ff94a0229780d17c90e2a8520c2a682ff74e948606af94c",
+      "bytes": 5394
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/comparison-and-delivery.md",
+      "sha256": "8a4c44e4e494bb8775d4e149ead5b3193341a7ff193b3916925bb359214bd7ef",
+      "bytes": 4247
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/detail-pass.md",
+      "sha256": "076fe921806e4dc2f367da9edf396cdfffbebb05d5a0111b1cfde35072d7abcf",
+      "bytes": 3758
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/hybrid-projection.md",
+      "sha256": "7839ad8e8703e3a9916d7845d9b1af8f77501c2f1857b551a5d8b99d83c381c3",
+      "bytes": 3914
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/part-contract.md",
+      "sha256": "3dece66ed364b89c24ae0fb00f9f455f5fa1a90b933b11bff88e0bc91b7c13d7",
+      "bytes": 3792
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/project-brief.md",
+      "sha256": "aa3998f78a276ab1debb76a974099ecc19dc4f82729c76b2bbb6a2ac7bb98995",
+      "bytes": 10631
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/prompts/review-and-correction.md",
+      "sha256": "c07a52d11594ea20b1be5c5294a0e3e61d7764253f550e547031d121fc588536",
+      "bytes": 4689
+    },
+    {
+      "path": "skills/gaussian-splat-to-blender-nodes/templates/starter.py",
+      "sha256": "4b49c531eea657941231c56989bdea90284caffff9c5ec7143bfb3ab93a387ab",
+      "bytes": 5537
+    },
+    {
+      "path": "tests/README.md",
+      "sha256": "aef25dea4929e373ae389d06261123e26083b88c8fb1f153788265f40dbbb281",
+      "bytes": 4136
+    },
+    {
+      "path": "tests/blender_audit_tests.py",
+      "sha256": "403392271b4c62494c9f61000016de738af323b7aff576dc6f9233f018d38866",
+      "bytes": 2395
+    },
+    {
+      "path": "tests/blender_projection_tests.py",
+      "sha256": "ddebbedce0f56bd55f601e982832b33037fb26a07146d1b97a8a683bf051f899",
+      "bytes": 7820
+    },
+    {
+      "path": "tests/check_repository.py",
+      "sha256": "352bef1a58af19fd961f5a77794303c40f18aa0e4d9f99788a7dd49f280f1d61",
+      "bytes": 2626
+    },
+    {
+      "path": "tests/test_projection.py",
+      "sha256": "0fd0f42c82d3e02202803b4e6a8da99aceb94d2472506161b7af1b645dc6c153",
+      "bytes": 8830
+    },
+    {
+      "path": "tests/test_tools.py",
+      "sha256": "803e73e6ddc5bbb8c1f54ecf6d68ed1983426e7bb6effdd6487be5f85c10fac9",
+      "bytes": 7585
+    }
+  ],
+  "omitted": [
+    {
+      "path": "gallery/garden-r011.jpg",
+      "bytes": 111094,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "gallery/garden-table-nodes.jpg",
+      "bytes": 103991,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "gallery/world-to-world-mapping.jpg",
+      "bytes": 186802,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

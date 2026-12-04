@@ -1,0 +1,110 @@
+# SPDX-FileCopyrightText: 2026 Scenario Inc.
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: Publish guide and extension repository
+
+on:
+  workflow_run:
+    workflows: [release-please]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "tools/**"
+      - "scenario/blender_manifest.toml"
+      - "pyproject.toml"
+      - "uv.lock"
+      - ".github/workflows/pages.yml"
+      - ".github/actions/setup-blender/**"
+  workflow_dispatch:
+
+permissions: {}
+
+# Hold the lock through discovery, build, final freshness check and deployment.
+# A queued docs run always reads current main and current published releases.
+concurrency:
+  group: scenario-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'scenario-labs/blender-plugin' &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
+      attestations: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version-file: pyproject.toml
+          enable-cache: true
+      - name: Discover and verify current published releases
+        id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          uv run --locked --no-env-file python tools/prepare_site_release.py --output "$RUNNER_TEMP/verified" --allow-bootstrap
+          if [[ -f "$RUNNER_TEMP/verified/inventory.json" ]]; then
+            echo "repository=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "repository=false" >> "$GITHUB_OUTPUT"
+          fi
+      # Unreleased guide changes on main must not describe features users cannot
+      # download yet, so the guide, its images and version come from the newest
+      # verified release commit, and its links point to that release tag; the
+      # template, styles and builders stay on main.
+      - name: Take the guide from the newest published release
+        id: release
+        if: steps.prepare.outputs.repository == 'true'
+        run: |
+          set -euo pipefail
+          read -r TAG COMMIT < <(jq -r '.releases | max_by(.version | split(".") | map(tonumber)) | "\(.tag) \(.commit)"' "$RUNNER_TEMP/verified/provenance.json")
+          [[ "$COMMIT" =~ ^[0-9a-f]{40}$ && "$TAG" =~ ^blender-plugin-v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::No verified release"; exit 1; }
+          git fetch --no-tags --depth=1 origin "$COMMIT"
+          paths=(docs/USER_GUIDE.md docs/images scenario/blender_manifest.toml)
+          if git cat-file -e "$COMMIT:docs/media" 2>/dev/null; then paths+=(docs/media); fi
+          git restore --overlay --source="$COMMIT" -- "${paths[@]}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/setup-blender
+        if: steps.prepare.outputs.repository == 'true'
+        with:
+          version: "5.0.1"
+          sha256: "8019580ee1b7262e505f4196a00237ccf743c88d205b38d34201510676e60b09"
+      - name: Build the guide and repository from exact published bytes
+        if: steps.prepare.outputs.repository == 'true'
+        env:
+          TAG: ${{ steps.release.outputs.tag }}
+        run: >-
+          uv run --locked --no-env-file python tools/build_site.py
+          --inventory "$RUNNER_TEMP/verified/inventory.json"
+          --output "$RUNNER_TEMP/site" --artifacts "$RUNNER_TEMP/native-logs"
+          --ref "$TAG"
+      - name: Publish the handbook before the first adopted release
+        if: steps.prepare.outputs.repository == 'false'
+        run: >-
+          uv run --locked --no-env-file python tools/build_site.py
+          --pending-repository --output "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ${{ runner.temp }}/site
+      - name: Reject a publication race before deploying
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: uv run --locked --no-env-file python tools/prepare_site_release.py --output "$RUNNER_TEMP/verified" --check-current
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: deploy

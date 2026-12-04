@@ -1,0 +1,444 @@
+{
+  "scope": "EL4CTEO pinned in-Blender tests; BAS_SKIP_GPU=1",
+  "started_at": "2026-12-04T04:30:34.746685+00:00",
+  "ended_at": "2026-12-04T04:31:55.665740+00:00",
+  "elapsed_seconds": 80.92,
+  "command": [
+    "/usr/bin/blender",
+    "--background",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--threads",
+    "2",
+    "--python-exit-code",
+    "1",
+    "--python-expr",
+    "import sys; sys.dont_write_bytecode = True",
+    "--python",
+    "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/sources/EL4CTEO--blender-skills-71f20f214239/tests/run_all.py"
+  ],
+  "cwd": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1",
+  "environment": {
+    "BAS_SKIP_GPU": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "BLENDER_USER_CONFIG": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/config",
+    "BLENDER_USER_SCRIPTS": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/scripts",
+    "BLENDER_USER_DATAFILES": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/datafiles",
+    "TMPDIR": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/tmp",
+    "XDG_CONFIG_HOME": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/xdg-config",
+    "XDG_CACHE_HOME": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/xdg-cache",
+    "XDG_DATA_HOME": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1/xdg-data"
+  },
+  "exit_code": 0,
+  "summary": {
+    "passed": 75,
+    "failed": 0,
+    "skipped": 5
+  },
+  "tests": [
+    {
+      "status": "PASS",
+      "test": "test_addon::test_template_validates_builds_and_registers",
+      "line": "PASS test_addon::test_template_validates_builds_and_registers (1.5s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_animation::test_bake_to_copy_with_root_motion_and_export",
+      "line": "PASS test_animation::test_bake_to_copy_with_root_motion_and_export (0.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_animation::test_loop_check_hitches_kink_dip_and_smooth_reversal",
+      "line": "PASS test_animation::test_loop_check_hitches_kink_dip_and_smooth_reversal (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_animation::test_loop_check_pops_fix_and_root_motion",
+      "line": "PASS test_animation::test_loop_check_pops_fix_and_root_motion (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_animation::test_retarget_mixamo_to_rigify_names",
+      "line": "PASS test_animation::test_retarget_mixamo_to_rigify_names (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_atmosphere::test_fog_density_from_visibility_and_moods",
+      "line": "PASS test_atmosphere::test_fog_density_from_visibility_and_moods (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_atmosphere::test_night_renders_darker_than_noon",
+      "line": "PASS test_atmosphere::test_night_renders_darker_than_noon (8.3s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_atmosphere::test_time_presets_sun_color_and_balance",
+      "line": "PASS test_atmosphere::test_time_presets_sun_color_and_balance (0.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_baking::test_high_to_low_bake_normal_ao_curv_orm_basecolor",
+      "line": "PASS test_baking::test_high_to_low_bake_normal_ao_curv_orm_basecolor (1.7s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_baking::test_self_bake_procedural_roughness",
+      "line": "PASS test_baking::test_self_bake_procedural_roughness (0.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_clothing::test_garment_morphs_and_drape",
+      "line": "PASS test_clothing::test_garment_morphs_and_drape (4.4s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_clothing::test_garment_weights_mask_and_pose",
+      "line": "PASS test_clothing::test_garment_weights_mask_and_pose (0.9s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_core::test_bpy_patterns_snippets_run",
+      "line": "PASS test_core::test_bpy_patterns_snippets_run (4.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_core::test_env_report",
+      "line": "PASS test_core::test_env_report (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_core::test_run_in_blender_undoes_git_bash_paths",
+      "line": "PASS test_core::test_run_in_blender_undoes_git_bash_paths (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_core::test_snippet_docs_across_skills",
+      "line": "PASS test_core::test_snippet_docs_across_skills (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_environment::test_kit_check_flags_and_fixes",
+      "line": "PASS test_environment::test_kit_check_flags_and_fixes (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_environment::test_scatter_respects_slope_height_and_realize",
+      "line": "PASS test_environment::test_scatter_respects_slope_height_and_realize (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_environment::test_terrain_attributes_flatten_and_engine_maps",
+      "line": "PASS test_environment::test_terrain_attributes_flatten_and_engine_maps (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_export::test_all_presets_roundtrip_scale",
+      "line": "PASS test_export::test_all_presets_roundtrip_scale (1.7s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_export::test_batch_export_at_origin",
+      "line": "PASS test_export::test_batch_export_at_origin (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_export::test_static_fbx_has_no_animation_take",
+      "line": "PASS test_export::test_static_fbx_has_no_animation_take (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_facial::test_arkit_split_mirror_drivers_report",
+      "line": "PASS test_facial::test_arkit_split_mirror_drivers_report (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_geonodes::test_build_apply_set_inputs",
+      "line": "PASS test_geonodes::test_build_apply_set_inputs (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_geonodes::test_describe",
+      "line": "PASS test_geonodes::test_describe (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_geonodes::test_reference_recipes_build_and_evaluate",
+      "line": "PASS test_geonodes::test_reference_recipes_build_and_evaluate (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_geonodes::test_repeat_zone",
+      "line": "PASS test_geonodes::test_repeat_zone (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_hair::test_groom_attached_masked_with_assets",
+      "line": "PASS test_hair::test_groom_attached_masked_with_assets (0.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_hair::test_hair_cards_and_atlas",
+      "line": "PASS test_hair::test_hair_cards_and_atlas (11.6s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_materials::test_presets_and_srgb_color_override",
+      "line": "PASS test_materials::test_presets_and_srgb_color_override (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_materials::test_texture_set_autowire_orm_dx_normal",
+      "line": "PASS test_materials::test_texture_set_autowire_orm_dx_normal (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_modeling::test_apply_keeps_shape_keys_and_handles_multi_user",
+      "line": "PASS test_modeling::test_apply_keeps_shape_keys_and_handles_multi_user (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_modeling::test_hardsurface_snippet_attributes",
+      "line": "PASS test_modeling::test_hardsurface_snippet_attributes (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_modeling::test_midpoly_stack_with_boolean_and_apply",
+      "line": "PASS test_modeling::test_midpoly_stack_with_boolean_and_apply (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_modeling::test_subd_preset_adds_smooth_by_angle",
+      "line": "PASS test_modeling::test_subd_preset_adds_smooth_by_angle (0.3s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_npr::test_remove_restores_slots_on_unmaterialed_object",
+      "line": "PASS test_npr::test_remove_restores_slots_on_unmaterialed_object (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_npr::test_toon_hull_bands_lineart_roundtrip",
+      "line": "PASS test_npr::test_toon_hull_bands_lineart_roundtrip (2.6s)"
+    },
+    {
+      "status": "SKIP",
+      "test": "test_npr::test_toon_scene_lighting_eevee",
+      "line": "SKIP test_npr::test_toon_scene_lighting_eevee (needs GPU context)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_optimization::test_lods_halve_and_cleanup",
+      "line": "PASS test_optimization::test_lods_halve_and_cleanup (0.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_optimization::test_mesh_stats_budget",
+      "line": "PASS test_optimization::test_mesh_stats_budget (0.4s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_pipeline::test_batch_convert_report_script_shard",
+      "line": "PASS test_pipeline::test_batch_convert_report_script_shard (0.4s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_clean_cube_passes",
+      "line": "PASS test_qa::test_clean_cube_passes (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_detects_floating_parts_and_objects",
+      "line": "PASS test_qa::test_detects_floating_parts_and_objects (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_detects_inverted_and_inconsistent_normals_and_back_to_back",
+      "line": "PASS test_qa::test_detects_inverted_and_inconsistent_normals_and_back_to_back (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_detects_zfighting_between_objects_and_within_mesh",
+      "line": "PASS test_qa::test_detects_zfighting_between_objects_and_within_mesh (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_enclosed_part_is_not_floating",
+      "line": "PASS test_qa::test_enclosed_part_is_not_floating (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_material_and_texture_delivery_checks",
+      "line": "PASS test_qa::test_material_and_texture_delivery_checks (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_mirrored_object_is_not_inside_out_and_empty_mesh_is_flagged",
+      "line": "PASS test_qa::test_mirrored_object_is_not_inside_out_and_empty_mesh_is_flagged (0.0s)"
+    },
+    {
+      "status": "SKIP",
+      "test": "test_qa::test_review_shots_renders_sheet",
+      "line": "SKIP test_qa::test_review_shots_renders_sheet (needs GPU context)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_roblox_profile_flags_open_mesh_and_ngons",
+      "line": "PASS test_qa::test_roblox_profile_flags_open_mesh_and_ngons (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_slightly_offset_coplanar_is_zfighting_but_far_is_not",
+      "line": "PASS test_qa::test_slightly_offset_coplanar_is_zfighting_but_far_is_not (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_small_part_far_from_origin_is_not_inside_out",
+      "line": "PASS test_qa::test_small_part_far_from_origin_is_not_inside_out (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_stacked_uvs_are_overlap_and_stay_cheap",
+      "line": "PASS test_qa::test_stacked_uvs_are_overlap_and_stay_cheap (1.4s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_qa::test_touching_parts_are_not_floating",
+      "line": "PASS test_qa::test_touching_parts_are_not_floating (0.0s)"
+    },
+    {
+      "status": "SKIP",
+      "test": "test_rendering::test_lookdev_turntable_and_studio",
+      "line": "SKIP test_rendering::test_lookdev_turntable_and_studio (needs GPU context)"
+    },
+    {
+      "status": "SKIP",
+      "test": "test_rendering::test_render_stills_cycles_eevee_workbench",
+      "line": "SKIP test_rendering::test_render_stills_cycles_eevee_workbench (needs GPU context)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_retopo_uv::test_auto_retopo_methods",
+      "line": "PASS test_retopo_uv::test_auto_retopo_methods (0.5s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_retopo_uv::test_auto_retopo_quadriflow_voxel_first",
+      "line": "PASS test_retopo_uv::test_auto_retopo_quadriflow_voxel_first (0.3s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_retopo_uv::test_decimate_drops_shape_keys_instead_of_failing",
+      "line": "PASS test_retopo_uv::test_decimate_drops_shape_keys_instead_of_failing (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_retopo_uv::test_uv_pack_and_texel_density_set",
+      "line": "PASS test_retopo_uv::test_uv_pack_and_texel_density_set (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_retopo_uv::test_uv_pack_warns_without_seams",
+      "line": "PASS test_retopo_uv::test_uv_pack_warns_without_seams (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_rigging::test_bind_tiny_and_huge_rigs_get_real_weights",
+      "line": "PASS test_rigging::test_bind_tiny_and_huge_rigs_get_real_weights (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_rigging::test_proxy_bind_and_fix",
+      "line": "PASS test_rigging::test_proxy_bind_and_fix (2.6s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_rigging::test_rig_check_dense_mesh",
+      "line": "PASS test_rigging::test_rig_check_dense_mesh (0.3s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_rigging::test_rigify_pipeline_bind_check_stress",
+      "line": "PASS test_rigging::test_rigify_pipeline_bind_check_stress (3.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_scene::test_collection_exporter_snippet",
+      "line": "PASS test_scene::test_collection_exporter_snippet (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_scene::test_scene_audit_flags_and_fixes",
+      "line": "PASS test_scene::test_scene_audit_flags_and_fixes (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_sculpt::test_sculpt_ops_chain",
+      "line": "PASS test_sculpt::test_sculpt_ops_chain (6.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_simulation::test_classic_cloth_drapes_on_collider",
+      "line": "PASS test_simulation::test_classic_cloth_drapes_on_collider (3.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_simulation::test_gn_cloth_52_asset",
+      "line": "PASS test_simulation::test_gn_cloth_52_asset (0.8s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_simulation::test_rigid_body_drop_and_keys",
+      "line": "PASS test_simulation::test_rigid_body_drop_and_keys (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_texturing::test_decal_conforms_without_zfighting",
+      "line": "PASS test_texturing::test_decal_conforms_without_zfighting (0.5s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_texturing::test_smart_material_bakes_to_texture",
+      "line": "PASS test_texturing::test_smart_material_bakes_to_texture (1.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_texturing::test_smart_material_curvature_and_roundtrip",
+      "line": "PASS test_texturing::test_smart_material_curvature_and_roundtrip (2.3s)"
+    },
+    {
+      "status": "SKIP",
+      "test": "test_video::test_track_camera_solves_in_ui_session",
+      "line": "SKIP test_video::test_track_camera_solves_in_ui_session (needs GPU context)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_video::test_vse_edit_crossfade_title_audio_mp4",
+      "line": "PASS test_video::test_vse_edit_crossfade_title_audio_mp4 (0.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_weather::test_lightning_keys_strokes_and_bolt",
+      "line": "PASS test_weather::test_lightning_keys_strokes_and_bolt (0.0s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_weather::test_precipitation_loops_and_stops_on_ground",
+      "line": "PASS test_weather::test_precipitation_loops_and_stops_on_ground (0.2s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_weather::test_snow_geometry_and_vertex_mask",
+      "line": "PASS test_weather::test_snow_geometry_and_vertex_mask (0.1s)"
+    },
+    {
+      "status": "PASS",
+      "test": "test_weather::test_surface_weather_roundtrip_restores_materials",
+      "line": "PASS test_weather::test_surface_weather_roundtrip_restores_materials (0.1s)"
+    }
+  ],
+  "source_files_checked": 171,
+  "source_mismatches": [],
+  "log": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work/acceptance-20261204/el4cteo-run1.log",
+  "limits": "Headless CPU and scene-state subset only; GPU/UI camera solving skipped; no visual or listening approval."
+}

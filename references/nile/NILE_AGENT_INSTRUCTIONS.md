@@ -21,6 +21,8 @@
 
 ## Animator workflow
 
+- For Blender production or MCP/agent-skill integration, read `BLENDER_WORKFLOW.md` and `.agents/skills/blender-workflow/SKILL.md`; choose from `blender-integrations/registry.json`, preserve existing variants and distinguish pinned references from locally tested runtime capabilities.
+
 - For Rough.js, anidoodle, line art, Sakuga, papercraft, Huashu, pixelfx, WebGL Fluid, Quarks, p5, Zdog, Anime.js, GSAP, Lottie, Motion Canvas and Manim, read `CREATIVE_EFFECTS.md` and `.agents/skills/creative-effects/SKILL.md`; use the pinned registry, isolated runtimes, asset exclusions and measured readiness.
 
 - Put every user-facing Nile deliverable (final MP4s, requested editable source bundles, final captions/credits, and verification reports) in `~/Outputs/nile-outputs/` (`/home/kiki/Outputs/nile-outputs/`). Verify copied files against their checked project sources and give the user absolute paths. Keep working projects, drafts, silent intermediates and failed exports in their project folders; preserve earlier deliverables using unique names instead of overwriting them.

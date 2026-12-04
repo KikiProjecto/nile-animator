@@ -1,0 +1,1508 @@
+{
+  "repository": "ifBars/blender-agent-studio",
+  "commit": "18330d1556e43278c125a22c6496e7e841d980d8",
+  "url": "https://github.com/ifBars/blender-agent-studio",
+  "captured_at": "2026-12-04T04:12:07.890400+00:00",
+  "archive_url": "https://codeload.github.com/ifBars/blender-agent-studio/tar.gz/18330d1556e43278c125a22c6496e7e841d980d8",
+  "archive_sha256": "c9b07d6ffea5a3078bde892ad11c9dfe2e81e59d1b4474291e2615af42e1ebce",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "sha256": "1af740a34761a36d439a21898148b516755acba0d3a972dca2331d94a9522e8a",
+      "bytes": 413
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "a5b77db943d51642133ae203855649233179ea89b0ed3fdd1714814448e20f81",
+      "bytes": 531
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "sha256": "0f03e51d99ca507e88062e81f24784d4503b07b2a67c2e439de82c974d5fac87",
+      "bytes": 31
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "60455aa7551f2064bb0b1a489d5f78f685ba30c000d389e66a17319995433afa",
+      "bytes": 210
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/harness-compatibility.yml",
+      "sha256": "e4fa98ec4b774f2ca8457f1789ca1c59930791679408f939f4fcb1f512f2d3dc",
+      "bytes": 1410
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/share-an-example.yml",
+      "sha256": "0c9182c29de2c17aaa34ee1ae5637462ff3d8200303cf9a3d568b431882ea862",
+      "bytes": 1557
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "sha256": "a11414e34f0843fbf860a7d3979cbcfd942fb4712e644a6d61f6f8f5deef7947",
+      "bytes": 516
+    },
+    {
+      "path": ".github/workflows/docs.yml",
+      "sha256": "3e738e1252cfef9c485454c9e8f83221a1d19b722ad1a4618fe5f85aa1a7c475",
+      "bytes": 1284
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "1d94579bb6750688cade44cb1dc7b91ecb2a2dc589065e23b728fe24128629f7",
+      "bytes": 863
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "bbf41c969378d8ea0c8eb0e972fd75ed3ef8fa17244ee77a7e008d8d7d7f47e2",
+      "bytes": 261
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "d2c418ab5a5d72cca30ccfe5104f2af2368cc3e6e37c01b1f0bb0c7c9e96a3c7",
+      "bytes": 1034
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "bytes": 11
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "dc25474bd47c86e86e36f1a5b4cd42000c2ab5a2c5bfb09ec335787a8356e77b",
+      "bytes": 1061
+    },
+    {
+      "path": "README.md",
+      "sha256": "899e092fb7bc4ba63f5f4a781c6af0f64363c493dcba029305f3b161ac05f7c7",
+      "bytes": 15872
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "14c72f291f488a8c21b5c1ece5a93edbc973c2af8d456466168c8128b0a2cad8",
+      "bytes": 1352
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "48df5c0406b21072a905a851cdfeb815ae41e4be3392fa932a71a0e1ce6cbe85",
+      "bytes": 5447
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "7e55a4796a4c438f32c76153a40aa8ed38db96d8aaaa0a62633bdc3753b40478",
+      "bytes": 1312
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "8316ed074083e3c09716b2fbb4b34167b45c7e43e7f0106833452ffcdcce389a",
+      "bytes": 259
+    },
+    {
+      "path": "docs/character-workflow-validation.md",
+      "sha256": "ba7a9b93c3d4d116acf437dc5dc5a57d4e6ec471db896892d780446799517d5c",
+      "bytes": 31270
+    },
+    {
+      "path": "docs/development.md",
+      "sha256": "c61c1579033018fedc4821da9f0f66e1c74543aa6b2f8032d3ac4b9a53a861b4",
+      "bytes": 5720
+    },
+    {
+      "path": "docs/gallery-matrix.md",
+      "sha256": "42a118163911dc9cc68e2f6b07775a4a22cfb5468f1bb6e043cfd42767eb9165",
+      "bytes": 3284
+    },
+    {
+      "path": "docs/gallery-previews.md",
+      "sha256": "a6d700adaccd1d4864889b089c459de9bc7f775370c9ef22742f895703a92492",
+      "bytes": 3801
+    },
+    {
+      "path": "docs/humanoid-motion-workflow-validation.md",
+      "sha256": "b2bc8822467586248c4c60de8680470cdf9fb34e984c0fbc7aa204d86c109a67",
+      "bytes": 4734
+    },
+    {
+      "path": "docs/likeness-refinement-validation.md",
+      "sha256": "d3a09b14030f3ef240b711cc41e2d547ee34ed9548d22df847b85959cb6b0bbe",
+      "bytes": 5827
+    },
+    {
+      "path": "docs/live-viewport.md",
+      "sha256": "aa892d865d04a3c1f6e1249ac968ef8c885dd2947d26182d509769fab0ac28b2",
+      "bytes": 5028
+    },
+    {
+      "path": "docs/plugin-comparison-2026-10-02.md",
+      "sha256": "4f0c54750b5c428cb06de5e2f38a6ff3e28a7c366dba1c33a379ad225ec0e28b",
+      "bytes": 5910
+    },
+    {
+      "path": "docs/plugin-quality-evidence.md",
+      "sha256": "f69b4a378290d4034892fe08365df18663df1c270c4d68f37c7e41d5183b7143",
+      "bytes": 8251
+    },
+    {
+      "path": "docs/quality-campaign-2026-09-23.md",
+      "sha256": "64975f486045583ca85e58ebd09b9942da2c9b170a90474ff20e569d2883761a",
+      "bytes": 4292
+    },
+    {
+      "path": "docs/quality-development.md",
+      "sha256": "11fd0b6ed2cef4bbfb4c289eddf2d960372789b4ed7e453dd978773540e169e6",
+      "bytes": 8935
+    },
+    {
+      "path": "docs/reference-board-validation.md",
+      "sha256": "bfe842a2050c498a31d5847927af26242d901b128e468b69e7bff756aaa0dff0",
+      "bytes": 5339
+    },
+    {
+      "path": "docs/reference-modeling.md",
+      "sha256": "9559d1acf5a32b0e1b5a1a42fe34436cf68e3995a1d836bf33e3cdbb235d2bd4",
+      "bytes": 6410
+    },
+    {
+      "path": "docs/scene-character-benchmarks.md",
+      "sha256": "c5ff6194b2bb444bdd49566b2152a4d397d8e10958426bbd475f2995ef0980b7",
+      "bytes": 9661
+    },
+    {
+      "path": "docs/scene-comparison-2026-10-04.md",
+      "sha256": "4c9f5fa233f22a971cf701eb78c8d3df755c2b718e2fe06b87d00e2762c4d950",
+      "bytes": 4873
+    },
+    {
+      "path": "docs/scene-understanding.md",
+      "sha256": "a4e0eeb5454662a2f42b96df5c8c4a7b73db1f18b8b78cfd5c400f95a7116a6e",
+      "bytes": 12752
+    },
+    {
+      "path": "docs/spatial-benchmarks.md",
+      "sha256": "6d8bcfa5d22ed3dfff2f7ee0eb7def8ff2fda0d751bcf4938396c2bc2ef299a5",
+      "bytes": 4447
+    },
+    {
+      "path": "docs/spatial-campaign-2026-10-02.md",
+      "sha256": "6a1f67eeab91b0ff77bffb88952f0fd0026bb03162d7bec3847a8d3276dbdabf",
+      "bytes": 7860
+    },
+    {
+      "path": "docs/spatial-closure-guidance.md",
+      "sha256": "d43355e44b42bc4659e25de075e80143375e61a20cdb127ef7cc007456ed3ae1",
+      "bytes": 2705
+    },
+    {
+      "path": "docs/sponsorship-and-growth.md",
+      "sha256": "bcbc02250bad36cdf960cc0f0de1dc4b0c513ddc0c66273e886d6a7a77a31270",
+      "bytes": 15869
+    },
+    {
+      "path": "docs/whole-scene-benchmark.md",
+      "sha256": "47e6b4e5d2aaab106439fbb1229d09966d38412074b79d9e869464744941c640",
+      "bytes": 4958
+    },
+    {
+      "path": "docs/whole-scene-guidance.md",
+      "sha256": "0c3e2cb9e596a80a5cd6cb388d1e8e21dea17c855b3daadedd070009bbde4aab",
+      "bytes": 2102
+    },
+    {
+      "path": "llms.txt",
+      "sha256": "bcc2d90c718025fd268ae15e1d33ed1f1680cde2fc7662d66db347694f4a3b02",
+      "bytes": 1510
+    },
+    {
+      "path": "package.json",
+      "sha256": "c66822b6b5a2fddaa41f8c0a5a7161b2248a576484efb1cd28cfba38e48dc1ba",
+      "bytes": 723
+    },
+    {
+      "path": "plugins/blender-agent-studio/.claude-plugin/plugin.json",
+      "sha256": "a7dd3cc1415f678990dd0677d70e93e6b62ee728b5e7da46367bf67ebfd98b0b",
+      "bytes": 771
+    },
+    {
+      "path": "plugins/blender-agent-studio/.codex-plugin/plugin.json",
+      "sha256": "dcd25cb119bca216255e7122979090712c613527ed800c347b83ea7f4c02701a",
+      "bytes": 1941
+    },
+    {
+      "path": "plugins/blender-agent-studio/.codexignore",
+      "sha256": "8e3fc5d408ef21c135329689c9da83be81ae17f32bb07d7d713838762bcf02bb",
+      "bytes": 405
+    },
+    {
+      "path": "plugins/blender-agent-studio/.mcp.json",
+      "sha256": "7e2200d6dd1d2fc76ecb2fafaf5e3942a20f5936252cb0b8ff39f2258688cf8a",
+      "bytes": 278
+    },
+    {
+      "path": "plugins/blender-agent-studio/LICENSE",
+      "sha256": "dc25474bd47c86e86e36f1a5b4cd42000c2ab5a2c5bfb09ec335787a8356e77b",
+      "bytes": 1061
+    },
+    {
+      "path": "plugins/blender-agent-studio/README.md",
+      "sha256": "185d882d410bfc31256433d60a648fc5b4a59ce161fd6c357b0ab56673d22cc0",
+      "bytes": 11494
+    },
+    {
+      "path": "plugins/blender-agent-studio/SECURITY.md",
+      "sha256": "d2d3bfc0a1ac9df61615cbb6da3f802deb8b534adb26786246f49ad343186687",
+      "bytes": 843
+    },
+    {
+      "path": "plugins/blender-agent-studio/addon/LICENSE.txt",
+      "sha256": "89d49ea76bb6be10a95ff8a657a29a59b3c1ea0bf0e57ced1dde3a74fd810d3b",
+      "bytes": 1264
+    },
+    {
+      "path": "plugins/blender-agent-studio/addon/blender_agent_studio_live.py",
+      "sha256": "0c66fcc2214528cf2af1f74624de44dc1f1db432d927800c9df3ece372b96f37",
+      "bytes": 17448
+    },
+    {
+      "path": "plugins/blender-agent-studio/assets/blender-icon.svg",
+      "sha256": "fd18ae29afd0743a6eee912fdfab71476f6da0f6699a16c1ecd7db7ea8a5de59",
+      "bytes": 2976
+    },
+    {
+      "path": "plugins/blender-agent-studio/bun.lock",
+      "sha256": "28ff55417ebef5c98ac61e03248c2f6856351a9f24830001a4d1a3894d3e9eb3",
+      "bytes": 3852
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/live-viewport.test.ts",
+      "sha256": "656a4c79a9d3ec6a0f8a0373c6e293e53fec1c69b6dd7cfab107aae230895bd7",
+      "bytes": 6703
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/live-viewport.ts",
+      "sha256": "6d060662cc39ae29d0ec5237c65dbe45e6ace01b4f6b24ef1efc5d7cfea36ee3",
+      "bytes": 4523
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/server.test.ts",
+      "sha256": "527696bd9486480bc3c1c272d582d1e8f5d0bc25de42cfb740a3d3341aa7e3dd",
+      "bytes": 7889
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/server.ts",
+      "sha256": "1c5680e7264573a47f991f8bf393df9692e6e605a7fab90c9d44f124a1e2c0ff",
+      "bytes": 36059
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/live-state.ts",
+      "sha256": "c76ac9f2b59496a0f3087423ed71eafd2c2669ead435ea6eb2f2547a4287e091",
+      "bytes": 1609
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/live-viewport.html",
+      "sha256": "bc0434417f0eb0ed3bf988f664fdf9c19e98fa7381671a42a26c9fe974bd0ada",
+      "bytes": 6809
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/live-viewport.ts",
+      "sha256": "da7752ff5c86674387f78b7dee9eab320b07c1bf26244198bdf8db17212a2fcb",
+      "bytes": 12168
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/result.ts",
+      "sha256": "6d8e1b5ad1a796b1f879d6c620e7043cbd234d0a7dc5081fb5471dcc157b9d85",
+      "bytes": 2948
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/viewer.html",
+      "sha256": "0e3fe56bac1fef2b7907a92b9caa2f49c4596abd21bdd39fd19dbf6bbfe8fe4a",
+      "bytes": 2754
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/ui/viewer.ts",
+      "sha256": "9e11994856733887b95465cfb5a3b3c78cb07ef24cf7d86fb63038eedaacf876",
+      "bytes": 3981
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/viewer.test.ts",
+      "sha256": "bff378765dfc300ef7281354271734a3fdb3058033b37bff37c91e867ee40f94",
+      "bytes": 9291
+    },
+    {
+      "path": "plugins/blender-agent-studio/mcp/viewer.ts",
+      "sha256": "c9130d5a22b9d95ddf3cd2956e33eacc8dbea7c53f40d173de83bb1c0d2c7130",
+      "bytes": 7162
+    },
+    {
+      "path": "plugins/blender-agent-studio/package.json",
+      "sha256": "2e6af82545aa56c71d8aeefc447f13d0997e824b2068e82577ed288bd468cfb4",
+      "bytes": 859
+    },
+    {
+      "path": "plugins/blender-agent-studio/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/runtime/Cargo.lock",
+      "sha256": "b85c328491f1cbcb566b302077c4da5ec0cf514c1606e4840ab0ff5a4105c375",
+      "bytes": 2668
+    },
+    {
+      "path": "plugins/blender-agent-studio/runtime/Cargo.toml",
+      "sha256": "a67ba241dff6cadc7695954ce1d25dd282963b2c816d8d9689db4d5399948a22",
+      "bytes": 230
+    },
+    {
+      "path": "plugins/blender-agent-studio/runtime/src/lib.rs",
+      "sha256": "4254f6e0468f243b9c74f4dcd2bc806da9c9ba2186ce230ebebb8780a6ee969a",
+      "bytes": 50591
+    },
+    {
+      "path": "plugins/blender-agent-studio/runtime/src/main.rs",
+      "sha256": "368b95e1b02c0d57e0d3daf8b665b1657dff9731d9d7bb53a85d79ac8b72eba5",
+      "bytes": 638
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/_live_viewport_contract.py",
+      "sha256": "9f21a6fa7c8fb1252e27a3bd98f1a0f63bb915a0e0386c6c89c491c59164e99f",
+      "bytes": 2368
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/attachment-inspection.test.ts",
+      "sha256": "2ee5ae8f7333a16285d2bfddce6ea47a1068550cf7095dedccb0301efb1bf1e0",
+      "bytes": 13283
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/attachment-inspection.ts",
+      "sha256": "c58649075ab1dff3dc820e90c7cccbc67be4a1f247400970acb26dfd0fbca982",
+      "bytes": 12617
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/blender-process.test.ts",
+      "sha256": "f01e738742f4b36082b5922ccaec57d1dc8d699c7fa32ac2030489d2b22d109e",
+      "bytes": 5384
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/blender-process.ts",
+      "sha256": "eb02606602db5e45215f31f5495e81c38763b4fcd6fb36d90e88b594ea275bac",
+      "bytes": 8863
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/camera-fit.test.ts",
+      "sha256": "ad0824551c9c3cbfa7dde79670eecfea62d3b461720d4735b4a797dd01bd556b",
+      "bytes": 19190
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/character-construction.test.ts",
+      "sha256": "3bc47e6434f1a42afe88aba06ba84cea85a4e6c73c8464ae1b9c3268ba7990e7",
+      "bytes": 760
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/doctor.test.ts",
+      "sha256": "610710d4fcbaf1d805ea943a90e672cba178c7dee728278fbf50df38c5eded51",
+      "bytes": 4564
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/doctor.ts",
+      "sha256": "13d283f55b73286fdfb8edef5a75222ad5bc14e1d7551e05ca6f5ca1bc371f45",
+      "bytes": 6985
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/evidence-framing.test.ts",
+      "sha256": "2f65900311800119155a7e119eb23f5bfc83b22d687af3af88a2062462636df8",
+      "bytes": 2634
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/live-viewport.ts",
+      "sha256": "ea04888f7dc2790288d64ce1261c8bda79493dfebd9cd1b1b3397c64dce7c4ab",
+      "bytes": 5399
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/mixamo.test.ts",
+      "sha256": "98f4ea41e0b6b1819c0bd48f3fd2e6f2c83bf8814dc4341ed981f1dac00b4e3c",
+      "bytes": 4807
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/mixamo.ts",
+      "sha256": "f6619453bcc69c03868b91645619a2774bf64342a382f6f59b7fb0270d034d57",
+      "bytes": 1307
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/modeling-timelapse.test.ts",
+      "sha256": "4550935edb6c79f4bbb2ec97520c6bce60f96a611700a7adb837b028705332cd",
+      "bytes": 5618
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/modeling-timelapse.ts",
+      "sha256": "ef5c8d4b6b21126b7e77c455d9e0f32c7e641b9eb433314aae79578c11e689d4",
+      "bytes": 7173
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/motion-inspection.test.ts",
+      "sha256": "77e47b847b38744a70fd4f8b662534625788326b9c6d215fcde4ee3f3a793454",
+      "bytes": 6585
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/pixabay.test.ts",
+      "sha256": "5e34cda42e204be58901d92186304e5bee4cf181237731176202d3e78284a543",
+      "bytes": 658
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/pixabay.ts",
+      "sha256": "ae3921f4b4c7d7ee321382cfb1f8b243150e17df78a8978c7fc6a40a6131ce57",
+      "bytes": 1328
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/poly-haven.test.ts",
+      "sha256": "4e820d4c561a5ea4eccc2f0e882973f8affd5d7acdf9a3aa4690e2dedaa36b46",
+      "bytes": 3089
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/reference-comparison.test.ts",
+      "sha256": "be8efe3cff543a7449be2e3c361e238c470c18b3bdfa3144bfbd9a1d3316fc6d",
+      "bytes": 6295
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/scene-analysis.test.ts",
+      "sha256": "73ca3634b6a50792e7dc615e11687efe98f3edb8fd3f4a094eb68805d5f9043c",
+      "bytes": 8637
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/scene-analysis.ts",
+      "sha256": "4e677a04b89d91ee96e714fe4a279cfc8f1a8cb94bee2c259ce0ed3354d1fa82",
+      "bytes": 5090
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/scene-workflow.test.ts",
+      "sha256": "86cd4ec038d5fd600d5f86d928acd2636f6167261112ab9120f81cdd4e2201a7",
+      "bytes": 3133
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/setup-probe.py",
+      "sha256": "af35839f3c68cde10f3f27df25d2148edaea7fcb2a6d2f41d70154c11f4ddb17",
+      "bytes": 2741
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/test-python.py",
+      "sha256": "41fd46605146df43d2403042c0b82cd8511f4589beea01a1b84c4ebf41a922ae",
+      "bytes": 650
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/test_live_viewport.py",
+      "sha256": "ea4931197f3dbbfdbf6582c684b3762b08bad08859437b490c2cf61522cc2791",
+      "bytes": 5266
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/test_setup_probe.py",
+      "sha256": "03f98969f60c285b3f1d22fd61f7561cfbb5e6d26776ac17a81ff969e4f5e9e1",
+      "bytes": 3953
+    },
+    {
+      "path": "plugins/blender-agent-studio/scripts/topology-diagnostics.test.ts",
+      "sha256": "6040fd2f396236e505582d121369f2e4c6cdb173a65bd8788a7262b8a627deab",
+      "bytes": 3330
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/SKILL.md",
+      "sha256": "5664f1e737273fb1cb358252e4055f7836fc8f094a8cde109c4344f40d12d9d2",
+      "bytes": 12844
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/agents/openai.yaml",
+      "sha256": "1e82bd850355040aec4e1e4934c50402200b764dd8a3a2fb2f08a7aca0b73592",
+      "bytes": 302
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/astra-0.6-validation.md",
+      "sha256": "5af0448114528f5d53602967514c93419c150240a9366967e68fab0b98655233",
+      "bytes": 4172
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/intake-cases.json",
+      "sha256": "101bf2328e51d8a3d0426136e0eb9eba9b0b9d93b26b14eee7a37923cca5e1dc",
+      "bytes": 4667
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/methodology.md",
+      "sha256": "2e1f56794736a77549d5b99535f7703e6c5f532bf247a4f3e1392145a27d908e",
+      "bytes": 6995
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/open-source-benchmark-landscape.md",
+      "sha256": "4aed0c00602a53d0baee18d9663b1ac40b3226baf453b9e52690ad4ecae7ed0b",
+      "bytes": 8021
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/quality-suites.md",
+      "sha256": "ae3f93063e532ba489b11b0ca9c7b017054a26c27333594c737fa30ff7b0850a",
+      "bytes": 2664
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/scene-character-suites.md",
+      "sha256": "10c72f0d07be82fd50ac66bff81ab03f199e5487c719e28735b2e0530449b3b4",
+      "bytes": 4208
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/references/validated-results.md",
+      "sha256": "aec7f5e6a19175ca18c61a88a7ea4232436b45e4532daf83589e390faef20dff",
+      "bytes": 3862
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/benchmark_mcp.ts",
+      "sha256": "4055045baafb4044308e2e78033f28c05eacc7599e28db8fb333e27f30028ca1",
+      "bytes": 4015
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/claude-agent.test.ts",
+      "sha256": "8a144b773ff283fe10cfa3daae4f421b5af126d4cb1e387866874c0aef563e21",
+      "bytes": 2170
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/claude-agent.ts",
+      "sha256": "39d1138b913a3418ea0aff9975f58d392bd0f01b2c3b8c0a1eec4df84fdfd331",
+      "bytes": 2867
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/compare_runs.test.ts",
+      "sha256": "0f0770c612195490cb42db39f6387898da63716799990eb3c05924e9caf33df6",
+      "bytes": 2826
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/compare_runs.ts",
+      "sha256": "8aaae10867915fd3d283ab7cfe1faec656e70101502601d1a8f2e1558670b928",
+      "bytes": 37415
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/evidence-provenance.test.ts",
+      "sha256": "ad4e13790ad2c6162308a1c86bbc66aa765832294c9fa6ef70a257a3fa9e04d8",
+      "bytes": 1692
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/evidence-provenance.ts",
+      "sha256": "d43b033376a6734eac9e6a788d3ef645790fcf91dd8287f2946cb1b108c269ab",
+      "bytes": 1059
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/inspect_game_scene.py",
+      "sha256": "c50efcde9cc180403ed8bb4eaf8a54b205955eabb49cc5d6258d483e5c8bd845",
+      "bytes": 13857
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/model-options.ts",
+      "sha256": "1f1a23858cf1a1ca960c71093373b000e77bf406251a1156bf8a4a2da6e4a0e9",
+      "bytes": 1564
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/motion-evidence.test.ts",
+      "sha256": "a8cedd7a7286a7d18700859eb12b77bd0f8475bf90cf38b8fa66ce4ab3893f02",
+      "bytes": 4342
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/motion-evidence.ts",
+      "sha256": "7e720e67593cd5d563c0784dab3bd0ce2788720e70c9e5d46fd6b6ccfac3932c",
+      "bytes": 4085
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/motion-render-evidence.test.ts",
+      "sha256": "f1668b615d5c58a2aa927e4dbc78adefa68d3c32386d085d589c3e25fc045494",
+      "bytes": 3802
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/motion-render-evidence.ts",
+      "sha256": "24a93e3675f6d3a237ca28775bff7d753ffa28ffa93db1dae301905433889ee9",
+      "bytes": 1746
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/pinned-mcp.test.ts",
+      "sha256": "133d2575032e24eb0f3be91d202afea2176259229881c279b7e6a0405bd97004",
+      "bytes": 2454
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/pinned-mcp.ts",
+      "sha256": "930ef68388801ff4fe866d039901f430bea07b643e1678d66def3a0b6ee07a2b",
+      "bytes": 4579
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/provenance.test.ts",
+      "sha256": "46f6ebaeba2aaf078f5306101323733a2173676297d0442ca0af1ee70a2e4533",
+      "bytes": 1489
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/provenance.ts",
+      "sha256": "2810656273eb5a24d3891b0c096b2f86962ca9fd3c7e24d0ecf0e24f73711c41",
+      "bytes": 2971
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/quality-tasks.ts",
+      "sha256": "a8355be6e7017ebf79d786dd6fc102669fc7759f5eb2d947b1d7b4b52c705773",
+      "bytes": 14505
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/report_spatial_campaign.ts",
+      "sha256": "1864ba1a41725651a58e966629b5cf743df6b3a248ec951edb62fcabe5b030e3",
+      "bytes": 3283
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/rescore_run.test.ts",
+      "sha256": "4079ff2a4293908eb8bd2849253db536fdc77f93da40e6fadc66627588f0e90c",
+      "bytes": 2304
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/rescore_run.ts",
+      "sha256": "4b3a37350fbd1f8fcfacc50a70b3dec5b5298de9df7c3ccb7a04baf00b215a76",
+      "bytes": 6653
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/run_benchmark.test.ts",
+      "sha256": "4b43d1ff5bb91a861030529c90c9861138dde66a1d5eaaa769a2fb39e27cdd29",
+      "bytes": 6620
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/run_benchmark.ts",
+      "sha256": "e4648e2c85404f2962d92e210b2d2f171eb0c2c41c36d3d5d3a1090f937f0b6e",
+      "bytes": 32179
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/run_spatial_campaign.ts",
+      "sha256": "66dfced252b98033502851986d9870c57a467859b8d06aede0b09dc2c7dc31bb",
+      "bytes": 4070
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/run_vanilla_baselines.ts",
+      "sha256": "12b6123078855461712b8d8125f5b1b6c8adf8662a65b6ce98c41ea8389471a5",
+      "bytes": 4301
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/run_vrchat_hair_benchmark.ts",
+      "sha256": "23dcae76701fdd2919c77b276d24f6730d726d3a31c8effee4491d3911986d10",
+      "bytes": 6443
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/scene-character-tasks.ts",
+      "sha256": "21da2121889ec7d0da818bd642b6560c799624d8a8a7f735373102886c60ffa8",
+      "bytes": 20730
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/scene-evidence.test.ts",
+      "sha256": "690d0589f3e0f62a59f95cc6cfc1bcb86d335961b5b09ab8aa4a65adf28bfbfb",
+      "bytes": 5530
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/scene-evidence.ts",
+      "sha256": "ef2684d15407b99acdea7204b46dc2521efabd1ab7420af0c29592861ab207df",
+      "bytes": 6650
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/scene-tasks.ts",
+      "sha256": "721bfff15c5d319d9b4570bd0d904cbbd3e4aa5d0b73b3622ef11d80302f0acb",
+      "bytes": 9979
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/score.test.ts",
+      "sha256": "b6c6a0c856e76d4143077009e17433141570be222b0a87141e6e5011895a30a2",
+      "bytes": 11295
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/score.ts",
+      "sha256": "3275e0117b434291586dee067850ef06646c3bc8fee59a733d7bd04ca8c3fd3c",
+      "bytes": 19320
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/spatial-tasks.ts",
+      "sha256": "3ea661fb6f2ffef8700a615b3702954e25fafe93bc1f9c1bac092042f1dd70bd",
+      "bytes": 5978
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/tasks.test.ts",
+      "sha256": "fa68f208508d672d3038a1dc54ee7f0def71e8417cf0da7aba2aeb5247aa22d3",
+      "bytes": 6462
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/tasks.ts",
+      "sha256": "450d49afcc3b7e862649f691116d7756d9f3226a22d14ad795a096f0fb7ec0a4",
+      "bytes": 55646
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/trace.test.ts",
+      "sha256": "184812e0dbbb9b8edd809648588ec47520be1790b348a35c4c96de38b2f9f3ba",
+      "bytes": 1260
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/trace.ts",
+      "sha256": "f3cab57409eef82d7b8b5969c6945e2b97b95feece3de79b7a9eacf313093781",
+      "bytes": 2853
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/verified_score.test.ts",
+      "sha256": "7a215bbbfb2ea38e177b363cf5347c6ad305df3b4a2f7a136e8b6668a009450d",
+      "bytes": 2018
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-agent-benchmark/scripts/verified_score.ts",
+      "sha256": "c64ff5ad1a0d8142581ad72a6026ce5985a6dcf38e2ca3a36820873009882dd5",
+      "bytes": 3153
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/SKILL.md",
+      "sha256": "d80c1c3a6c8fd1d9bbb6ad631ea02fab66a21ba0178ec2415f31b4bed4443220",
+      "bytes": 4728
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/agents/openai.yaml",
+      "sha256": "f50adf3c07dbe712fbb9d055d643bfe6def6ec069497f348343c62f4b02e3add",
+      "bytes": 250
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/references/humanoid-motion.md",
+      "sha256": "8106c05b6d975bdac27f49d84f8a4853658fd33459030f0cb0a68425db47ff9f",
+      "bytes": 11690
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/references/mechanical-animation.md",
+      "sha256": "c571c015298d3ba0fc521256b9995e0b048387636b0be56e3784be87c5eb043f",
+      "bytes": 3394
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/references/mixamo.md",
+      "sha256": "fb10a280ec040634315393c2c61019f208d5b11461169e2d39f264de35f8cbe8",
+      "bytes": 4247
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/references/motion-review-template.md",
+      "sha256": "0369ba2c82fd1066911c908194990e3e49f12a55b5f2cedf3ceac22c7b222619",
+      "bytes": 2779
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-animation-workflow/scripts/import_mixamo.py",
+      "sha256": "be685b5e066a8e7f64d1821d5c3f2ad73ba077efc8df1e4a79f4e58ede7243d8",
+      "bytes": 3244
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-art-direction-intake/SKILL.md",
+      "sha256": "e5a20758b4e4ac57a3e35175a811867ac911785ccd693f262b023efd14f2d130",
+      "bytes": 4500
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-art-direction-intake/agents/openai.yaml",
+      "sha256": "0151b925a4c44fe4f2027b61d3fec5a6f35acdb57ed014f258fb0910e3bbfa1f",
+      "bytes": 355
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-art-direction-intake/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/SKILL.md",
+      "sha256": "df47e9b0555193931ed9f2dccb186d9111a5a4524b65296e0e63aae266c77962",
+      "bytes": 15206
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/agents/openai.yaml",
+      "sha256": "eb122392b3463a83c5db082e138f64f8894ace4ba5dd4304fde0d71da4c65513",
+      "bytes": 263
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/references/quality-gates.md",
+      "sha256": "276efc61d0dcec746b7af816809c8c0b7395536816f6be5584786700d3e4b95d",
+      "bytes": 2644
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/_blender_evidence_smoke.py",
+      "sha256": "669b7441e485af2a090bf17b37fdb1a564b442a319ef5d77eafb0d419addd7d5",
+      "bytes": 3535
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/_blender_scene_ir_fixture.py",
+      "sha256": "e09b0cf6805107efd082a47bfae48bad7bd36db0458a27cff30f69000f9b1479",
+      "bytes": 1512
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/compare_reference.py",
+      "sha256": "1339ecfa81abe56808f4586f5328257c9c41933bff542018c8d18c65a5360b5f",
+      "bytes": 11439
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/diagnose_topology.py",
+      "sha256": "6bd7dafe384eb4654fd3a9d9d6b5cf0194aaaaed458fc70cd2de9bf773cfb08e",
+      "bytes": 7460
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/evidence_settings.py",
+      "sha256": "ef164d6aec2266ad79e31c19eb7bc30bd060a1dbb43bfc6f20076ecef63402f0",
+      "bytes": 1773
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/extract_scene_ir.py",
+      "sha256": "35ec76bb5010be9a87db61493f823cae77d00d2061a168543d3bdece01a4c756",
+      "bytes": 5374
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/fit_reference_camera.py",
+      "sha256": "998e810f9f6e88a70c59dab80945c9d7280e778f6454acc27c0679a24ee0b503",
+      "bytes": 25654
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/inspect_asset.py",
+      "sha256": "0bc7a5d85b5d5fdd4ddea66184242814a6785e25958c3ba7440e17d159fbbd17",
+      "bytes": 16308
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/inspect_attachments.py",
+      "sha256": "943e3e4d45039c274f0b12cab043198f8e32627c9cb3dd10549a3a48f2705cba",
+      "bytes": 7773
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/inspect_motion.py",
+      "sha256": "69023fd4dcd8f6b930342eb60f47fd421eb0034ce31c48eed3deb3524fb7e8cb",
+      "bytes": 6433
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/render_evidence.py",
+      "sha256": "48a21ac596fdee26e0ba50ccd058f404e551662cad6dde247bf4980191238560",
+      "bytes": 21145
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/review_likeness.py",
+      "sha256": "ae9c2deaf627f9ef2a10e5caad767f536f2ca5e0f45420a748c165dca43973b5",
+      "bytes": 14852
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/test_evidence_blender.py",
+      "sha256": "23434f9b131e3c617f05bfcb6e8495290319ffc989b1ebd6d56443ecaa6e8ef2",
+      "bytes": 1032
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/test_evidence_settings.py",
+      "sha256": "008d460c9649dfc871fdf920263358edb3b19accbff4e19c8859b919043ed753",
+      "bytes": 1854
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/test_review_likeness.py",
+      "sha256": "f0765f58ae5e2983e6408b1b53a2832bcb354d450750875e594a9c8e07184c72",
+      "bytes": 8712
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-asset-validation/scripts/test_review_regressions.py",
+      "sha256": "7b06ba8e40d89968ac43bcb448db0adbc464a8e2d0a67a2a4f27619e18cd9517",
+      "bytes": 3642
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/SKILL.md",
+      "sha256": "a2a536d7bd0077ef5ca63acd2ebd9ae27a39531313723f9f71c516117989f0d2",
+      "bytes": 11513
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/agents/openai.yaml",
+      "sha256": "b7b8e0f1fa69675cbb593dbc3fdf0a157a4c079b50b131edc4e16f1890da58a7",
+      "bytes": 267
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/references/character-construction.md",
+      "sha256": "359f5a0b03da4b4963c07fe835520d793bfc37c9aba3bac22a585e96ec085732",
+      "bytes": 22682
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/references/character-form-review.md",
+      "sha256": "0d422d216b5acc82e7c23d04eca57855ecf629002fa09c89e2dd08d0acef8b1a",
+      "bytes": 12989
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/references/likeness-refinement.md",
+      "sha256": "651e1fc6d06e4a797f680d82b732448a76e008d6cf061ba2e8994ce5e192d985",
+      "bytes": 9405
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/scripts/build_hand.py",
+      "sha256": "397626e32cac73a98a4636d87964aa5c9945142168eaf267015f32f50f94da3d",
+      "bytes": 9196
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/scripts/build_upper_body.py",
+      "sha256": "cf70d6a03f3710d430c6018a5fd9c5703b2da963c7da222178b715512588cd65",
+      "bytes": 5799
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/scripts/fit_vrchat_hair.py",
+      "sha256": "018fe06c5a2815006a3ceacf33b8c3cb50a5e6702c71412dd9aa451c6fe3d5a4",
+      "bytes": 16666
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/scripts/test_build_hand.py",
+      "sha256": "dc8fde3b1c477c6f08570d9c9597f87151d85752b5a404a53eff7d9a45648899",
+      "bytes": 7227
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-character-workflow/scripts/test_build_upper_body.py",
+      "sha256": "d7851a7ae8a22dfe0c8858a6485f51f6354b52f978560c6e4de00f599435119d",
+      "bytes": 5970
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-iterative-refinement/SKILL.md",
+      "sha256": "dac9e0b93df5e0ad7ba3c802e791990c8f722c26b1fc5b3048942aef2c792ede",
+      "bytes": 10717
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-iterative-refinement/agents/openai.yaml",
+      "sha256": "268fc1d3d272e102a9c55e30967c8c2dded342b992e19f47fd7aff9ccfd82d8d",
+      "bytes": 466
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-iterative-refinement/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-mcp-integration/SKILL.md",
+      "sha256": "1366db97b62411d2713666363070a3567df539010a7aed4e8152118acb7d0e7b",
+      "bytes": 6566
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-mcp-integration/agents/openai.yaml",
+      "sha256": "12ff9f8ed1d1fda59bfaef9914bc17a095a6b496f8c172d5364adb982e0f1307",
+      "bytes": 244
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-mcp-integration/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-mcp-integration/references/mcp-options.md",
+      "sha256": "ac03870048d364d9c5b5b320d1dfbc5bafcbab64f10a26b74d09ae0caeff52dd",
+      "bytes": 4420
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/SKILL.md",
+      "sha256": "b85f65b2259ee22f286ebb9b6b9ffb7717d3d7cff837251ea1f853e077b7a802",
+      "bytes": 14510
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/agents/openai.yaml",
+      "sha256": "bea2a94bbb3aafdf6d1a50e76ad801c3f559dea3b279dc34cf99ec1915e32886",
+      "bytes": 332
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/image-to-3d.md",
+      "sha256": "d757d3d60687431c7391684762d07d9cfe2895995a3f2a906bf96c1507e911a5",
+      "bytes": 6803
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/modeling-contract.md",
+      "sha256": "c8f8964802091de878cb26568ff945363e322d06f16347ab333f95a4193e2748",
+      "bytes": 2000
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/procedural-patterns.md",
+      "sha256": "79fabfe07fc30647b4bf94966dd17523f2969b69a09e07c728139ceabe0704ff",
+      "bytes": 3357
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/staged-quality-workflow.md",
+      "sha256": "15b50ca990578913f25a4c17374a7b70ae15cdc68f924346ffbbfe8cf1b1fc3f",
+      "bytes": 4350
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/references/whole-scene-workflow.md",
+      "sha256": "9de51fb1a71433d054c935434552cfb9f28d89d455d7c202c36b6687ae5c1287",
+      "bytes": 10310
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/scripts/lathe_mesh.py",
+      "sha256": "f94e3a49928ffed7e4bb155de1f52d52f7ba5a03a54625e4d3b657db9a5e3faf",
+      "bytes": 2390
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/scripts/setup_reference_board.py",
+      "sha256": "2a8a03847192d50eb7d6346addb6de0636bdfcceab3d3cd52f2d724a0c78063a",
+      "bytes": 24747
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/scripts/test_lathe_mesh.py",
+      "sha256": "9aff0204e48e7216bedd0c591ecd1d00e2a0be8f8481427724cd2b5d873b3b96",
+      "bytes": 1707
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-modeling-workflow/scripts/test_setup_reference_board.py",
+      "sha256": "f2706f45ad82306afc10f0df5af2bdbba978b4c90918c7e1babba9f2d2a7c0fb",
+      "bytes": 18361
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-procedural-workflow/SKILL.md",
+      "sha256": "5fc3669c437dfb29d1c5f4337447c21dc9e55b192e49849af980b025978a6b1a",
+      "bytes": 3608
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-procedural-workflow/agents/openai.yaml",
+      "sha256": "88d7c2a37922ca94ce78e4875b8e3fbaa5506cd5ebfc44ac5ceb4397fb48cdfc",
+      "bytes": 260
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-procedural-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/SKILL.md",
+      "sha256": "5633ed568c2bc72976b0add4d868f0e753d9664281c4b08ec3a8461fe496759a",
+      "bytes": 11974
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/agents/openai.yaml",
+      "sha256": "bfbe52dbc14155d3627c674c4a8df436d58a2d4e27f52656b10ffabd7b9f627f",
+      "bytes": 266
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/references/interiors-and-atmosphere.md",
+      "sha256": "dd1b9f5fb9e42d665845a2ce70ea7e2bc59506e18b849d0c52ac7cb07306ce62",
+      "bytes": 4753
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/references/modeling-timelapse.md",
+      "sha256": "115bdf9e10733dfc5fd23c3893afd1e8ab40149bd26cdb11157ef44ae0849941",
+      "bytes": 4546
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/references/poly-haven-materials.md",
+      "sha256": "2bbddf1bad3619fcbf94cae7e435c597e43fd5553125fa4167540d1f38772f75",
+      "bytes": 4331
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/fixture_modeling_timelapse.py",
+      "sha256": "700d6b56e807092fe88d7e29d1fcf9ed7d09a9664910df389059e4b39d8651ed",
+      "bytes": 5238
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/modeling_timelapse.py",
+      "sha256": "126122a6dbec0bdda43ac137928220f46a27ef41030a73346e12a57e25ee5f3e",
+      "bytes": 4149
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/poly-haven-cli.ts",
+      "sha256": "d288beae266dfbe623133f64aa3fb2d890a0f0ad8e194bf9c2002948964bc9d7",
+      "bytes": 1557
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/poly-haven.ts",
+      "sha256": "94b5cc60dd1dfd9508d1c8010f7b1872393b3f5beece683fcfe7dc2deb5fbb5f",
+      "bytes": 6773
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/render_authored_evidence.py",
+      "sha256": "dde8afe30fe8256ba3f0e2da9b3bf1437862628ebc0f939ef0ff23538cffbcfa",
+      "bytes": 2024
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/render_scene.py",
+      "sha256": "8fb0ba9049d3a44bae1c38c13e8265500f85c94049558ce15ff433b3a32e468d",
+      "bytes": 19400
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/render_timelapse.py",
+      "sha256": "62a7c2992b98fe0a92a103c96be614a110a2ace1e488b6fd8cbc1217d6d21f35",
+      "bytes": 7789
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/test_denoise_capability.py",
+      "sha256": "51cf4c919eb3f60c669336238cc0ca80e16bfdf7c9d3ff91f0c8faa77342f17f",
+      "bytes": 5112
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/test_denoise_policy.py",
+      "sha256": "3a540485ed273fea4e33a9cc7ad4181ebf1e413e0b7284db0967ada486be2da4",
+      "bytes": 8289
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/test_modeling_timelapse.py",
+      "sha256": "7edc5acc2d26d5f1c3d675fa2699651716ec37e5980613ba308d22528bf56fba",
+      "bytes": 2336
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-rendering-workflow/scripts/test_render_scene.py",
+      "sha256": "0c74f42e82a9ba8181b75358e1b40f6d16dab55e50d1524dbef667263c90ec47",
+      "bytes": 4070
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-signage-workflow/SKILL.md",
+      "sha256": "207227b18c30be028e8287c625202ecfb123b339ded8a8696db546443e021e89",
+      "bytes": 6709
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-signage-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-signage-workflow/references/face-spec.md",
+      "sha256": "e640a853938016f686b0762ba3108f9af373af2935d4b8fdbd426788d0b2ad90",
+      "bytes": 2095
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-signage-workflow/references/surface-integration.md",
+      "sha256": "946547b05dcf6cc13ca71301a5d5a84b09c8fd1b39220503c7909ee7249c7858",
+      "bytes": 13210
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-simulation-workflow/SKILL.md",
+      "sha256": "f99a135e1dbf23b5166ae20392a48c17a267ece96836e4e09cb7b1178445a295",
+      "bytes": 4216
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-simulation-workflow/agents/openai.yaml",
+      "sha256": "73a9f7a73e4c7c5a044f26e4ced93772f70872a89318a71bd64277efba7e1ff7",
+      "bytes": 263
+    },
+    {
+      "path": "plugins/blender-agent-studio/skills/blender-simulation-workflow/references/astra-workflow.md",
+      "sha256": "e7857378085418a11234d24602ba543eadcc7c0bbf9e4a172c598717c8addcb9",
+      "bytes": 12613
+    },
+    {
+      "path": "site/benchmark-previews.json",
+      "sha256": "f1a5c74cfc95d696a43a0a9ef5691b7c94cf404d0c5b83ceafb9260f41a15834",
+      "bytes": 373
+    },
+    {
+      "path": "site/bun.lock",
+      "sha256": "92b4b0ae8180fae849e4b02272e9434fda08fcf7a5a33e9cc780700541ce4c9e",
+      "bytes": 11434
+    },
+    {
+      "path": "site/content/bring-your-agent.md",
+      "sha256": "23e33d1ef7cf054a682e78cae0f0383c282608a813fffdd8af93222bc4e04988",
+      "bytes": 3557
+    },
+    {
+      "path": "site/content/comparisons.md",
+      "sha256": "84db47d0022d0e97c6dcb6369aacfa67c05ac0bcb8d1ac9b9aa9bd4dba2c439d",
+      "bytes": 719
+    },
+    {
+      "path": "site/content/contributing.md",
+      "sha256": "fb76d8f4037965d7a02a9739820304217e374ed9780a384b4f1312c1e44b32c9",
+      "bytes": 3038
+    },
+    {
+      "path": "site/content/how-it-works.md",
+      "sha256": "b640eb133ea7093d8f7b611734e497930133e532cdbb929ca4b189a7853bf908",
+      "bytes": 4561
+    },
+    {
+      "path": "site/content/index.md",
+      "sha256": "a65ec603d382c446d7d8119478bfc9ff99576c5d3bcbd23d66d12d4510c829cb",
+      "bytes": 2831
+    },
+    {
+      "path": "site/content/install.md",
+      "sha256": "4173e7066bee3ea5c4f7d799e2d679114107395eb2bd2adc7d22015bcd89d1b2",
+      "bytes": 6091
+    },
+    {
+      "path": "site/content/mcp-tools.md",
+      "sha256": "742825d1277c2a1d11dfc834cd77ab56b5fdd1afa2c0ea17f89d18efc18987a8",
+      "bytes": 8329
+    },
+    {
+      "path": "site/content/quickstart.md",
+      "sha256": "25438d2445e101d46785db80b45e01b15696c152ddca3c93e38e55bc90b6f436",
+      "bytes": 3133
+    },
+    {
+      "path": "site/content/reading-room.md",
+      "sha256": "472e75461602b0709274a1d0b80c99a4811f2521f6653c4949c7f1663d982c65",
+      "bytes": 5799
+    },
+    {
+      "path": "site/content/reference-images.md",
+      "sha256": "0d38ac1b08c374c1afa624af822fabd1bdfd351c34b109bc52932ea8c15edbf3",
+      "bytes": 5688
+    },
+    {
+      "path": "site/content/results.md",
+      "sha256": "f2ddd23ba5a04e01973697743427e9b9ab32e3f78fc9902de84c71bb3a2ffc2b",
+      "bytes": 8764
+    },
+    {
+      "path": "site/content/scene-analysis.md",
+      "sha256": "78daab21d614e9edacd9673d5e7b3a071b2f83a8fdd4b7ee1d8e0221a0fceeaa",
+      "bytes": 6442
+    },
+    {
+      "path": "site/content/skills.md",
+      "sha256": "066200ea57da02d21936f43a2d1f276a35b2d1a2f3fd7f274510a56263bc9a29",
+      "bytes": 15871
+    },
+    {
+      "path": "site/package.json",
+      "sha256": "0f4cc17eddc158cb50478a3f64f94e2fdcc0e538fed4d1f2b4209eb06fdb7a26",
+      "bytes": 361
+    },
+    {
+      "path": "site/public/favicon.svg",
+      "sha256": "aace6db4d830eb03bb6f9e925e1fc9978c89b94a1768b71a443830b91036f66b",
+      "bytes": 253
+    },
+    {
+      "path": "site/site.config.ts",
+      "sha256": "1fb54ae57c178f145686477e5c2528a9f83fae622f2520d12a595c588dde4410",
+      "bytes": 2466
+    },
+    {
+      "path": "site/src/benchmark-previews.test.ts",
+      "sha256": "149b10e280574e59eabd4fd6f9294b63831a6e5fe43fc095195d4e3afa7f9ba2",
+      "bytes": 617
+    },
+    {
+      "path": "site/src/build.test.ts",
+      "sha256": "230554c0c8e89d3496cd485d3054101add58a2e482eade8a5584f3f46195d9ea",
+      "bytes": 3597
+    },
+    {
+      "path": "site/src/build.ts",
+      "sha256": "abd2d1bfd9ba414a36ecb4e725c655f458f3e94cc81d61393262a9e194a171c7",
+      "bytes": 9291
+    },
+    {
+      "path": "site/src/client/comparison.test.ts",
+      "sha256": "28da01b2d54ce7630af84e6c872dcd05aa65bdd1a0ca0a054eb46c916e74411a",
+      "bytes": 3581
+    },
+    {
+      "path": "site/src/client/comparison.ts",
+      "sha256": "268a297cce96334db3d542e94ba28b9a248ada796fa4936a5fb6f3049b9bb020",
+      "bytes": 15031
+    },
+    {
+      "path": "site/src/client/copy.test.ts",
+      "sha256": "150f2bc5472c709e57cfffa052b64b4925eac33a54d14d8f5e30131217b96bf3",
+      "bytes": 4085
+    },
+    {
+      "path": "site/src/client/copy.ts",
+      "sha256": "18e26d37a230bf38a162bb117552f60af02904df7350dd5654a1755bcd47be0b",
+      "bytes": 683
+    },
+    {
+      "path": "site/src/client/main.ts",
+      "sha256": "039ce3951b4c90635b8c9b8ce9664f852bc9960cc6abd126fafb1efc3d100e79",
+      "bytes": 6155
+    },
+    {
+      "path": "site/src/client/search.test.ts",
+      "sha256": "7047724a0fa300fa9c48baa89e5f458525a883c60c4f2e78da8d5107a2f31dfb",
+      "bytes": 1118
+    },
+    {
+      "path": "site/src/client/search.ts",
+      "sha256": "620d21633c57980103e27e2f25556e7738c0bf80ee10028f743abc0abc608ea7",
+      "bytes": 2018
+    },
+    {
+      "path": "site/src/comparison-contract.test.ts",
+      "sha256": "235eaa57a42805956f9e761c39a6ee1aef5684cf457210c7bfeac08008808180",
+      "bytes": 1527
+    },
+    {
+      "path": "site/src/comparison-template.ts",
+      "sha256": "32d88908e0622cc57a4616937fa79cc0f30f798d9025a1e439bdf945947c749b",
+      "bytes": 2428
+    },
+    {
+      "path": "site/src/dev.ts",
+      "sha256": "55ae0b5323f82fb1b4fd695488115a514f860025cfa384bec54c7c17a3305aa6",
+      "bytes": 2356
+    },
+    {
+      "path": "site/src/gallery-campaign.test.ts",
+      "sha256": "1fbf08decb1c6a5a7160ca1bb63844a8defbed54f67564eb911dcfe8efa1d636",
+      "bytes": 4690
+    },
+    {
+      "path": "site/src/gallery-matrix.test.ts",
+      "sha256": "d78d5ca0c38abaced873767936c2602d5e046fae2eeab87160fdb350c2b053ae",
+      "bytes": 3112
+    },
+    {
+      "path": "site/src/gallery-merge.test.ts",
+      "sha256": "8b7286e8a1c1e0393aa58a3417e3293f76aef68d586c959426dbdf680bde8d60",
+      "bytes": 2520
+    },
+    {
+      "path": "site/src/gallery-review.test.ts",
+      "sha256": "23178385bc41e1a1c9410112328a278682d955de6c23453ca399202e7951511d",
+      "bytes": 2041
+    },
+    {
+      "path": "site/src/icons.ts",
+      "sha256": "6a62920ed909868f1799280016043f3ede073221b4463cdb10711557723f97df",
+      "bytes": 1705
+    },
+    {
+      "path": "site/src/markdown.test.ts",
+      "sha256": "3ff5f2330adf3fe0af25943b17bd555e5632f15a0cb0fd9107f776c101402ae0",
+      "bytes": 3417
+    },
+    {
+      "path": "site/src/markdown.ts",
+      "sha256": "6d0531892d660da39d42c4e289e13d153bf9cf013f2fec380f319bc01a19c9b8",
+      "bytes": 6728
+    },
+    {
+      "path": "site/src/resource-job.test.ts",
+      "sha256": "8d649b2d65bc443b358b148184f52af7e0c22fb523af913bf2ca51e97d0b5101",
+      "bytes": 1937
+    },
+    {
+      "path": "site/src/styles.css",
+      "sha256": "5b089891ccb60d2b7d4044e3e23ed77a34fb388252536930e11050fa48979dfc",
+      "bytes": 26401
+    },
+    {
+      "path": "site/src/template.ts",
+      "sha256": "3a51560aa584d03335395c7ba1a5f29bbefba34a9f418798f6b6ab2cd3b5bc00",
+      "bytes": 10289
+    },
+    {
+      "path": "site/tsconfig.json",
+      "sha256": "33c493dcf47f650dbc2a7e66373b2625d810c2e11191a49b1a438a0bd287dcab",
+      "bytes": 323
+    },
+    {
+      "path": "skills.sh.json",
+      "sha256": "f89e90fd9cfe8c7e4f1e20aeec2521432c23fb5fd0a1e926cef54dee220eef19",
+      "bytes": 1413
+    },
+    {
+      "path": "tools/append-gallery-matrix.ts",
+      "sha256": "d2f4d5539f51cf225c4128d94036c921b6fa8abe5531a0a876381cceabc7c9fc",
+      "bytes": 21088
+    },
+    {
+      "path": "tools/benchmark-resource-guidance-v1.md",
+      "sha256": "c0083711df10496868e4920ab7482fa23edacc6b264003aee29f18a272cf4735",
+      "bytes": 816
+    },
+    {
+      "path": "tools/benchmark-resource-guidance.md",
+      "sha256": "8c9c030f01034f60417002c434c33a4020f7b121b41078c3c0d70fab7d9d77c4",
+      "bytes": 1338
+    },
+    {
+      "path": "tools/build-benchmark-previews.ts",
+      "sha256": "eb354cc7d03c1b4c2c978a3320d3b2e29004b00086af888c570fc8bf487d16ff",
+      "bytes": 8940
+    },
+    {
+      "path": "tools/build-gallery-matrix.ts",
+      "sha256": "2c368f9228ae3e17be885599b11fff6891666e6e0fe079b08a85f690adc3a434",
+      "bytes": 12108
+    },
+    {
+      "path": "tools/comparison-contract.ts",
+      "sha256": "a5bb5af5295596722021bf05aa5fbf2e793f43a87be5b376cec582140da21aab",
+      "bytes": 1228
+    },
+    {
+      "path": "tools/expand-benchmark-gallery.ts",
+      "sha256": "498ce1aa02c5c7eb6cdb12e4bc330250e360bb9092c83a6912844de5ba7eb749",
+      "bytes": 10556
+    },
+    {
+      "path": "tools/fetch-benchmark-previews.ts",
+      "sha256": "80d0eec4253a413f74f7bf38052855215d96e9a80b28009f831ac117a7216ecb",
+      "bytes": 3666
+    },
+    {
+      "path": "tools/gallery-matrix.ts",
+      "sha256": "37e6f4c0263a290f17cae889fa8eb5e20b5db36be6c0f2f453d2f1e2d9420dd6",
+      "bytes": 2565
+    },
+    {
+      "path": "tools/gallery-review.ts",
+      "sha256": "0a365d828b7cf2a2a5981b8bc63b581521439ea1cf4f1ee105d68ce91f033267",
+      "bytes": 1742
+    },
+    {
+      "path": "tools/judge-gallery-matrix.ts",
+      "sha256": "f7bb0bf122003712c39ba4e9c401cf6e62beec8a6caff3e7513b0492deb411d5",
+      "bytes": 2562
+    },
+    {
+      "path": "tools/merge-gallery-campaigns.ts",
+      "sha256": "d0d54687dc7681ee9765d5199c5e0627940bd8a4ee1b576c75124e0c65d18830",
+      "bytes": 2963
+    },
+    {
+      "path": "tools/prepare-gallery-reviews.ts",
+      "sha256": "3c74c6331b10ef1142dd9409ff6b6b1f7738be61f121f17c0201beeb65409cad",
+      "bytes": 5218
+    },
+    {
+      "path": "tools/render-gallery-preview.py",
+      "sha256": "8a461287d2ee0cbf141606ca82b321da5007ff1050ef4b1676c20b231eda424c",
+      "bytes": 4454
+    },
+    {
+      "path": "tools/run-gallery-matrix.ts",
+      "sha256": "4033ca9dd8d4235e9310b8a466f984553aa15b4d4160d7e595af209cef1932d2",
+      "bytes": 11679
+    },
+    {
+      "path": "tools/sync-guidance.ts",
+      "sha256": "65b6eae9877db523a1df389c6c264536153f315a246b424a0b6469bd33cfb315",
+      "bytes": 671
+    },
+    {
+      "path": "tools/validate-repo.ts",
+      "sha256": "a1adfd75d37e007d3f5a45c91adeb1c850bdd43be94012c6eed95d4fa9bd07d2",
+      "bytes": 5973
+    },
+    {
+      "path": "tools/verify-gallery-matrix.ts",
+      "sha256": "892ff93f42474a859e1abcb7593b74a96cbc1187dec4282d6138e12b0e9425f0",
+      "bytes": 3751
+    },
+    {
+      "path": "tools/windows-resource-job.ps1",
+      "sha256": "a39101d598a1bb72ba4edf96be2b72bf4a79c8c4bbcf18f8d3eb39d5423c3fda",
+      "bytes": 5016
+    }
+  ],
+  "omitted": [
+    {
+      "path": "plugins/blender-agent-studio/assets/blender-icon.png",
+      "bytes": 140161,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

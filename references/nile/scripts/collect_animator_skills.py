@@ -39,7 +39,7 @@ xingchi-game-audio xingchi-hatch-pet xingchi-procedural-audio
 xingchi-threejs xingchi-threejs-lighting xingchi-unity-quickstart
 gamedev-physics gamedev-wgpu-rendering
 """.split())
-PREFIXES = ("scenario", "threejs", "remotion", "hyperframes", "motion-ref-")
+PREFIXES = ("scenario", "threejs", "remotion", "hyperframes", "motion-ref-", "blender-")
 EXCLUDED = set("""
 scenario-admin-analytics scenario-team-admin scenario-report scenario-task-tracking
 scenario-godot-multiplayer scenario-roblox-data scenario-roblox-networking
@@ -51,7 +51,7 @@ ENGINE = re.compile(r"^(bevy|godot|unity|unreal)-.*(animat|audio|camera|capture|
 def category(slug):
     if slug.startswith("motion-ref-"):
         return "Imported animation, motion and video references"
-    if slug.startswith(("scenario-blender", "scenario-maya", "scenario-unity", "scenario-unreal", "scenario-godot", "scenario-roblox", "scenario-zbrush", "scenario-3d")) or slug.startswith(("threejs", "bevy", "godot", "unity", "unreal", "xingchi")) or slug in {"object-to-threejs-procedural", "blender-motion-state-inspection", "camera-systems", "shader-programming", "fal-3d", "gamedev-physics", "gamedev-wgpu-rendering"}:
+    if slug.startswith(("scenario-blender", "scenario-maya", "scenario-unity", "scenario-unreal", "scenario-godot", "scenario-roblox", "scenario-zbrush", "scenario-3d")) or slug.startswith(("blender-", "threejs", "bevy", "godot", "unity", "unreal", "xingchi")) or slug in {"object-to-threejs-procedural", "blender-motion-state-inspection", "camera-systems", "shader-programming", "fal-3d", "gamedev-physics", "gamedev-wgpu-rendering"}:
         return "3D, characters, cameras and engines"
     if re.search(r"audio|sound|caption|elevenlabs|sonilo|tts|stt|minimax-music", slug) or slug == "animator-free-media":
         return "Narration, captions, music and sound"

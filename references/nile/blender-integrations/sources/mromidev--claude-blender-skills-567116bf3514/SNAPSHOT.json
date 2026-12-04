@@ -1,0 +1,493 @@
+{
+  "repository": "mromidev/claude-blender-skills",
+  "commit": "567116bf3514ce0e469c2cb5cb04fa974fca217a",
+  "url": "https://github.com/mromidev/claude-blender-skills",
+  "captured_at": "2026-12-04T04:11:44.499833+00:00",
+  "archive_url": "https://codeload.github.com/mromidev/claude-blender-skills/tar.gz/567116bf3514ce0e469c2cb5cb04fa974fca217a",
+  "archive_sha256": "3ac5c9f9b065cf5e4f86496058e4147b215839d7bdfe82fd4704c612103cc36e",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0c88b6c1afe23ba94a2326eb289868fa4bb24edfd6994ad0c6bb7f2f2ed517e2",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha256": "58ffee4c3b837fa971024f88e6627da94dee00fbe7fd8c8622ffc347a4cd074c",
+      "bytes": 12972
+    },
+    {
+      "path": "skills/blender-car-film/SKILL.md",
+      "sha256": "c747b6b91e76e3e01ad306285a4b4142a272c7ca06057c792c7494fa626f8726",
+      "bytes": 6111
+    },
+    {
+      "path": "skills/blender-car-film/notes/CREDITS.md",
+      "sha256": "fad063b69f238851120514e9de3ad5dedd4e75371e51db41846f6af9e331c69a",
+      "bytes": 202
+    },
+    {
+      "path": "skills/blender-car-film/notes/PLAN.md",
+      "sha256": "c6d290820e3278750c2ec80a0a5ebbfbea446b5838136631146b65ffe8a3bc2f",
+      "bytes": 1845
+    },
+    {
+      "path": "skills/blender-car-film/scripts/01_world.py",
+      "sha256": "a1f9de82b877cc6e9a10c5c19949274618031ae8221f09c7cd1923443cc0550a",
+      "bytes": 4422
+    },
+    {
+      "path": "skills/blender-car-film/scripts/02_car.py",
+      "sha256": "21d7fef7909e3266fd1d70ef9dede9506ba0e0a0813b7e439a0f31939a217032",
+      "bytes": 808
+    },
+    {
+      "path": "skills/blender-car-film/scripts/03_rig.py",
+      "sha256": "44e821ca90822c256656f5880129552c3cb9a23d66cd698e20c394b340f0d174",
+      "bytes": 1275
+    },
+    {
+      "path": "skills/blender-car-film/scripts/04_set.py",
+      "sha256": "4d43e7c7f7af1121cacf3b5b24e4aacc069dcc818108136199e01c325f59f515",
+      "bytes": 5703
+    },
+    {
+      "path": "skills/blender-car-film/scripts/05_house.py",
+      "sha256": "e9da56d1db5be85701eb4af2747727e07e29fdd45b4f58501011df2ae7e08402",
+      "bytes": 2672
+    },
+    {
+      "path": "skills/blender-car-film/scripts/06_light_viewport.py",
+      "sha256": "6d545095748960632636edeeafdab978976cb09cd7e28e167ee26675d5f5c54a",
+      "bytes": 817
+    },
+    {
+      "path": "skills/blender-car-film/scripts/07_anim.py",
+      "sha256": "5b36320332236c7d8e3a7f96df88453ccfa26019aa8c8c35debc8c364aa37a9b",
+      "bytes": 3775
+    },
+    {
+      "path": "skills/blender-car-film/scripts/08_fx.py",
+      "sha256": "eb5643431d60ee2bf599e7bafd7301ac72c40315084b1c8a6df4dc14c578497c",
+      "bytes": 4151
+    },
+    {
+      "path": "skills/blender-car-film/scripts/09_cams.py",
+      "sha256": "bf0bb645813a3e6d8d1bebc6b5dee45a68630dcacf27d93012b8659c4e81405a",
+      "bytes": 3389
+    },
+    {
+      "path": "skills/blender-car-film/scripts/10_fix.py",
+      "sha256": "13254d020def5a1fca0b7c535d2f11315e1ec7b220ac404f87c69eee04b94b6f",
+      "bytes": 2398
+    },
+    {
+      "path": "skills/blender-car-film/scripts/11_fast_render.py",
+      "sha256": "a8245ffc1633cfca01f2169686de1904a4f126a5acfa0b0434f7f7de5ced4360",
+      "bytes": 2069
+    },
+    {
+      "path": "skills/blender-car-film/scripts/12_fixes.py",
+      "sha256": "175ab08264bcfd89a763fa86d66de2c28038a23a9ab045a5d2b710c4859bd9a8",
+      "bytes": 2710
+    },
+    {
+      "path": "skills/blender-car-film/scripts/13_speed_cine.py",
+      "sha256": "7d5b68a652474e25c53a658b2f658e19135c6035ebf113e9443ad15ef9921387",
+      "bytes": 2621
+    },
+    {
+      "path": "skills/blender-car-film/scripts/14_comp.py",
+      "sha256": "3c4fefa5cd2c072d104893372ab1e2979c90cb48833bc65c7dd8d1f128ae4aac",
+      "bytes": 1573
+    },
+    {
+      "path": "skills/blender-car-film/scripts/15_grade_speed.py",
+      "sha256": "8b68141f336fd676fd67109d48ead6d2d033b1c440410360b632162476bab908",
+      "bytes": 1160
+    },
+    {
+      "path": "skills/blender-car-film/scripts/16_grade_shot2.py",
+      "sha256": "d891304e9547d6c56e1b38ec9b167ec8d5f477722792a90ccd7f06f6297b4104",
+      "bytes": 1187
+    },
+    {
+      "path": "skills/blender-car-film/scripts/17_fps30.py",
+      "sha256": "960b42c9b1ccb9a1680a2804fe8fa97bbfae7d8a7c17bf26643b45590b244b30",
+      "bytes": 505
+    },
+    {
+      "path": "skills/blender-car-film/scripts/dl_ph.py",
+      "sha256": "d765dc3d663e6606d1dd91651e3d0c10b1c92138263574d9acec3a93c95d56f3",
+      "bytes": 1518
+    },
+    {
+      "path": "skills/blender-car-film/scripts/gen_sfx.py",
+      "sha256": "836b8349cd06d532bf76a83e7e3b72aa4752c5a90fbf430d3a3f7105c965286c",
+      "bytes": 2183
+    },
+    {
+      "path": "skills/blender-car-film/scripts/render_clay.py",
+      "sha256": "3f1617969caf6b0ecb86682732e522a4d0d932371d13c818676993f665065814",
+      "bytes": 2249
+    },
+    {
+      "path": "skills/blender-car-film/scripts/render_frames.py",
+      "sha256": "780a6e5bc0bb4a2277232c5b7e1fa902ed89e0d723fabf6ef63cd7be0e16747a",
+      "bytes": 328
+    },
+    {
+      "path": "skills/blender-car-film/scripts/render_stills.py",
+      "sha256": "15355136021016a7a67969c357e8f876bec90fb9ca194fb58c349c38fc40dd90",
+      "bytes": 536
+    },
+    {
+      "path": "skills/blender-car-film/tools/bridge.py",
+      "sha256": "c131745421939f35894e82b74a7b84995f716b9cc514e01420892b7b02556f35",
+      "bytes": 1057
+    },
+    {
+      "path": "skills/blender-car-film/tools/mix.sh",
+      "sha256": "662558e2dd43664146c79a4eac955836be65e2d5552d950aeeb96de8385eaa26",
+      "bytes": 1571
+    },
+    {
+      "path": "skills/blender-car-film/tools/preview.py",
+      "sha256": "b3001606a69ff63d694fcd7ee3d080a9f54a8af5ae3933054d2fd41b85f0204a",
+      "bytes": 1087
+    },
+    {
+      "path": "skills/blender-car-film/tools/progress.ps1",
+      "sha256": "82dafdb365c932580eb240c1c5227c68add8a216a5c3602b04031d1a019e6ed7",
+      "bytes": 1633
+    },
+    {
+      "path": "skills/blender-car-film/tools/render_all.sh",
+      "sha256": "0416e0038af48715a944023536a1eac1b664b8fcb58ebd19230e640ea6dcd86d",
+      "bytes": 1719
+    },
+    {
+      "path": "skills/blender-car-film/tools/send.py",
+      "sha256": "667be535e334f97d70bd74e7fbcc4e748ebdfdf38f987680829bea40a4eeb9dc",
+      "bytes": 432
+    },
+    {
+      "path": "skills/blender-car-film/tools/stay_awake.ps1",
+      "sha256": "39047da72ac6fa72e4c780a25e5416ad53e1cbd66f24706b723bc5ddac6e4544",
+      "bytes": 535
+    },
+    {
+      "path": "skills/blender-film/SKILL.md",
+      "sha256": "fd8de7f0a276246b587ca41d7215b016af362d20cf0ebdc5bf457f2a93158a75",
+      "bytes": 8058
+    },
+    {
+      "path": "skills/blender-film/notes/BUILD_LOG.md",
+      "sha256": "87aeb63e7178e9dab081aa9fc02f4e1549fad567a65cb7217a6e35969467135c",
+      "bytes": 5404
+    },
+    {
+      "path": "skills/blender-film/notes/PLAN.md",
+      "sha256": "9aae625d75b173081a9535fabd50601704df18c10fe5b6c439c4754ae8683e95",
+      "bytes": 5380
+    },
+    {
+      "path": "skills/blender-film/notes/reference-tutorial-notes.md",
+      "sha256": "ee690b533b266337f159b7d47b46e63910c34e08548403326389baaf4e291743",
+      "bytes": 9631
+    },
+    {
+      "path": "skills/blender-film/notes/storyboard-image-prompt.md",
+      "sha256": "86fd94eae38dd796c193730364fab6913ba1441894c27176f35b6efbd39e66db",
+      "bytes": 3881
+    },
+    {
+      "path": "skills/blender-film/scripts/01_swing_sim.py",
+      "sha256": "38cadcb8266c50c416c3786716ff8af5a8354591e2ee0acbce31041625aa02d0",
+      "bytes": 7994
+    },
+    {
+      "path": "skills/blender-film/scripts/02_path_empty.py",
+      "sha256": "8b0a99f6ad3438eec7160e0319a0625f7d4b2106d8367d0a1562301f2a02d550",
+      "bytes": 6238
+    },
+    {
+      "path": "skills/blender-film/scripts/03_camera.py",
+      "sha256": "d140bd756e9ea487957c68c54ad27cc34b3adee426b22f51007b1353ae955901",
+      "bytes": 5830
+    },
+    {
+      "path": "skills/blender-film/scripts/03b_camera_noise.py",
+      "sha256": "b89852d8531c157f9bf1ee26239c201ccfcf57385721b342ab0551c5cd50e90e",
+      "bytes": 1254
+    },
+    {
+      "path": "skills/blender-film/scripts/04_drone_attitude.py",
+      "sha256": "ca52398d37c13b1ff2ad8512afd4f640d81e574efd8928dab9c03412aa952dfc",
+      "bytes": 7433
+    },
+    {
+      "path": "skills/blender-film/scripts/05_realism.py",
+      "sha256": "9d44c7930ea3e724dba97f12e825d7a3a2903b3323fb4a82c360034ef3f52eee",
+      "bytes": 9086
+    },
+    {
+      "path": "skills/blender-film/scripts/06_night.py",
+      "sha256": "5020bb10719c7f41e34df10053c3ff7d0df090525e9f7237392b8b5c9e6d0e69",
+      "bytes": 14187
+    },
+    {
+      "path": "skills/blender-film/scripts/07_shakify_cams.py",
+      "sha256": "d1744ccdafd46b8583b0527a226f4df0a8fda36437ee729b7a8c6ded580b2fb5",
+      "bytes": 2818
+    },
+    {
+      "path": "skills/blender-film/scripts/08_lens_look.py",
+      "sha256": "88f3fc4808d3d951353d6d46506d2716cda0b5750f75e9deda7ecb785afcad7a",
+      "bytes": 1499
+    },
+    {
+      "path": "skills/blender-film/scripts/09_render_opt.py",
+      "sha256": "262ece14f40072e5b9c7e63310d0e97491eb18171e8b67904182b40b64352579",
+      "bytes": 2669
+    },
+    {
+      "path": "skills/blender-film/scripts/10_render_edit.py",
+      "sha256": "272968e1cc6856852cc3a7de9709b908954e57c20cbcbdc29741e5033fbbf78e",
+      "bytes": 2284
+    },
+    {
+      "path": "skills/blender-film/scripts/11_motion_data.py",
+      "sha256": "aec685c1b213ca3290c3240db39a1beb0f79005d70ddccedd7c60ec5d08984e3",
+      "bytes": 2880
+    },
+    {
+      "path": "skills/blender-film/scripts/12_build_sfx.py",
+      "sha256": "bb254b2a845f6b0afc867e644a5a8ed18cca291cec58a5d5511727699c547c82",
+      "bytes": 19270
+    },
+    {
+      "path": "skills/blender-film/scripts/13_aerial_cam.py",
+      "sha256": "12c920f004c9668e281d5a2dcb0d72973fc64dd8cd111c6abd29f9ed90d293f3",
+      "bytes": 1533
+    },
+    {
+      "path": "skills/blender-film/scripts/14_clay_build.py",
+      "sha256": "08124f6d4455a4ae6e342eced5da7791faaef94e747b0495f05ca65c1ce288aa",
+      "bytes": 5766
+    },
+    {
+      "path": "skills/blender-film/tools/bridge.py",
+      "sha256": "c131745421939f35894e82b74a7b84995f716b9cc514e01420892b7b02556f35",
+      "bytes": 1057
+    },
+    {
+      "path": "skills/blender-film/tools/clay_assemble.sh",
+      "sha256": "c83dd5b797a990c340141204c5761f90f7d1de7cceeb60e2a73c3a0d037fed81",
+      "bytes": 824
+    },
+    {
+      "path": "skills/blender-film/tools/lib.py",
+      "sha256": "15659de708fb970a5d3ac5960f24a44a34968f7459e2df422597a170495b20a3",
+      "bytes": 2721
+    },
+    {
+      "path": "skills/blender-film/tools/render_window.ps1",
+      "sha256": "faa99bf5dd023c9b9fb7896a4de5ff34c362623b6c9ef634a29e5c1172f14016",
+      "bytes": 3536
+    },
+    {
+      "path": "skills/blender-film/tools/send.py",
+      "sha256": "667be535e334f97d70bd74e7fbcc4e748ebdfdf38f987680829bea40a4eeb9dc",
+      "bytes": 432
+    },
+    {
+      "path": "skills/blender-forest/SKILL.md",
+      "sha256": "8106c4a167e29e71861846d078c42cf773c397037f263fe61bbb96145e3a20b9",
+      "bytes": 7658
+    },
+    {
+      "path": "skills/blender-forest/notes/PLAN.md",
+      "sha256": "a12e8ffb551a93968907b437cf275aa3a4e99d18f6b4a8c102b51815fd75d75f",
+      "bytes": 3450
+    },
+    {
+      "path": "skills/blender-forest/notes/SECURITY.md",
+      "sha256": "652a8ca2bf37bbdda042a68469c3c739a612a2850e906356f4884faac0f02acc",
+      "bytes": 2120
+    },
+    {
+      "path": "skills/blender-forest/notes/camera_moves.md",
+      "sha256": "c5ff77b4c17dc413d6a4cb177f11530af839b9d16bd72a1e112394ab170ebd52",
+      "bytes": 6352
+    },
+    {
+      "path": "skills/blender-forest/notes/clip-analysis.md",
+      "sha256": "720cdc9a59e31ff5be9b34115fc12c9c922dee5947e7d21594b007d39bbdcaee",
+      "bytes": 17348
+    },
+    {
+      "path": "skills/blender-forest/scripts/audit_blend.py",
+      "sha256": "fff12f646066d10d6bcc4915381756e6fe8b012bba3f3d8da88162ed5d515cd9",
+      "bytes": 918
+    },
+    {
+      "path": "skills/blender-forest/scripts/bench.py",
+      "sha256": "b6e6fdee379b4dc7c79b64dc065a718d73da7c799863eb60136c7ed5d7713cd2",
+      "bytes": 2608
+    },
+    {
+      "path": "skills/blender-forest/scripts/build_car.py",
+      "sha256": "51711e2ffced48b4af2aed75ec970b99c4c25925160c81e14753a5f5dd108aa1",
+      "bytes": 8883
+    },
+    {
+      "path": "skills/blender-forest/scripts/build_path.py",
+      "sha256": "39d3e16184c09ccf435ab7b5dde55b22a30146e5fec84908d975fdedc0380166",
+      "bytes": 9350
+    },
+    {
+      "path": "skills/blender-forest/scripts/build_shots.py",
+      "sha256": "c9a5678d6b6a7772b67df3797b5efd7131f1110423bcc7ca449ba07d3677eebe",
+      "bytes": 8374
+    },
+    {
+      "path": "skills/blender-forest/scripts/build_world.py",
+      "sha256": "74c1aa651ad3218ca3ebd777962e35c44556befc9a02923b607994138a506ffa",
+      "bytes": 9141
+    },
+    {
+      "path": "skills/blender-forest/scripts/camset.py",
+      "sha256": "e4edb74a208f08c63a79da89d8781bd29f892f0f73e7a58c641b52375f49c38f",
+      "bytes": 677
+    },
+    {
+      "path": "skills/blender-forest/scripts/car.json",
+      "sha256": "86c48986212827737b3371b288d02cc7e910cb11c82548b0f796a7542e0cdf28",
+      "bytes": 573
+    },
+    {
+      "path": "skills/blender-forest/scripts/check_missing.py",
+      "sha256": "fd9ffcf20420cf8bbf13731b2fdf30e4d04d62842f47ce29f94ed4ee9ec9189b",
+      "bytes": 216
+    },
+    {
+      "path": "skills/blender-forest/scripts/gen_sfx.py",
+      "sha256": "b8c889178d934cd98e51bff8eaac724b2806d7d6ea5a7bb43e82eccbdd3738a9",
+      "bytes": 1718
+    },
+    {
+      "path": "skills/blender-forest/scripts/inspect_assets.py",
+      "sha256": "64f3c8fbc9410fb3a9e3227e2fa208aa15a6eb4dc53f601b29c288b34ee12d9f",
+      "bytes": 724
+    },
+    {
+      "path": "skills/blender-forest/scripts/layout.py",
+      "sha256": "5b7580feaa3e9dcaff99b041b1da3f45fc3ec7414e60f986884fe0d99d4a7ab9",
+      "bytes": 4172
+    },
+    {
+      "path": "skills/blender-forest/scripts/look.py",
+      "sha256": "ba095ab633d550ca466736014c565997acb301295aea13a2874619f3ad6c80d9",
+      "bytes": 7698
+    },
+    {
+      "path": "skills/blender-forest/scripts/look_params.json",
+      "sha256": "a8e870f368b6d1dbe9766151a606b49e44321b63f4d79a0e4d4dfa7695d78925",
+      "bytes": 1199
+    },
+    {
+      "path": "skills/blender-forest/scripts/preview.py",
+      "sha256": "2a3b1a51b1c0d0197959a8564accd6f0e8b88baa32aeb1d1cf38c5a88d6a948b",
+      "bytes": 1543
+    },
+    {
+      "path": "skills/blender-forest/scripts/render_clay.py",
+      "sha256": "d14be6b38646b344890f72017e0e02c063fc6ac8a3a8df5224e6006268c1a1da",
+      "bytes": 1728
+    },
+    {
+      "path": "skills/blender-forest/scripts/render_final.cmd",
+      "sha256": "f240ef19a3993d87eda22c5f5dae76bf5359e54ca217111b4ffd831f7d7d3d06",
+      "bytes": 363
+    },
+    {
+      "path": "skills/blender-forest/scripts/render_final.py",
+      "sha256": "ff1dcdcfb940b3e5ececd3ad507c78be838fe324d53be6fb438251b2fcf65ecb",
+      "bytes": 1681
+    },
+    {
+      "path": "skills/blender-forest/scripts/render_frames.py",
+      "sha256": "6fb36196421a6a7fc75b9637468e392f8b8f3e1da58e419a267ab0051879e6c5",
+      "bytes": 1923
+    },
+    {
+      "path": "skills/blender-forest/scripts/scatter.py",
+      "sha256": "2b419441813ed55ba5dc9b9af152b6d944228c98657b119ddade18683bab98f6",
+      "bytes": 16445
+    },
+    {
+      "path": "skills/blender-forest/scripts/screen_guard.ps1",
+      "sha256": "399b8aa6cc1ff2f55165cd5ebb70dbd340a9944d0efd05cf3d7b33ede47de9eb",
+      "bytes": 1349
+    },
+    {
+      "path": "skills/blender-forest/scripts/shots.json",
+      "sha256": "57381c937857c928fefd88fab2dd97fcb432a07b127b308a96e19acdd040354f",
+      "bytes": 2739
+    },
+    {
+      "path": "skills/blender-forest/scripts/stay_awake_encode.ps1",
+      "sha256": "2186e3aef962f820bd74af354ac2438121bfc2c05a8fc56c80a631912c8987e8",
+      "bytes": 1278
+    },
+    {
+      "path": "skills/blender-forest/scripts/test_still.py",
+      "sha256": "e0dfc501615474137fbb1b0ac548dd5f892edbb00a91c22ee9cdbb911d3456bc",
+      "bytes": 1911
+    },
+    {
+      "path": "skills/blender-forest/scripts/watch_render.ps1",
+      "sha256": "5dcf22b4b050b7c7faecb3c470d2a54e1a8d2d13bae4ee80fa6bd80c013d2ab0",
+      "bytes": 2415
+    }
+  ],
+  "omitted": [
+    {
+      "path": "docs/img/car_film.jpg",
+      "bytes": 42487,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/clay_drop2.jpg",
+      "bytes": 80036,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/clay_final.jpg",
+      "bytes": 29402,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/forest_car.jpg",
+      "bytes": 326363,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/night_final.jpg",
+      "bytes": 59256,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/shot2.jpg",
+      "bytes": 46239,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/img/thumbnail.jpg",
+      "bytes": 119610,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

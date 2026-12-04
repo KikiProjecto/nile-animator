@@ -1,0 +1,75 @@
+---
+name: blender-validation
+description: "Blender modeling-state, scene, mesh, material, animation, asset-build, photographic-shot, and export readiness validation"
+license: "MIT"
+allowed-tools: ["Bash", "Read"]
+metadata:
+  dcc-mcp:
+    dcc: blender
+    layer: domain
+    stage: validation
+    version: "1.0.0"
+    tags: [blender, modeling, model-state, reference-fit, validation, pipeline, scene-checks, asset-build, snapshot, photographic-shot, export-readiness]
+    search-hint: "export model state, model-state, reference fit, modeling acceptance, validate asset build, build contract, compare snapshot, validate scene, validate mesh, material validation, animation validation, photographic shot, export readiness, severity report"
+    search-aliases: [modeling state, reference driven modeling, reference fit, build validation, contract validation, rebuild check, snapshot compare, scene check, mesh check, validation report, pre-export check, diagnostic, issue scan, sanity check, quality check, lint scene]
+    intent: "Run structured validation checks on Blender scenes, asset build contracts, and photographic shots before export or publish."
+    recall-context:
+      app_type: blender
+      domain: pipeline
+      workflow_stage: validation
+      task_category: query
+    preconditions:
+      - type: software
+        name: blender
+        version: ">=4.0"
+      - type: scene_state
+        predicate: has_open_scene
+    side-effects:
+      modifies: false
+      creates: false
+      targets: [validation_report]
+    produces: [validation_report, issue_list]
+    requires: []
+    tools: tools.yaml
+---
+
+# blender-validation
+
+Typed validation checks for Blender assets before export or publish.
+
+Validation tools return structured reports with stable issue codes and
+`info`/`warning`/`error` severities. Use these checks before interchange/export
+tools or local publish preparation so agents can reason over machine-readable
+failure causes instead of scraping arbitrary script output.
+
+`export_model_state` is the modeling entry point for cross-DCC acceptance. Use
+it after a modeling mutation and before export or publish. It returns the
+versioned `dcc-mcp/model-state@1` shape and marks partial or unavailable host
+evidence explicitly so a later spec check can report `unknown`.
+
+`validate_photographic_shot` checks the complete real-toy contract before a
+render. Supply the hero, eye-focus target, background, floor, wall, and
+motivated source references. The active scene camera remains the default when
+`camera_name` is omitted. The report covers metric scene scale, Poly Haven PBR
+maps with object-space box projection on the hero, supplied toy parts,
+background, floor, and wall, life-size environment dimensions, physical camera
+limits, continuous camera animation and endpoint extensions, bevels on every
+supplied toy part, animated `hide_render`, the selected Cycles profile with an
+OptiX or Metal backend, motivated lighting, required preview color safety for
+final shots, and the photographic compositor finish. FINAL validation also
+checks the preview evidence sidecar produced by
+`render_photographic_test_still`.
+
+`validate_asset_build_manifest` checks declared scene parts, armature controls,
+actions, reference approvals, output files, and optional snapshot drift. Use
+`compare_asset_snapshot` when a rebuild should be checked against a saved scene
+state without storing raw mesh data. Set `strict_snapshot` when snapshot drift
+must fail the delivery gate.
+
+Use `validate_scene_bounds` for reference-driven modeling and delivery checks
+that depend on a selected world-space projection. Select objects by exact names
+or name prefixes, exclude presentation helpers by prefix, and compare the
+resulting width-to-height ratio with an explicit tolerance. The tool reports
+the measured bounds and the stable issue codes `SCENE_BOUNDS_EMPTY`,
+`SCENE_BOUNDS_DEGENERATE`, and `SCENE_BOUNDS_RATIO_MISMATCH` without changing
+the scene.

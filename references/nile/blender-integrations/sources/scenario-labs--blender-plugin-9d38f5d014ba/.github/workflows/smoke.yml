@@ -1,0 +1,126 @@
+# SPDX-FileCopyrightText: 2026 Scenario Inc.
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Paid execution requires the protected environment and an explicit total cap.
+# The monthly schedule runs tests/smoke/monthly-plan.json with the fixed total
+# cap in tools/smoke_ci.py; it still waits for a required reviewer. Every run's
+# cap must also fit the monthly budget left after this month's earlier runs.
+name: smoke
+# The title shows the requested plan and cap; the paid job's name shows the
+# values admission froze, which are what the reviewer approves.
+run-name: >-
+  ${{ github.event_name == 'schedule'
+  && 'Paid smoke: monthly plan, 40 CU cap, scheduled'
+  || format('Paid smoke: {0} plan, {1} CU cap, dispatched by @{2}',
+  inputs.plan, inputs.max_cu, github.actor) }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: Committed monthly plan or the private plan secret
+        type: choice
+        required: true
+        default: monthly
+        options:
+          - monthly
+          - private
+      max_cu:
+        description: Authorized total CU cap for every case in the selected plan
+        type: string
+        required: true
+        default: "40"
+  schedule:
+    - cron: "0 6 1 * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scenario-paid-smoke
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    if: github.repository == 'scenario-labs/blender-plugin' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      max_cu: ${{ steps.gate.outputs.max_cu }}
+      plan: ${{ steps.gate.outputs.plan }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version-file: pyproject.toml
+          enable-cache: false
+      - name: Verify the protected smoke environment and the monthly budget
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_TOTAL_CU: ${{ inputs.max_cu }}
+          SMOKE_PLAN: ${{ inputs.plan }}
+        run: uv run --locked --no-env-file python -m tools.smoke_ci gate --max-cu "$MAX_TOTAL_CU" --plan "$SMOKE_PLAN"
+
+  smoke:
+    needs: gate
+    if: github.repository == 'scenario-labs/blender-plugin' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    name: Budget approval (${{ needs.gate.outputs.plan }} plan, ${{ needs.gate.outputs.max_cu }} CU total)
+    runs-on: ubuntu-24.04
+    environment: smoke
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          version-file: pyproject.toml
+          enable-cache: false
+      - name: Recheck protection and the monthly budget after approval
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_TOTAL_CU: ${{ needs.gate.outputs.max_cu }}
+        run: uv run --locked --no-env-file python -m tools.smoke_ci gate --recheck-cu "$MAX_TOTAL_CU"
+      - name: Verify encrypted recovery before any service request
+        env:
+          SMOKE_PLAN: ${{ needs.gate.outputs.plan }}
+          SMOKE_PLAN_JSON: ${{ needs.gate.outputs.plan == 'private' && secrets.SMOKE_PLAN_JSON || '' }}
+          SMOKE_RECOVERY_PASSPHRASE: ${{ secrets.SMOKE_RECOVERY_PASSPHRASE }}
+        run: uv run --locked --no-env-file python -m tools.smoke_ci prepare --root "$RUNNER_TEMP/private-smoke" --plan "$SMOKE_PLAN"
+      - name: Upload authorized inputs, quote all cases and enforce the aggregate budget
+        env:
+          SCENARIO_SMOKE: "1"
+          SCENARIO_TEST_API_KEY: ${{ secrets.SCENARIO_TEST_API_KEY }}
+          SCENARIO_TEST_API_SECRET: ${{ secrets.SCENARIO_TEST_API_SECRET }}
+          SCENARIO_TEST_PROJECT_ID: ${{ secrets.SCENARIO_TEST_PROJECT_ID }}
+          MAX_TOTAL_CU: ${{ needs.gate.outputs.max_cu }}
+        run: |
+          uv run --locked --no-env-file python -m tools.smoke_suite budget-run \
+            --plan "$RUNNER_TEMP/private-smoke/plan.json" \
+            --run-dir "$RUNNER_TEMP/private-smoke/suite" --max-cu "$MAX_TOTAL_CU" \
+            --upload-inputs --input-root "$GITHUB_WORKSPACE"
+      - name: Encrypt the private recovery state
+        if: always()
+        env:
+          SMOKE_RECOVERY_PASSPHRASE: ${{ secrets.SMOKE_RECOVERY_PASSPHRASE }}
+        run: |
+          if [ -d "$RUNNER_TEMP/private-smoke" ]; then
+            uv run --locked --no-env-file python -m tools.smoke_ci seal \
+              --root "$RUNNER_TEMP/private-smoke" --output "$RUNNER_TEMP/smoke-recovery.gpg"
+          fi
+      - name: Preserve only encrypted recovery state
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: smoke-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/smoke-recovery.gpg
+          retention-days: 7
+          if-no-files-found: warn

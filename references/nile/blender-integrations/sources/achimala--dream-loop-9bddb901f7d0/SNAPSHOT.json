@@ -1,0 +1,78 @@
+{
+  "repository": "achimala/dream-loop",
+  "commit": "9bddb901f7d071cfefdd21e264267c757177a9df",
+  "url": "https://github.com/achimala/dream-loop",
+  "captured_at": "2026-12-04T04:11:48.713193+00:00",
+  "archive_url": "https://codeload.github.com/achimala/dream-loop/tar.gz/9bddb901f7d071cfefdd21e264267c757177a9df",
+  "archive_sha256": "1eddf1f58cb8c20f03ae77e1f327c7e84e67b1ba8da0aaefaea78ccda1f02a32",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "7150ac9987659039892027707e578e0ac0695c60aae8a17bb8aa13c52b9fdf99",
+      "bytes": 13
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "1607e9149a254c619d0ceb4119ed9346e13048c28c1d437d80ff2837e40159da",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha256": "3db72b0ce7bff56e78785f4d93c9c6f48b3cf89f91615208c76bd000e71a9bdd",
+      "bytes": 2182
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "6f736c4d663e5b394fb322035a2d28f197f02372e4479762b127d2c954738054",
+      "bytes": 2903
+    },
+    {
+      "path": "references/fal.md",
+      "sha256": "db2a4d1af4a6a0bcc88bd325d56e7ea23ffa5bd56ef5f968e7507c527a75213c",
+      "bytes": 5318
+    },
+    {
+      "path": "references/plus-mode/assets-3d.md",
+      "sha256": "f7ad8d7b63c305371192fa9671ce98cc049fd5fa6bd4d2c794db16897191fa80",
+      "bytes": 3315
+    },
+    {
+      "path": "references/plus-mode/workflow.md",
+      "sha256": "6736c2207142bfaa8b6219b55b95e08f242632c6b1d962f0bf6cf444c91ab9ee",
+      "bytes": 2282
+    },
+    {
+      "path": "references/pro-mode/assets-3d.md",
+      "sha256": "8a402cd3aebf97d058252a92325b9299f7f4a191c19e256f0bcdbac12bdc9231",
+      "bytes": 3151
+    },
+    {
+      "path": "references/pro-mode/workflow.md",
+      "sha256": "6b3636a2a33bacb507098ca1f766485521469191418a9d56ce956fad4fba566e",
+      "bytes": 4462
+    },
+    {
+      "path": "scripts/fal-batch.mjs",
+      "sha256": "4c8eb9029dd055cd54a7400110388c9840bfa14867d9e11491430ba1a389209d",
+      "bytes": 11733
+    },
+    {
+      "path": "scripts/fal-batch.test.mjs",
+      "sha256": "08e6dbf118e5270af7db4901164145ca4a084909c8b31a3ced80cc7ef6582781",
+      "bytes": 9124
+    },
+    {
+      "path": "scripts/preview-server.py",
+      "sha256": "5652e4179fb2571739eab759f24cace434d3ec2c61aa715101c4c1b5b5ee9ebb",
+      "bytes": 2101
+    }
+  ],
+  "omitted": [
+    {
+      "path": "assets/vesper-preview.gif",
+      "bytes": 6976947,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

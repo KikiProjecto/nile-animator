@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-03T09:53:38.207418+00:00",
+  "captured_at": "2026-12-04T04:52:08.869466+00:00",
   "excluded": [
     {
       "source": "/home/kiki/OpenBot/Shared/media-library/__pycache__",
@@ -13314,6 +13314,11 @@
       "reason": "study/demo/stock media is not redistributed in the source package; see source location and hash",
       "bytes": 34259892,
       "sha256": "f706cab5f29456bae0fc007107ba9ac2f5939b4dbb7a882bf25f9ababd664afc"
+    },
+    {
+      "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/blender-integrations/work",
+      "destination": "references/nile/blender-integrations/work",
+      "reason": "runtime, dependency, cache, build, or private configuration directory"
     },
     {
       "source": "/home/kiki/OpenBot/Agents/agent-8d7d073d-b718-4c28-bc8c-3819e3194d51/creative-effects/runtime/browser-check.bundle.js",

@@ -1,0 +1,127 @@
+{
+  "repository": "icesixgod/awesome-astra-blender-characters",
+  "commit": "2b54222f8d39db7ba7ae7444d6fec985be7ad5b1",
+  "url": "https://github.com/icesixgod/awesome-astra-blender-characters",
+  "captured_at": "2026-12-04T04:11:46.492631+00:00",
+  "archive_url": "https://codeload.github.com/icesixgod/awesome-astra-blender-characters/tar.gz/2b54222f8d39db7ba7ae7444d6fec985be7ad5b1",
+  "archive_sha256": "ff27270dcfd05067b6158067efe649503ea6626d8ec768cb944ba6abd1d0ad2d",
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "sha256": "900e08d516c94c6048bdedb5c56596afc3f7d72c4493e4530b9aefb20ab604bb",
+      "bytes": 1220
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "sha256": "d600441de515195f299f1e847124301c2d53f5754fd73e050d124c2ce37bebcf",
+      "bytes": 744
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "sha256": "5067ab3370e40fae64050d558d361c6373b986c681230aac67649472bb33afe1",
+      "bytes": 577
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "a20b5057c176e75d5885d5b16a7a38c8c8e06f7c21070b59942d296e9e28b1a7",
+      "bytes": 582
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "764fffc041368e7268d85e8cf540c4c15c10cc1fa3dd98a83d0de299a9146614",
+      "bytes": 384
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "2ea1f8631976cff1dca22e4412823a5482fc9e180a038cb82efc478c07ef2dd7",
+      "bytes": 1798
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "683383dcc06cff2d264e5f4d95be290c2f7b450f747bba797721b029a5a40582",
+      "bytes": 2796
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "6b22acfc697ca35c58aee701812cf0c4c906ce91dc4a7ba41ed232ce990185d0",
+      "bytes": 1102
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6e84cdaa6adf33c9814547ea85eaecedeb090a803afc7d714bedacf911ad8665",
+      "bytes": 8223
+    },
+    {
+      "path": "README.md",
+      "sha256": "5b98bf8e0a2ad2f6c0f01d2c229dc2eab14be4019d9fc7aa9bacdffcd47fbdb6",
+      "bytes": 7700
+    },
+    {
+      "path": "docs/releasing.md",
+      "sha256": "8daced54e484f65261844b8aabb20cafda1f72ba2d59bcf7ad76c183b209799e",
+      "bytes": 3536
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "7a0152af8b967629802da516115f188bca576dd01b58160602d6ee15b6d8bf91",
+      "bytes": 73
+    },
+    {
+      "path": "scripts/check_whitespace.py",
+      "sha256": "a3c32fcb052cb966ab9f4ab8238706b91916cf9e3ce5080bfad3cc3ea7610dcf",
+      "bytes": 1944
+    },
+    {
+      "path": "scripts/install.py",
+      "sha256": "9eaf123e5b3af82d623f29d79d84b6851cf5308d0ce1e6f758ceb92a1d6a4aa5",
+      "bytes": 2580
+    },
+    {
+      "path": "scripts/validate.py",
+      "sha256": "dea1614712b5c144cd1f441ea94dfb424c61cbcde5b7a4b07f09082512238c17",
+      "bytes": 4803
+    },
+    {
+      "path": "skills/blender-character-workflow/LICENSE",
+      "sha256": "6b22acfc697ca35c58aee701812cf0c4c906ce91dc4a7ba41ed232ce990185d0",
+      "bytes": 1102
+    },
+    {
+      "path": "skills/blender-character-workflow/SKILL.md",
+      "sha256": "183122ea9b5b0bf5987425926fb905ebd10688b99353f34ce187eda9f03321a8",
+      "bytes": 8820
+    },
+    {
+      "path": "skills/blender-character-workflow/agents/openai.yaml",
+      "sha256": "ffebdfe96443f5f86801f1b18697c1586c1b13e4113f2eeac492e1be4ee397ef",
+      "bytes": 345
+    },
+    {
+      "path": "skills/blender-character-workflow/references/blender-reliability.md",
+      "sha256": "31f8a8b1a94157fabc451ee677b1f36f78dbcf90dd9980fa6718e1fb81965267",
+      "bytes": 11812
+    },
+    {
+      "path": "skills/blender-character-workflow/references/production-workflow.md",
+      "sha256": "e1d948679cc4cc730059fdb6673ce67802f5b8c4721e85a4dab91e4e9c26251a",
+      "bytes": 13131
+    },
+    {
+      "path": "skills/blender-character-workflow/references/static-illustration-finish.md",
+      "sha256": "2334569b6febf2e0153e2b5c039e811b425e8823b1af3ce600e6c2d10d6aad30",
+      "bytes": 16890
+    },
+    {
+      "path": "tests/test_distribution.py",
+      "sha256": "b6dc70f661e2f2029b35dcc8dd858bd721a7f348bfbaa152e6e98e027d71e919",
+      "bytes": 7051
+    },
+    {
+      "path": "tests/test_whitespace.py",
+      "sha256": "be2eba29cbda890e2d7df4894d5902d6f7ba272afb4b5465e39457956bd47e11",
+      "bytes": 3169
+    }
+  ],
+  "omitted": [],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

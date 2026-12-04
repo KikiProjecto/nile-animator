@@ -1,0 +1,942 @@
+{
+  "repository": "PoBruno/mcp-blender-agent",
+  "commit": "a45012e4fd6471c40e8ae5c2f001336aefe8100c",
+  "url": "https://github.com/PoBruno/mcp-blender-agent",
+  "captured_at": "2026-12-04T04:12:15.835232+00:00",
+  "archive_url": "https://codeload.github.com/PoBruno/mcp-blender-agent/tar.gz/a45012e4fd6471c40e8ae5c2f001336aefe8100c",
+  "archive_sha256": "fe300bb7217c6436768bcd881655184c43473d78db94e54865894baade53290e",
+  "files": [
+    {
+      "path": ".claude/docs/ARCHITECTURE.md",
+      "sha256": "3dd2908f06c9e82d177b0af5969567041843ee710f8d65db08a0100577287072",
+      "bytes": 15217
+    },
+    {
+      "path": ".claude/docs/ARTIS_AGENT_OBJECTIVE.md",
+      "sha256": "c8b7cc4bdd0966df01325fecb5ef17615f6353b145155b00dc5cd4c0e4a0a99d",
+      "bytes": 11117
+    },
+    {
+      "path": ".claude/docs/DECISIONS.md",
+      "sha256": "3f4cfef3c693cbbd2a2ee6fe768262b85c790744649e20402d0ad6f697412156",
+      "bytes": 18140
+    },
+    {
+      "path": ".claude/docs/HISTORY.md",
+      "sha256": "ecdf1a04008d335b7c4bbf1c0b79145b14914ee77d0045964a7b8738ba6393b6",
+      "bytes": 869
+    },
+    {
+      "path": ".claude/docs/SPRINTS.md",
+      "sha256": "2a3b1bb238b250322d52e89068aada87fbce79a33a2013f1b2a2ba439e449127",
+      "bytes": 16513
+    },
+    {
+      "path": ".claude/docs/research/BPY-FEASIBILITY.md",
+      "sha256": "1719919112e7cb7bc6ccf080c3efde506caeb8d906be654921da9ecefabbbfe9",
+      "bytes": 13563
+    },
+    {
+      "path": ".claude/docs/research/INDEX.md",
+      "sha256": "c153cb5ed74db076b4f250ac7e551efd8bd3904aaf995c20da69959e47662696",
+      "bytes": 6804
+    },
+    {
+      "path": ".claude/docs/research/TOOL-CATALOG.md",
+      "sha256": "3744ac12baf4345e4e55827687288c4f949672931a4cd1a008df2feb5bd5a93a",
+      "bytes": 30220
+    },
+    {
+      "path": ".claude/docs/research/TYPE-GRAPH.md",
+      "sha256": "2d8ac7b659ec423042137831f459a14cc36e5a7f17f6cbdfbcda2b2a68bf0146",
+      "bytes": 21738
+    },
+    {
+      "path": ".claude/docs/research/UE-TARGETS.md",
+      "sha256": "98f4880e8af9b724e647cf78c90755cade72a96e42c7228f4b0c23129c22b4a6",
+      "bytes": 23879
+    },
+    {
+      "path": ".claude/docs/research/WORKFLOW-RECIPES.md",
+      "sha256": "f819c594e3eebaba4fc5da7b250d9843cdd454f157cf89cbfb7caf87b1f6758f",
+      "bytes": 25380
+    },
+    {
+      "path": ".claude/docs/research/WORKFLOWS.md",
+      "sha256": "902c02f844eade8c50df13bd792dbb99295d16dcd6b718edfff3d0efaf7d4615",
+      "bytes": 15631
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B1-environment-kits.md",
+      "sha256": "b08240647309a18a9a49738ac471845bc3ff213e206c0cb9dab6f353aed56b91",
+      "bytes": 52349
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B2-hard-surface-props.md",
+      "sha256": "feb8c08669ace92cb143339f090d98baab671427ed5b1d047600cb5174b7ae0a",
+      "bytes": 60472
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B3-organic-character.md",
+      "sha256": "8f73b21e9ce8a336c5ba801086e11cc68aeb074d9f13edfca672e13a7dfcc7cf",
+      "bytes": 43295
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B4-uv-and-baking.md",
+      "sha256": "7123c4b08d596203df1752d6808f72d38971aa98bf01b9cd714c8f508eb2adb2",
+      "bytes": 49583
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B5-materials-shaders.md",
+      "sha256": "2b4dff35dd87e268cf54aa3b6c8547528fe9f0343a19b2ab0f2548c9bd8be50c",
+      "bytes": 65212
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B6-geometry-nodes-compositor.md",
+      "sha256": "4e01efd28fbe17a2950f649acc94070df6a8f6dda49785f67eb2171e294d89f0",
+      "bytes": 37834
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B7-rigging-metahuman.md",
+      "sha256": "63ab9f7e95020299b6e26fd914b5360370194faf68711ddf7ec63f8eda6baad8",
+      "bytes": 53903
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B8-animation-export.md",
+      "sha256": "e0220cd5f157fd15a86a1479c81b3dd290a98f4d72587c4a06a7f6f8c8a967e1",
+      "bytes": 48093
+    },
+    {
+      "path": ".claude/docs/research/pipelines/B9-lighting-camera-render-scene.md",
+      "sha256": "29caa722059b579a85ab6352e9419315257931b357b5716a66a3db139581b1a7",
+      "bytes": 36895
+    },
+    {
+      "path": ".claude/rules/mcp-tools.md",
+      "sha256": "6e9b247acac613097f0f73c165d45af19e64b313ff266414259869fc71c0935c",
+      "bytes": 1071
+    },
+    {
+      "path": ".claude/rules/python-blender.md",
+      "sha256": "0b297fc7beb75cbe0d58ad5fa34d6accf73274e2448508afbf445a892f91994c",
+      "bytes": 818
+    },
+    {
+      "path": ".claude/rules/typescript.md",
+      "sha256": "67ed02c358dcc2dd7332d94e4587526253d89197edf9c9556e301a1ebae4eed1",
+      "bytes": 828
+    },
+    {
+      "path": ".claude/skills/aaa-modeling/SKILL.md",
+      "sha256": "709861dfe10d9c0badf1be1412902dd916d57995e011ba3cbeb06fc929868352",
+      "bytes": 12746
+    },
+    {
+      "path": ".claude/skills/blender-api-cheat/SKILL.md",
+      "sha256": "d6acd73719e53e38a744c5f20e8e83d1e6a4634860512edd1b8d863270a73112",
+      "bytes": 6955
+    },
+    {
+      "path": ".claude/skills/install/SKILL.md",
+      "sha256": "8177fc9ae049f6b092c6b5bc2f5fa374087f8a2b4eaf2bde5e1770a162ca6a59",
+      "bytes": 1997
+    },
+    {
+      "path": ".claude/skills/mcp-tool-schema/SKILL.md",
+      "sha256": "7dcc1eb075071c1125faa27f43579f9d4ec27e797df8d435bda9cd481abf7ef7",
+      "bytes": 5658
+    },
+    {
+      "path": ".claude/skills/tool-chains/SKILL.md",
+      "sha256": "c7af2b209f2f4b020477de8d6fc09288a5103c6ef5a878b877c599e3887d42e5",
+      "bytes": 5860
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "sha256": "00b3f0e5556cfa6a8e4afecc0cb4c53cd2b4409826c90b94bcd78d45d84898c2",
+      "bytes": 3917
+    },
+    {
+      "path": ".github/instructions/mcp-tools.instructions.md",
+      "sha256": "61af1eab5e05208eeb5eb7fa3c65144b0e64a2a86291470b68932d4209d996d8",
+      "bytes": 5938
+    },
+    {
+      "path": ".github/instructions/python-blender.instructions.md",
+      "sha256": "800158fe6ca9b19693a54ff8fe18fdb0f32f74a3e8f1db5f820abe7d37cef266",
+      "bytes": 5735
+    },
+    {
+      "path": ".github/instructions/typescript.instructions.md",
+      "sha256": "2beb8d6edf6eac98802a513b17b8e5842085214c42ea35190002e1b3c49541ce",
+      "bytes": 2487
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "1cae117d8c43c208428ee131344c04053b165ac513a61dacb2ed663dd2b3d0c8",
+      "bytes": 522
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "sha256": "ff2978e8d37cd1975d74a4c4a6034ab48e31f7b5c830bc0469b57a22461cea08",
+      "bytes": 5400
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "b85bc4fc3375e1522ca366033f1ed7ca9b4a1bd0068ce47ffa45f5b2d6214d3e",
+      "bytes": 769
+    },
+    {
+      "path": ".vscode/mcp.json",
+      "sha256": "5d682da8ba30021cca441d8b1f73a3ddd354f6a17d996413a0c09734185f2b66",
+      "bytes": 259
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "f9a6cfcea80ad17b42b05e50936ecf8a0d698d9faa5798581e7fec440245811c",
+      "bytes": 2274
+    },
+    {
+      "path": "BlenderAgent/README.md",
+      "sha256": "4498e8d2446aafa0a603d56156f6c6aff51945d38ca8cd3b23517377d51cdb87",
+      "bytes": 1102
+    },
+    {
+      "path": "BlenderAgent/__init__.py",
+      "sha256": "928bb41e47a70c5fd86d2260d1d81fdd49f87323b46d48336f2828f5c5c891b2",
+      "bytes": 2244
+    },
+    {
+      "path": "BlenderAgent/handlers/__init__.py",
+      "sha256": "14f88129e0683eaa9569e2ca6433a8a7d442e6401ce6d16283ef24baaac2f0e4",
+      "bytes": 2140
+    },
+    {
+      "path": "BlenderAgent/handlers/animation.py",
+      "sha256": "9a74b01565052d58ac248c5976ff849fb48c6bbf6e21f19dc8af0328fbaa4f2e",
+      "bytes": 63645
+    },
+    {
+      "path": "BlenderAgent/handlers/armature.py",
+      "sha256": "330d1eb757d0e0cc661d751c9855985b8e79cf134ffff198c996fdd39de98a4a",
+      "bytes": 29495
+    },
+    {
+      "path": "BlenderAgent/handlers/asset.py",
+      "sha256": "f5ac0d5e9bbcb751a35866ff68a0c3e1d9fd5a8517fe25a1a783390f87fa6f19",
+      "bytes": 1425
+    },
+    {
+      "path": "BlenderAgent/handlers/bake.py",
+      "sha256": "f1f3c5137470aa405a3b5bf136d686e3f0b347ad6eee53d416210690d1ea14a0",
+      "bytes": 4619
+    },
+    {
+      "path": "BlenderAgent/handlers/bone.py",
+      "sha256": "d87933125d65e63a37bb9f97e2fd4e9425d003730e2e4f3821b18057eda4eede",
+      "bytes": 25372
+    },
+    {
+      "path": "BlenderAgent/handlers/bone_collection.py",
+      "sha256": "ea3c80313bf232346ede9b33ec9ea41d31eb4784f1306b860f2c533f47262bb3",
+      "bytes": 2398
+    },
+    {
+      "path": "BlenderAgent/handlers/camera.py",
+      "sha256": "5dd4b83e2053fd50675befc945e8433fcf9f79b0f0924d244969deee8b3865dd",
+      "bytes": 10353
+    },
+    {
+      "path": "BlenderAgent/handlers/collection.py",
+      "sha256": "63f3738b7e8caebd6d6369beb24c775625d0e2e7c30145c3d386988c279aaf6f",
+      "bytes": 3294
+    },
+    {
+      "path": "BlenderAgent/handlers/collision.py",
+      "sha256": "ebc2188c5da68e6a9912f3a080c3a9a02bc93b243c511bfc0abf03ef620b944f",
+      "bytes": 3484
+    },
+    {
+      "path": "BlenderAgent/handlers/compositor.py",
+      "sha256": "b75b538e68ba7ce300df3558f14b089fffdbdf76f4fdf834611982815d1fd543",
+      "bytes": 6791
+    },
+    {
+      "path": "BlenderAgent/handlers/constraint.py",
+      "sha256": "f0f0b47212b738d74ab36413bece80c614a0f9e9edff9bc121110bcf197435e1",
+      "bytes": 11232
+    },
+    {
+      "path": "BlenderAgent/handlers/driver.py",
+      "sha256": "7b08b75ce83336d066daee7ebd17d4f7b48f5de7c6ed29b20f407a3fb19f4139",
+      "bytes": 2784
+    },
+    {
+      "path": "BlenderAgent/handlers/exec_python.py",
+      "sha256": "e8efaaf62ed60e67258de6259e6d30fb67ca3ea14909610ae89449f701d1b02f",
+      "bytes": 2149
+    },
+    {
+      "path": "BlenderAgent/handlers/export_animation.py",
+      "sha256": "4646f05043704c9ce377129bb5c202fc3fd60adb2a7d2a76087738b315bcc841",
+      "bytes": 5657
+    },
+    {
+      "path": "BlenderAgent/handlers/export_static.py",
+      "sha256": "f8b6c63b458d0466bf2ef88fc56a5fabad594e73c7fcb6a93088994feaa97357",
+      "bytes": 7424
+    },
+    {
+      "path": "BlenderAgent/handlers/file_io.py",
+      "sha256": "5d198ecccbe3dda4553c959fdcf12dfd67e1ea837f759ab00abad370dd743169",
+      "bytes": 4840
+    },
+    {
+      "path": "BlenderAgent/handlers/generate.py",
+      "sha256": "7f77fee0f7ce8778bac9a5c1704106b04ea3a51fb18e5cb35ace83f101a0de59",
+      "bytes": 2982
+    },
+    {
+      "path": "BlenderAgent/handlers/geo_node.py",
+      "sha256": "7d1f553525900e7b1b68a48b1dbb37e752ff4d6ad64b0bfea9ead3bf71afa6c7",
+      "bytes": 7097
+    },
+    {
+      "path": "BlenderAgent/handlers/import_ops.py",
+      "sha256": "b38a27b8fbfbf14365ca68f9585c2f1a21023a283c267d0063b389c69e6fc26e",
+      "bytes": 2533
+    },
+    {
+      "path": "BlenderAgent/handlers/library.py",
+      "sha256": "e36e383739e1d3eba27810d9658dec81aee655781260b15b6908fb045e81e7fe",
+      "bytes": 3422
+    },
+    {
+      "path": "BlenderAgent/handlers/light.py",
+      "sha256": "9de97af18f33ba43eb4b6e15d4efaf379e090a3f0fe5a2992ab062edba9010cd",
+      "bytes": 2491
+    },
+    {
+      "path": "BlenderAgent/handlers/material.py",
+      "sha256": "4358b04821736810d20ffd4b986692abd06ee83649247453815e3f05cb9f1427",
+      "bytes": 12912
+    },
+    {
+      "path": "BlenderAgent/handlers/mesh_edit.py",
+      "sha256": "df379e7f731286bbfb069b2760953d52405db53dff660da2ffe8b208fb8cbf21",
+      "bytes": 8210
+    },
+    {
+      "path": "BlenderAgent/handlers/metahuman.py",
+      "sha256": "314c1cf448d5a92cabc12f339d7dc4ae8a451fdd6c5d90037711f48a05e2d974",
+      "bytes": 2763
+    },
+    {
+      "path": "BlenderAgent/handlers/modifier.py",
+      "sha256": "938557e86ad8186faa5085de5762e1dc4b79f9f73eec98a683659096890fe9ed",
+      "bytes": 5063
+    },
+    {
+      "path": "BlenderAgent/handlers/node_group.py",
+      "sha256": "52254056eb25b9572f5552be609a6d8945c41090fc4eaeb8adb4b4a1516d9890",
+      "bytes": 2358
+    },
+    {
+      "path": "BlenderAgent/handlers/object_ops.py",
+      "sha256": "72e3059332d2bd00d631bcf5899d6783ab39e39ab17c8a6ad532f7b6800b1bb6",
+      "bytes": 19759
+    },
+    {
+      "path": "BlenderAgent/handlers/parametric.py",
+      "sha256": "f03e80e489465e441d3ae1563d1a8aafd6b5d4882e2f0e4359d5dc0c3d0205ef",
+      "bytes": 6235
+    },
+    {
+      "path": "BlenderAgent/handlers/postproc.py",
+      "sha256": "1e1a4c1df0d538d39c3e75f7e8be6701a669566aeb5041c69b5fd9b9fe5da759",
+      "bytes": 13001
+    },
+    {
+      "path": "BlenderAgent/handlers/render.py",
+      "sha256": "02a76dfe32ee9d28e37e1e7a1fd3f069e549e28ec7ebda42d90e1d4989512af3",
+      "bytes": 8562
+    },
+    {
+      "path": "BlenderAgent/handlers/scene.py",
+      "sha256": "ab99153f0cf6f51d21b4bbbc483fd414c1fb30a36daaf3692c6e7d160193ada7",
+      "bytes": 2874
+    },
+    {
+      "path": "BlenderAgent/handlers/sculpt.py",
+      "sha256": "1aba99568a506bd2d37b0845e7d094023deed72a3de7b20403e4b23322774fef",
+      "bytes": 1919
+    },
+    {
+      "path": "BlenderAgent/handlers/shader_node.py",
+      "sha256": "d5c65302705e751bfebd16f6fda6f13bea62d077a90bcb656c2db52e22d8b086",
+      "bytes": 6097
+    },
+    {
+      "path": "BlenderAgent/handlers/shape_key.py",
+      "sha256": "7d3e443c7ef4bd3a7696d2bed58a77ed09e0f66b7860b40677b4472a5beb3961",
+      "bytes": 3085
+    },
+    {
+      "path": "BlenderAgent/handlers/socket.py",
+      "sha256": "c7c65586dd8e17b22f2ce870175c2ce62f3c2c4e25bbba4c7be222b8e8521d9d",
+      "bytes": 3088
+    },
+    {
+      "path": "BlenderAgent/handlers/uv.py",
+      "sha256": "5a2087da5a295025c03c50781279e3cef9460715e7a9042064d2c9f543e59e3a",
+      "bytes": 7313
+    },
+    {
+      "path": "BlenderAgent/handlers/vertex_group.py",
+      "sha256": "c52f9d4e22f81e10d0c8b8af45409032a2d30ded0dfc8f7ed0004ae63d558269",
+      "bytes": 2884
+    },
+    {
+      "path": "BlenderAgent/handlers/view_layer.py",
+      "sha256": "725083414eb5859ece90b6324f7a604be05b3963fd51802074dde9921f552b39",
+      "bytes": 2787
+    },
+    {
+      "path": "BlenderAgent/handlers/vision.py",
+      "sha256": "855669e1aa7aeface2d2b0483ee6c9150e18baae1b8c9aaebb07035edf2de9cb",
+      "bytes": 46159
+    },
+    {
+      "path": "BlenderAgent/handlers/world.py",
+      "sha256": "9135800dfd98a20ff896a44d3fb14b0c654e171c154fb1b64250bd30ca751387",
+      "bytes": 1468
+    },
+    {
+      "path": "BlenderAgent/helpers.py",
+      "sha256": "2d8d63502d9c534d3bc1d52105a76e2fdadff34e7b5aae52344ec545fc1489b6",
+      "bytes": 11162
+    },
+    {
+      "path": "BlenderAgent/library/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "BlenderAgent/library/anatomy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "BlenderAgent/library/anatomy/proportions.py",
+      "sha256": "63884994f6f07efdf4e7a2ff481c7b7b76e4ba991d9f7fa6caf4e91f63539cb5",
+      "bytes": 12385
+    },
+    {
+      "path": "BlenderAgent/library/character/__init__.py",
+      "sha256": "85a37b1eb39f17cbcfc288fe127ddba96df2dc2358e0450efbb073b33688f844",
+      "bytes": 519
+    },
+    {
+      "path": "BlenderAgent/library/character/human_basic.py",
+      "sha256": "a3c8cadf8adafec919bdffbc244c62c2f2f0886bfd738fae16aa9823f423bfe0",
+      "bytes": 15024
+    },
+    {
+      "path": "BlenderAgent/library/furniture/__init__.py",
+      "sha256": "1dca4bee12a85a7eb1308fc032aa8da100a4cd209a10f474976acd5d649aafb9",
+      "bytes": 605
+    },
+    {
+      "path": "BlenderAgent/library/furniture/chair_beach.py",
+      "sha256": "64bed4d343ce9785b75ea478abd854d1d8bf3f88b1f8e36350de3281a7042eca",
+      "bytes": 13614
+    },
+    {
+      "path": "BlenderAgent/library/furniture/stool_bar.py",
+      "sha256": "94f7b11d4891f8c5712aa6d6f1ef9085d5e8c8fde29b892390a929204e5bc008",
+      "bytes": 4603
+    },
+    {
+      "path": "BlenderAgent/library/furniture/table_dining.py",
+      "sha256": "14dddfd8ba791d07c23208d7d8e2bf9deea83978782c3ffd40ee9c64d9905d67",
+      "bytes": 2852
+    },
+    {
+      "path": "BlenderAgent/server.py",
+      "sha256": "4b9b8c5c68ae966c75d6f1098e1e69a220d961033ac141cb3a40cf0c56fba70c",
+      "bytes": 19039
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "41f99383ea0e7ca74f905f35c0e681bf69a9621ae18229e662d80f465bdaceea",
+      "bytes": 15515
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "ff16ef16e867643a8e0466dc47925c102c17678a55283a50fc9c1c122b9fa44b",
+      "bytes": 2641
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "30a840bb1fda29073c626c68b62467dab1119fc5d57c3015a97cb88235a397a0",
+      "bytes": 1072
+    },
+    {
+      "path": "OBJECTIVES.md",
+      "sha256": "c7cbb09d5d6a2a404276b31b51450bfabe762904544d2f40d48a904acfbcf1ce",
+      "bytes": 8547
+    },
+    {
+      "path": "README.md",
+      "sha256": "e2827aa0b96e78c89f50826ae07e528a64e729f7516aad411b4e06a83f84034a",
+      "bytes": 3051
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "e128d62ceae40507937fc69ce06c604a514d2d904c156e44471aa6dfa125f567",
+      "bytes": 7592
+    },
+    {
+      "path": "Tools/.gitignore",
+      "sha256": "0b5aa56aab707f9327f1d1a93f067103644c7855cc0023877e49901b218bb66b",
+      "bytes": 51
+    },
+    {
+      "path": "Tools/README.md",
+      "sha256": "afb4e4587a8c6853ad644766a65ae3e6716b9b225d83598bf1d035828c454df2",
+      "bytes": 1459
+    },
+    {
+      "path": "Tools/bin/cli.mjs",
+      "sha256": "89d7da4de3a4d2599230a828c2f6cf622b11890488b07d0b44adaa2e29603db0",
+      "bytes": 4472
+    },
+    {
+      "path": "Tools/package-lock.json",
+      "sha256": "f778d5b01e9549e28179ada524875abc2027cac6dcdc97b4f1f6a47d9f5815dd",
+      "bytes": 98573
+    },
+    {
+      "path": "Tools/package.json",
+      "sha256": "2d5388cbcd284c44868cd0d99ae9c9a056e7ddc4cf057c8859a999ee9c8b1348",
+      "bytes": 1842
+    },
+    {
+      "path": "Tools/scripts/artis-audit.mjs",
+      "sha256": "29e16e1c9a303f960d992c93efdb97868237584a99f30a9ef08f8789729cdc58",
+      "bytes": 22840
+    },
+    {
+      "path": "Tools/scripts/artis-produce.mjs",
+      "sha256": "b38302c2b1aa29becb70ccac57089be11604754fc174a2ff878742bde511983f",
+      "bytes": 43294
+    },
+    {
+      "path": "Tools/scripts/build-addon-zip.mjs",
+      "sha256": "74cdeed74f1f505621d49a829bf74d6c2839037d2b88861e8c398b43261c5359",
+      "bytes": 3836
+    },
+    {
+      "path": "Tools/src/blender-bridge.ts",
+      "sha256": "4d835f7e6a3f5424711e22e2d1d5f74b6a5134b9d46d74d35fc801d677112694",
+      "bytes": 8993
+    },
+    {
+      "path": "Tools/src/index.ts",
+      "sha256": "277755c247b9941251f5691d682ed9e71c5493796f4eecb078831f93e4197177",
+      "bytes": 4071
+    },
+    {
+      "path": "Tools/src/tool-helpers.ts",
+      "sha256": "c3833c8e061c0ba92bdfcfb07f95bc6c04ede84cb2c5a8162c51469dc04ea67b",
+      "bytes": 3244
+    },
+    {
+      "path": "Tools/src/tools/animation.ts",
+      "sha256": "5dc789ca8641b984500cc0914274e545fb59e8b20c7aca62f270d859e02d6ae0",
+      "bytes": 18556
+    },
+    {
+      "path": "Tools/src/tools/bake.ts",
+      "sha256": "3d08efbadf514ee8fa3ae75db304d9d3b4f0235133d0d42c0753d7fea40ec41e",
+      "bytes": 2561
+    },
+    {
+      "path": "Tools/src/tools/exec.ts",
+      "sha256": "2604ae5fc9fc95a6c2f0cb2b7efb06237ba12a327181144372fd4128d0d72a1b",
+      "bytes": 976
+    },
+    {
+      "path": "Tools/src/tools/export.ts",
+      "sha256": "6e40cab5232d7a8520b54969a5b02f93c79616a6e78eda9c35e1def1ea866aff",
+      "bytes": 8995
+    },
+    {
+      "path": "Tools/src/tools/file.ts",
+      "sha256": "cd184454a4d5ee4276c53e4928a7c8335bb3a33103ef78a797a482d927e9f88a",
+      "bytes": 4459
+    },
+    {
+      "path": "Tools/src/tools/generate.ts",
+      "sha256": "9c89bcd8b47be3fd7fbc431c0616dc8447a52b54ba1e47ab220fa667a653d9a5",
+      "bytes": 1327
+    },
+    {
+      "path": "Tools/src/tools/geo-node.ts",
+      "sha256": "5c39ff6d30166965671917761da62175b21bf537bb98287dd0815739370bae38",
+      "bytes": 4952
+    },
+    {
+      "path": "Tools/src/tools/lighting-render.ts",
+      "sha256": "fb8370ac865ae8313812055695f2a253fcde907de0ccfd8e2bc301bdbc4d02d2",
+      "bytes": 10247
+    },
+    {
+      "path": "Tools/src/tools/material.ts",
+      "sha256": "0974e6570f55625d4479a2a2d6e908ddeb4115ca7c927636d67cb6dfd3d1f295",
+      "bytes": 8855
+    },
+    {
+      "path": "Tools/src/tools/mesh.ts",
+      "sha256": "586a14d1d0795ed07475a4ae54a71926c3bca42e33af6e3273bf7c4b3b3cc3b1",
+      "bytes": 3953
+    },
+    {
+      "path": "Tools/src/tools/modifier.ts",
+      "sha256": "3bc783e892bef6a6698676ad8c081cd02cafa1825788b748fbafc3d805079a0d",
+      "bytes": 2482
+    },
+    {
+      "path": "Tools/src/tools/object.ts",
+      "sha256": "edf9a5574a3181f24f082c24d5d7679c34b9a53b989206b9267693bdcc8a474c",
+      "bytes": 7564
+    },
+    {
+      "path": "Tools/src/tools/parametric.ts",
+      "sha256": "eaafa5082e80574656cc57267557099ec038bf22854b50676abca8f02350e1da",
+      "bytes": 3995
+    },
+    {
+      "path": "Tools/src/tools/postproc.ts",
+      "sha256": "5426692b457ce310dc10470dc7cd01bedb595ec09726376ec29a6dbc2d6824ab",
+      "bytes": 4849
+    },
+    {
+      "path": "Tools/src/tools/rig.ts",
+      "sha256": "0e07b14aacefb27501f87ec60dce507f6dbd896812f912d6d83fa828e8bc03a3",
+      "bytes": 27348
+    },
+    {
+      "path": "Tools/src/tools/scene.ts",
+      "sha256": "4c0f934cfb496e47ba07d94d050b1b028605ca517849f18d436eeea5fe6ee36f",
+      "bytes": 5155
+    },
+    {
+      "path": "Tools/src/tools/sculpt-collision.ts",
+      "sha256": "571e4381d2ea2a66f25b9b6c666249b9b995b8a5030077ee9ca0981ae646abb1",
+      "bytes": 2805
+    },
+    {
+      "path": "Tools/src/tools/server.ts",
+      "sha256": "0dd80a982e066238537e375aace65c3f32088af9ce260ac59c0729ce5d30759f",
+      "bytes": 4914
+    },
+    {
+      "path": "Tools/src/tools/uv.ts",
+      "sha256": "8da503b3e833a5a9c8cbf51b45f9e9e8d566cb76b53a977e965ee3824c444eb8",
+      "bytes": 3780
+    },
+    {
+      "path": "Tools/src/tools/vision.ts",
+      "sha256": "1ca0b67857978a143e6d516502f71ea6e116e434cb62cd862c93c09509bfc7cd",
+      "bytes": 10052
+    },
+    {
+      "path": "Tools/src/types.ts",
+      "sha256": "465db8ee61ddfada32be7facb5961dae49b6528eae1058de22cabf053170128d",
+      "bytes": 661
+    },
+    {
+      "path": "Tools/test/bootstrap.ts",
+      "sha256": "67f24c3f9967d6512d33294f6f8a255a103c31c80effe31efa37f294f1cc1f17",
+      "bytes": 2432
+    },
+    {
+      "path": "Tools/test/recipes/recipe-01-character-skeletal.test.ts",
+      "sha256": "3c6b7f0725d20bb544cd996e3ee9e6d61f706c68f8d0ac12c87f995ff7cbcdd2",
+      "bytes": 6016
+    },
+    {
+      "path": "Tools/test/recipes/recipe-02-character-retarget.test.ts",
+      "sha256": "73819f442e9d15302ef24905563f44c411e893eeae3f312fe1037849312e7c39",
+      "bytes": 1184
+    },
+    {
+      "path": "Tools/test/recipes/recipe-03-metahuman-face.test.ts",
+      "sha256": "380481739b779676ca94aa201d927afd421f7b1aa7fbb7b4d094521da5c58018",
+      "bytes": 2026
+    },
+    {
+      "path": "Tools/test/recipes/recipe-04-level-modular-kit.test.ts",
+      "sha256": "c6d3322d2f9ce8bb0eb995b5d186995383cc9494e90d8247c7ee685972fec30d",
+      "bytes": 3130
+    },
+    {
+      "path": "Tools/test/recipes/recipe-05-prop-bake-export.test.ts",
+      "sha256": "a32bea2ff227b05247dc7a300527a966c9ff687d13193b3c9100193abcff70e5",
+      "bytes": 6044
+    },
+    {
+      "path": "Tools/test/recipes/recipe-06-foliage-scatter.test.ts",
+      "sha256": "c70669692fa95eff412dc0ea3c87b90fd857f0b0a4d231868926dd60e5955c99",
+      "bytes": 7308
+    },
+    {
+      "path": "Tools/test/recipes/recipe-07-cinematic-render.test.ts",
+      "sha256": "ebf9399d18cf7b61eedab7f4fc437da9d19506954250c194565b8ce3407a1a7d",
+      "bytes": 8731
+    },
+    {
+      "path": "Tools/test/recipes/recipe-08-animation-bake-export.test.ts",
+      "sha256": "8f10f07bc221165b2d4ddda4849199c28b837d0bb69ceaf9ed2a255bbf63712f",
+      "bytes": 2325
+    },
+    {
+      "path": "Tools/test/recipes/recipe-09-ue5-character-rig-hygiene.test.ts",
+      "sha256": "0bd7021a81746ed742c743081701e281d8f7dedc68ed5102452e985f8723c2d7",
+      "bytes": 9267
+    },
+    {
+      "path": "Tools/test/tools/animation.test.ts",
+      "sha256": "22edb9979311e467f2e03932a5a40f6b0314bbc842066e52b8d796d436524458",
+      "bytes": 1629
+    },
+    {
+      "path": "Tools/test/tools/armature-bone.test.ts",
+      "sha256": "e9109978d8cef99ab7e527ec7fed4294fe72006310334a88e13f2f0c70ee755c",
+      "bytes": 2895
+    },
+    {
+      "path": "Tools/test/tools/armature-ue5.test.ts",
+      "sha256": "0b48e991d5f04f231d7dfff8ef67ca60d4c531d3a09c05a8032258f7146aeff9",
+      "bytes": 3510
+    },
+    {
+      "path": "Tools/test/tools/bake.test.ts",
+      "sha256": "c253ceb12059fc76966127b7b655b8fc64daf01ea04a19deda6050a3af628ba8",
+      "bytes": 3112
+    },
+    {
+      "path": "Tools/test/tools/bone-roll.test.ts",
+      "sha256": "faa6af8c8df68e05467444bbcde228d50a3a3c5d12246edb96c29f29e142816f",
+      "bytes": 5469
+    },
+    {
+      "path": "Tools/test/tools/camera-render-compositor-extras.test.ts",
+      "sha256": "464f1db71cf1881cfb740e62e152c3352a8dfec8b673790ab37838b3d1f4eed9",
+      "bytes": 7707
+    },
+    {
+      "path": "Tools/test/tools/collection-view-layer.test.ts",
+      "sha256": "fe579ee4356564ba48686cb2b4140c88ea6d9e74488d7c6a0829212c6bfa4d9f",
+      "bytes": 3025
+    },
+    {
+      "path": "Tools/test/tools/composite-pipeline.test.ts",
+      "sha256": "63a7f4382afbd8d3eebb392370ca4fc35cf14b934b669dff3ecb4da90db6977c",
+      "bytes": 13416
+    },
+    {
+      "path": "Tools/test/tools/driver.test.ts",
+      "sha256": "801f2d6dc4829565d634d2d71e2412ddf3ee61d2c9aa137a0013112a0ce57325",
+      "bytes": 1778
+    },
+    {
+      "path": "Tools/test/tools/exec-python.test.ts",
+      "sha256": "b5eb6141b77969ce84111cb01d3896158cf6a50026bccb01f34ab14e2a9e8322",
+      "bytes": 840
+    },
+    {
+      "path": "Tools/test/tools/export-fbx.test.ts",
+      "sha256": "9e7df51f61ead0a7f9dd14df8b7b60e4aca833fc82d0911bac99ad0139dc5cee",
+      "bytes": 2542
+    },
+    {
+      "path": "Tools/test/tools/file-extras.test.ts",
+      "sha256": "89a5c7610edccaa359f745bbc4bbc1e1952d275d5236d7eff31d47948d1ae47c",
+      "bytes": 3034
+    },
+    {
+      "path": "Tools/test/tools/file-io.test.ts",
+      "sha256": "7bd71e016c756ccdb8f0996dab277db7cf84817944e71135ccdac05e02499959",
+      "bytes": 1362
+    },
+    {
+      "path": "Tools/test/tools/geo-node-compositor.test.ts",
+      "sha256": "83e55e0d6b70d602546ecfc56c7f48662d0055f421d4aece041a0d9b803999b0",
+      "bytes": 1948
+    },
+    {
+      "path": "Tools/test/tools/import-export-extras.test.ts",
+      "sha256": "7c1e3e1e0394bb675b1e75e38d0bcbf305b6a6e0f049a5cf5b2ccfd2bc08460f",
+      "bytes": 3139
+    },
+    {
+      "path": "Tools/test/tools/import-library.test.ts",
+      "sha256": "67c74217c2d7eba6c438f590f7b9dbd03aa61152b4512403741d05c8e8d73aa0",
+      "bytes": 3431
+    },
+    {
+      "path": "Tools/test/tools/light-asset-compositor.test.ts",
+      "sha256": "c51ee2bf9e16aa13bfc3a67ee8c77a3506d89071f6366cac4841a9ab68a3c309",
+      "bytes": 2780
+    },
+    {
+      "path": "Tools/test/tools/material-extras.test.ts",
+      "sha256": "59ab85dbaac9529f05840fee0dd8dc9e9f1e9c4e309c912d8649e6e3c6c1e2d5",
+      "bytes": 2276
+    },
+    {
+      "path": "Tools/test/tools/material-shader.test.ts",
+      "sha256": "aadab48c947b9d6bc06ec301c9240d03f2c7891794ed998f1e2d472761a1e2d7",
+      "bytes": 2335
+    },
+    {
+      "path": "Tools/test/tools/mesh-edit.test.ts",
+      "sha256": "e7d234131f739722a8c6b159fdb6c5eae016b9f70b5f82c08b828eaf69e83cd1",
+      "bytes": 2878
+    },
+    {
+      "path": "Tools/test/tools/metahuman.test.ts",
+      "sha256": "4c150f6d216798c0bbe77864d6c64432271e7429a4a6055714d27eff2d9787b3",
+      "bytes": 1855
+    },
+    {
+      "path": "Tools/test/tools/modifier-extras.test.ts",
+      "sha256": "28f9ae29738100ce913872f8cecada87ea138c124e050dc61b5989751acf4a0f",
+      "bytes": 2505
+    },
+    {
+      "path": "Tools/test/tools/modifier-mesh.test.ts",
+      "sha256": "11ba6af9b06a65df17756fc318bb8e05e1b27fa270c66e77e0ef62b998d125e2",
+      "bytes": 1990
+    },
+    {
+      "path": "Tools/test/tools/object-extras.test.ts",
+      "sha256": "95ad1d4f949df9b0ae4dfba12abd62bbe1d09f78dfe44aad8e850b8dc8b38aff",
+      "bytes": 3507
+    },
+    {
+      "path": "Tools/test/tools/render-animation.test.ts",
+      "sha256": "cf1c62a793f92bb540de05aef39a43fe1f06f0bc90600ddfb8db554950206deb",
+      "bytes": 1705
+    },
+    {
+      "path": "Tools/test/tools/render.test.ts",
+      "sha256": "4a1f01559b051bf1f68a767d90c55b994cff0daa8ab22c452443304b6fc7867e",
+      "bytes": 2047
+    },
+    {
+      "path": "Tools/test/tools/rig-extras.test.ts",
+      "sha256": "111e02bec5cc4d523d774d37cd8c6dbcd813f831c1681a7075783bc1b7ae6618",
+      "bytes": 5730
+    },
+    {
+      "path": "Tools/test/tools/scene-blockout.test.ts",
+      "sha256": "8b23f675fde1903865a43cca308c5ae02d1bc15e9303fceee5a0321e8aa0aacd",
+      "bytes": 2045
+    },
+    {
+      "path": "Tools/test/tools/sculpt.test.ts",
+      "sha256": "0301c1f80d5511968ae3ee325f6889347392e05c8c5561cbc40c20dfcde8ca8b",
+      "bytes": 1027
+    },
+    {
+      "path": "Tools/test/tools/server-status.test.ts",
+      "sha256": "dc39d931228daae453da9c18167a0d089ae3c1413c680664ded431f8eab4e365",
+      "bytes": 1303
+    },
+    {
+      "path": "Tools/test/tools/shader-extras.test.ts",
+      "sha256": "38b7390dbdca594122a560995624265529bfdf40c75d2fb581693160669ea017",
+      "bytes": 2171
+    },
+    {
+      "path": "Tools/test/tools/sprint6.test.ts",
+      "sha256": "9cb14133f6cfaf3725d292a876bd372f41dbf4eef8415b335049235a6ebe6cc2",
+      "bytes": 6970
+    },
+    {
+      "path": "Tools/test/tools/uv-extras.test.ts",
+      "sha256": "e18e0d144ee6af581a144259082c70c49a6a7070c5f6961b349352fddc8f0776",
+      "bytes": 2495
+    },
+    {
+      "path": "Tools/test/tools/value-coercion.test.ts",
+      "sha256": "4b925c9328299eef622bdbc6b17aa321ff9242f3d883d02c03be43232d297c66",
+      "bytes": 6264
+    },
+    {
+      "path": "Tools/test/tools/vision.test.ts",
+      "sha256": "d7c31e0dcfc17b15166e86378bc2bde45e80cd8883e1ff01e4ab27999646cf94",
+      "bytes": 2382
+    },
+    {
+      "path": "Tools/tsconfig.json",
+      "sha256": "75b4fca92a679f24987df4ba94abc62df928fed961d09bb40480547dd6c7477b",
+      "bytes": 673
+    },
+    {
+      "path": "Tools/vitest.config.ts",
+      "sha256": "d1de021401949d0d09a73dee48dd198782fe388d1194a861f627c079f42caf11",
+      "bytes": 298
+    },
+    {
+      "path": "install/AGENT-INSTALL.md",
+      "sha256": "ec525f5fb2941531df1f30c2fff3918ade42c421008d9e2c1662ae02a79c00b0",
+      "bytes": 23407
+    },
+    {
+      "path": "install/INSTALL.md",
+      "sha256": "491b72f5a23a120f3ccb95eaf8a8d618d26978cb81b0bdb9bbf3d0603cb1f066",
+      "bytes": 8904
+    },
+    {
+      "path": "install/PROMPT-TEMPLATES.md",
+      "sha256": "a7c358d51035b9eede474fc6e4c2fb0fa96c4d98e901a465a181ce976931fae6",
+      "bytes": 7914
+    },
+    {
+      "path": "install/context-skill/FLOWS.md",
+      "sha256": "612f7d2bf4875f6488717142f2f0d254b67d1e796563981c1e50640e909e24e2",
+      "bytes": 7513
+    },
+    {
+      "path": "install/context-skill/MANAGED-BLOCK.md",
+      "sha256": "bfedeabdf4434451c4a5a35dbbdd64cab078037ef6bddc1c1b434174db21f5ba",
+      "bytes": 4685
+    },
+    {
+      "path": "install/context-skill/SKILL.md",
+      "sha256": "14672dd455e7999ec5919a9e8722a80034fbb678f5f8ab7d83048cd445883797",
+      "bytes": 5246
+    },
+    {
+      "path": "install/context-skill/TOOLS.md",
+      "sha256": "241d5b36799d918afba255389bef55523e44a2a9ae7d9a931e3b6df4ac1e5a26",
+      "bytes": 8298
+    },
+    {
+      "path": "install/context-skill/instructions.md",
+      "sha256": "7dd65df7deb1662fe3c831bceab7b26bcdf36d44da2530760a95db329a313672",
+      "bytes": 5406
+    },
+    {
+      "path": "scripts/demo_beach_chair.ps1",
+      "sha256": "155f413b72a82f12abe4c2b140b77e50b93949f1301eef525ccd29e91818991c",
+      "bytes": 7362
+    }
+  ],
+  "omitted": [],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blenderwright": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/michael/code/blenderwright",
+        "blenderwright"
+      ]
+    }
+  }
+}
+

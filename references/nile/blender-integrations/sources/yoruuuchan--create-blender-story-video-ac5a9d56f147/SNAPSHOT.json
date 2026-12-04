@@ -1,0 +1,213 @@
+{
+  "repository": "yoruuuchan/create-blender-story-video",
+  "commit": "ac5a9d56f147cf449df5028e7da1a51a6e624f2d",
+  "url": "https://github.com/yoruuuchan/create-blender-story-video",
+  "captured_at": "2026-12-04T04:11:56.787917+00:00",
+  "archive_url": "https://codeload.github.com/yoruuuchan/create-blender-story-video/tar.gz/ac5a9d56f147cf449df5028e7da1a51a6e624f2d",
+  "archive_sha256": "e605f3d6da490c6ef101654d63e1ef567363d75a6c0c2f3ff9f27ad987be8372",
+  "files": [
+    {
+      "path": ".github/workflows/docs.yml",
+      "sha256": "90fa8f976ca860b50de9b486ae64a6025667ef6eb1bec9fdcdb5b3a286c77fdc",
+      "bytes": 1393
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "b49c5b37ed5a7b3bc7be42c61354d3c49ba059203576a7069c2b6f93709fc661",
+      "bytes": 56
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "895613bf20f52f20bd4564ca55bc0de057cf9e1b909e2069e616e5f13c0b9952",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha256": "68a52bb71e8c9d207de7d0a82c9a6be11e659c028e1e11d95d501ac03f5550dd",
+      "bytes": 11270
+    },
+    {
+      "path": "scripts/check-links.mjs",
+      "sha256": "9c949144befa5941d345c6fdf7aadf8e161d98e2b0a318064db7004ecdd2014f",
+      "bytes": 13140
+    },
+    {
+      "path": "skills/create-blender-story-video/SKILL.md",
+      "sha256": "4e08dac1f097d91332b4ce0c61cbb91669996b434c3f699c7a82e1daecef0df4",
+      "bytes": 11043
+    },
+    {
+      "path": "skills/create-blender-story-video/agents/openai.yaml",
+      "sha256": "317caec44d573c97e97a49591a2f51934b9c463b05bcd16fe2e26db41788af0d",
+      "bytes": 386
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/render-monitor-dashboard/index.html",
+      "sha256": "4825c26960f0c3a2f18fe22efc90557b24930ce94656b84ef3ac399a0668d39d",
+      "bytes": 71125
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/render-monitor-dashboard/monitor-config.example.json",
+      "sha256": "8d5358e35c050a0df84991b6e44fa2a5aeef16b450c9a0f6b53b38a2bc82c35c",
+      "bytes": 78
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/render-monitor-dashboard/server.py",
+      "sha256": "359c0aa9fe1b57275d4cabbb2a226c9c5d4934276f30f0b4abcdb42f599dfb04",
+      "bytes": 45578
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/schemas/delivery-report.schema.json",
+      "sha256": "64a0b29582aa9a9735e04129790e5139091c3281c8aaac534dfb6c3732f1469d",
+      "bytes": 2440
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/schemas/render-state.schema.json",
+      "sha256": "9dba94611b1b60af5cdcd5dc6e5fec89aa17b222193ac366f0011c9d4b57d14a",
+      "bytes": 3608
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/schemas/resolve-run.schema.json",
+      "sha256": "3f22161d46fa1f9c43515ecac04e0ef44b2919501c53cc899f70391b7103cce2",
+      "bytes": 2527
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/schemas/shot-status.schema.json",
+      "sha256": "7a204ba122004577323424892875fbf3a2f62b5875b9a62548f750206844d9fa",
+      "bytes": 2581
+    },
+    {
+      "path": "skills/create-blender-story-video/assets/schemas/storyboard.schema.json",
+      "sha256": "9e0a41e0aafaaa1999015b6d734382316d62867d07324861689c65f38b1722c9",
+      "bytes": 4935
+    },
+    {
+      "path": "skills/create-blender-story-video/references/monitor-dashboard.md",
+      "sha256": "42bbbd5d6f8112b53124e923abbc72cb7778aa8a2cbd850b15a3945d69c76c18",
+      "bytes": 5027
+    },
+    {
+      "path": "skills/create-blender-story-video/references/reference-gates.md",
+      "sha256": "6567dd3b272cc2edcee1cad218873d6c4656dad08e3b179259a6ab87ac1f4584",
+      "bytes": 4409
+    },
+    {
+      "path": "skills/create-blender-story-video/references/render-and-delivery.md",
+      "sha256": "4af68014cbbfbdb9433807341af0feee213ef45f20d03ac9da5fbffad47d98a7",
+      "bytes": 5511
+    },
+    {
+      "path": "skills/create-blender-story-video/references/resolve-routing.md",
+      "sha256": "8e81fd54aff57bf7382afdcaf49755796044281728d89dbc3c988522c4e84535",
+      "bytes": 4740
+    },
+    {
+      "path": "skills/create-blender-story-video/references/stability-and-recovery.md",
+      "sha256": "91a8014b149aa71cd96fd88cafbd9912a0be2a6cb7c85dd3829aab9bf47432b0",
+      "bytes": 5826
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/blender_batch_render.py",
+      "sha256": "4b4f3ab37a1faef7b2b8e928b0a6ce037a814fc2a47cd85bb1c6ce462ec03957",
+      "bytes": 4608
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/encode_media.py",
+      "sha256": "2b663f8b705e610977f06e35fff789107e776482b02030ffbffd77cb3474c787",
+      "bytes": 8604
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/generate_monitor_config.py",
+      "sha256": "13eeb967b3a5bbddad83a1e5467ed6c18a2f719afff357b3df4f0f498efc3563",
+      "bytes": 1450
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/pngcheck.py",
+      "sha256": "7fb9b04dfe6913d826bcbb115ba55972a32c94329ee91e9d77db7d4e322933db",
+      "bytes": 6569
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/production.py",
+      "sha256": "dc5006381f6ababa28e4b61e96c72a670244f94c0ff4cbce6bd02ec8788e5151",
+      "bytes": 21528
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/render_supervisor.py",
+      "sha256": "15ab6853a359266a04fec655b27741e6c7dc5154ac768e866d0997aa8dc469b3",
+      "bytes": 24923
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/requirements.txt",
+      "sha256": "117bb7857e2106917057761be56b51e26df4b9c0e3ebdbcf48a992e94534c6ac",
+      "bytes": 20
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/resume-render.ps1",
+      "sha256": "7a86293389dcb925116372659640b32a9bbe2763dc576abd39d4103e3dcc75b2",
+      "bytes": 845
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/validate_project.py",
+      "sha256": "f12f94285cf7ab1a3a80c9103198d39f73465c5b029a3b950fa187b2e3ed30ad",
+      "bytes": 1099
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/verify_frames.py",
+      "sha256": "e81ecaabfcd50b128f68f555b0096465f1d1144921aaea8c7d73e6a934003d56",
+      "bytes": 7995
+    },
+    {
+      "path": "skills/create-blender-story-video/scripts/verify_media.py",
+      "sha256": "7ebf82492b92054bc4351cf2f9193d3854023330830b52dcc31c2643d9de4be8",
+      "bytes": 2037
+    },
+    {
+      "path": "tests/helpers.py",
+      "sha256": "e62a7dba1ad430d18ca8767ad02c917e3108b2dfdb77ea12e75cc66320357a2b",
+      "bytes": 8115
+    },
+    {
+      "path": "tests/test-check-links.mjs",
+      "sha256": "721a878abbd90fac663d0b4eb410e5c20fe3cf5e20d6f150df5e85aec26d9ef2",
+      "bytes": 2020
+    },
+    {
+      "path": "tests/test-dashboard.mjs",
+      "sha256": "b257ce5294b9638f2c7cfa3e4c2ef4e0d5a227be87a78f63930b31c317fd2c79",
+      "bytes": 2573
+    },
+    {
+      "path": "tests/test_media_integration.py",
+      "sha256": "1a5737a319b2f1a84d38e8aa5a557363ad7553150ee18d98723c931b46a541b4",
+      "bytes": 6745
+    },
+    {
+      "path": "tests/test_monitor.py",
+      "sha256": "ec437d738b266a8570bca18e9c26a744d2dbe5dd8486765fd67babb4dd952734",
+      "bytes": 9799
+    },
+    {
+      "path": "tests/test_workflow.py",
+      "sha256": "65246ded55a85217d53dab911010367d204edf56ab962595df9d9d93dae66ac5",
+      "bytes": 15490
+    }
+  ],
+  "omitted": [
+    {
+      "path": "docs/images/render-monitor-poolcore.png",
+      "bytes": 485269,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/media/poolcore-demo.mp4",
+      "bytes": 1681787,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/media/poolcore.gif",
+      "bytes": 6961766,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

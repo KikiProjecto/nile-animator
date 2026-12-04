@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-04T04:36:19.333178+00:00",
+  "stage": "live methods integrated; selected isolated runtime acceptance passed",
+  "blender_version": "5.3.0",
+  "source_repositories": 40,
+  "bundled_licensed_repositories": 37,
+  "canonical_source_methods": 366,
+  "default_production_method_links": 28,
+  "blender_hub": ".agents/skills/blender-workflow/SKILL.md",
+  "source_integrity": {
+    "status": "passed",
+    "manifest_listed_files": 15975,
+    "canonical_skill_hashes": 366
+  },
+  "tests": {
+    "el4cteo": {
+      "status": "passed",
+      "passed": 75,
+      "failed": 0,
+      "skipped": 5,
+      "evidence": "evidence/el4cteo-summary.json"
+    },
+    "blenderwright": {
+      "status": "passed",
+      "checks_passed": 15,
+      "proof_frames": [
+        1,
+        13,
+        25
+      ],
+      "evidence": "evidence/blenderwright-result.json",
+      "scope": "Signed addon socket and selected structured handlers; not MCP stdio/client registration"
+    },
+    "materialized_portable_method": {
+      "status": "passed",
+      "evidence": "evidence/materialized-method.json",
+      "blender_version": "5.3.0"
+    }
+  },
+  "visual_review": {
+    "performed_by": "agent",
+    "frames": [
+      1,
+      25
+    ],
+    "continuous_playback": false
+  },
+  "human_listening": false,
+  "global_addon_or_mcp_activation": false,
+  "runtime_secrets_or_settings_bundled": false,
+  "evidence_files": [
+    {
+      "path": "evidence/blenderwright-proof-01.png",
+      "bytes": 143992,
+      "sha256": "5e5d055285964b3b4938108b13e50cf3278f84f59462a3d92562baf2eb76d40b"
+    },
+    {
+      "path": "evidence/blenderwright-proof-13.png",
+      "bytes": 145036,
+      "sha256": "62a81aa6604f86756cf7fc0dc02c22c7fdb61c7f50b52e41be3e895001bbc096"
+    },
+    {
+      "path": "evidence/blenderwright-proof-25.png",
+      "bytes": 145669,
+      "sha256": "19289271be9e09f4d643ef05930525b3e46a2f9cba9484ac2c9c9d56ed6a0d71"
+    },
+    {
+      "path": "evidence/blenderwright-proof.blend",
+      "bytes": 114010,
+      "sha256": "078b86230f1a3e31b9fd7d0a289cd1fdfaef23087894d5c8de7a310b10c4cedd"
+    },
+    {
+      "path": "evidence/blenderwright-result.json",
+      "bytes": 3401,
+      "sha256": "d3fecb7de116cf82db353b758e6cdd217c06f396b00c1bae11be6d3d84ac05a7"
+    },
+    {
+      "path": "evidence/el4cteo-results.json",
+      "bytes": 17273,
+      "sha256": "9f4461c950dd6057efcd211c58b6eaf7e4cf681bb88461f288dcb8a5309f08d3"
+    },
+    {
+      "path": "evidence/el4cteo-summary.json",
+      "bytes": 5432,
+      "sha256": "cb8e0d32bc82966a03fb97aa9c5c761686e8a5bfbbf6e1d89afc2949536c4403"
+    },
+    {
+      "path": "evidence/materialized-method.json",
+      "bytes": 1273,
+      "sha256": "78dbe045159d299415375dff0e3e6a0edfa830690ddcc43c97bd2a439f1a611d"
+    }
+  ],
+  "not_performed": [
+    "Full MCP stdio/client registration and tool schema acceptance",
+    "Other bundled MCP runtime implementations",
+    "Five explicitly skipped GPU/UI test paths",
+    "Native Windows and macOS runtime execution",
+    "Paid account connection, cost previews, uploads or asset generation",
+    "Universal certification of all imported methods or internet exhaustiveness"
+  ]
+}

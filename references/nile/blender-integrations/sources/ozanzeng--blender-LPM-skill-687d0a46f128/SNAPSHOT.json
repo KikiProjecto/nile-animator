@@ -1,0 +1,363 @@
+{
+  "repository": "ozanzeng/blender-LPM-skill",
+  "commit": "687d0a46f1280bc7d11dbf83539840100ec909dc",
+  "url": "https://github.com/ozanzeng/blender-LPM-skill",
+  "captured_at": "2026-12-04T04:12:00.522049+00:00",
+  "archive_url": "https://codeload.github.com/ozanzeng/blender-LPM-skill/tar.gz/687d0a46f1280bc7d11dbf83539840100ec909dc",
+  "archive_sha256": "49986b7be50c95bcabeed35e168f5e2aaada05535c5ed428de36731a0a3995d0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "60e4fb02ae2303f80c1076bf5628eba84307dd9e3a1b296e43d817b54554ad92",
+      "bytes": 36
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a7dc3f2de87b8aba423e8235159d3b8d96b749e5e192de5573cfd0dfd2719b56",
+      "bytes": 1068
+    },
+    {
+      "path": "README.md",
+      "sha256": "d5c4c13eb36cb480c052b52664d831b4b2850a35b63e145ff49569e8555d4b36",
+      "bytes": 10530
+    },
+    {
+      "path": "skills/blender-lpm-skill/SKILL.md",
+      "sha256": "57d42da4404c796d7a23cc5aa2d9562eab0821ee32a15be025ef084b66eb72e1",
+      "bytes": 8159
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/_common.py",
+      "sha256": "e1164a6975daa3abdc42b6deeaa6253b8771c91c8da0a32557303e8e8366f3a9",
+      "bytes": 501
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/arena_column.py",
+      "sha256": "460ca8ca0330f7ff7a6b6bcad8c6843da648330a586f93a511d3bba814f70923",
+      "bytes": 1104
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/chest.py",
+      "sha256": "7c79bdbfce87e421c6a5d2a082559637320a9aabcf6cbe246ecedf9377fe1939",
+      "bytes": 3814
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_amphora.py",
+      "sha256": "c0d98dbc3578e15961721d2357ccf3b17d9762df11330c83df5bc66db0acccd6",
+      "bytes": 1602
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_barricade.py",
+      "sha256": "e0ae60a1bf1933ae3a999d1a8dd5f3ae86f301f6074f7328c5357ab09c842217",
+      "bytes": 1567
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_lion_altar.py",
+      "sha256": "0e39e866622dbb0dd8e4bdd3eda2c7dd3d1a9586f9959162bef500baca4e483f",
+      "bytes": 6703
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_lion_altar_hull.py",
+      "sha256": "437e49db60a3354f99ec398f433fac214990172b1c26e6c71b868448759bf309",
+      "bytes": 4752
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_stone_well.py",
+      "sha256": "540fea6d3b82cb9efd9db26b37714d96dff79a27d1ce55f66e315b03e93ba516",
+      "bytes": 2247
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/env_torch_sconce.py",
+      "sha256": "e938b5ad028d91adec1859f018d6f752b09154dce9d3f8210c42104a8b557641",
+      "bytes": 3605
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/galea_helmet.py",
+      "sha256": "9a2a1454f6b224033bd1d45ee514daabe46c1ac66236435fc39c63ef69cb03ff",
+      "bytes": 1779
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/gladius.py",
+      "sha256": "c7d4536cf6f6de5e3e36d9a0c05cf94beae445af9bce5fdf59e2e6eb34e3492e",
+      "bytes": 1751
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/roman_chest.py",
+      "sha256": "eb140e9151f0b6cc13629b8ab39895d5f891c6406624bca874844b59644a81c4",
+      "bytes": 5000
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/roman_villa.py",
+      "sha256": "bb74bcd39092b65e59dcb032d9c3ce20d04f5ed1fa54560bc64da10cab708f55",
+      "bytes": 6593
+    },
+    {
+      "path": "skills/blender-lpm-skill/examples/scutum.py",
+      "sha256": "3d41982b0178d7cafb89263145b2d294431face2d82cca16a61bcf5177e448fc",
+      "bytes": 1771
+    },
+    {
+      "path": "skills/blender-lpm-skill/references/budgets-and-style.md",
+      "sha256": "bc1cde60e3de37917ff11ee8e86fa6337ef7b153795b23ff635ccddecd8392a6",
+      "bytes": 2252
+    },
+    {
+      "path": "skills/blender-lpm-skill/references/export-unity.md",
+      "sha256": "8238c5b8ff80a3d404f3592d01cb31e395031183ed6f2d5f97e715985eaede67",
+      "bytes": 1218
+    },
+    {
+      "path": "skills/blender-lpm-skill/references/qa-checklist.md",
+      "sha256": "e2cab6f22fdb8a122f02f411913f914c469ce8b1bcd4ceebfabdd980eb179f79",
+      "bytes": 763
+    },
+    {
+      "path": "skills/blender-lpm-skill/references/recipes.md",
+      "sha256": "a3fd38a4045943311fd793cc13ca4990632ffbc04107d259d4be395c4ab62abe",
+      "bytes": 1885
+    },
+    {
+      "path": "skills/blender-lpm-skill/references/reference-to-lowpoly.md",
+      "sha256": "654a86a36d772c7f6bbbb3aa94d2e58aa79ac169561e21b7f5bdbf8677ad85b8",
+      "bytes": 16089
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/asset_card.py",
+      "sha256": "f567f07f25dbec4bc0d588a4b009c3af96921d8d3d74f303b6b5e9de86ac3c9f",
+      "bytes": 5467
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/atlas_from_views.py",
+      "sha256": "b8e5200157530c611b038e392c86db6100da6fa834997443de2a5e435e2878d6",
+      "bytes": 5121
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/bake_registered.py",
+      "sha256": "b4736acf107754a729997383cf4fc6ebe84344e4acd4f90d089d69ec0b38b6f1",
+      "bytes": 12007
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/beauty_render.py",
+      "sha256": "59eb35086a99244d726211c755aef0b231a9a7079cf823e85dd45e678a5fde82",
+      "bytes": 5582
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/bl.py",
+      "sha256": "e06e8507a6878aa26fce133d2023072d8455762c168e8860e504ef75a6b5102e",
+      "bytes": 3633
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/calibrate_elevation.py",
+      "sha256": "57c1ae7f83967427ea01273f17c153362c753d851b4732e2a19f53b945875c8e",
+      "bytes": 5225
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/compare_silhouette.py",
+      "sha256": "70fe464bbca81d28701c6a15db1943de68e89ff795d80b190be38219e25da8fe",
+      "bytes": 5041
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/exact_hull.py",
+      "sha256": "05b74143d87c42d96a576711330eb5f4e65e05f2b15e88b6e96d4ccf0760eef9",
+      "bytes": 7705
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/find_view.py",
+      "sha256": "16c156478eb74c4d30a334fa880e1f44e8ad51d7a2173b40f2ab3e607599a340",
+      "bytes": 6360
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/gate_report.py",
+      "sha256": "1dafaabc507e5afffde935f99c82ed7e69077113ffbe63b657682cc99fdadf04",
+      "bytes": 6373
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/gen_to_lowpoly.py",
+      "sha256": "18c175fd8e61c6e521169c3989b55ce9070f670d0ea463624b769a5b0daba512",
+      "bytes": 4067
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/gltf_pbr_to_unity.py",
+      "sha256": "2a48e2c427921a4468b9b532a61049a1c7ae423429ee4aa86a7afc1d946c304c",
+      "bytes": 2514
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/hull_n_views.py",
+      "sha256": "0d028f17f77e5b45b9e9405e15df381d1d2289b52200472a24abcf99f7433d5c",
+      "bytes": 3282
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/hull_prep.py",
+      "sha256": "5f519a33a8f18e67b37b21d2f2e41a083db852648cc98db94a6804a04315fc73",
+      "bytes": 4330
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/hull_to_lowpoly.py",
+      "sha256": "58a25ac0d3dbb706694be094455a5edd5bbcf373551fd77ae38c82c854069420",
+      "bytes": 3612
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/hy3d_local_mv.py",
+      "sha256": "626e772566a56ff5a03e278a1e822ab707e2e6dae40dc5175ebe702bf25f06be",
+      "bytes": 4566
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/inspect_scene.py",
+      "sha256": "09c684c5ed783b7b5f0734d271623e2256a76f3dfd4435af12113b55bfb6d954",
+      "bytes": 8441
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/lpm.py",
+      "sha256": "fa2785b64377ee885af8e993241e6e2fe3a7a272abd9fb810d13026953c72a10",
+      "bytes": 23311
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/lpm_kit.py",
+      "sha256": "b2d6279109bc5fde0a543bb47965916f6a783b12f3c87492cfd58ab740ea998c",
+      "bytes": 10875
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/make_turnaround.py",
+      "sha256": "5917ea908f275626b200ccb2bf30fd6c46823b780715ad550f7f04549eb375bf",
+      "bytes": 6775
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/multiview_to_mesh.py",
+      "sha256": "daa338ce168526f5f6572f94d5d044c17b94cfe1437c9264695735a905378010",
+      "bytes": 5515
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/pbr_from_basecolor.py",
+      "sha256": "dbf99f78314af009bc8c6920dddd312123c2cab2b741c025465b86f06883096c",
+      "bytes": 3315
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/project_views_bake.py",
+      "sha256": "3b99500e8be4fe7e3150f7097703abdd8e30c2f209e69d281577ce37405f4d66",
+      "bytes": 8978
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/register_views.py",
+      "sha256": "d2cfb0d15d7cc2be6742c736710a87727146eda9df79557e0da91d5fdbeb02b4",
+      "bytes": 6612
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/render_n_views.py",
+      "sha256": "0b949a535c61fbacd6e50ac58cda382191d34a2e091f76e6a7089a4401c4b49d",
+      "bytes": 3063
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/render_ref_views.py",
+      "sha256": "ec4970c471b8ff2b0e84ccc58710940b3a651c3eec7a36e0c3bcc8de3b5b9123",
+      "bytes": 4947
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/render_unlit_views.py",
+      "sha256": "e42adfcaf386b1c530758298ed47b9865c0e112ad585bddda2b22b109f043a11",
+      "bytes": 4336
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/render_views.py",
+      "sha256": "86542ea278d5b9b4b28f9436f383ab8e0478ccab815fd165eceb120db40a5abd",
+      "bytes": 8622
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/score_views.py",
+      "sha256": "78401b18f820e664f5b385a6f1ba4597cc1aa04c115d6acddd4ee1dd12ae83e5",
+      "bytes": 6117
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/shape_from_views.py",
+      "sha256": "77fbd8f68dacc43ed24e4652e8c584bef79edea07b9d07c6ca2389930ad9048b",
+      "bytes": 6653
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/turntable.py",
+      "sha256": "582de35739f87cbb930eed07953eaa575b1cc1df588e11b013936f2696141447",
+      "bytes": 8217
+    },
+    {
+      "path": "skills/blender-lpm-skill/scripts/wire_pbr_export.py",
+      "sha256": "de4e07c55c0e497040a4fcef69f4a634243f668eaee0043b4a0c080a957b2990",
+      "bytes": 3870
+    }
+  ],
+  "omitted": [
+    {
+      "path": "docs/images/chest.png",
+      "bytes": 1279715,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/column_views.png",
+      "bytes": 164907,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/galea_views.png",
+      "bytes": 212044,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/gladius_views.png",
+      "bytes": 82900,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/lion_altar_exact.png",
+      "bytes": 1392501,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/lion_altar_local.png",
+      "bytes": 1442526,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/lion_altar_routeC.png",
+      "bytes": 1404733,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_chest.png",
+      "bytes": 1306080,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_chest_back.png",
+      "bytes": 1303701,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_chest_turntable.jpg",
+      "bytes": 94778,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_chest_views.png",
+      "bytes": 322723,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_villa.png",
+      "bytes": 1257350,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/roman_villa_views.png",
+      "bytes": 239149,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/scutum_overlay.png",
+      "bytes": 29846,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/scutum_views.png",
+      "bytes": 224202,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

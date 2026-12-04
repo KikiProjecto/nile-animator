@@ -1,0 +1,598 @@
+{
+  "repository": "shefq/blendrelay-mcp",
+  "commit": "6cd1fb01f0c955199d03187cdd48b60600c03467",
+  "url": "https://github.com/shefq/blendrelay-mcp",
+  "captured_at": "2026-12-04T04:12:14.377404+00:00",
+  "archive_url": "https://codeload.github.com/shefq/blendrelay-mcp/tar.gz/6cd1fb01f0c955199d03187cdd48b60600c03467",
+  "archive_sha256": "2d668a3c69a1719dc99c8acd825b9f8759bdcd84c83b50a6d1e0256c689f56ba",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "31ec8696ecb764f26ba064e138142cfa5e4466ea732a957d204a688efb265934",
+      "bytes": 796
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "sha256": "526d6e3ba84239fb814bd7613dd498246136b9f29533938c17fab0f606bc597d",
+      "bytes": 3567
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "sha256": "4dfd4d38ae81d7b666cf47e6bf8c879cdd5083f370dfa5c8cfba162fb9af5128",
+      "bytes": 661
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "b9a0b6398b1a2fbbf9bdce9c1ba8e39ec26ee933297f8a77dd6749c1b98d7f8c",
+      "bytes": 122
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "68c0574b2c77cf0f0b70d6423335e8dc77f67ff35ff7977edbf604a0c6f75283",
+      "bytes": 1084
+    },
+    {
+      "path": "OPTIMIZATION.md",
+      "sha256": "a4a178c178406f39e639e3754a950be3b0c99ced09e0ccd20076ec161c9eddd6",
+      "bytes": 4612
+    },
+    {
+      "path": "README.md",
+      "sha256": "b55cdaa0e3317bbca483c06891beff8cae24d3aee4bb45a2220d01cecb6c4268",
+      "bytes": 12261
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "e27721724f30f89b8c0de6a0c0969ef509e900adf9af1e30aeb8e0495a0bc78f",
+      "bytes": 1545
+    },
+    {
+      "path": "src/blendrelay_blender/COPYING.txt",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "bytes": 35147
+    },
+    {
+      "path": "src/blendrelay_blender/__init__.py",
+      "sha256": "c906773564171cd35d7846302f0b707f4b1a5f900c65fd4ef3e25589453fbcdc",
+      "bytes": 629
+    },
+    {
+      "path": "src/blendrelay_blender/agent_permissions.py",
+      "sha256": "40c1a21011af04c83e84cb27e31a262133b03286caabbf79d7b4143b4f3fe728",
+      "bytes": 10443
+    },
+    {
+      "path": "src/blendrelay_blender/agent_preferences.py",
+      "sha256": "9ed12291fceecea270efbdf275383886f4103b182bf6fd3a54dd9bd1aea55409",
+      "bytes": 5957
+    },
+    {
+      "path": "src/blendrelay_blender/agent_process.py",
+      "sha256": "805cf24a48a7e8646c82fa186ae3a8e45a5e277e8252da017774b2a4bc3a84da",
+      "bytes": 4603
+    },
+    {
+      "path": "src/blendrelay_blender/asset_import.py",
+      "sha256": "aa84d9fcbd02141b0e124e82e65d4b9467897a11bea1775a0de9575faf0c5b4f",
+      "bytes": 9732
+    },
+    {
+      "path": "src/blendrelay_blender/asset_rules.py",
+      "sha256": "3f07abe5a925cbde720b8c83bd2cb9581b8c726e5f755f64ca3d6f095d3a1a9d",
+      "bytes": 2360
+    },
+    {
+      "path": "src/blendrelay_blender/asset_ui.py",
+      "sha256": "0ad89e395ea85ff32db64c15d228934505a9a206a86647605280e003fe965be3",
+      "bytes": 11809
+    },
+    {
+      "path": "src/blendrelay_blender/blender_manifest.toml",
+      "sha256": "5ed4ca84f9134e8a0ebced34648ca9444ed143bc46c3ff8cab95e80eb46b4ab5",
+      "bytes": 517
+    },
+    {
+      "path": "src/blendrelay_blender/bridge_ui.py",
+      "sha256": "4e28067f6d6ad22b488254a0df087608a17862bcfe0ddcd2217b44787806b5b6",
+      "bytes": 117252
+    },
+    {
+      "path": "src/blendrelay_blender/claude_model_discovery.py",
+      "sha256": "1282ec06c62f66b64c6c3dec020785ced01ce72fce4e765ad0971c071397bfe4",
+      "bytes": 4301
+    },
+    {
+      "path": "src/blendrelay_blender/client.py",
+      "sha256": "c67f5cd9dcca62168ba57a0a3e24b47bb1bd1e4bd72c99c598eec071ef580c16",
+      "bytes": 4363
+    },
+    {
+      "path": "src/blendrelay_blender/conversation.py",
+      "sha256": "cdf776e9896a002820dbfdea0d2ed7e1439c83e0b618af40cbd38af6a200b67f",
+      "bytes": 883
+    },
+    {
+      "path": "src/blendrelay_blender/edit_context.py",
+      "sha256": "d45f6413e95b6a611da98a5436eb9d9333585a4f2fdd29eb105551dbd2cc4304",
+      "bytes": 7140
+    },
+    {
+      "path": "src/blendrelay_blender/focused_view.py",
+      "sha256": "602c8e7cbc3f526197a04e5adec92130f96da57971a8e91891eb33cc13ea3d94",
+      "bytes": 17501
+    },
+    {
+      "path": "src/blendrelay_blender/general.py",
+      "sha256": "1268669ddc6e7c52a816da2cf1b6dd1eb9dd7c9000f2d530a0cb5d04ac66de17",
+      "bytes": 39822
+    },
+    {
+      "path": "src/blendrelay_blender/hud_preferences.py",
+      "sha256": "7a9ede155ec06f6d799373acbf59107b5b70e9735591875646853798aa9e8c48",
+      "bytes": 3371
+    },
+    {
+      "path": "src/blendrelay_blender/mesh_tools.py",
+      "sha256": "fbca2bb17b3feae6d253ec23983c298713301183402acfabb2d2bae2e714b2d5",
+      "bytes": 5670
+    },
+    {
+      "path": "src/blendrelay_blender/prompt_editor.py",
+      "sha256": "b552a65eac437999371f6a27de8559a6f73a59a33e6c245df28fb6fc445ce087",
+      "bytes": 8222
+    },
+    {
+      "path": "src/blendrelay_blender/run_metrics.py",
+      "sha256": "a537e09f54e32a746e31d9882d8f0e89e212f3a3680a2feeeaed13a2a30283f6",
+      "bytes": 6432
+    },
+    {
+      "path": "src/blendrelay_blender/scene_helpers.py",
+      "sha256": "e6d9d80cb71dc98fedf6741a3534b670b1acfc288e7c0862dc0255cb0dc77862",
+      "bytes": 3750
+    },
+    {
+      "path": "src/blendrelay_blender/sketch.py",
+      "sha256": "97071e3d3f27841d6df0cfa569762182911108deb76aa4776216d0afb7b0f57d",
+      "bytes": 4082
+    },
+    {
+      "path": "src/blendrelay_blender/target_region.py",
+      "sha256": "ade5a5a0fcaa8ffcda19f0cd0c50abba36a0f790435038293a21d809b71fdc31",
+      "bytes": 13775
+    },
+    {
+      "path": "src/blendrelay_blender/transport.py",
+      "sha256": "d64742ec906cea9c98625353ae4ed32cb2f34adc342ca6b5b1f64a92df05fa16",
+      "bytes": 2524
+    },
+    {
+      "path": "src/blendrelay_blender/version.py",
+      "sha256": "25a129dc3fc663ec70ce2601802ec64a63fac270eb7f7c49874767cbd37c09cd",
+      "bytes": 824
+    },
+    {
+      "path": "src/blendrelay_blender/viewport_hud.py",
+      "sha256": "ec9eef2e988ea8d29689bad33393fed426cb802101a3d3c925404173557c6b99",
+      "bytes": 50733
+    },
+    {
+      "path": "src/blendrelay_blender/workflow.py",
+      "sha256": "2499c227138e7f7c0790aab790677fa83b18e52be95c0cd5cb95cb3f6298f102",
+      "bytes": 9978
+    },
+    {
+      "path": "src/blendrelay_mcp/__init__.py",
+      "sha256": "922f923590f29ace1856679e3efe2f75989e362ce92bfa71bdff94e24ebabf59",
+      "bytes": 41
+    },
+    {
+      "path": "src/blendrelay_mcp/addon_installer.py",
+      "sha256": "9aeed5da04a0f628fecc5c69d7712e5755918a00eb1903db64f21aecb551e9a4",
+      "bytes": 4391
+    },
+    {
+      "path": "src/blendrelay_mcp/cli.py",
+      "sha256": "d17fc5d62ea2c5bc125f01228536845bcfad425521e6ef8ee4e45b286dde7947",
+      "bytes": 8510
+    },
+    {
+      "path": "src/blendrelay_mcp/job_results.py",
+      "sha256": "bda303cce1d1f4d960b75fd8bb318616e1e4cd24b8821d1aa78e7c0d9a5f68f2",
+      "bytes": 3154
+    },
+    {
+      "path": "src/blendrelay_mcp/server.py",
+      "sha256": "f507fd779e7309cd51c998fa842a3813f76936e828531ab588f4e6d68b9e185d",
+      "bytes": 36824
+    },
+    {
+      "path": "src/blendrelay_mcp/validation.py",
+      "sha256": "2775d0ff9ed74fd071032949f604e8f081b7e3c2ed7a029abc4fdff77b958d42",
+      "bytes": 2479
+    },
+    {
+      "path": "src/blendrelay_runtime/__init__.py",
+      "sha256": "d3014eef6154a42743eabc093696941496583657a645eabf063ad08df7677ddc",
+      "bytes": 32
+    },
+    {
+      "path": "src/blendrelay_runtime/asset_broker.py",
+      "sha256": "1ed22ba2ca12b072663adcf0a3c7688e8c1fe134673298719f16c09fb4dec7af",
+      "bytes": 11285
+    },
+    {
+      "path": "src/blendrelay_runtime/asset_providers.py",
+      "sha256": "a2757f4efd1bf268b23df875c83af052d1b337aed35451df970ffb282f948fcb",
+      "bytes": 9749
+    },
+    {
+      "path": "src/blendrelay_runtime/asset_service.py",
+      "sha256": "9275b82cf0e8624b786e7658030836003c937c9aed6f04f871bc1329172de6a7",
+      "bytes": 5300
+    },
+    {
+      "path": "src/blendrelay_runtime/bridge.py",
+      "sha256": "85a040f6a277ef706b9672fc90eb11a903bb2ae1049c4760733feb4143548b29",
+      "bytes": 14449
+    },
+    {
+      "path": "src/blendrelay_runtime/cli.py",
+      "sha256": "6c22099fab2154f1408fcaf4537e3e842d2ce97225e2e8180b6177a7b4bf6f69",
+      "bytes": 4503
+    },
+    {
+      "path": "src/blendrelay_runtime/errors.py",
+      "sha256": "35d32fdef3f8f99e67988f7a251fe65409c29eba9f4bc92963075ca4397bf38e",
+      "bytes": 880
+    },
+    {
+      "path": "src/blendrelay_runtime/permissions.py",
+      "sha256": "ea827c0e2018f9bf60aa5e08fc95e32c33b61927f54a5f570d99c7dedc7f373a",
+      "bytes": 3340
+    },
+    {
+      "path": "src/blendrelay_runtime/protocol.py",
+      "sha256": "b650452e2e0b78b1c2f11b71102a9477cdfce04c308ac1fdf7bfba0d35a63078",
+      "bytes": 2130
+    },
+    {
+      "path": "src/blendrelay_runtime/service.py",
+      "sha256": "039224d8bf3ecf0f79e70afa84623d226f2d787a568e9fefc1b0b4eb002ffc4e",
+      "bytes": 9225
+    },
+    {
+      "path": "src/blendrelay_runtime/storage.py",
+      "sha256": "0a30767cff7c662f08773261f7a8ef631bfdb7b94eab634719b77ea5a9e58e30",
+      "bytes": 671
+    },
+    {
+      "path": "tests/blender_general.py",
+      "sha256": "2bb831787e19b8d762170b3ba8bd72ec623d4089d9189f35fc8deff221f0affb",
+      "bytes": 1624
+    },
+    {
+      "path": "tests/blender_general_live.py",
+      "sha256": "d6e995d214a6f257bdfd965d81dc001d311cef04e4c05772820f59bf9fce25f7",
+      "bytes": 366
+    },
+    {
+      "path": "tests/blender_optimization.py",
+      "sha256": "8b01ea88f69d875cbf78abd90fca14bf851f8d0ee5f77dd30ac21aface31e57e",
+      "bytes": 6349
+    },
+    {
+      "path": "tests/run_general_live.py",
+      "sha256": "8e0b9155a2efb493050ba33fdc9eaacf2944ba46968c8877237e1ca3da703802",
+      "bytes": 3145
+    },
+    {
+      "path": "tests/test_agent_friction.py",
+      "sha256": "d8b4189beb9315cca3b2a08a1ae63a186d3f16e069d9e89efce67bc70e0930f9",
+      "bytes": 17927
+    },
+    {
+      "path": "tests/test_agent_permissions.py",
+      "sha256": "26fbe24b840e5de9002b7f3732b238091a0c4b19ee7df1dbb3fcd14228fd6e09",
+      "bytes": 6306
+    },
+    {
+      "path": "tests/test_agent_preferences.py",
+      "sha256": "bbadaa3a47245eea1cc2c53e76771e1866b48db4dd7d341d6cac7fcbd2296924",
+      "bytes": 4893
+    },
+    {
+      "path": "tests/test_agent_process.py",
+      "sha256": "0a6c468d7b7d2dbc61b3c6cd491496fe1d0a280d05f3f7cf9ee8106e1d50aaa0",
+      "bytes": 6091
+    },
+    {
+      "path": "tests/test_asset_broker.py",
+      "sha256": "cea5e6beea20436f7fc50d937a64b097eeb7f36047a001a9b20000ca8b7f57ab",
+      "bytes": 7224
+    },
+    {
+      "path": "tests/test_bridge.py",
+      "sha256": "92aa004b135dedd279d2836ef45650fe05c8c54129bad7affa063edbe6ec55ae",
+      "bytes": 7559
+    },
+    {
+      "path": "tests/test_claude_models.py",
+      "sha256": "0af26f1039e73fdc744729b11b2661cb444b6635a30f4d33d674343148f6a9a7",
+      "bytes": 4697
+    },
+    {
+      "path": "tests/test_clear_data.py",
+      "sha256": "3b69dcd33ea0476b21b377f9a9cdfcf726f9e2ded77625333ebaf86935730d8b",
+      "bytes": 4464
+    },
+    {
+      "path": "tests/test_codex_models.py",
+      "sha256": "b4a6e16d868c7d95f3197d218b6ea04f8bb69ee4d7fd7d6a649f158fa2547d5a",
+      "bytes": 3063
+    },
+    {
+      "path": "tests/test_focused_view.py",
+      "sha256": "5b570ca24e0167f6e658e18581383801d187590011b588a272df900d0379d5cf",
+      "bytes": 6568
+    },
+    {
+      "path": "tests/test_gateway_process.py",
+      "sha256": "8fe2f924ba9b69aeac864784f4509dfbc58dd54684d0e1731b1a4a83897506b0",
+      "bytes": 2966
+    },
+    {
+      "path": "tests/test_hud_preferences.py",
+      "sha256": "c9839b1d618f5d9892b66844c3325fd29ac86723dd155751c75690630903e384",
+      "bytes": 3727
+    },
+    {
+      "path": "tests/test_hud_text_events.py",
+      "sha256": "d9d0e3ac3ac7f6336b378dfaf4a6534948346243952987c823580abe16f95e6d",
+      "bytes": 4932
+    },
+    {
+      "path": "tests/test_installation.py",
+      "sha256": "1293b95c363db6ed4430340e0fa45faef4184f416eea58554388253e5f929b24",
+      "bytes": 3880
+    },
+    {
+      "path": "tests/test_large_results.py",
+      "sha256": "318917e997b8975b30938d54f08484a6349a3d4adb5e87f80d4be195c533867b",
+      "bytes": 10432
+    },
+    {
+      "path": "tests/test_mcp_conformance.py",
+      "sha256": "f1709b30131d6a30a1083ca4a18ff376a4153245d162b6ffb169c8479457c547",
+      "bytes": 3839
+    },
+    {
+      "path": "tests/test_opencode.py",
+      "sha256": "0bb82f5a97bd43140dafeb0a40635f5cdaeda9ec17ae73dbca1226369adc7a40",
+      "bytes": 4762
+    },
+    {
+      "path": "tests/test_optimization.py",
+      "sha256": "ab75a1e56095fe2189cccaeb3c3c806dd4715758bb60ffe46d88222acfdcd4cb",
+      "bytes": 8116
+    },
+    {
+      "path": "tests/test_permissions.py",
+      "sha256": "c40c9dbc60ce1d2f7c457dcc45a70dd57d8833240aac801252df2f32aeac7731",
+      "bytes": 5520
+    },
+    {
+      "path": "tests/test_prompt_editor.py",
+      "sha256": "17979ad5e6b8a7df03ca8140b3d0d24c1488ed598dbef95e625cf9d091de6552",
+      "bytes": 5176
+    },
+    {
+      "path": "tests/test_protocol.py",
+      "sha256": "363c45ebe5ddacdcfdf9a8d97e50085f30af365d7f6c5aee18a85653fda93500",
+      "bytes": 6159
+    },
+    {
+      "path": "tests/test_runtime.py",
+      "sha256": "6a0239f8b99488e979c14572e0054dedac3f470d9875a05743e679e44a31d6f3",
+      "bytes": 1221
+    },
+    {
+      "path": "tools/build_extension.py",
+      "sha256": "03b8ba85fcc837ecc61be89e354c73e9e257a921b293a2734aa90cfb179e9b2c",
+      "bytes": 806
+    },
+    {
+      "path": "tools/run.py",
+      "sha256": "e751541ed8e742f3daafa9f1e4690026e39e9ed4689cd143b7792d76c871b549",
+      "bytes": 604
+    },
+    {
+      "path": "website/.nojekyll",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "path": "website/404.html",
+      "sha256": "b8441458a5f4f618c4f1e6601224b953541d1b03e35fac16ec1380e3e75a3d5e",
+      "bytes": 791
+    },
+    {
+      "path": "website/about/index.html",
+      "sha256": "d2912da804e97588d8ed482530770c0c50106ce8ed8665871bee286c608bfd19",
+      "bytes": 3728
+    },
+    {
+      "path": "website/assets/site.css",
+      "sha256": "0a2552dabeeef5cb82f5deec12d49c6e794b7df34acd8fe6aaa749ec2a1d0a5a",
+      "bytes": 11091
+    },
+    {
+      "path": "website/assets/site.js",
+      "sha256": "39deac17178cf428d862680ea4995694afb1287eb113db47d7bde5fc5ae6e4cb",
+      "bytes": 901
+    },
+    {
+      "path": "website/contact/index.html",
+      "sha256": "ee76f3e5708bb26049befc274e2654be992ee039962b77e8fb66519ee477464c",
+      "bytes": 2786
+    },
+    {
+      "path": "website/docs/index.html",
+      "sha256": "c3a5bd824f63b98098d1f9f303410805eab282b05f46cd75a9183a52c7992573",
+      "bytes": 4776
+    },
+    {
+      "path": "website/examples/dragon-city/index.html",
+      "sha256": "eedab97499c1e84df278cf8b86e164c1f8d6f9d106b4258023a9ee1a13fc8051",
+      "bytes": 10209
+    },
+    {
+      "path": "website/favicon.svg",
+      "sha256": "b1fe7d91fceacf52765286ef7486eb57e65aab4aebb9d27566a5ede4e36ce6cb",
+      "bytes": 349
+    },
+    {
+      "path": "website/features/index.html",
+      "sha256": "9830368504ba0fad32625aa9ee8502f3aeb051d2bcae1d7241830e15c13e812e",
+      "bytes": 5388
+    },
+    {
+      "path": "website/index.html",
+      "sha256": "e119b65994919cc12c45d9351f7be5afc9d76d74d7d8c876c8229559fc388ef3",
+      "bytes": 12495
+    },
+    {
+      "path": "website/install/index.html",
+      "sha256": "e4de8578dfc2df8ef8783581b1102d3b00ed5b34232cd1aeae56bbde9ffd59e5",
+      "bytes": 4962
+    },
+    {
+      "path": "website/integrations/index.html",
+      "sha256": "e0cd16f4728dfd7242d980d91e625c03f016cb2af147107143c88a3051ec5b3f",
+      "bytes": 4577
+    },
+    {
+      "path": "website/robots.txt",
+      "sha256": "654cb1cc927b31180d2cb6d3cac84d463caaca517ccb5edd221b1b4f1c120291",
+      "bytes": 84
+    },
+    {
+      "path": "website/sitemap.xml",
+      "sha256": "56808fb0f233249d9d53c67d284d15bbc5b43c58ba99b37562eebff41967be61",
+      "bytes": 772
+    },
+    {
+      "path": "website/troubleshooting/index.html",
+      "sha256": "329f500db1d2e9207d8ed3fc2f16fcdb22646b7b2ee7b6f4fc55938f4d9a0fc2",
+      "bytes": 4616
+    }
+  ],
+  "omitted": [
+    {
+      "path": "docs/images/blendrelay-blender-ai-interface.webp",
+      "bytes": 276294,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "docs/images/blendrelay-youtube-demo.jpg",
+      "bytes": 220113,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/blendrelay-ui-1024.webp",
+      "bytes": 43080,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/blendrelay-ui-640.webp",
+      "bytes": 19120,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/blendrelay-ui.webp",
+      "bytes": 140654,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-flight-animation-1024.webp",
+      "bytes": 99000,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-flight-animation-640.webp",
+      "bytes": 45514,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-flight-animation.webp",
+      "bytes": 288322,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-rig-1024.webp",
+      "bytes": 92034,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-rig-640.webp",
+      "bytes": 41028,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/dragon-rig.webp",
+      "bytes": 279688,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/hero-dragon-city-1024.webp",
+      "bytes": 97754,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/hero-dragon-city-640.webp",
+      "bytes": 45492,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/hero-dragon-city.webp",
+      "bytes": 295566,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/target-box-brazier-1024.webp",
+      "bytes": 103206,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/target-box-brazier-640.webp",
+      "bytes": 45648,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/target-box-brazier.webp",
+      "bytes": 317294,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/viewport-sketch-camera-1024.webp",
+      "bytes": 101690,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/viewport-sketch-camera-640.webp",
+      "bytes": 44676,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/media/viewport-sketch-camera.webp",
+      "bytes": 311262,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    },
+    {
+      "path": "website/assets/social-card.jpg",
+      "bytes": 116773,
+      "reason": "Media, model, archive or platform runtime not bundled"
+    }
+  ],
+  "scope": "Pinned code/documentation reference; no upstream code executed or runtime installed"
+}

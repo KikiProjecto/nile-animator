@@ -1,163 +1,187 @@
 {
   "status": "passed",
   "counts": {
-    "source_files": 24121,
-    "skills": 475,
-    "package_files": 24184,
-    "authored_markdown_links": 533,
-    "scanned_files": 24186
+    "source_files": 40299,
+    "skills": 504,
+    "package_files": 40364,
+    "authored_markdown_links": 574,
+    "scanned_files": 40366
   },
   "errors": [],
-  "limits": [
-    "proofs are two-second technical smoke tests, not finished films",
-    "clean-machine macOS/Windows installs not tested",
-    "optional provider accounts, inference and listening not verified",
-    "source redistribution terms vary; package has no blanket licence"
-  ],
+  "limits": "Local source and installer integrity plus selected Blender acceptance only. Full MCP stdio/client activation, five GPU/UI paths, other bridges, native Windows/macOS and remote GitHub URLs untested.",
+  "checked_at": "2026-12-04T05:01:19.135321+00:00",
   "tests": {
-    "command": "python3 -B -m unittest discover -s tests -q",
-    "passed": 58,
-    "failed": 0
-  },
-  "relocated_install": {
-    "tested": true,
-    "install_path_contains_spaces": true,
-    "integrity": "passed",
-    "reference_resolver": "passed",
-    "markdown_links_with_spaces": "passed",
-    "starter_projects": [
-      "threejs",
-      "blender"
-    ],
-    "preflight_tools": [
-      "python3",
-      "node",
-      "npm",
-      "ffmpeg",
-      "ffprobe",
-      "blender"
-    ]
-  },
-  "renderer_proofs": {
-    "threejs": {
-      "file": "docs/proof/threejs-technical-audio-smoke.mp4",
-      "sha256": "88e823b8fa7b414e37037541ef6a9c2f0c13307f753a77d56ac5673639cf2793",
-      "bytes": 72407,
-      "dimensions": [
-        320,
-        480
-      ],
-      "fps": 12,
-      "frames": 24,
-      "duration_seconds": 2,
-      "video_codec": "h264",
-      "audio_codec": "aac",
-      "audio_note": "synthetic test tone, not narration"
+    "package_regressions": {
+      "passed": 68,
+      "failed": 0
     },
     "blender": {
-      "file": "docs/proof/blender-picture-smoke.mp4",
-      "sha256": "a205f749680e66bb5141303e3df9df77fbfca40a54e39fcca2eedadf06b0bf1c",
-      "bytes": 19420,
-      "dimensions": [
-        320,
-        480
+      "schema_version": 1,
+      "checked_at": "2026-12-04T04:36:19.333178+00:00",
+      "stage": "live methods integrated; selected isolated runtime acceptance passed",
+      "blender_version": "5.3.0",
+      "source_repositories": 40,
+      "bundled_licensed_repositories": 37,
+      "canonical_source_methods": 366,
+      "default_production_method_links": 28,
+      "blender_hub": ".agents/skills/blender-workflow/SKILL.md",
+      "source_integrity": {
+        "status": "passed",
+        "manifest_listed_files": 15975,
+        "canonical_skill_hashes": 366
+      },
+      "tests": {
+        "el4cteo": {
+          "status": "passed",
+          "passed": 75,
+          "failed": 0,
+          "skipped": 5,
+          "evidence": "evidence/el4cteo-summary.json"
+        },
+        "blenderwright": {
+          "status": "passed",
+          "checks_passed": 15,
+          "proof_frames": [
+            1,
+            13,
+            25
+          ],
+          "evidence": "evidence/blenderwright-result.json",
+          "scope": "Signed addon socket and selected structured handlers; not MCP stdio/client registration"
+        },
+        "materialized_portable_method": {
+          "status": "passed",
+          "evidence": "evidence/materialized-method.json",
+          "blender_version": "5.3.0"
+        }
+      },
+      "visual_review": {
+        "performed_by": "agent",
+        "frames": [
+          1,
+          25
+        ],
+        "continuous_playback": false
+      },
+      "human_listening": false,
+      "global_addon_or_mcp_activation": false,
+      "runtime_secrets_or_settings_bundled": false,
+      "evidence_files": [
+        {
+          "path": "evidence/blenderwright-proof-01.png",
+          "bytes": 143992,
+          "sha256": "5e5d055285964b3b4938108b13e50cf3278f84f59462a3d92562baf2eb76d40b"
+        },
+        {
+          "path": "evidence/blenderwright-proof-13.png",
+          "bytes": 145036,
+          "sha256": "62a81aa6604f86756cf7fc0dc02c22c7fdb61c7f50b52e41be3e895001bbc096"
+        },
+        {
+          "path": "evidence/blenderwright-proof-25.png",
+          "bytes": 145669,
+          "sha256": "19289271be9e09f4d643ef05930525b3e46a2f9cba9484ac2c9c9d56ed6a0d71"
+        },
+        {
+          "path": "evidence/blenderwright-proof.blend",
+          "bytes": 114010,
+          "sha256": "078b86230f1a3e31b9fd7d0a289cd1fdfaef23087894d5c8de7a310b10c4cedd"
+        },
+        {
+          "path": "evidence/blenderwright-result.json",
+          "bytes": 3401,
+          "sha256": "d3fecb7de116cf82db353b758e6cdd217c06f396b00c1bae11be6d3d84ac05a7"
+        },
+        {
+          "path": "evidence/el4cteo-results.json",
+          "bytes": 17273,
+          "sha256": "9f4461c950dd6057efcd211c58b6eaf7e4cf681bb88461f288dcb8a5309f08d3"
+        },
+        {
+          "path": "evidence/el4cteo-summary.json",
+          "bytes": 5432,
+          "sha256": "cb8e0d32bc82966a03fb97aa9c5c761686e8a5bfbbf6e1d89afc2949536c4403"
+        },
+        {
+          "path": "evidence/materialized-method.json",
+          "bytes": 1273,
+          "sha256": "78dbe045159d299415375dff0e3e6a0edfa830690ddcc43c97bd2a439f1a611d"
+        }
       ],
-      "fps": 12,
-      "frames": 24,
-      "duration_seconds": 2,
-      "video_codec": "h264",
-      "audio_codec": null,
-      "audio_note": "intentionally silent technical picture"
+      "not_performed": [
+        "Full MCP stdio/client registration and tool schema acceptance",
+        "Other bundled MCP runtime implementations",
+        "Five explicitly skipped GPU/UI test paths",
+        "Native Windows and macOS runtime execution",
+        "Paid account connection, cost previews, uploads or asset generation",
+        "Universal certification of all imported methods or internet exhaustiveness"
+      ]
     }
   },
   "repository_installation": {
-    "skills_cli_version": "1.10.0",
-    "local_source_copy": "passed",
-    "fixture_completion": {
-      "status": "complete",
-      "restored": 457,
-      "checked": 457
-    },
-    "repeated_fixture_completion": {
-      "status": "complete",
-      "restored": 0,
-      "checked": 457
-    },
-    "local_installed_integrity": {
+    "stage": "passed",
+    "work_directory": "/home/kiki/Projects/nile-blender-install-validation-lox33k3g",
+    "remote_urls": "not tested; no publication performed",
+    "skills": {
       "status": "passed",
-      "counts": {
-        "source_files": 24121,
-        "skills": 475,
-        "package_files": 24184,
-        "authored_markdown_links": 533,
-        "scanned_files": 24186
+      "source": "complete local tree via cached official Skills CLI",
+      "destination": "/home/kiki/Projects/nile-blender-install-validation-lox33k3g/skills caller with spaces/.agents/skills/nile-animator",
+      "completion": {
+        "status": "complete",
+        "restored": 457,
+        "checked": 457
       },
-      "errors": [],
-      "limits": "Structural integrity only; renderer/provider readiness and media rights require separate checks."
-    },
-    "full_archive_installer": {
-      "status": "passed",
-      "transport": "loopback HTTP",
-      "source": "complete locally built tar.gz archive",
-      "relative_destination_survives_cleanup": true,
-      "verification": {
+      "repeat_completion": {
+        "status": "complete",
+        "restored": 0,
+        "checked": 457
+      },
+      "integrity": {
         "status": "passed",
-        "sealed_files_compared": 24184,
-        "package_manifest_matches_source": true
+        "sealed_files_compared": 40364,
+        "package_manifest_matches_source": true,
+        "blender_route_resolves_after_relocation": true
+      },
+      "blender_library": {
+        "status": "passed",
+        "repositories": 40,
+        "bundled_repositories": 37,
+        "source_files_checked": 15975,
+        "canonical_skills": 366,
+        "errors": [],
+        "limits": "Source integrity and discovery; not universal runtime or MCP readiness"
       }
     },
-    "relative_directory_and_project_regressions": "passed with real copying helper",
-    "remote_github_urls": "not tested; repository publication required",
-    "native_windows_macos": "not tested",
-    "git_commands_executed": false
-  },
-  "checked_at": "2026-12-03T13:06:34.512510+00:00",
-  "retained_technical_proof_rechecks": [
-    {
-      "file": "threejs-technical-audio-smoke.mp4",
-      "probe": {
-        "streams": [
-          {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 320,
-            "height": 480,
-            "r_frame_rate": "12/1",
-            "nb_frames": "24"
-          },
-          {
-            "codec_name": "aac",
-            "codec_type": "audio",
-            "r_frame_rate": "0/0",
-            "nb_frames": "95"
-          }
-        ],
-        "format": {
-          "duration": "2.000000"
-        }
-      },
-      "full_decode_exit_code": 0,
-      "decode_stderr": ""
-    },
-    {
-      "file": "blender-picture-smoke.mp4",
-      "probe": {
-        "streams": [
-          {
-            "codec_name": "h264",
-            "codec_type": "video",
-            "width": 320,
-            "height": 480,
-            "r_frame_rate": "12/1",
-            "nb_frames": "24"
-          }
-        ],
-        "format": {
-          "duration": "2.000000"
-        }
-      },
-      "full_decode_exit_code": 0,
-      "decode_stderr": ""
+    "curl": {
+      "status": "passed",
+      "transport": "loopback HTTP curl script and archive download",
+      "destination": "/home/kiki/Projects/nile-blender-install-validation-lox33k3g/curl caller with spaces/relative skill parent/nile-animator",
+      "relative_destination_survives_cleanup": true,
+      "integrity": {
+        "status": "passed",
+        "sealed_files_compared": 40364,
+        "package_manifest_matches_source": true,
+        "blender_route_resolves_after_relocation": true
+      }
     }
-  ]
+  },
+  "portable_blender_source_integrity": {
+    "status": "passed",
+    "repositories": 40,
+    "bundled_repositories": 37,
+    "source_files_checked": 15975,
+    "canonical_skills": 366,
+    "errors": [],
+    "limits": "Source integrity and discovery; not universal runtime or MCP readiness"
+  },
+  "portable_filenames": {
+    "case_collisions": [],
+    "windows_invalid_names": [],
+    "entries_checked": 51025,
+    "limits": "Filename scan, not a native Windows runtime test"
+  },
+  "package_manifest_sha256": "bea0da4b5977634e6eb09bd762ede7e4757f618921974b8f0cc70a5999b06a95",
+  "global_mcp_or_addon_activation": false,
+  "git_contribution_commands": false,
+  "publication": false
 }

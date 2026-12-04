@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Scenario Inc.
+# SPDX-License-Identifier: GPL-3.0-or-later
+# The fuzzed core modules import certifi through the job store. This pin is the
+# uv.lock entry exported with `uv export --format requirements-txt`;
+# tests/fuzz/test_harnesses.py checks that the two agree.
+certifi==2026.10.19 \
+    --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
+    --hash=sha256:42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b
