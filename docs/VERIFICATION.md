@@ -1,194 +1,89 @@
-# Verification of this package
+# Verification of the December 4 Blender integration
 
-Checked December 3, 2026. The package is built at `~/Projects/nile-animator/`.
-No git add, commit, branch change, push or other contribution command was executed.
-The complete source inventory, rather than the older discovery catalog, contains
-475 named skills / 468 distinct sources, the 117-entry style catalog and the
-separate 99-style Lemo library. Exact file counts, hashes and exclusions live in
-the manifests and are checked by `scripts/verify_package.py`.
+The portable package at `~/Projects/nile-animator/` contains 504 named skills
+from 497 distinct source entrypoints and the new Blender library. It preserves
+the 117-entry style catalog, separate 99-style Lemo library, sixteen creative
+animation/effects integrations, complete production contract and existing
+installation paths. No Git contribution commands or publication were performed.
 
-## Checks performed
+## Current checks
 
-All 58 focused unit checks passed on the final authored helpers.
+- All **68 package regression tests pass**. New tests cover source/hash drift,
+  ambiguous method IDs, portable path safety, renamed inert templates, source
+  fixtures in `work`/`models`/`smoke`, unlisted-file exclusion and refusal of
+  source/destination symlinks before an unintended write.
+- The live and portable Blender library checks pass for **40 surveyed
+  repositories, 37 licensed bundled snapshots, 15,975 source files and 366
+  canonical method entrypoints**. Three packs are link-only while redistribution
+  permission remains unconfirmed. Upstream notices and per-source terms remain.
+- **28 default Blender production methods** and the workflow hub are included in
+  ordinary skill discovery. Existing Scenario and motion-state variants remain.
+  The curated collector covers 435 entries; the complete 504-folder inventory
+  governs the portable snapshot.
+- On the existing Blender **5.3.0**, the pinned EL4CTEO in-Blender suite passed
+  **75 tests**, with **5 GPU/UI tests explicitly skipped**. All 171 files of
+  that source stayed unchanged. Test settings and generated fixtures remained
+  inside a disposable working directory.
+- The pinned Blenderwright add-on and signed socket client passed **15 checks**:
+  wrong-token rejection, authenticated handshake, raw Python disabled before
+  and after loading, structured mesh creation, measured keyframe interpolation,
+  save/reopen, reverse seeking, three CPU proof renders, clean process exit and
+  a closed endpoint. No persistent server or global add-on was activated.
+- The copied standalone `blender-core/scripts/env_report.py` executed correctly
+  from the materialized portable skill directory. Its `_bpyx.py` helper stays
+  beside it. This checks a real relocated entrypoint, not merely a file lookup.
+- The agent inspected rendered proof endpoints 1 and 25. The cube, moving sphere
+  and changed shadow are visible. The three PNGs and editable scratch `.blend`
+  are technical proofs; no completed-film, full-playback or listening claim.
 
-- Root skill metadata passed the installed skill-creator validator.
-- All 475 skill entrypoints match their manifest hashes; nested source symlinks
-  were materialized into regular files. The captured source set matched the live
-  Nile sources during the final drift check, with no new/missing skill names.
-- Focused unit checks cover preserving existing installations/projects, dry-run
-  behavior, complete copying, source tampering, path escape, forbidden runtime
-  state/binaries, measured captions, invalid timings, finite and whole-frame
-  durations, path relocation, pinned source staging and asset hash failures.
-- A complete package installation to a new path containing spaces succeeded.
-  Its relocated integrity check, original-source-path lookup, starter generation,
-  and direct reference loads passed. Markdown links remain valid when the
-  installed package path contains spaces.
-- Read-only preflight recorded actual local tools; primary npm metadata confirmed
-  Three.js 0.187.0, HyperFrames 0.10.10 and Remotion 4.0.548 on the check date.
-  These are documented installation choices, not clean-platform install tests.
-- Source-content scanning found no actual private-key or service-token patterns.
-  Pattern hits were reviewed as public documentation/example identifiers,
-  placeholder keys, or a coincidental match inside an embedded base64 image. A
-  pattern scan cannot prove the absence of every possible secret; no credential
-  store or account was copied.
-- Case-insensitive path collisions, Windows-invalid filenames and excessively
-  long relative paths were checked. Two p5 visual-test fixture directory names
-  contained pipes; their portable names use `%7C`, with byte-identical file
-  contents and explicit origin/path-rename records. No other invalid names or
-  long relative paths remained.
+See [Blender acceptance evidence](../references/nile/blender-integrations/readiness.json),
+[setup](BLENDER.md) and [static activation review](../references/nile/blender-integrations/SECURITY-REVIEW.md).
 
-## Actual renderer checks
+## Source closure and portability
 
-The original Three.js starter rendered three proof frames and a 24-frame,
-two-second 320×480 / 12 fps H.264 picture. Its absolute-time animation reproduced
-frame zero exactly after a reverse seek. An original synthetic test tone was
-added solely to test the final-media verifier. The resulting H.264/AAC technical
-MP4 passed full strict decoding, exact frames/duration, non-silence, integrated
-loudness (-16.01 LUFS), true peak (-12.04 dBTP) and zero start/end A/V difference.
-This is a tone test, not narration, music selection or a completed production.
-See [the measurement](../manifests/threejs-smoke.json),
-[portable technical MP4](proof/threejs-technical-audio-smoke.mp4) and
-[final-container motion samples](proof/threejs-motion-strip.png).
+Snapshotting preserves all manifest-listed Blender source files. Public
+`.env.example` templates use inert `.env.example.reference` names. Source
+fixtures called `work`, `models` or `smoke` remain distinguishable from actual
+runtime directories. Unlisted pinned-source files, real environment files,
+weights, private archives, native runtimes and installed dependencies remain
+excluded. No source scripts, accounts or installers run merely by loading a
+method. The package itself contains no source symlinks.
 
-The Blender starter was executed using Blender 5.3.0 in a fresh background
-process. The actual engine enum and node-material handling were corrected during
-validation. It saved editable mesh source, rendered three proof frames and a full
-24-frame, two-second 320×480 / 12 fps H.264 technical picture. Complete decoding,
-dimensions, fps, frame count and duration passed. It is intentionally silent for
-renderer testing and is not delivered as a finished film. See
-[the measurement](../manifests/blender-smoke.json),
-[portable technical MP4](proof/blender-picture-smoke.mp4) and
-[final-container motion samples](proof/blender-motion-strip.png).
+The current source snapshot and final package seal supply exact counts and
+hashes. The [machine-readable verification report](../manifests/verification.json)
+records the final source/installer checks and their actual stage. It and the
+package seal are excluded from their own recursive checksum calculation.
 
-Both final-container strips were visually inspected by the agent. This is sampled
-visual/motion review, not human listening or full continuous human playback.
-Negative media checks correctly rejected missing required audio, an incorrect
-60-second expectation for a two-second file, and an incorrect requested fps.
+## Installation and retained renderer evidence
 
-## Runtime and rights limits
+The README preserves both `npx skills add KikiProjecto/nile-animator` and curl
+installation guides. The cached official Skills CLI can install this whole
+nested library as one root skill. Its completion helper restores 457 skipped
+metadata fixtures from checksum-checked content, without downloads or overwrites.
+The curl installer verifies the full archive before copying and preserves
+caller-relative destinations. Twelve installer fixtures remain in the package
+regression suite. Use the current verification JSON for full refreshed-payload
+installation results; earlier December 3 installation results describe the
+previous sealed revision.
 
-Kokoro source staging was tested without installing dependencies, fetching models,
-starting a service or generating new speech. Hash-mismatch and reuse behavior are
-covered with local fixtures. Its new portable launch/take adapters need inference
-and listening acceptance on the target runtime; earlier captured Nile speech
-checks do not automatically certify these adapters on all platforms.
+Earlier two-second Three.js H.264/AAC tone and intentionally silent Blender
+H.264 technical MP4s remain unchanged under `docs/proof/`. Their recorded strict
+full decode, dimensions, frame count and duration results remain historical
+proof for those small paths. This integration does not relabel them as new films.
 
-No new models/browsers were downloaded, paid providers called, accounts connected,
-messages sent to people, cloud renders submitted, stock acquired or files
-published. Existing Three.js/Playwright packages and an existing Chromium binary
-were reused in a separate test project. Production film threads and earlier
-deliverables were preserved.
-
-Clean-machine Linux/macOS/Windows installation, all optional renderers/providers,
-human listening, exhaustive third-party script execution and public/commercial
-redistribution clearance remain unperformed. Read
-[distribution boundaries](DISTRIBUTION.md) before sharing the combined source
-library. Installation readiness means the skill and instructions are available;
-each selected engine still needs its project-specific proof and final checks.
-
-## Reproduce the package checks
+## Reproduce and interpret the checks
 
 ```sh
 python3 -B -m unittest discover -s tests -v
-python3 scripts/verify_package.py
-python3 scripts/doctor.py
+python3 -B scripts/verify_package.py
+python3 -B references/nile/blender-integrations/scripts/library.py verify
+python3 -B scripts/reference.py read blender
 ```
 
-The first two commands do not install or download anything. Tests use temporary
-directories; `-B` prevents bytecode files in the sealed library.
-The portable package includes these small technical MP4 proof shots, their
-measurement records and reviewed PNG motion strips. The separate validation
-project retains the editable smoke projects, original test-tone WAV, Blender
-scene files, logs and full frame samples; this evidence is not a finished-film
-deliverable.
-
-## Sixteen-library integration checks
-
-All sixteen source captures were checked against 8,898 original per-file hashes.
-The portable snapshot applies its additional documented privacy/media/rights
-exclusions; its own complete source manifest records every included byte.
-
-The new isolated Node runtime passed seeded Rough generation, Anime.js and GSAP
-forward/reverse seeks, a Zdog scene-graph update, Quarks fixed-step particle
-simulation, 244 pixelfx effect imports and seeded campfire pixel motion/replay.
-The embedded browser passed original p5 and Lottie drawing/reverse-seek checks,
-a Sakuga manual burst step and Quarks WebGL rendering with 15 particles after 30
-fixed steps. The resulting screenshot was visually inspected. See the
-[readiness record](../references/nile/creative-effects/readiness.json).
-
-p5's default module bundling failed in esbuild; the prebundled browser build
-passed after waiting for its first draw. Its default translation loader emitted
-missing-resource warnings; offline loading needs explicit localization review.
-The installed exact toolbox dependency set returned zero vulnerabilities from
-`npm audit` on the check date. This is a point-in-time registry result, not a
-security guarantee. No new browser, model, paid service or full film was needed.
-
-An additional snapshot fixture checks that a reserved font is excluded even
-with study-media inclusion enabled, its original hash is inventoried and nearby
-source code remains available. Native-library installation tests on clean
-macOS/Windows, new full exports from every source kit, Motion Canvas's Vite runner
-and Manim's optional TeX path remain unperformed.
-
-The source refresher refuses stale excluded payload destinations, and the
-integrity checker independently rejects excluded payload files. The final tests
-exercise both failure paths. Top-level repository metadata is ignored by sealing,
-verification and installation; a local fixture checks this without running git.
-Two p5 visual-test fixture directories use encoded portable names. Their original
-locations remain in source/origin manifests; restore original names on a suitable
-filesystem before running that upstream screenshot comparison suite.
-
-## Independent review corrections
-
-Napoleon's completed portability review identified native Windows separators in
-manifest keys. Staging, snapshotting, sealing and verification now use POSIX keys;
-simulated Windows-path fixtures cover seal/reseal/check and Kokoro staging.
-This supplements the Linux checks; it is not a native Windows installation test.
-
-TroyHunt's completed review identified three issues corrected in the root helpers:
-
-- Kokoro runtime verification now binds executable source files and the staged
-  receipt to the packaged source manifest and pinned commit. Changing both a
-  staged source file and its receipt no longer permits serving or take caching.
-- `scripts/hyperframes.py` forces both telemetry opt-out variables before the
-  pinned CLI starts. On Windows it runs Node's JavaScript entrypoint directly,
-  preserving shell metacharacters in filenames as ordinary arguments. The live
-  Nile workflow now requires the same opt-out for captured media-use helpers.
-- Reference capture caps compressed size, actual gzip expansion and member count.
-  It rejects unsafe archive paths and prepares accepted snapshots in temporary
-  staging. Rejected archives leave no published partial source directory.
-
-Upstream source bytes remain unchanged. Captured `.gitignore` and `.gitattributes`
-files are stored as inert `.reference` files, with original paths and hashes in
-the source/origin manifests. The root `.gitattributes` disables text conversion
-and clean filters so contribution/archive paths can preserve source bytes. This
-addresses actual ignored fixture files and a CRLF `.bat` source found during
-publication preparation, without executing any Git command.
-
-## Repository installation compatibility
-
-The README documents `npx skills add KikiProjecto/nile-animator` and the root
-curl installer. Skills CLI 1.10.0 was checked against its official source and
-installed into the existing npm cache for isolated local validation. Root skill
-discovery copies the nested library as one skill. Its copy filter excludes files
-named `metadata.json`; the local completion helper restores all 457 source
-fixtures from a sealed payload, preserving their exact captured hashes.
-
-Twelve local archive fixtures exercise the curl installer's checked extraction,
-path/link rejection, size bound, verification failure, destination preservation,
-argument forwarding, caller-relative destinations and dry-run. Both relative
-`--directory` and `--project` checks use the real copying helper and assert the
-installed files survive temporary staging cleanup. It requires Python 3.10 or newer, downloads no
-renderer/model, uses no Git command, and delegates copying to the non-overwriting
-installer. Source download and actual uncompressed tar data are bounded before
-extraction. Package hashes establish consistency; they do not authenticate a
-compromised upstream repository. Pin a reviewed revision for reproducibility.
-
-The official cached Skills CLI copied the complete local package into a project
-path containing spaces. Completion restored exactly 457 omitted fixtures; a
-second completion restored zero. The installed integrity check then passed for
-all 24,121 source files, 475 skills and 24,184 sealed package files. This is a
-local-source CLI test, not a test of the unpublished GitHub URL.
-
-The GitHub repository was not publicly visible during this work. The remote
-`KikiProjecto/nile-animator` npx command and raw curl URL require the user to publish
-this tree first. No repository was created, committed, pushed or published here.
+Full MCP stdio/client registration, other bridge implementations, the five
+skipped GPU/UI paths, native Windows/macOS execution, paid account connection,
+cost previews, uploads, asset generation, human listening and universal method
+certification were not performed. Remote GitHub installation URLs were not
+revalidated or published by this task. Local source/archive tests do not prove
+a remote unpublished URL. Read [distribution boundaries](DISTRIBUTION.md) before
+sharing the independent source components under their respective terms.

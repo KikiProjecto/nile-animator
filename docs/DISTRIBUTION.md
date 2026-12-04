@@ -35,3 +35,13 @@ Two p5 visual-test fixture directories have Windows-compatible names with pipes
 encoded as `%7C`. File bytes remain identical; `source-files.json:path_renames`
 and `origin-map.json` retain the original names and locations. This is a path
 adaptation, not a code rewrite or certification of the upstream screenshot suite.
+
+## Blender reference library
+
+The December 4 refresh adds 37 licensed fixed-revision source snapshots from a
+40-repository survey, retaining their original licence and notice files. See
+the [registry](../references/nile/blender-integrations/registry.json) for exact
+component revisions and recorded licence texts; the combined library has no
+single blanket redistribution licence. Three additional repositories remain
+links while redistribution permission is unconfirmed. Source libraries are
+not installed dependencies, accounts, model weights or active MCP services.

@@ -4,11 +4,11 @@ A portable agent skill for complete animation production: writing, reference
 study, 2D/2.5D/real 3D scenes, voxel worlds, characters, cameras, motion graphics,
 narration, captions, soundtrack, rendering and checked delivery.
 
-The captured library contains **475 named skills**, the **117-entry animation
+The captured library contains **504 named skills**, the **117-entry animation
 style catalog**, the separate **99-style Lemo catalog**, Nile's production and
 creative-direction guides, source tools, pinned references and runtime manifests.
 Counts describe the captured library, not certified renderers or unique aesthetics.
-Captured December 3, 2026. No git contribution command was run to create it.
+Captured December 4, 2026. No git contribution command was run to create it.
 
 ## Install with npx
 
@@ -51,7 +51,8 @@ The default destination is `~/.agents/skills/nile-animator`. The installer fetch
 the complete repository archive, checks its contents and package hashes, then
 copies it into the skill directory. It refuses an existing installation, runs
 no git command, and installs no renderer, account, model or service.
-The complete source library is roughly 678 MB before compression.
+See [the package manifest](manifests/package-files.json) and
+[verification report](manifests/verification.json) for measured payload size.
 
 To inspect the installer first, select an agent or pin a reviewed commit/tag:
 
@@ -72,6 +73,31 @@ the installed `SKILL.md` directly.
 These repository URLs require this prepared tree to be published to
 `KikiProjecto/nile-animator` on the `main` branch. Packaging does not publish it;
 the repository was not publicly accessible during the local checks.
+
+## Blender workflow
+
+The Blender extension surveys **40 selected repositories**, bundles **37 licensed
+source snapshots** and indexes **366 canonical methods**. This is a broad selected
+survey, not every Blender resource on the internet. Its **28 default production
+skills** and new `blender-workflow` hub connect modeling, materials, rigs,
+animation, cameras, Geometry Nodes, simulation, rendering, export and asset checks
+to Nile's existing workflow. Existing local variants are preserved.
+
+Start with [the portable Blender guide](docs/BLENDER.md). Set `NILE_SKILL` to
+this package's installed directory or local checkout, then load the workflow
+and relevant methods:
+
+```sh
+python3 "$NILE_SKILL/scripts/reference.py" read blender
+python3 "$NILE_SKILL/scripts/reference.py" read skill:blender-workflow
+python3 "$NILE_SKILL/scripts/reference.py" read skill:blender-core
+python3 "$NILE_SKILL/scripts/reference.py" read skill:blender-asset-qa
+```
+
+Add `skill:blender-motion-state-inspection` for rigs, contacts, retargeting or
+facing issues. Search the [pinned source library](references/nile/blender-integrations/README.md)
+for specialist methods. Source availability and checked runtime readiness are
+separate; selected MCP activation remains a separate target-host setup step.
 
 ## Use a local checkout
 
@@ -100,6 +126,7 @@ does not run installers, download models, configure accounts or launch services.
 - [Capabilities, observed versions and limits](docs/CAPABILITIES.md)
 - [Third-party rights and distribution scope](docs/DISTRIBUTION.md)
 - [Sixteen integrated drawing and effects libraries](docs/CREATIVE-EFFECTS.md)
+- [Blender skills, pinned sources and optional MCP setup](docs/BLENDER.md)
 - [Verification evidence](docs/VERIFICATION.md)
 - [User-run add and commit handoff](docs/GIT-HANDOFF.md)
 

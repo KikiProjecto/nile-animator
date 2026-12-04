@@ -54,7 +54,7 @@ or adapt a selected source after checking its dependencies.
 | --- | --- |
 | Complete film | `workflow`, `styles`, `creative`, `skill:motion-video-director` |
 | Real mesh 3D / voxel / Minecraft | `skill:threejs-scene-setup`, `skill:threejs-animation`, `skill:minecraft` or `skill:low-poly` |
-| Blender characters or scenes | `skill:blender-motion-state-inspection`, `skill:blender`, `craft3d` |
+| Blender characters or scenes | `blender`, `skill:blender-workflow`, `skill:blender-core`, `skill:blender-asset-qa`; add `skill:blender-motion-state-inspection` as needed |
 | React film | `skill:remotion-create`, `skill:remotion-best-practices`, `skill:remotion-captions`, `skill:remotion-render` |
 | HTML / CSS / GSAP film | `skill:hyperframes`, `skill:hyperframes-cli`, `skill:media-use` |
 | 2.5D cartoon or stickman | `cartoon`, `stickman`, `skill:directing-stickman-videos` |
@@ -73,6 +73,16 @@ The [full skill index](manifests/skills.json) includes every captured named skil
 including the additional skills absent from Nile's older catalog. The 117-entry
 style catalog and the separate 99-style Lemo catalog retain overlaps; these are
 source entries, not distinct certified renderers.
+
+For Blender, read [the portable integration guide](docs/BLENDER.md) and
+`reference.py read blender` before selecting methods. The
+[pinned source library](references/nile/blender-integrations/README.md) surveys
+40 selected repositories, bundles 37 licensed source snapshots and indexes 366
+canonical methods. Its 28 default production skills and `blender-workflow` hub
+preserve existing local variants. Add motion-state inspection for rigs,
+contacts, retargeting and facing problems. Source capture does not activate an
+MCP connection: selected bridge setup and runtime acceptance remain separate
+target-host steps.
 
 The [creative effects setup guide](docs/CREATIVE-EFFECTS.md) connects all sixteen
 requested libraries to captured source, exact dependency choices, executable

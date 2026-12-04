@@ -1,13 +1,13 @@
 # Capability and setup evidence
 
-Captured December 3, 2026. An installed source, imported module, proof frame,
+Updated December 4, 2026; earlier evidence retains its original date. An installed source, imported module, proof frame,
 rendered motion, final-file decode, agent visual review, human listening and user
 acceptance are separate evidence stages. Never infer a later stage from an earlier one.
 
 | Route | Captured Nile evidence | New-machine requirement |
 | --- | --- | --- |
 | Three.js real 3D/voxel | Earlier production mesh films and deterministic frame capture; project versions vary | Native proof shot, browser/GPU/dependency check and final export |
-| Blender | System Blender 5.3.0; retained original six-still kit demonstration | API/render-engine proof on the target machine |
+| Blender | Blender 5.3.0; 75 production-helper tests passed, 5 GPU/UI paths skipped; 15 signed-bridge checks and 3 CPU proof frames passed | Project-specific scene proof; full MCP stdio/client activation and skipped GPU/UI paths remain unchecked |
 | HyperFrames | Complete pinned source/skill routes; current CLI install guide | Install selected release and test its composition/export contract |
 | Remotion | Existing project packages; captured official reference collection | Keep packages in lockstep; prove the chosen composition and browser |
 | Lemo | 99 styles, pinned source, two-second mesh/audio technical smoke recorded | Own style proof, correct dependencies, rights and full-film soundtrack |
@@ -35,5 +35,16 @@ the animation lab uses 0.187.0, earlier voxel production used r169, and the Lemo
 core pins 0.170.0. Do not combine them indiscriminately.
 
 This build validates the package and its own helpers/starters. It does not certify
-all 475 source skills, every third-party script, every optional provider, all
+all captured source skills, every third-party script, every optional provider, all
 operating systems, human listening, or commercial redistribution eligibility.
+
+## Blender method library refresh
+
+The [Blender integration guide](BLENDER.md) routes the 37 licensed pinned libraries
+and 366 canonical methods from the 40-repository survey. The captured named-skill
+collection now has 504 entries; 28 new defaults and the Blender hub connect this
+library to production. These overlapping counts do not certify every method.
+See [exact acceptance evidence](../references/nile/blender-integrations/readiness.json).
+MCP stdio/client registration, other bridges, native Windows/macOS execution,
+paid accounts and human listening were not newly tested. No persistent server
+or global add-on was activated.

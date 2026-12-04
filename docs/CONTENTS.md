@@ -1,43 +1,35 @@
 # Complete captured contents
 
-Captured 2026-12-03T09:34:36.893088+00:00. 475 named skill entrypoints / 468 distinct source entrypoints. All are regular local files, with nested source links materialized.
+Captured 2026-12-04T04:52:08.869466+00:00. **504 named skill entrypoints / 497 distinct source entrypoints**. Source links are materialized as regular local files. The refreshed curated catalog covers 435 entries; the full folder inventory defines this package.
 
 ## Package layout
 
 | Path | Contents |
 | --- | --- |
-| `SKILL.md`, `agents/` | One portable entrypoint plus optional host metadata |
-| `docs/` | CLI activation, installation, production, audio, examples, checked Three.js/Blender technical MP4 proof shots, rights, git handoff |
-| `scripts/`, `templates/`, `tests/` | Portable helpers, original Three.js/Blender starters, focused validation |
-| `references/nile/` | Nile production guides, complete 475-skill collection, local source libraries and setup specifications |
-| `references/shared/` | Captured shared animation source catalog and media helper/provenance library |
-| `references/licenses/` | Upstream licences above selected nested source skill roots |
-| `manifests/` | Source/skill hashes, path mapping, runtime/assets/exclusion and package integrity records |
+| `SKILL.md`, `agents/` | Portable root entrypoint and optional host metadata |
+| `docs/` | Installation, production, Blender, creative effects, audio, examples, rights, checks and user-run Git handoff |
+| `scripts/`, `templates/`, `tests/` | Portable helpers, original starters and focused regression checks |
+| `references/nile/` | Nile workflows, all 504 named skills and pinned source libraries |
+| `references/nile/blender-integrations/` | 37 licensed source snapshots, 366 canonical methods, registry, setup limits and measured Blender evidence |
+| `references/shared/` | Captured animation catalog and cleared-media helper/provenance records |
+| `references/licenses/` | Upstream notices above selected nested skills |
+| `manifests/` | Source/skill/package hashes, origin paths, exclusions, runtime and installation evidence |
 
-## Completeness and exclusions
+## Source payload and exclusions
 
-The live folder inventory, rather than the curated 406-entry catalog, defines this snapshot. The additional 69 current entries are included. The refreshed curated catalog and original source documents are captured for traceability; the portable manifest covers every current folder. The 117-entry catalog and the separate 99-style Lemo catalog retain overlaps. Pinned source bodies, supporting text/code, fonts, pictures, templates, source locks and notices are copied where present.
+The source manifest contains **40,299 files / 799,197,587 bytes** before root helpers and manifests. The exclusion inventory records **2,146 entries**. These are the current exact inventory values, not a count of certified renderers.
 
-Virtual environments, installed dependencies, model/voice weights, native runtimes, process state, private chat/history and standalone demo/stock video/audio are excluded with an exact inventory. The supplied study-video location, length/source evidence and hash remain available; its copyrighted footage is not a production asset. These exclusions do not remove the writing, camera, renderer or analysis guides. See [distribution scope](DISTRIBUTION.md), [installation](INSTALL.md), and [external-files.json](../manifests/external-files.json).
+All current skill directories are included, with sibling source references where present. The 117-entry animation style catalog and separate 99-style Lemo library retain overlaps. The [sixteen creative-effects integrations](CREATIVE-EFFECTS.md) and [Blender integration](BLENDER.md) supplement them; counts must not be added as unique aesthetics.
 
-## Source payload
+The Blender survey covers 40 selected repositories. Three remain links because redistribution permission was not established; 37 licensed snapshots and their original notices are bundled. Default production routing uses 28 directly available methods and the Blender workflow hub; the wider 366-method source index is searched lazily.
 
-The captured source payload contains 24,121 files totaling 659,554,215 bytes before root guides/helpers/manifests. The explicit exclusion inventory contains 2,145 entries. These counts describe this snapshot and are checked by the package verifier.
+Private history, credentials, model/voice weights, native executables, installed dependencies, runtime state and standalone demo/stock audio/video remain excluded. Manifest-listed source examples in folders named `work` or `models` are code/fixtures rather than runtime environments. Public pinned `.env.example` templates are preserved inert as `.env.example.reference`; unlisted files and actual environment files are excluded.
 
-`docs/proof/` includes two small, original technical MP4s plus sampled motion
-strips. One is an intentionally silent Blender renderer check; the Three.js
-audio check uses a synthetic tone. Neither is a finished or narrated film.
+Repository rules retain original bytes as `.gitignore.reference` / `.gitattributes.reference`. Windows-incompatible pipe characters are encoded as `%7C`. Original paths and all deliberate renames remain in origin/source manifests. The Skills CLI compatibility payload currently restores **457** checksum-checked metadata fixtures; it downloads nothing and refuses conflicting files.
 
-Captured repository ignore/attribute rules retain their original bytes under
-`.gitignore.reference` and `.gitattributes.reference` names. Origin maps and path
-rename records resolve the original locations; these source rules cannot change
-which files the portable repository includes or normalize their line endings.
+`docs/proof/` retains earlier two-second Three.js and intentionally silent Blender technical MP4s. The Blender method library adds an original editable scratch scene, three CPU proof frames and measured source/helper checks. These are technical evidence, not finished films. Read [capability limits](CAPABILITIES.md), [distribution scope](DISTRIBUTION.md) and [verification](VERIFICATION.md).
 
-## Sixteen integrated source repositories
-
-See [the integration/setup guide](CREATIVE-EFFECTS.md) and [the pinned registry](../references/nile/creative-effects/registry.json). New source styles supplement the existing catalogs without merging overlapping counts. Restricted demo-character/font assets are explicitly excluded.
-
-## Every captured skill
+## Every captured named skill
 
 | Skill | Category | Source entrypoint |
 | --- | --- | --- |
@@ -80,7 +72,36 @@ See [the integration/setup guide](CREATIVE-EFFECTS.md) and [the pinned registry]
 | `bevy-voxel-data` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/bevy-voxel-data/SKILL.md) |
 | `bevy-voxel-pipeline` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/bevy-voxel-pipeline/SKILL.md) |
 | `bevy-voxel-runtime` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/bevy-voxel-runtime/SKILL.md) |
+| `blender-addon-development` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-addon-development/SKILL.md) |
+| `blender-animation` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-animation/SKILL.md) |
+| `blender-asset-qa` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-asset-qa/SKILL.md) |
+| `blender-character-rigging` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-character-rigging/SKILL.md) |
+| `blender-clothing` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-clothing/SKILL.md) |
+| `blender-core` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-core/SKILL.md) |
+| `blender-environment-kits` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-environment-kits/SKILL.md) |
+| `blender-export-pipelines` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-export-pipelines/SKILL.md) |
+| `blender-facial-shapekeys` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-facial-shapekeys/SKILL.md) |
+| `blender-game-optimization` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-game-optimization/SKILL.md) |
+| `blender-geometry-nodes` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-geometry-nodes/SKILL.md) |
+| `blender-hair-grooming` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-hair-grooming/SKILL.md) |
+| `blender-hardsurface-modeling` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-hardsurface-modeling/SKILL.md) |
+| `blender-lighting-lookdev` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-lighting-lookdev/SKILL.md) |
 | `blender-motion-state-inspection` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-motion-state-inspection/SKILL.md) |
+| `blender-pbr-materials` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-pbr-materials/SKILL.md) |
+| `blender-pipeline-automation` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-pipeline-automation/SKILL.md) |
+| `blender-rendering` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-rendering/SKILL.md) |
+| `blender-retopology-uv` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-retopology-uv/SKILL.md) |
+| `blender-scene-setup` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-scene-setup/SKILL.md) |
+| `blender-sculpting` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-sculpting/SKILL.md) |
+| `blender-simulation` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-simulation/SKILL.md) |
+| `blender-stylized-npr` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-stylized-npr/SKILL.md) |
+| `blender-texture-baking` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-texture-baking/SKILL.md) |
+| `blender-texturing` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-texturing/SKILL.md) |
+| `blender-time-of-day` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-time-of-day/SKILL.md) |
+| `blender-video-editing` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-video-editing/SKILL.md) |
+| `blender-weather-fx` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-weather-fx/SKILL.md) |
+| `blender-workflow` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-workflow/SKILL.md) |
+| `blender-workflow-recipes` | 3D, characters, cameras and engines | [Read](../references/nile/.agents/skills/blender-workflow-recipes/SKILL.md) |
 | `brandkit` | Design, assets and research support | [Read](../references/nile/.agents/skills/brandkit/SKILL.md) |
 | `break-ui` | Additional current Nile skill | [Read](../references/nile/.agents/skills/break-ui/SKILL.md) |
 | `breakdown` | Visual styles, explainers and motion graphics | [Read](../references/nile/.agents/skills/breakdown/SKILL.md) |
