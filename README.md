@@ -128,7 +128,6 @@ does not run installers, download models, configure accounts or launch services.
 - [Sixteen integrated drawing and effects libraries](docs/CREATIVE-EFFECTS.md)
 - [Blender skills, pinned sources and optional MCP setup](docs/BLENDER.md)
 - [Verification evidence](docs/VERIFICATION.md)
-- [User-run add and commit handoff](docs/GIT-HANDOFF.md)
 
 This is the complete captured **source and guidance** setup. Large installed
 dependencies, environments, model weights, process state and restricted standalone
