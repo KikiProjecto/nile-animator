@@ -1,4 +1,30 @@
-# Nile Animator
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/nile-animator-icon-still.svg">
+    <img src="docs/assets/nile-animator-icon.gif" width="112" height="112" alt="A grass-green hexagon gently moves while its two white-circle eyes glance and blink.">
+  </picture>
+</div>
+
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/nile-animator-title-still.svg">
+    <img src="docs/assets/nile-animator-title.gif" width="960" alt="nile-animator — custom ribbon lettering with a flowing green highlight.">
+  </picture>
+</h1>
+
+<p align="center">
+  <strong>From the first idea to the final frame.</strong><br>
+  2D animation · 2.5D scenes · real 3D · narration · captions · sound
+</p>
+
+<p align="center">
+  <a href="#install-with-npx">Install</a> ·
+  <a href="#use">Start creating</a> ·
+  <a href="docs/BLENDER.md">Blender</a> ·
+  <a href="docs/CONTENTS.md">Explore the library</a>
+</p>
+
+---
 
 A compact agent skill for complete 2D, 2.5D and real 3D animation, narration,
 captions, sound and verified delivery. The repository root contains **504 named
