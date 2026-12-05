@@ -72,7 +72,6 @@ install a renderer, authenticate an account or establish production readiness.
 - [Blender guidance](docs/BLENDER.md)
 - [Rights and notices](docs/DISTRIBUTION.md)
 - [Refresh and release](docs/MAINTENANCE.md)
-- [User-run Git handoff](docs/GIT-HANDOFF.md)
 
 The full local library is preserved separately at
 `~/Projects/nile-animator-full-source-20261205/` on the originating workstation.

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "distribution": "nile-animator-compact",
-  "file_count": 4094,
-  "expanded_bytes": 44745928,
+  "file_count": 4093,
+  "expanded_bytes": 44744738,
   "skill_count": 504,
   "blender_method_count": 366,
   "files": [
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "892597044f12f9c1cd4a4ab68a66ff5a791cacc3366a3418ba32616006d51ffb",
-      "bytes": 3254
+      "sha256": "55543e28441d1cdcce874fa1cb2dfb23114c6a3a4705672d44ca040d59edbb8e",
+      "bytes": 3208
     },
     {
       "path": "SKILL.md",
@@ -65,11 +65,6 @@
       "path": "docs/EXAMPLES.md",
       "sha256": "41965ecaead3ecfdb41f04f2bb9bd550a0b028b475d2499167281d4a0e3373f1",
       "bytes": 603
-    },
-    {
-      "path": "docs/GIT-HANDOFF.md",
-      "sha256": "22f758778c56761eed6cf8d092d55c33823879eeab75182d8218732f440fd27c",
-      "bytes": 1144
     },
     {
       "path": "docs/INSTALL.md",
