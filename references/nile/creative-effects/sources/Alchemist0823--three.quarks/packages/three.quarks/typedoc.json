@@ -1,4 +1,0 @@
-{
-  "extends": ["../../typedoc.package.json"],
-  "entryPoints": ["src/index.ts"]
-}

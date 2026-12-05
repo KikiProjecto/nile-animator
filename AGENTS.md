@@ -1,13 +1,12 @@
 # Working on Nile Animator
 
-- Read `SKILL.md` and the relevant guide before production or package changes.
-- Keep the current user's requested duration, language and actual 2D/3D technique.
-- Preserve the byte-identical source snapshots under `references/`; adapt portable
-  behavior in root helpers/docs, and record deliberate source refreshes in manifests.
-- Do not run an upstream source's setup, updater, uploader or publisher implicitly.
-- Do not add secrets, accounts, private chat history, environments, dependency
-  trees, weights, process state or restricted standalone stock media to the package.
-- Use `python3 scripts/verify_package.py` and `python3 -B -m unittest discover -s tests`.
-- Use the actual renderer and a final-container check for production claims.
-- Preserve existing user work. No git contribution commands unless the current user
-  explicitly authorizes executing them; a handoff document is not authorization.
+- Read `SKILL.md` and the selected method before production.
+- Keep the repository root compact. Full source trees, media, dependencies,
+  models and evidence archives belong outside this installable repository.
+- Verify with `python3 -B scripts/verify_compact.py` after any package refresh.
+- Refresh through the builder in the preserved full source library; see
+  `docs/MAINTENANCE.md`. Preserve pinned reference bytes and licence notices.
+- Keep the user's duration, language, real 2D/2.5D/3D technique and soundtrack.
+- Never run upstream setup, uploads or publishing implicitly.
+- Preserve existing user work. Do not stage, commit or publish without explicit
+  authorization. Commit messages must have no assistant attribution trailers.

@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://shefq.github.io/blendrelay-mcp/sitemap.xml

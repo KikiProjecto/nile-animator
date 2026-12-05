@@ -1,8 +1,0 @@
-{
-  "request": {
-    "jsonrpc": "2.0",
-    "method": "notifications/initialized"
-  },
-  "status": 202,
-  "body": ""
-}

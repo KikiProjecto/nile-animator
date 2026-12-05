@@ -1,4 +1,0 @@
-interface:
-  display_name: "Paper Vinyl · 唱片微缩世界"
-  short_description: "Render realistic record-top worlds with a visible recurring beat"
-  default_prompt: "用 $paper-vinyl 为这段音乐制作写实的盘上微缩景观，用一个具体动作持续踩拍，以固定整机全景交付成片和可编辑工程。"

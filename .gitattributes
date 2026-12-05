@@ -1,3 +1,2 @@
-# Package manifests describe exact source bytes, including original line endings.
-# Captured upstream attribute files are inert .gitattributes.reference files.
+# Preserve sealed source bytes on all platforms.
 * -text -filter

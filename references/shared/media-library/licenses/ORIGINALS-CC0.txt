@@ -1,6 +1,0 @@
-Original music synthesis, SFX synthesis, typographic reaction cards and transition clips.
-Created locally for this library; no third-party audio/video samples.
-To the extent copyright applies, these original assets are dedicated under CC0 1.0 Universal.
-https://creativecommons.org/publicdomain/zero/1.0/
-Font: DejaVu Sans (separate font license; font file not redistributed).
-Generated music uses a loop-safe edge fade; test the seam for the chosen use.

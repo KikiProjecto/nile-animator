@@ -1,6 +1,0 @@
-interface:
-  display_name: "Nile Animator"
-  short_description: "Complete animation, sound and verified film delivery"
-  default_prompt: "Use $nile-animator to produce an original animation with measured narration, synchronized sound and verified delivery."
-policy:
-  allow_implicit_invocation: true
