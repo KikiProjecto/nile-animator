@@ -1,16 +1,14 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/nile-animator-icon-still.svg">
-    <img src="docs/assets/nile-animator-icon.gif" width="112" height="112" alt="A grass-green hexagon gently moves while its two white-circle eyes glance and blink.">
-  </picture>
+  <img src="docs/assets/nile-animator-icon.svg" width="112" height="112" alt="A grass-green hexagon gently moves while its two white-circle eyes glance and blink.">
 </div>
 
-<h1 align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/nile-animator-title-still.svg">
-    <img src="docs/assets/nile-animator-title.gif" width="960" alt="nile-animator — custom ribbon lettering with a flowing green highlight.">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/nile-animator-title-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/nile-animator-title-light.svg">
+    <img src="docs/assets/nile-animator-title-light.svg" width="840" alt="nile-animator — custom solid lettering with a flowing green ripple.">
   </picture>
-</h1>
+</div>
 
 <p align="center">
   <strong>From the first idea to the final frame.</strong><br>

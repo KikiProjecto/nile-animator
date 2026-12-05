@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "distribution": "nile-animator-compact",
-  "file_count": 4099,
-  "expanded_bytes": 45775460,
+  "file_count": 4098,
+  "expanded_bytes": 44772672,
   "skill_count": 504,
   "blender_method_count": 366,
   "files": [
@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ed067af623026048772da4126fa224cf48cffb564822f53fd47e58c95ef1cf01",
-      "bytes": 4190
+      "sha256": "36741c6b0925e5f39e68c293b03a71c47298fe815e21a2c2bc308ee1271f78c9",
+      "bytes": 4160
     },
     {
       "path": "SKILL.md",
@@ -93,28 +93,23 @@
     },
     {
       "path": "docs/assets/NOTICE.md",
-      "sha256": "d5b6332f83913f004d1f0e1fecbd77d082381a9caeb643ba176b72292c688dfb",
-      "bytes": 1002
+      "sha256": "2ae14c6660352bfbb8b4326da8d0035b825503b5fc7897c21454dfc8b5055979",
+      "bytes": 1095
     },
     {
-      "path": "docs/assets/nile-animator-icon-still.svg",
-      "sha256": "b28c97e7942c63ac941ea52bef2f3f599035844811fe09edac511900d55a6543",
-      "bytes": 1137
+      "path": "docs/assets/nile-animator-icon.svg",
+      "sha256": "620a4ce48031e87d45ca2788c7ff4ba5d01cc39bc85fe6b3488e55c1b0216388",
+      "bytes": 1550
     },
     {
-      "path": "docs/assets/nile-animator-icon.gif",
-      "sha256": "2dc6fdbcea35af577795edb41fab40da816072a1a53797ef4216ac9fe6548ba1",
-      "bytes": 215228
+      "path": "docs/assets/nile-animator-title-dark.svg",
+      "sha256": "c7d3760c2e8697e0a800e36232b161c60e3bc59c96403af47c61e9a4a17f349f",
+      "bytes": 7760
     },
     {
-      "path": "docs/assets/nile-animator-title-still.svg",
-      "sha256": "bcb57c52b63d69aab0787c54122353ea016a0ac83fd085d029796ffe5622f6c7",
-      "bytes": 53414
-    },
-    {
-      "path": "docs/assets/nile-animator-title.gif",
-      "sha256": "db52e494e498fa0fde0d38c4c75ed0741bab794822061be61df84bea4d12ebd7",
-      "bytes": 750143
+      "path": "docs/assets/nile-animator-title-light.svg",
+      "sha256": "9c9e26e3fcf07f8205bc0e304087eaba07adca54cf5afe789cc0e92560cbd84e",
+      "bytes": 7761
     },
     {
       "path": "install.sh",

@@ -1,18 +1,20 @@
 # README identity assets
 
-The Nile wordmark uses original, hand-constructed lowercase paths. The mascot
-is a simple grass-green hexagon with two white circular eyes. The moving assets
-are self-contained, silent, six-second GIF loops; neither needs a font request,
-remote image service, script or additional renderer to display.
+The Nile wordmark uses original, hand-constructed lowercase filled paths. The
+mascot is a simple grass-green hexagon with two white circular eyes. These
+self-contained SVGs use CSS keyframes for six-second looping motion, with no
+font requests, external images, scripts or dependencies.
 
-The matching `*-still.svg` files contain outlined shapes and serve readers
-whose browser requests reduced motion. The icon has a transparent background.
-The README centers the mascot above the animated title at the top of the page.
+Both title variants have a transparent background and solid lettering, without
+an outline, border, frame or shadow. README selects deep forest lettering for
+light mode and soft white lettering for dark mode with a picture element.
+The grass-green mascot stays the same in both modes, centered above the title.
+Every SVG stops its animation when the browser requests reduced motion.
 
-Small supporting labels in the title were rendered from DejaVu Sans and
-DejaVu Sans Mono. Their licence is retained in `FONT-LICENSE.txt`. No font
-binaries, stock images, third-party character or upstream logo are included.
+The DejaVu licence in FONT-LICENSE.txt is retained for the supporting labels
+used in the previous, locally archived assets. The current SVGs do not use a
+font or contain those labels.
 
 Keep these original assets when refreshing the compact package. If README or
-asset bytes change, update their rows in `manifests/compact-files.json` and run
+asset bytes change, update their rows in manifests/compact-files.json and run
 `python3 -B scripts/verify_compact.py` before committing.
