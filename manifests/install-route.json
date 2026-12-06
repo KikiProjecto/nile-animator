@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "supported_methods": ["npx-skills"],
+  "cli_package": "skills",
+  "cli_version": "1.10.1",
+  "node_minimum": "22.20.0",
+  "source": "KikiProjecto/nile-animator",
+  "skill": "nile-animator",
+  "copy_mode": true,
+  "custom_installer": false,
+  "native_cli": "scripts/nile_cli.py",
+  "native_launcher": "bin/nile-animator",
+  "scope": "Remote publication is separate. Local snapshots use the same npx CLI with a local source path."
+}

@@ -10,3 +10,8 @@
 - Never run upstream setup, uploads or publishing implicitly.
 - Preserve existing user work. Do not stage, commit or publish without explicit
   authorization. Commit messages must have no assistant attribution trailers.
+
+- Install and update Nile only through the npx Skills CLI route in docs/INSTALL.md.
+  Keep one supported method; do not restore the retired custom installers.
+- Keep native CLI updates isolated to the invoking install, preserve modified
+  files, retain rollback backups and enforce the existing compact bounds.

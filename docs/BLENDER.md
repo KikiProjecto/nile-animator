@@ -1,5 +1,9 @@
 # Blender methods in the compact install
 
+For Rickstyle / GrabityMan V5, read [the bundled Rickstyle route](RICKSTYLE.md).
+Its pinned source, adapted 3D kit, texture generator and scaffold/preview helper
+are included exceptions to the larger source-tree exclusions below.
+
 The compact bundle contains **366 indexed Blender method entrypoint texts** and
 the 28 default Blender production skill guides within the named Nile skill
 collection. Search and read them with:

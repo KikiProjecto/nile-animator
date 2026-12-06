@@ -46,6 +46,7 @@ the source for optional upstream examples and executable integration code.
 | Complete film | `workflow`, `styles`, `creative`, `skill:motion-video-director` |
 | Real mesh 3D / voxel / Minecraft | `skill:threejs-scene-setup`, `skill:threejs-animation`, `skill:minecraft` |
 | Blender scenes and animation | `blender`, `skill:blender-workflow`, `skill:blender-core`, then `docs/BLENDER.md` |
+| Rickstyle / GrabityMan V5 3D characters | `rickstyle`, then `rickstyle-mode` and `rickstyle-camera`; use `scripts/rickstyle.py` |
 | React / HTML film | `skill:remotion-create`, `skill:hyperframes`, `skill:hyperframes-cli` |
 | 2.5D / stickman | `cartoon`, `stickman`, `skill:directing-stickman-videos` |
 | Writing, acting, cameras | `creative`, `content`, `camera`, `craft3d` |
@@ -55,6 +56,15 @@ the source for optional upstream examples and executable integration code.
 Use `python3 "$NILE_SKILL/scripts/reference.py" search WORD` to find other
 entrypoints. `manifests/skills.json` indexes the 504 named entries. The Blender
 method index is `manifests/blender-methods.json`.
+
+Rickstyle adds pinned MIT-licensed direction references, a texture generator,
+3D character/camera/material helpers and a portable scaffold/preview command.
+Read [the Rickstyle route](docs/RICKSTYLE.md) before executing its adapted starter.
+Install Nile through the single [npx Skills CLI route](docs/INSTALL.md).
+The bundled [native CLI](docs/CLI.md) exposes `explain`, `list`, `style`, `audio`,
+topic navigation and the existing production helpers. Its explicit `update`
+stages via the same npx route and verifies only this installed copy before
+replacement; it refuses local edits and retains a rollback backup.
 
 ## Production contract
 

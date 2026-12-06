@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Verify file integrity and expected indexes for a compact Nile install."""
+"""Verify bounded file integrity and expected indexes for a compact Nile install."""
 import argparse
 import hashlib
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
+import stat
 import sys
 from urllib.parse import unquote, urlsplit
 
@@ -13,148 +14,334 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = Path('manifests/compact-files.json')
 MAX_EXPANDED = 48 * 1024 * 1024
 MAX_ENTRIES = 12000
+MAX_MANIFEST = 4 * 1024 * 1024
+MAX_TEXT = 4 * 1024 * 1024
+MAX_DEPTH = 64
+READ_CHUNK = 1024 * 1024
+SAFE_DESCRIPTOR_ACCESS = (bool(getattr(os, 'O_NOFOLLOW', 0)) and os.open in os.supports_dir_fd
+                          and os.stat in os.supports_dir_fd and os.scandir in os.supports_fd)
 
 
-def digest(path):
-    value = hashlib.sha256()
-    with path.open('rb') as source:
-        for block in iter(lambda: source.read(1024 * 1024), b''):
-            value.update(block)
-    return value.hexdigest()
+def identity(info):
+    return (info.st_dev, info.st_ino, info.st_mode, info.st_size,
+            info.st_mtime_ns, info.st_ctime_ns)
+
+
+def relative_name(value):
+    if not isinstance(value, str) or not value or len(value) > 4096 or '\x00' in value:
+        raise ValueError('Invalid package path type or length')
+    relative = PurePosixPath(value)
+    if (relative.is_absolute() or not relative.parts or '..' in relative.parts
+            or '\\' in value or ':' in value or relative.parts[0] == '.git'
+            or value != relative.as_posix() or value == '.'):
+        raise ValueError(f'Unsafe package path: {value[:160]}')
+    return relative
 
 
 def contained(root, value):
-    relative = Path(value)
-    if (not relative.parts or relative.is_absolute() or '..' in relative.parts
-            or '\\' in value or ':' in value or relative.parts[0] == '.git'):
-        raise ValueError(f'Unsafe package path: {value}')
-    path = root / relative
-    if not path.resolve().is_relative_to(root):
-        raise ValueError(f'Package path escapes root: {value}')
-    return path
+    return Path(root).joinpath(*relative_name(value).parts)
+
+
+class BoundedTree:
+    """Keep traversal rooted at no-follow directory descriptors, not resolved aliases."""
+    def __init__(self, root):
+        if not SAFE_DESCRIPTOR_ACCESS:
+            raise ValueError('Safe compact verification requires no-follow directory descriptors on this platform')
+        self.root = Path(os.path.abspath(os.fspath(root)))
+        self.directory_flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW | os.O_CLOEXEC
+        self.file_flags = os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK | os.O_CLOEXEC
+        self.fd = self.open_absolute_root()
+        self.root_identity = identity(os.fstat(self.fd))[:2]
+
+    def close(self):
+        if self.fd is not None:
+            os.close(self.fd)
+            self.fd = None
+
+    def open_absolute_root(self):
+        fd = os.open(self.root.anchor, self.directory_flags)
+        try:
+            for part in self.root.parts[1:]:
+                before = os.stat(part, dir_fd=fd, follow_symlinks=False)
+                if not stat.S_ISDIR(before.st_mode):
+                    raise ValueError('Compact root has a symlink or non-directory ancestor')
+                next_fd = os.open(part, self.directory_flags, dir_fd=fd)
+                if identity(os.fstat(next_fd))[:2] != identity(before)[:2]:
+                    os.close(next_fd)
+                    raise ValueError('Compact root ancestor changed during verification')
+                os.close(fd)
+                fd = next_fd
+            return fd
+        except BaseException:
+            os.close(fd)
+            raise
+
+    def parent(self, name):
+        parts = relative_name(name).parts
+        fd = os.dup(self.fd)
+        try:
+            for part in parts[:-1]:
+                before = os.stat(part, dir_fd=fd, follow_symlinks=False)
+                if not stat.S_ISDIR(before.st_mode):
+                    raise ValueError(f'Symlink or non-directory ancestor: {name[:160]}')
+                next_fd = os.open(part, self.directory_flags, dir_fd=fd)
+                if identity(os.fstat(next_fd))[:2] != identity(before)[:2]:
+                    os.close(next_fd)
+                    raise ValueError('Package directory changed during verification')
+                os.close(fd)
+                fd = next_fd
+            return fd, parts[-1]
+        except BaseException:
+            os.close(fd)
+            raise
+
+    def read(self, name, *, limit, expected=None, hash_only=False):
+        parent, leaf = self.parent(name)
+        fd = None
+        try:
+            before = os.stat(leaf, dir_fd=parent, follow_symlinks=False)
+            if not stat.S_ISREG(before.st_mode):
+                raise ValueError(f'Expected a regular file without symlinks: {name[:160]}')
+            if before.st_size > limit:
+                raise ValueError(f'File exceeds byte limit before opening: {name[:160]}')
+            if expected is not None and identity(before) != identity(expected):
+                raise ValueError(f'File changed before reading: {name[:160]}')
+            fd = os.open(leaf, self.file_flags, dir_fd=parent)
+            opened = os.fstat(fd)
+            if not stat.S_ISREG(opened.st_mode) or identity(opened) != identity(before):
+                raise ValueError(f'File changed while opening: {name[:160]}')
+            size = before.st_size
+            remaining = size
+            chunks = []
+            value = hashlib.sha256()
+            while remaining:
+                block = os.read(fd, min(READ_CHUNK, remaining))
+                if not block:
+                    raise ValueError(f'File shrank while reading: {name[:160]}')
+                remaining -= len(block)
+                if hash_only:
+                    value.update(block)
+                else:
+                    chunks.append(block)
+            if os.read(fd, 1):
+                raise ValueError(f'File grew while reading: {name[:160]}')
+            if (identity(os.fstat(fd)) != identity(before)
+                    or identity(os.stat(leaf, dir_fd=parent, follow_symlinks=False)) != identity(before)):
+                raise ValueError(f'File changed during reading: {name[:160]}')
+            return value.hexdigest() if hash_only else b''.join(chunks)
+        finally:
+            if fd is not None:
+                os.close(fd)
+            os.close(parent)
+
+    def preflight(self):
+        files, directories = {}, {}
+        count = total = 0
+
+        def walk(fd, prefix='', depth=0):
+            nonlocal count, total
+            if depth > MAX_DEPTH:
+                raise ValueError('Compact package exceeds its directory-depth limit')
+            with os.scandir(fd) as entries:
+                for entry in entries:
+                    if not prefix and entry.name == '.git':
+                        continue
+                    name = prefix + entry.name
+                    count += 1
+                    if count > MAX_ENTRIES:
+                        raise ValueError('Compact package exceeds its filesystem-entry limit')
+                    if entry.name == '.git':
+                        raise ValueError(f'Nested .git is not allowed: {name[:160]}')
+                    info = os.stat(entry.name, dir_fd=fd, follow_symlinks=False)
+                    if stat.S_ISDIR(info.st_mode):
+                        child = os.open(entry.name, self.directory_flags, dir_fd=fd)
+                        try:
+                            if identity(os.fstat(child))[:2] != identity(info)[:2]:
+                                raise ValueError('Package directory changed during preflight')
+                            directories[name] = identity(info)
+                            walk(child, name + '/', depth + 1)
+                        finally:
+                            os.close(child)
+                    elif stat.S_ISREG(info.st_mode):
+                        total += info.st_size
+                        if total > MAX_EXPANDED:
+                            raise ValueError('Compact package exceeds its expanded-byte limit')
+                        files[name] = info
+                    else:
+                        raise ValueError(f'Expected regular file or directory, not symlink/special node: {name[:160]}')
+        walk(self.fd)
+        return files, directories
+
+    def unchanged(self, files, directories):
+        current_fd = self.open_absolute_root()
+        try:
+            if identity(os.fstat(current_fd))[:2] != self.root_identity:
+                raise ValueError('Compact root changed during verification')
+        finally:
+            os.close(current_fd)
+        after_files, after_directories = self.preflight()
+        if ({name: identity(info) for name, info in after_files.items()}
+                != {name: identity(info) for name, info in files.items()}
+                or after_directories != directories):
+            raise ValueError('Compact tree changed during verification')
+
+
+def digest(path, expected_size=None, *, access=None, expected=None):
+    own = access is None
+    if own:
+        path = Path(os.path.abspath(os.fspath(path)))
+        access = BoundedTree(path.parent)
+        name = path.name
+    else:
+        name = Path(path).relative_to(access.root).as_posix()
+    try:
+        return access.read(name, limit=MAX_EXPANDED if expected_size is None else expected_size,
+                           expected=expected, hash_only=True)
+    finally:
+        if own:
+            access.close()
+
+
+def failure(error, files=0, size=0):
+    return {'status': 'failed', 'errors': [str(error)[:512]], 'files': files, 'bytes': size}
 
 
 def verify(root=ROOT):
-    root = Path(root).resolve()
-    errors = []
-    manifest_path = root / MANIFEST
-    try:
-        data = json.loads(manifest_path.read_text())
-        files = data['files']
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        return {'status': 'failed', 'errors': [f'compact-files.json: {error}'], 'files': 0, 'bytes': 0}
-
-    seen = set()
+    access = None
+    files = []
     total_bytes = 0
     try:
-        if manifest_path.is_symlink():
-            raise ValueError('compact-files.json must not be a symlink')
-        if data['file_count'] != len(files):
-            errors.append('Manifest file_count does not match its file list')
-        if data['skill_count'] != 504 or data['blender_method_count'] != 366:
-            errors.append('Manifest entrypoint counts do not match expected catalogs')
-    except (KeyError, TypeError, OSError, ValueError) as error:
-        errors.append(f'compact-files.json: {error}')
-    for item in files:
-        try:
-            name = item['path']
-            if name in seen:
-                raise ValueError('duplicate manifest path')
+        access = BoundedTree(root)
+        root = access.root
+        raw = access.read(MANIFEST.as_posix(), limit=MAX_MANIFEST)
+        data = json.loads(raw)
+        if not isinstance(data, dict) or not isinstance(data.get('files'), list):
+            raise ValueError('compact-files.json must contain an object and files list')
+        files = data['files']
+        if len(files) > MAX_ENTRIES:
+            raise ValueError('Compact manifest exceeds its file-entry limit')
+        if type(data.get('file_count')) is not int or data['file_count'] != len(files):
+            raise ValueError('Manifest file_count does not match its file list')
+        if data.get('skill_count') != 504 or data.get('blender_method_count') != 366:
+            raise ValueError('Manifest entrypoint counts do not match expected catalogs')
+        seen = set()
+        for item in files:
+            if not isinstance(item, dict):
+                raise ValueError('Compact manifest file row must be an object')
+            name = relative_name(item.get('path')).as_posix()
+            if name == MANIFEST.as_posix() or name in seen:
+                raise ValueError('Duplicate or self-referencing compact manifest path')
             seen.add(name)
-            path = contained(root, name)
-            if path.is_symlink() or not path.is_file():
-                raise ValueError('missing file or symlink')
-            if path.stat().st_size != item['bytes']:
-                raise ValueError('size mismatch')
-            if digest(path) != item['sha256']:
-                raise ValueError('hash mismatch')
+            if type(item.get('bytes')) is not int or not 0 <= item['bytes'] <= MAX_EXPANDED:
+                raise ValueError(f'Invalid declared file bytes: {name[:160]}')
+            if not isinstance(item.get('sha256'), str) or not re.fullmatch(r'[0-9a-f]{64}', item['sha256']):
+                raise ValueError(f'Invalid SHA-256 field: {name[:160]}')
             total_bytes += item['bytes']
-        except (KeyError, TypeError, OSError, ValueError) as error:
-            errors.append(f'{item.get("path", "<missing path>")}: {error}')
+            if total_bytes > MAX_EXPANDED:
+                raise ValueError('Compact manifest exceeds its declared expanded-byte limit')
+        if type(data.get('expanded_bytes')) is not int or data['expanded_bytes'] != total_bytes:
+            raise ValueError('Manifest expanded_bytes does not match its file list')
+        actual, directories = access.preflight()
+        actual_payload = set(actual) - {MANIFEST.as_posix()}
+        if actual_payload != seen:
+            extras = actual_payload - seen
+            missing = seen - actual_payload
+            problem = ('Unmanifested file: ' + min(extras)) if extras else ('Missing file: ' + min(missing))
+            raise ValueError(problem[:240])
+        if (actual[MANIFEST.as_posix()].st_size != len(raw)
+                or access.read(MANIFEST.as_posix(), limit=MAX_MANIFEST,
+                               expected=actual[MANIFEST.as_posix()]) != raw):
+            raise ValueError('Compact manifest changed after its bounded read')
+        verified = {}
+        for item in files:
+            name = item['path']
+            if actual[name].st_size != item['bytes']:
+                raise ValueError(f'Size mismatch: {name[:160]}')
+            value = digest(root / name, item['bytes'], access=access, expected=actual[name])
+            if value != item['sha256']:
+                raise ValueError(f'Hash mismatch: {name[:160]}')
+            verified[name] = value
 
-    actual = set()
-    entry_count = 0
-    actual_bytes = 0
-    for current, directories, names in os.walk(root, followlinks=False):
-        directory = Path(current)
-        if directory == root:
-            directories[:] = [name for name in directories if name != '.git']
-            names = [name for name in names if name != '.git']
-        for name in directories + names:
-            path = directory / name
-            entry_count += 1
-            if path.is_symlink():
-                errors.append(f'Symlink is not allowed: {path.relative_to(root)}')
-            elif path.is_file():
-                actual_bytes += path.stat().st_size
-                if path != manifest_path:
-                    actual.add(path.relative_to(root).as_posix())
-    if entry_count > MAX_ENTRIES:
-        errors.append('Compact package exceeds its filesystem-entry limit')
-    if actual_bytes > MAX_EXPANDED:
-        errors.append('Compact package exceeds its expanded-byte limit')
-    if data.get('expanded_bytes') != total_bytes:
-        errors.append('Manifest expanded_bytes does not match its file list')
-    extras = actual - seen
-    missing = seen - actual
-    errors.extend(f'Unmanifested file: {name}' for name in sorted(extras))
-    errors.extend(f'Missing file: {name}' for name in sorted(missing))
+        def text(name):
+            if name not in actual_payload:
+                raise ValueError(f'Missing authored or catalog file: {name}')
+            return access.read(name, limit=MAX_TEXT, expected=actual[name]).decode('utf-8')
 
-    try:
-        skills = json.loads((root / 'manifests/skills.json').read_text())
+        def catalog(name):
+            value = json.loads(text(name))
+            if not isinstance(value, dict):
+                raise ValueError(f'Catalog must be an object: {name}')
+            return value
+
+        def indexed(row, prefix=''):
+            if not isinstance(row, dict):
+                raise ValueError('Catalog file row must be an object')
+            name = relative_name(str(PurePosixPath(prefix) / row['path']) if prefix else row['path']).as_posix()
+            if verified.get(name) != row['sha256']:
+                raise ValueError(f'Catalog hash mismatch: {name[:160]}')
+            return name
+
+        skills = catalog('manifests/skills.json')
         skill_rows = skills['skills']
-        skill_paths = {row['path'] for row in skill_rows}
-        skill_files = {path.relative_to(root).as_posix()
-                       for path in (root / 'references/nile/.agents/skills').glob('*/SKILL.md')}
-        if len(skill_rows) != skills['named_entries'] or len({r['slug'] for r in skill_rows}) != len(skill_rows):
-            errors.append('Skill catalog count or slug uniqueness failed')
-        if skill_paths != skill_files or len(skill_rows) != 504:
-            errors.append('Expected 504 skill entrypoints in the compact bundle')
-        for row in skill_rows:
-            path = contained(root, row['path'])
-            if not path.is_file() or digest(path) != row['sha256']:
-                errors.append(f'Skill hash mismatch: {row.get("slug", "?")}')
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        errors.append(f'skills.json: {error}')
-
-    try:
-        methods = json.loads((root / 'manifests/blender-methods.json').read_text())['methods']
-        if len(methods) != 366 or len({row['id'] for row in methods}) != len(methods):
-            errors.append('Expected 366 unique Blender method entrypoints')
+        if (not isinstance(skill_rows, list) or len(skill_rows) != 504
+                or skills['named_entries'] != 504
+                or len({row['slug'] for row in skill_rows}) != 504):
+            raise ValueError('Expected 504 unique skill entrypoints in the compact bundle')
+        skill_paths = {indexed(row) for row in skill_rows}
+        skill_files = {name for name in actual_payload
+                       if re.fullmatch(r'references/nile/\.agents/skills/[^/]+/SKILL\.md', name)}
+        if skill_paths != skill_files:
+            raise ValueError('Skill catalog paths do not match bundled skill entrypoints')
+        methods = catalog('manifests/blender-methods.json')['methods']
+        if not isinstance(methods, list) or len(methods) != 366 or len({row['id'] for row in methods}) != 366:
+            raise ValueError('Expected 366 unique Blender method entrypoints')
         for row in methods:
-            path = contained(root, row['path'])
-            if not path.is_file() or digest(path) != row['sha256']:
-                errors.append(f'Blender method hash mismatch: {row.get("id", "?")}')
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        errors.append(f'blender-methods.json: {error}')
-
-    for rel in ['SKILL.md', 'README.md', *[p.relative_to(root).as_posix()
-              for p in (root / 'docs').glob('*.md')]]:
-        path = root / rel
-        if not path.is_file():
-            errors.append(f'Missing authored file: {rel}')
-            continue
-        text = re.sub(r'```.*?```', '', path.read_text(encoding='utf-8'), flags=re.S)
-        for target in re.findall(r'!?.*?\]\(([^)]+)\)', text):
-            target = target.strip()
-            if target.startswith('<') and '>' in target:
-                target = target[1:target.index('>')]
-            else:
-                target = target.split(' ', 1)[0]
-            parsed = urlsplit(target)
-            if parsed.scheme or parsed.netloc or not parsed.path:
-                continue
-            destination = (path.parent / unquote(parsed.path)).resolve()
-            if not destination.is_relative_to(root) or not destination.exists():
-                errors.append(f'Broken authored link: {rel} -> {target}')
-
-    front = (root / 'SKILL.md').read_text(encoding='utf-8')
-    if not re.search(r'^name:\s*nile-animator\s*$', front, re.M):
-        errors.append('SKILL.md must declare name nile-animator')
-    result = {'status': 'passed' if not errors else 'failed', 'files': len(files),
-              'bytes': total_bytes, 'skills': 504, 'blender_methods': 366,
-              'errors': errors}
-    return result
+            indexed(row)
+        authored = ['SKILL.md', 'README.md', *sorted(name for name in actual_payload
+                    if re.fullmatch(r'docs/[^/]+\.md', name))]
+        for name in authored:
+            body = re.sub(r'```.*?```', '', text(name), flags=re.S)
+            for target in re.findall(r'!?.*?\]\(([^)]+)\)', body):
+                target = target.strip()
+                target = target[1:target.index('>')] if target.startswith('<') and '>' in target else target.split(' ', 1)[0]
+                parsed = urlsplit(target)
+                if parsed.scheme or parsed.netloc or not parsed.path:
+                    continue
+                destination = Path(os.path.abspath(root / Path(name).parent / unquote(parsed.path)))
+                if not destination.is_relative_to(root):
+                    raise ValueError(f'Broken authored link: {name} -> {target[:160]}')
+                relative = destination.relative_to(root).as_posix()
+                if relative not in actual and relative not in directories and relative != '.':
+                    raise ValueError(f'Broken authored link: {name} -> {target[:160]}')
+        front = text('SKILL.md')
+        route = catalog('manifests/install-route.json')
+        if (route['supported_methods'] != ['npx-skills'] or route['cli_package'] != 'skills'
+                or route['custom_installer'] is not False
+                or route.get('native_cli') != 'scripts/nile_cli.py'
+                or route.get('native_launcher') != 'bin/nile-animator'):
+            raise ValueError('Expected the single npx Skills CLI installation route')
+        for name in ['scripts/nile_cli.py', 'scripts/update_fetch.py', 'bin/nile-animator', 'docs/CLI.md']:
+            if name not in actual_payload:
+                raise ValueError(f'Missing native CLI component: {name}')
+        for name in ['install.sh', 'scripts/install.py']:
+            if name in actual:
+                raise ValueError(f'Retired custom installer is present: {name}')
+        for manifest, prefix in [('SOURCES.json', 'resources/rickstyle/upstream'), ('RUNTIME.json', '')]:
+            rows = catalog('resources/rickstyle/' + manifest)['files']
+            if not isinstance(rows, list) or len(rows) > MAX_ENTRIES:
+                raise ValueError('Invalid Rickstyle file catalog')
+            for row in rows:
+                indexed(row, prefix)
+        if not re.search(r'^name:\s*nile-animator\s*$', front, re.M):
+            raise ValueError('SKILL.md must declare name nile-animator')
+        access.unchanged(actual, directories)
+        return {'status': 'passed', 'files': len(files), 'bytes': total_bytes,
+                'skills': 504, 'blender_methods': 366, 'errors': []}
+    except (OSError, ValueError, KeyError, TypeError, UnicodeError, RecursionError) as error:
+        return failure(error, len(files), total_bytes)
+    finally:
+        if access is not None:
+            access.close()
 
 
 def main():

@@ -11,7 +11,7 @@ then use `scripts/reference.py` to load an alias or a skill body. Current user
 requirements and host permissions take precedence over any imported method.
 
 The `workflow`, `styles`, `creative`, `camera`, `craft3d`, `voice`, `blender`,
-`effects` and related aliases resolve to local guides. `skill:SLUG` resolves one
+`effects`, `rickstyle` and related aliases resolve to local guides. `skill:SLUG` resolves one
 of the 504 named Nile entrypoints. `blender-method:ID` reads one of the 366
 indexed Blender method texts. Use exact method IDs printed by `search blender`.
 
@@ -28,5 +28,5 @@ captions from measured speech, and verify the final file rather than relying on
 the source scene or a technical starter demo.
 
 The `doctor.py`, `new_project.py`, `verify_media.py`, `captions.py`, and
-`hyperframes.py` helpers are portable utilities. They do not download or install
-renderer dependencies. See `docs/INSTALL.md` for optional route setup.
+`hyperframes.py` and `rickstyle.py` helpers are portable utilities. They do not download or install
+renderer dependencies. See `INSTALL.md` for optional route setup.

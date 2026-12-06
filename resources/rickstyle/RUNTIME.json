@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "base_commit": "3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b",
+  "files": [
+    {
+      "path": "templates/rickstyle/nile_compat.py",
+      "sha256": "74bb92a442e9173c86a3d740e212d7d17d1cd7d1253aa6a3cb5a04e31c0ed955",
+      "bytes": 8093
+    },
+    {
+      "path": "templates/rickstyle/rickstyle_kit.py",
+      "sha256": "9fea27de6bf666aee9a50efa7bf2c18906a96879a4201a20b261e9b2e694e068",
+      "bytes": 92650
+    },
+    {
+      "path": "templates/rickstyle/rickstyle_textures.py",
+      "sha256": "03eeb4d2b9622d77e668af460c025cad1eca1017854dbcf14a78ec6feb90ae7b",
+      "bytes": 22918
+    },
+    {
+      "path": "templates/rickstyle/scene_rickstyle.py",
+      "sha256": "9a841db49200c869f2d98f1eefceae72977d8f4325ed73dc92bf18d941d76bd0",
+      "bytes": 8530
+    }
+  ],
+  "changes": [
+    "Explicit EEVEE identifier selection",
+    "Layered action channelbags on newer Blender",
+    "Compositor node-group output and socket APIs",
+    "CPU compositor for portable proof, no silent effect removal",
+    "Fresh non-overwriting project scaffold, preserved source notices",
+    "Packed image resources, sampled forward/reverse object state audit"
+  ],
+  "scope": "Locally adapted starter; upstream originals preserved byte-for-byte in resources/rickstyle/upstream. No upstream audio, auto-setup or render wrapper activation."
+}

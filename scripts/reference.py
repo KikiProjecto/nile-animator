@@ -22,6 +22,11 @@ ALIASES = {
     'stickman': 'references/nile/.agents/skills/stick-figure/SKILL.md',
     'cartoon': 'references/nile/.agents/skills/cartoon-3d-short/SKILL.md',
     'lab': 'references/nile/.agents/skills/animation-libraries/SKILL.md',
+    'rickstyle': 'docs/RICKSTYLE.md',
+    'v5': 'docs/RICKSTYLE.md',
+    'grabityman': 'docs/RICKSTYLE.md',
+    'rickstyle-mode': 'resources/rickstyle/upstream/skills/grabityman/modes/v5-rickstyle.md',
+    'rickstyle-camera': 'resources/rickstyle/upstream/skills/grabityman/references/rickstyle-cinematography.md',
     'effectcraft': 'docs/OPERATING.md',
     'video-references': 'references/nile/.agents/skills/rea-video/SKILL.md',
 }
@@ -71,6 +76,9 @@ def search(query, limit):
     skills, blender = catalogs()
     needle = query.casefold()
     hits = []
+    for identifier, relative in ALIASES.items():
+        if 'rickstyle' in relative.casefold() and needle in (identifier + ' rickstyle grabityman v5 blender toon character').casefold():
+            hits.append((identifier, 'Rickstyle bundled route', relative))
     for item in skills:
         text = ' '.join((item['slug'], item['category'], item['description'])).casefold()
         if needle in text:

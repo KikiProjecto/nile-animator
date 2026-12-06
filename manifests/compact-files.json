@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "distribution": "nile-animator-compact",
-  "file_count": 4098,
-  "expanded_bytes": 44772672,
+  "file_count": 4117,
+  "expanded_bytes": 45173568,
   "skill_count": 504,
   "blender_method_count": 366,
   "files": [
@@ -18,18 +18,23 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "3098a503f091bf535e8f174a8efe4fa84e486b361bbb5b46beabad78fecf1672",
-      "bytes": 770
+      "sha256": "9474588927b3dd1f3e48c0ba617057b7876117939f1b770877cac69646901246",
+      "bytes": 1082
     },
     {
       "path": "README.md",
-      "sha256": "36741c6b0925e5f39e68c293b03a71c47298fe815e21a2c2bc308ee1271f78c9",
-      "bytes": 4160
+      "sha256": "80e4842bce1700d25c3268fb9646aa9870d2fd2f9aa9940f06c2fe9c40db3da8",
+      "bytes": 4358
     },
     {
       "path": "SKILL.md",
-      "sha256": "6cc2774b158f50f4f602d31ae1fa88b492f2b2861b0823214cb594d5a6926ec5",
-      "bytes": 4748
+      "sha256": "bde15bc55c8373977a9526ff38f0498991be342b8d027c682d290a511b8df461",
+      "bytes": 5495
+    },
+    {
+      "path": "bin/nile-animator",
+      "sha256": "964cb6805def24fbfcc2aab5277ff71565cb7f318565552c98059ba148cdc7db",
+      "bytes": 288
     },
     {
       "path": "docs/AUDIO.md",
@@ -38,18 +43,23 @@
     },
     {
       "path": "docs/BLENDER.md",
-      "sha256": "e70045f3794eb0d8c7ddcc68535a15721b5952f4f31683038802368cc84bfdf9",
-      "bytes": 1465
+      "sha256": "cfe51f9c6926cecd17b9bf99f5c9de0fb64aa39ee42ec58013c4fab2a0b92ca8",
+      "bytes": 1696
     },
     {
       "path": "docs/CLI-AGENTS.md",
-      "sha256": "4eca51ec456a5d968d045440eecf53878f7ab3f28ae8aa04858e179aaf5505bb",
-      "bytes": 622
+      "sha256": "51b685cef11bfae8c06000a352f1009834ae7b827f45e65bc6efafae6eccb1df",
+      "bytes": 842
+    },
+    {
+      "path": "docs/CLI.md",
+      "sha256": "679d95e741498bfaf5bbc8d4b798b33a5c197352e839f97891193b1c2234a736",
+      "bytes": 10215
     },
     {
       "path": "docs/CONTENTS.md",
-      "sha256": "03f45a5ddc85e95baf1a8603c6cfa4bc6d06268b3015f480006bf607b8f4c101",
-      "bytes": 1232
+      "sha256": "67fcb36c58a5fc9458e4280ea33f88f1329a18c4736133e7d92bbd4392290bdd",
+      "bytes": 1417
     },
     {
       "path": "docs/CREATIVE-EFFECTS.md",
@@ -68,18 +78,23 @@
     },
     {
       "path": "docs/INSTALL.md",
-      "sha256": "dc82a298fc1361007f11d20fc33bc1997a805c7b043c2f4cf355923b02ccb5cc",
-      "bytes": 1017
+      "sha256": "0c7ca239c20e928009d1109d2adb628b1ee2736ee88cbcb2ffaa17765e3f8239",
+      "bytes": 4037
     },
     {
       "path": "docs/MAINTENANCE.md",
-      "sha256": "eaaf7a32960eec39b648226b8102734e924999620877ebbd0530090e1da436c1",
-      "bytes": 2121
+      "sha256": "cf3263142808d04fcc9aeaaafa3b05f63e3ac278e9c1a229a374390c4eafd69c",
+      "bytes": 6008
     },
     {
       "path": "docs/OPERATING.md",
-      "sha256": "5106c6d572d741d24a5878fc42c57675882bd58c1507dc9b739ca81dc0513323",
-      "bytes": 1601
+      "sha256": "614e31cc62c71a8b773048cb2e5e3460f4d262622f7430dea549d1d5f87b575e",
+      "bytes": 1628
+    },
+    {
+      "path": "docs/RICKSTYLE.md",
+      "sha256": "2bcf11cc09c363ae5bddbe9ca10bd8b5401ebca9f3d14464967c062a234e09cc",
+      "bytes": 5196
     },
     {
       "path": "docs/VERIFICATION.md",
@@ -112,11 +127,6 @@
       "bytes": 7761
     },
     {
-      "path": "install.sh",
-      "sha256": "b87c5b7783d6fdf26127849ee773e8e8288b21f9e0dd0047bb47b77dc6c01a77",
-      "bytes": 8796
-    },
-    {
       "path": "manifests/blender-methods.json",
       "sha256": "9faa2efd06f26130027ca27cbd9a34b35c19a6b5e57e2e4dc2bfab052fd31f34",
       "bytes": 375484
@@ -125,6 +135,11 @@
       "path": "manifests/blender-sources.json",
       "sha256": "f3e8461f0b2b15c19550645385a217806b45daa9aca215e97be714be0771b039",
       "bytes": 27752
+    },
+    {
+      "path": "manifests/install-route.json",
+      "sha256": "306c6020bc01bbcdda611b35e47dd597cb9465f60abab62af602682e091f76df",
+      "bytes": 458
     },
     {
       "path": "manifests/origin-map.json",
@@ -147,6 +162,11 @@
       "bytes": 190
     },
     {
+      "path": "references/licenses/9router/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/9router-image/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -167,11 +187,6 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/9router/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
       "path": "references/licenses/anatomy/0/LICENSE",
       "sha256": "87c078ab9d90a3044f359e6b563d4e6afea7aa060897cf4f21618687b3856796",
       "bytes": 1061
@@ -182,12 +197,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/animate-expo/6/LICENSE.txt",
+      "path": "references/licenses/animate/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/animate/6/LICENSE.txt",
+      "path": "references/licenses/animate-expo/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -282,6 +297,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/bevy/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/bevy-animation/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -343,11 +363,6 @@
     },
     {
       "path": "references/licenses/bevy-voxel-runtime/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/bevy/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -492,14 +507,14 @@
       "bytes": 1064
     },
     {
-      "path": "references/licenses/blender-workflow-recipes/2/LICENSE",
-      "sha256": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
-      "bytes": 1064
-    },
-    {
       "path": "references/licenses/blender-workflow/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
+    },
+    {
+      "path": "references/licenses/blender-workflow-recipes/2/LICENSE",
+      "sha256": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+      "bytes": 1064
     },
     {
       "path": "references/licenses/brandkit/3/LICENSE.txt",
@@ -627,12 +642,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/firecrawl-search/3/LICENSE.txt",
+      "path": "references/licenses/firecrawl/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/firecrawl/3/LICENSE.txt",
+      "path": "references/licenses/firecrawl-search/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -707,17 +722,17 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/hyperframes/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/hyperframes-cli/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
       "path": "references/licenses/hyperframes-registry/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/hyperframes/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -787,22 +802,22 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/minecraft-shorts/6/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/minecraft-story/6/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
       "path": "references/licenses/minecraft/2/LICENSE",
       "sha256": "87111395ddb9252e4a9eb039a1bea0439571e069cdf497fd519737b4d3168d66",
       "bytes": 1176
     },
     {
       "path": "references/licenses/minecraft/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "references/licenses/minecraft-shorts/6/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "references/licenses/minecraft-story/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -917,12 +932,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/motion-ref-digitalsamba-claude-code-video-toolkit-remotion-best-practices/6/LICENSE.txt",
+      "path": "references/licenses/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/6/LICENSE.txt",
+      "path": "references/licenses/motion-ref-digitalsamba-claude-code-video-toolkit-remotion-best-practices/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -967,17 +982,17 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/motion-ref-heygen-com-hyperframes-hyperframes/6/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/motion-ref-heygen-com-hyperframes-hyperframes-cli/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
       "path": "references/licenses/motion-ref-heygen-com-hyperframes-hyperframes-registry/6/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/motion-ref-heygen-com-hyperframes-hyperframes/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -1142,6 +1157,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/motion-ref-nexu-io-openmotion-openmotion/6/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/motion-ref-nexu-io-openmotion-openmotion-design/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -1178,11 +1198,6 @@
     },
     {
       "path": "references/licenses/motion-ref-nexu-io-openmotion-openmotion-video-to-template/6/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/motion-ref-nexu-io-openmotion-openmotion/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -1322,6 +1337,21 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/pstack/0/LICENSE",
+      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+      "bytes": 1067
+    },
+    {
+      "path": "references/licenses/pstack/0/NOTICE.md",
+      "sha256": "58ee377bd584ba8af6622f56a92d8b379058105aba738788b9cf960516c9fe1d",
+      "bytes": 1003
+    },
+    {
+      "path": "references/licenses/pstack/6/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/pstack-architect/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -1387,12 +1417,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/pstack-ketchup-video/6/LICENSE.txt",
+      "path": "references/licenses/pstack-ketchup/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/pstack-ketchup/6/LICENSE.txt",
+      "path": "references/licenses/pstack-ketchup-video/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -1612,21 +1642,6 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/pstack/0/LICENSE",
-      "sha256": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-      "bytes": 1067
-    },
-    {
-      "path": "references/licenses/pstack/0/NOTICE.md",
-      "sha256": "58ee377bd584ba8af6622f56a92d8b379058105aba738788b9cf960516c9fe1d",
-      "bytes": 1003
-    },
-    {
-      "path": "references/licenses/pstack/6/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
       "path": "references/licenses/rea-video/6/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -1737,12 +1752,17 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/scenario-3d-worlds/3/LICENSE.txt",
+      "path": "references/licenses/scenario/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
       "path": "references/licenses/scenario-3d/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "references/licenses/scenario-3d-worlds/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -1763,6 +1783,11 @@
     },
     {
       "path": "references/licenses/scenario-audio/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "references/licenses/scenario-blender/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -1843,11 +1868,6 @@
     },
     {
       "path": "references/licenses/scenario-blender-uv-baking/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/scenario-blender/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2007,12 +2027,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/scenario-image-editing/3/LICENSE.txt",
+      "path": "references/licenses/scenario-image/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/scenario-image/3/LICENSE.txt",
+      "path": "references/licenses/scenario-image-editing/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2252,6 +2272,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/scenario-seedance/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/scenario-seedance-drafts/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -2263,11 +2288,6 @@
     },
     {
       "path": "references/licenses/scenario-seedance-storyboard/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/scenario-seedance/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2452,6 +2472,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/scenario-video/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/scenario-video-ads/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -2473,11 +2498,6 @@
     },
     {
       "path": "references/licenses/scenario-video-to-motion/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/scenario-video/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2552,11 +2572,6 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/scenario/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
       "path": "references/licenses/shader-programming/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -2612,6 +2627,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/licenses/threejs/3/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
       "path": "references/licenses/threejs-animation/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
@@ -2637,12 +2657,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/threejs-materials-lighting/3/LICENSE.txt",
+      "path": "references/licenses/threejs-materials/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/threejs-materials/3/LICENSE.txt",
+      "path": "references/licenses/threejs-materials-lighting/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2663,11 +2683,6 @@
     },
     {
       "path": "references/licenses/threejs-textures/3/LICENSE.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "bytes": 11358
-    },
-    {
-      "path": "references/licenses/threejs/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2747,12 +2762,12 @@
       "bytes": 11358
     },
     {
-      "path": "references/licenses/xingchi-threejs-lighting/3/LICENSE.txt",
+      "path": "references/licenses/xingchi-threejs/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
     {
-      "path": "references/licenses/xingchi-threejs/3/LICENSE.txt",
+      "path": "references/licenses/xingchi-threejs-lighting/3/LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
     },
@@ -2782,6 +2797,11 @@
       "bytes": 11358
     },
     {
+      "path": "references/nile/.agents/skills/9router/SKILL.md",
+      "sha256": "5093d0080c388fd654d2b5aa89e52ed253008da95f0f707255de87678b01deda",
+      "bytes": 2992
+    },
+    {
       "path": "references/nile/.agents/skills/9router-image/SKILL.md",
       "sha256": "5660e477888718bdba385a5432b38f967f05ed4f61dacc6f705ae08ac90bf791",
       "bytes": 3338
@@ -2800,11 +2820,6 @@
       "path": "references/nile/.agents/skills/9router-video/SKILL.md",
       "sha256": "a2cf7c2f42a9baa73a85b489effe3fb2e9692545f3a252325ec89d31dbe94e90",
       "bytes": 4004
-    },
-    {
-      "path": "references/nile/.agents/skills/9router/SKILL.md",
-      "sha256": "5093d0080c388fd654d2b5aa89e52ed253008da95f0f707255de87678b01deda",
-      "bytes": 2992
     },
     {
       "path": "references/nile/.agents/skills/anatomy/.github/PULL_REQUEST_TEMPLATE.md",
@@ -2892,16 +2907,6 @@
       "bytes": 61104
     },
     {
-      "path": "references/nile/.agents/skills/animate-expo/RECIPES.md",
-      "sha256": "31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56",
-      "bytes": 16954
-    },
-    {
-      "path": "references/nile/.agents/skills/animate-expo/SKILL.md",
-      "sha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
-      "bytes": 18046
-    },
-    {
       "path": "references/nile/.agents/skills/animate/RECIPES.md",
       "sha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9",
       "bytes": 8060
@@ -2910,6 +2915,16 @@
       "path": "references/nile/.agents/skills/animate/SKILL.md",
       "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
       "bytes": 12122
+    },
+    {
+      "path": "references/nile/.agents/skills/animate-expo/RECIPES.md",
+      "sha256": "31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56",
+      "bytes": 16954
+    },
+    {
+      "path": "references/nile/.agents/skills/animate-expo/SKILL.md",
+      "sha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
+      "bytes": 18046
     },
     {
       "path": "references/nile/.agents/skills/animation-libraries/SKILL.md",
@@ -3120,6 +3135,11 @@
       "path": "references/nile/.agents/skills/better-typography/wrapping-and-punctuation.md",
       "sha256": "a6dfd1ed4c837e51227110d92e7df0a333beac6a86e716e06717b494b48281be",
       "bytes": 3084
+    },
+    {
+      "path": "references/nile/.agents/skills/bevy/SKILL.md",
+      "sha256": "626c63620faf042f56e5a736089589e30f2e0f78855530a3082c0f15caa5526b",
+      "bytes": 7172
     },
     {
       "path": "references/nile/.agents/skills/bevy-animation/SKILL.md",
@@ -3420,11 +3440,6 @@
       "path": "references/nile/.agents/skills/bevy-voxel-runtime/references/queues-and-priorities.md",
       "sha256": "9d637dc29956ddaf6faeb9a9d6ed9a43b839673479a1211d46d3a49adc5a4900",
       "bytes": 4701
-    },
-    {
-      "path": "references/nile/.agents/skills/bevy/SKILL.md",
-      "sha256": "626c63620faf042f56e5a736089589e30f2e0f78855530a3082c0f15caa5526b",
-      "bytes": 7172
     },
     {
       "path": "references/nile/.agents/skills/blender-addon-development/SKILL.md",
@@ -3982,14 +3997,14 @@
       "bytes": 17896
     },
     {
-      "path": "references/nile/.agents/skills/blender-workflow-recipes/SKILL.md",
-      "sha256": "94de00b0a0a7284cd9d997924478be5cc7a8c7e4d26cbdac56adc86634d15324",
-      "bytes": 8226
-    },
-    {
       "path": "references/nile/.agents/skills/blender-workflow/SKILL.md",
       "sha256": "3315817e2c7e6d1c9ac140797c72f61f430e0226fef96d3cd3ca116e22d6d16c",
       "bytes": 3121
+    },
+    {
+      "path": "references/nile/.agents/skills/blender-workflow-recipes/SKILL.md",
+      "sha256": "94de00b0a0a7284cd9d997924478be5cc7a8c7e4d26cbdac56adc86634d15324",
+      "bytes": 8226
     },
     {
       "path": "references/nile/.agents/skills/brandkit/SKILL.md",
@@ -4682,11 +4697,6 @@
       "bytes": 9884
     },
     {
-      "path": "references/nile/.agents/skills/firecrawl-search/SKILL.md",
-      "sha256": "86eff5f134da2e35a22aabea79013d0d1eca518c0ad3761fb3eae47ffcddc2d2",
-      "bytes": 14043
-    },
-    {
       "path": "references/nile/.agents/skills/firecrawl/SKILL.md",
       "sha256": "bb8af1c77b34a14e6d1d43587d3611af5f6b0c2cd89e0da997be1c53dfc58ef8",
       "bytes": 12060
@@ -4700,6 +4710,11 @@
       "path": "references/nile/.agents/skills/firecrawl/rules/security.md",
       "sha256": "ca9bf923a60147f5c4852ad04de37c5deb46e53e954da5ccf4982531a59d0ccb",
       "bytes": 1395
+    },
+    {
+      "path": "references/nile/.agents/skills/firecrawl-search/SKILL.md",
+      "sha256": "86eff5f134da2e35a22aabea79013d0d1eca518c0ad3761fb3eae47ffcddc2d2",
+      "bytes": 14043
     },
     {
       "path": "references/nile/.agents/skills/frontend-design/SKILL.md",
@@ -4815,136 +4830,6 @@
       "path": "references/nile/.agents/skills/hatch-pet/references/qa-rubric.md",
       "sha256": "5046a90b8d3a5eaaba2013dfdf5568337cddc0ee0812bb13877d04f428b094fa",
       "bytes": 3248
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/SKILL.md",
-      "sha256": "781e76ee191fdffbaccf3575b44db5872c965103a8864f438170967052ddb89d",
-      "bytes": 7573
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/beats.md",
-      "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
-      "bytes": 992
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/cloud.md",
-      "sha256": "791d09c312957b006c8818821074d08f8e427cb4e31c25e1b4c94094238bb7a6",
-      "bytes": 13024
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/cloudrun.md",
-      "sha256": "16f46a18ee3d165dba3b7ee50362bb32cb0a927643a90821e7b63494fe0bde83",
-      "bytes": 3553
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/compare-and-batch.md",
-      "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
-      "bytes": 4378
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/conventions.md",
-      "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
-      "bytes": 2092
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/doctor-browser.md",
-      "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
-      "bytes": 4411
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/feedback.md",
-      "sha256": "ae188d5c3e90f0e011b1e322bbfbe10575667b2a5073cffdac05026ac59925a7",
-      "bytes": 2539
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/init-and-scaffold.md",
-      "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
-      "bytes": 6792
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/lambda.md",
-      "sha256": "80b8ce187a1dec26bf8bed682cdd1415a79a5d72ba6ef07650c58f5d3795845b",
-      "bytes": 17907
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/lint-validate-inspect.md",
-      "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
-      "bytes": 20082
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/preview-render.md",
-      "sha256": "6408e1975436fc78da1c00cfd962df88e47b72765560cf0b93924a44bf2755e5",
-      "bytes": 36764
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-cli/references/upgrade-info-misc.md",
-      "sha256": "66b470b78ada7a676b5416859202705fa6450df8b194543fb2762ae949f76336",
-      "bytes": 11866
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/SKILL.md",
-      "sha256": "843f9459912d464e84aa9cdeb21ec3d2628d444d252e1db13c2f947582792b70",
-      "bytes": 4500
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/examples/add-block.md",
-      "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
-      "bytes": 1232
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/examples/add-component.md",
-      "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
-      "bytes": 1473
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/component-quality-bar.md",
-      "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
-      "bytes": 16390
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/contributing.md",
-      "sha256": "3724d1dd269768da26b731f6592ac749f47f62443e909f881ac12ceba36db0fa",
-      "bytes": 7270
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/demo-html-pattern.md",
-      "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
-      "bytes": 1884
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/discovery.md",
-      "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
-      "bytes": 16593
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/install-locations.md",
-      "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
-      "bytes": 1519
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/placeholder-material.md",
-      "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
-      "bytes": 9006
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/search.md",
-      "sha256": "3da7b42d2a0d8d9e2cbcdd8591da5a83203c424de9f46a995950d374a74531ee",
-      "bytes": 9416
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/templates.md",
-      "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
-      "bytes": 11451
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/wiring-blocks.md",
-      "sha256": "397f9ad5a9244d173b97bb5a5dfe76ea3cbccfb8dde16cba8b3dabc6044b011a",
-      "bytes": 2641
-    },
-    {
-      "path": "references/nile/.agents/skills/hyperframes-registry/references/wiring-components.md",
-      "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
-      "bytes": 1723
     },
     {
       "path": "references/nile/.agents/skills/hyperframes/SKILL.md",
@@ -5132,6 +5017,136 @@
       "bytes": 1646
     },
     {
+      "path": "references/nile/.agents/skills/hyperframes-cli/SKILL.md",
+      "sha256": "781e76ee191fdffbaccf3575b44db5872c965103a8864f438170967052ddb89d",
+      "bytes": 7573
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/beats.md",
+      "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
+      "bytes": 992
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/cloud.md",
+      "sha256": "791d09c312957b006c8818821074d08f8e427cb4e31c25e1b4c94094238bb7a6",
+      "bytes": 13024
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/cloudrun.md",
+      "sha256": "16f46a18ee3d165dba3b7ee50362bb32cb0a927643a90821e7b63494fe0bde83",
+      "bytes": 3553
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/compare-and-batch.md",
+      "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
+      "bytes": 4378
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/conventions.md",
+      "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
+      "bytes": 2092
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/doctor-browser.md",
+      "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
+      "bytes": 4411
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/feedback.md",
+      "sha256": "ae188d5c3e90f0e011b1e322bbfbe10575667b2a5073cffdac05026ac59925a7",
+      "bytes": 2539
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/init-and-scaffold.md",
+      "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
+      "bytes": 6792
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/lambda.md",
+      "sha256": "80b8ce187a1dec26bf8bed682cdd1415a79a5d72ba6ef07650c58f5d3795845b",
+      "bytes": 17907
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/lint-validate-inspect.md",
+      "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
+      "bytes": 20082
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/preview-render.md",
+      "sha256": "6408e1975436fc78da1c00cfd962df88e47b72765560cf0b93924a44bf2755e5",
+      "bytes": 36764
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-cli/references/upgrade-info-misc.md",
+      "sha256": "66b470b78ada7a676b5416859202705fa6450df8b194543fb2762ae949f76336",
+      "bytes": 11866
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/SKILL.md",
+      "sha256": "843f9459912d464e84aa9cdeb21ec3d2628d444d252e1db13c2f947582792b70",
+      "bytes": 4500
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/examples/add-block.md",
+      "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
+      "bytes": 1232
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/examples/add-component.md",
+      "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
+      "bytes": 1473
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/component-quality-bar.md",
+      "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
+      "bytes": 16390
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/contributing.md",
+      "sha256": "3724d1dd269768da26b731f6592ac749f47f62443e909f881ac12ceba36db0fa",
+      "bytes": 7270
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/demo-html-pattern.md",
+      "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
+      "bytes": 1884
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/discovery.md",
+      "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
+      "bytes": 16593
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/install-locations.md",
+      "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
+      "bytes": 1519
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/placeholder-material.md",
+      "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
+      "bytes": 9006
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/search.md",
+      "sha256": "3da7b42d2a0d8d9e2cbcdd8591da5a83203c424de9f46a995950d374a74531ee",
+      "bytes": 9416
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/templates.md",
+      "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
+      "bytes": 11451
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/wiring-blocks.md",
+      "sha256": "397f9ad5a9244d173b97bb5a5dfe76ea3cbccfb8dde16cba8b3dabc6044b011a",
+      "bytes": 2641
+    },
+    {
+      "path": "references/nile/.agents/skills/hyperframes-registry/references/wiring-components.md",
+      "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
+      "bytes": 1723
+    },
+    {
       "path": "references/nile/.agents/skills/imagegen-frontend-mobile/SKILL.md",
       "sha256": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24",
       "bytes": 40326
@@ -5317,6 +5332,11 @@
       "bytes": 4200
     },
     {
+      "path": "references/nile/.agents/skills/minecraft/SKILL.md",
+      "sha256": "a7a908eb02d505d30ceaf553438cd0c3603254fe71817424c4f94c25ac7a306c",
+      "bytes": 3045
+    },
+    {
       "path": "references/nile/.agents/skills/minecraft-shorts/SKILL.md",
       "sha256": "3394311f0e5c3c3d449fca0e7d37c48d60e19cda50306af06ec0aec78315bddb",
       "bytes": 545
@@ -5325,11 +5345,6 @@
       "path": "references/nile/.agents/skills/minecraft-story/SKILL.md",
       "sha256": "e7abeadac3a3c359db063ba063d47f23ea9e37817753348672bdd6312b057e15",
       "bytes": 614
-    },
-    {
-      "path": "references/nile/.agents/skills/minecraft/SKILL.md",
-      "sha256": "a7a908eb02d505d30ceaf553438cd0c3603254fe71817424c4f94c25ac7a306c",
-      "bytes": 3045
     },
     {
       "path": "references/nile/.agents/skills/minimalistic-graphics/SKILL.md",
@@ -5817,6 +5832,31 @@
       "bytes": 2927
     },
     {
+      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/SKILL.md",
+      "sha256": "b45a3fb1d946c1e33c102c20d78e11187223b8260c2482b77d53a6240479ec9d",
+      "bytes": 1126
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/SKILL.md",
+      "sha256": "14013c0c2ffab93d3404ac9dcfbf63ab8be775185ffe216fe6ae8470203b6916",
+      "bytes": 6587
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/components.md",
+      "sha256": "e6b3904c34f555ab747bac53b2084afc036f030d1055aa8af46b3039f3eb37ad",
+      "bytes": 3057
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/motion-craft.md",
+      "sha256": "3b05ad0c203a9685c90a32f6c804141aa8adf0fbd514b165682603a07c9a13c4",
+      "bytes": 11320
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/reference.md",
+      "sha256": "25ca8de9422c369f44dd6be75e60cfa2002b25c72b777ad7f32a65f56422e0b1",
+      "bytes": 10300
+    },
+    {
       "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion-best-practices/SKILL.md",
       "sha256": "6167a5938dd22d553c59c716379fc90acd7048628ca94bb7ac7ab598254d05b0",
       "bytes": 958
@@ -6257,31 +6297,6 @@
       "bytes": 1947
     },
     {
-      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/SKILL.md",
-      "sha256": "b45a3fb1d946c1e33c102c20d78e11187223b8260c2482b77d53a6240479ec9d",
-      "bytes": 1126
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/SKILL.md",
-      "sha256": "14013c0c2ffab93d3404ac9dcfbf63ab8be775185ffe216fe6ae8470203b6916",
-      "bytes": 6587
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/components.md",
-      "sha256": "e6b3904c34f555ab747bac53b2084afc036f030d1055aa8af46b3039f3eb37ad",
-      "bytes": 3057
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/motion-craft.md",
-      "sha256": "3b05ad0c203a9685c90a32f6c804141aa8adf0fbd514b165682603a07c9a13c4",
-      "bytes": 11320
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-remotion/source/reference.md",
-      "sha256": "25ca8de9422c369f44dd6be75e60cfa2002b25c72b777ad7f32a65f56422e0b1",
-      "bytes": 10300
-    },
-    {
       "path": "references/nile/.agents/skills/motion-ref-digitalsamba-claude-code-video-toolkit-runpod/SKILL.md",
       "sha256": "a5e6fd0e367385ba815bcf21f72f56ba31622d47f2e43caab775449b6ffdc403",
       "bytes": 1185
@@ -6702,151 +6717,6 @@
       "bytes": 6545
     },
     {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/SKILL.md",
-      "sha256": "76ae6e69c1c9c53dd451caf527b9fad38a0ca3a9f0c4aef74d0fae28fb9646ae",
-      "bytes": 1026
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/SKILL.md",
-      "sha256": "f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a",
-      "bytes": 8102
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/beats.md",
-      "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
-      "bytes": 992
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/cloud.md",
-      "sha256": "31f23ab377e9dcfb137940ee69be0cb579c970a4a2a4401653ffe65a7ded513c",
-      "bytes": 13272
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/cloudrun.md",
-      "sha256": "55c9d6268aef573f08d09521c6da74b147fd7698fcc002c75945d6970ebce9ce",
-      "bytes": 3665
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/compare-and-batch.md",
-      "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
-      "bytes": 4378
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/conventions.md",
-      "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
-      "bytes": 2092
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/doctor-browser.md",
-      "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
-      "bytes": 4411
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/feedback.md",
-      "sha256": "d429363f8e7a88ecc2cc1001618b7358f22436537f2fc2c76c16b7a0813ecbf5",
-      "bytes": 2569
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/init-and-scaffold.md",
-      "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
-      "bytes": 6792
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/lambda.md",
-      "sha256": "39afd65cdc7a8e50badbf55d2b5ab091b30c24846d1e1c99b2bee598dc7e440b",
-      "bytes": 18270
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/lint-validate-inspect.md",
-      "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
-      "bytes": 20082
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/preview-render.md",
-      "sha256": "228557a61948f3b039cef35032003f5fc9b0e6273e70d4efe0450bfb5247044a",
-      "bytes": 36315
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/unattended.md",
-      "sha256": "37d0fdda467582a3a8d8cd9d173d1f0012d6b7ce7c9d4f4ed1ea635587870217",
-      "bytes": 2748
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/upgrade-info-misc.md",
-      "sha256": "68a5a0f52d20248cbee60cc3da14a0028e7bf6b6b13d6f2d06002552ef54b1c6",
-      "bytes": 11896
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/SKILL.md",
-      "sha256": "57df6697d97cd1291e7f5eac5d1dd32278ed644f11e780f817467b499166f044",
-      "bytes": 1202
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/SKILL.md",
-      "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
-      "bytes": 4761
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/examples/add-block.md",
-      "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
-      "bytes": 1232
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/examples/add-component.md",
-      "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
-      "bytes": 1473
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/component-quality-bar.md",
-      "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
-      "bytes": 16390
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/contributing.md",
-      "sha256": "e48fd9cf6a3c53284d6ae95fd5137ce923493dab9bef8cbe9afeda91078b9e18",
-      "bytes": 7337
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/demo-html-pattern.md",
-      "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
-      "bytes": 1884
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/discovery.md",
-      "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
-      "bytes": 16593
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/install-locations.md",
-      "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
-      "bytes": 1519
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/placeholder-material.md",
-      "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
-      "bytes": 9006
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/search.md",
-      "sha256": "4997d28db94506e1c9dce40916c6bc464c73307bae3381f354ab244496af316d",
-      "bytes": 9362
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/templates.md",
-      "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
-      "bytes": 11451
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/wiring-blocks.md",
-      "sha256": "34bf92a4d98c2535f699c141f3df4de4697353e95067d5e6b14a4a6cbb1b651a",
-      "bytes": 2656
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/wiring-components.md",
-      "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
-      "bytes": 1723
-    },
-    {
       "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes/SKILL.md",
       "sha256": "2d02ea7a9ed703ebe7de30cd9e1074afaf3dea2f1d48e818ece38f1ccca0cc11",
       "bytes": 1172
@@ -7035,6 +6905,151 @@
       "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes/source/references/types/vertical.md",
       "sha256": "d722f9c42153fb299fcec756e3b0e9f76837370cdaed52d1af81d66707c2127a",
       "bytes": 1909
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/SKILL.md",
+      "sha256": "76ae6e69c1c9c53dd451caf527b9fad38a0ca3a9f0c4aef74d0fae28fb9646ae",
+      "bytes": 1026
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/SKILL.md",
+      "sha256": "f9666e4c9e23908cb0d3c52c4f712bf5b74b46769a486aecbd072a79781b784a",
+      "bytes": 8102
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/beats.md",
+      "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
+      "bytes": 992
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/cloud.md",
+      "sha256": "31f23ab377e9dcfb137940ee69be0cb579c970a4a2a4401653ffe65a7ded513c",
+      "bytes": 13272
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/cloudrun.md",
+      "sha256": "55c9d6268aef573f08d09521c6da74b147fd7698fcc002c75945d6970ebce9ce",
+      "bytes": 3665
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/compare-and-batch.md",
+      "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
+      "bytes": 4378
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/conventions.md",
+      "sha256": "5012403aa194bc350bdfd89d7c9f00e85c0ecc0356a1417ae4146b7bb8bb7b07",
+      "bytes": 2092
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/doctor-browser.md",
+      "sha256": "b794615b597ed85b1aec9575d1aea3e01eab561e743c80f31ecfc6a99e528c14",
+      "bytes": 4411
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/feedback.md",
+      "sha256": "d429363f8e7a88ecc2cc1001618b7358f22436537f2fc2c76c16b7a0813ecbf5",
+      "bytes": 2569
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/init-and-scaffold.md",
+      "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
+      "bytes": 6792
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/lambda.md",
+      "sha256": "39afd65cdc7a8e50badbf55d2b5ab091b30c24846d1e1c99b2bee598dc7e440b",
+      "bytes": 18270
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/lint-validate-inspect.md",
+      "sha256": "5a0198691f1a5fdcbf31286a2e7838eda3640f131a292f737a90bc78cfda60eb",
+      "bytes": 20082
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/preview-render.md",
+      "sha256": "228557a61948f3b039cef35032003f5fc9b0e6273e70d4efe0450bfb5247044a",
+      "bytes": 36315
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/unattended.md",
+      "sha256": "37d0fdda467582a3a8d8cd9d173d1f0012d6b7ce7c9d4f4ed1ea635587870217",
+      "bytes": 2748
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-cli/source/references/upgrade-info-misc.md",
+      "sha256": "68a5a0f52d20248cbee60cc3da14a0028e7bf6b6b13d6f2d06002552ef54b1c6",
+      "bytes": 11896
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/SKILL.md",
+      "sha256": "57df6697d97cd1291e7f5eac5d1dd32278ed644f11e780f817467b499166f044",
+      "bytes": 1202
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/SKILL.md",
+      "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
+      "bytes": 4761
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/examples/add-block.md",
+      "sha256": "0e3353755c4ef55e53570d1266a4a43b2c5aef9bbe41276430e38cfa6580b83a",
+      "bytes": 1232
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/examples/add-component.md",
+      "sha256": "d06992d31eec617a91f5c34630c9274c52dd07898bd24f10a869d0d1cab5af29",
+      "bytes": 1473
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/component-quality-bar.md",
+      "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
+      "bytes": 16390
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/contributing.md",
+      "sha256": "e48fd9cf6a3c53284d6ae95fd5137ce923493dab9bef8cbe9afeda91078b9e18",
+      "bytes": 7337
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/demo-html-pattern.md",
+      "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
+      "bytes": 1884
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/discovery.md",
+      "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
+      "bytes": 16593
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/install-locations.md",
+      "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
+      "bytes": 1519
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/placeholder-material.md",
+      "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
+      "bytes": 9006
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/search.md",
+      "sha256": "4997d28db94506e1c9dce40916c6bc464c73307bae3381f354ab244496af316d",
+      "bytes": 9362
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/templates.md",
+      "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
+      "bytes": 11451
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/wiring-blocks.md",
+      "sha256": "34bf92a4d98c2535f699c141f3df4de4697353e95067d5e6b14a4a6cbb1b651a",
+      "bytes": 2656
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-hyperframes-registry/source/references/wiring-components.md",
+      "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
+      "bytes": 1723
     },
     {
       "path": "references/nile/.agents/skills/motion-ref-heygen-com-hyperframes-media-use/SKILL.md",
@@ -8582,6 +8597,16 @@
       "bytes": 2993
     },
     {
+      "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion/SKILL.md",
+      "sha256": "f4b63fa58cec21d8ff6e6e59b3ec92fa1ed659962126937323b2269737fd151a",
+      "bytes": 1296
+    },
+    {
+      "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion/source/SKILL.md",
+      "sha256": "4bc2112a2af99e90da45e5aa92f8675dfe8cce7e4530772aff919b6d6c5d561d",
+      "bytes": 4947
+    },
+    {
       "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion-design/SKILL.md",
       "sha256": "77708fd720a4d55e1c754190bf0f1709d6dabae7615fa71f76868ba71a71b0da",
       "bytes": 1378
@@ -8965,16 +8990,6 @@
       "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion-video-to-template/source/references/verify.md",
       "sha256": "074bb0e5ea2e33379f20f03ee6ec1447b71a51d98a6f6874bce5f26d4cb803b6",
       "bytes": 8953
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion/SKILL.md",
-      "sha256": "f4b63fa58cec21d8ff6e6e59b3ec92fa1ed659962126937323b2269737fd151a",
-      "bytes": 1296
-    },
-    {
-      "path": "references/nile/.agents/skills/motion-ref-nexu-io-openmotion-openmotion/source/SKILL.md",
-      "sha256": "4bc2112a2af99e90da45e5aa92f8675dfe8cce7e4530772aff919b6d6c5d561d",
-      "bytes": 4947
     },
     {
       "path": "references/nile/.agents/skills/motion-ref-remotion-dev-skills-remotion-best-practices/SKILL.md",
@@ -10152,6 +10167,16 @@
       "bytes": 8095
     },
     {
+      "path": "references/nile/.agents/skills/pstack/NOTICE.md",
+      "sha256": "58ee377bd584ba8af6622f56a92d8b379058105aba738788b9cf960516c9fe1d",
+      "bytes": 1003
+    },
+    {
+      "path": "references/nile/.agents/skills/pstack/SKILL.md",
+      "sha256": "a952f3ad3a936eaa8aaae1ae4d7deccc5b06c0b65751878f721db5a563c82bb4",
+      "bytes": 14458
+    },
+    {
       "path": "references/nile/.agents/skills/pstack-architect/SKILL.md",
       "sha256": "2139eef31e07f0f4cd2c856601132baf167ab39a79e158865322052dc27fd46f",
       "bytes": 1025
@@ -10232,14 +10257,14 @@
       "bytes": 2617
     },
     {
-      "path": "references/nile/.agents/skills/pstack-ketchup-video/SKILL.md",
-      "sha256": "362bad1f03664105989ee3df2b5b46c3aec853b3aa413bbe76aa66b50698fb2b",
-      "bytes": 4218
-    },
-    {
       "path": "references/nile/.agents/skills/pstack-ketchup/SKILL.md",
       "sha256": "cfc626525c8b919b6fbb7a15d260a554d90311f9bb7a01956a43bf0b585b3531",
       "bytes": 6743
+    },
+    {
+      "path": "references/nile/.agents/skills/pstack-ketchup-video/SKILL.md",
+      "sha256": "362bad1f03664105989ee3df2b5b46c3aec853b3aa413bbe76aa66b50698fb2b",
+      "bytes": 4218
     },
     {
       "path": "references/nile/.agents/skills/pstack-maintain-formal-verification-skill/SKILL.md",
@@ -10625,16 +10650,6 @@
       "path": "references/nile/.agents/skills/pstack-why/SKILL.md",
       "sha256": "7fbf6bf99b9a06717f6c716dafaec3fef66b29a2f60815cb658670fad7474b0c",
       "bytes": 840
-    },
-    {
-      "path": "references/nile/.agents/skills/pstack/NOTICE.md",
-      "sha256": "58ee377bd584ba8af6622f56a92d8b379058105aba738788b9cf960516c9fe1d",
-      "bytes": 1003
-    },
-    {
-      "path": "references/nile/.agents/skills/pstack/SKILL.md",
-      "sha256": "a952f3ad3a936eaa8aaae1ae4d7deccc5b06c0b65751878f721db5a563c82bb4",
-      "bytes": 14458
     },
     {
       "path": "references/nile/.agents/skills/rea-video/SKILL.md",
@@ -11682,14 +11697,29 @@
       "bytes": 10347
     },
     {
-      "path": "references/nile/.agents/skills/scenario-3d-worlds/SKILL.md",
-      "sha256": "78b07dc27c1c56f216607cb9e349059e01d49b5b8e3b9d2d7af6d8b90c1db275",
-      "bytes": 6145
+      "path": "references/nile/.agents/skills/scenario/SKILL.md",
+      "sha256": "d049dfe31f39338b0e3677552728ef9a59084a332c3bae1f05a5d6d2344e0bd1",
+      "bytes": 18368
+    },
+    {
+      "path": "references/nile/.agents/skills/scenario/references/setup.md",
+      "sha256": "1083eb4165a815215064d26fa019bdd24540938f7831d48106dbb68ced0bf73e",
+      "bytes": 7580
+    },
+    {
+      "path": "references/nile/.agents/skills/scenario/references/shared-assets.md",
+      "sha256": "dfb7ff6f58ec61d7543e9b6c1d5f0325cc5bfd170b84a5aa85d7a25cc91e08b6",
+      "bytes": 6554
     },
     {
       "path": "references/nile/.agents/skills/scenario-3d/SKILL.md",
       "sha256": "6137dbc78706b35f62e77b4231a7e993d16fc2c0c88cb07be6f5bc6ed412bda2",
       "bytes": 17444
+    },
+    {
+      "path": "references/nile/.agents/skills/scenario-3d-worlds/SKILL.md",
+      "sha256": "78b07dc27c1c56f216607cb9e349059e01d49b5b8e3b9d2d7af6d8b90c1db275",
+      "bytes": 6145
     },
     {
       "path": "references/nile/.agents/skills/scenario-ace-step/SKILL.md",
@@ -11710,6 +11740,11 @@
       "path": "references/nile/.agents/skills/scenario-audio/SKILL.md",
       "sha256": "f0f1aca91dcfa6c085188f74e7bc5a16fc65db6292eaf389fdc709cf7935f96d",
       "bytes": 12465
+    },
+    {
+      "path": "references/nile/.agents/skills/scenario-blender/SKILL.md",
+      "sha256": "482d6976cb46f075059dfe4da5f7068b8a96a12f200791fa0bc6107b85ba261d",
+      "bytes": 12328
     },
     {
       "path": "references/nile/.agents/skills/scenario-blender-2d-animation/README.md",
@@ -12105,11 +12140,6 @@
       "path": "references/nile/.agents/skills/scenario-blender-uv-baking/references/sources.md",
       "sha256": "0003089cb12c626b0a4fb85a49222917f4beebda7b67ad85872c1ec11f2ae7b8",
       "bytes": 12578
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario-blender/SKILL.md",
-      "sha256": "482d6976cb46f075059dfe4da5f7068b8a96a12f200791fa0bc6107b85ba261d",
-      "bytes": 12328
     },
     {
       "path": "references/nile/.agents/skills/scenario-brand-kit/SKILL.md",
@@ -12712,14 +12742,14 @@
       "bytes": 10732
     },
     {
-      "path": "references/nile/.agents/skills/scenario-image-editing/SKILL.md",
-      "sha256": "7b366c1b437d73a7cc4a01277f52b3eab3b25de2dcdf2c38bc3fd5486cf1cf00",
-      "bytes": 10282
-    },
-    {
       "path": "references/nile/.agents/skills/scenario-image/SKILL.md",
       "sha256": "a95d0620b0beeed0f20300075cb49a455368ad39dabb94fe834d0a2e2ad7ef75",
       "bytes": 10338
+    },
+    {
+      "path": "references/nile/.agents/skills/scenario-image-editing/SKILL.md",
+      "sha256": "7b366c1b437d73a7cc4a01277f52b3eab3b25de2dcdf2c38bc3fd5486cf1cf00",
+      "bytes": 10282
     },
     {
       "path": "references/nile/.agents/skills/scenario-inspiration/SKILL.md",
@@ -13792,6 +13822,11 @@
       "bytes": 4724
     },
     {
+      "path": "references/nile/.agents/skills/scenario-seedance/SKILL.md",
+      "sha256": "0040f62d65d5a243581c1badb5cc9d9157ba635a866996b1d0e882ab94143d8b",
+      "bytes": 13290
+    },
+    {
       "path": "references/nile/.agents/skills/scenario-seedance-drafts/SKILL.md",
       "sha256": "310f51490a13aa8bba4e53ff2101fd1ce70d972bf50496721a71d2edba4e7ff5",
       "bytes": 8604
@@ -13830,11 +13865,6 @@
       "path": "references/nile/.agents/skills/scenario-seedance-storyboard/references/video-prompt.md",
       "sha256": "f5f78b9431538cc7989f304311e5ee5c8ee805fd01a704889a8c4687382c16f4",
       "bytes": 6599
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario-seedance/SKILL.md",
-      "sha256": "0040f62d65d5a243581c1badb5cc9d9157ba635a866996b1d0e882ab94143d8b",
-      "bytes": 13290
     },
     {
       "path": "references/nile/.agents/skills/scenario-seedream/SKILL.md",
@@ -14662,6 +14692,11 @@
       "bytes": 5740
     },
     {
+      "path": "references/nile/.agents/skills/scenario-video/SKILL.md",
+      "sha256": "60e898dfa5d8897ed4002cbbe44846fe655ad036e48e666c8b75938c3ba83d3e",
+      "bytes": 17331
+    },
+    {
       "path": "references/nile/.agents/skills/scenario-video-ads/SKILL.md",
       "sha256": "fa399cecc1603aaf567ff2b7b586f25a646705579d60c238e022aa9dac0402aa",
       "bytes": 7036
@@ -14730,11 +14765,6 @@
       "path": "references/nile/.agents/skills/scenario-video-to-motion/SKILL.md",
       "sha256": "615129b818717627c4f4ae0b2cff221bb67c05f45db3758ea8b805b771ca820c",
       "bytes": 8136
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario-video/SKILL.md",
-      "sha256": "60e898dfa5d8897ed4002cbbe44846fe655ad036e48e666c8b75938c3ba83d3e",
-      "bytes": 17331
     },
     {
       "path": "references/nile/.agents/skills/scenario-vidu/SKILL.md",
@@ -15045,21 +15075,6 @@
       "path": "references/nile/.agents/skills/scenario-zbrush-stylized/references/sources.md",
       "sha256": "ae320e722d2ab0608b64f9b6daf38295d7ca59fe9e1d088bc3f1a41a1abf1405",
       "bytes": 12260
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario/SKILL.md",
-      "sha256": "d049dfe31f39338b0e3677552728ef9a59084a332c3bae1f05a5d6d2344e0bd1",
-      "bytes": 18368
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario/references/setup.md",
-      "sha256": "1083eb4165a815215064d26fa019bdd24540938f7831d48106dbb68ced0bf73e",
-      "bytes": 7580
-    },
-    {
-      "path": "references/nile/.agents/skills/scenario/references/shared-assets.md",
-      "sha256": "dfb7ff6f58ec61d7543e9b6c1d5f0325cc5bfd170b84a5aa85d7a25cc91e08b6",
-      "bytes": 6554
     },
     {
       "path": "references/nile/.agents/skills/shader-programming/SKILL.md",
@@ -15507,6 +15522,11 @@
       "bytes": 3643
     },
     {
+      "path": "references/nile/.agents/skills/threejs/SKILL.md",
+      "sha256": "00ff10e743aab0ffbf6f520ba3eab247b00b704059bbf8e1e854210d95974903",
+      "bytes": 1169
+    },
+    {
       "path": "references/nile/.agents/skills/threejs-animation/SKILL.md",
       "sha256": "b24dc96c7a854ab97fa797a8e20d6bf981f155dfc625fd1ef347042395b7754c",
       "bytes": 12557
@@ -15537,6 +15557,11 @@
       "bytes": 14032
     },
     {
+      "path": "references/nile/.agents/skills/threejs-materials/SKILL.md",
+      "sha256": "d5846d1b8254b903eacb3014486efbe331101518604b451098fd31989c3e7fe7",
+      "bytes": 13418
+    },
+    {
       "path": "references/nile/.agents/skills/threejs-materials-lighting/SKILL.md",
       "sha256": "1384f42a7b05571e2c6f22f98fe82084b3021f1900d01144ed01da86aa9aca01",
       "bytes": 9258
@@ -15545,11 +15570,6 @@
       "path": "references/nile/.agents/skills/threejs-materials-lighting/references/materials-lights-table.md",
       "sha256": "5f4f34d5955372f0330a64fcff5f365fa247e3d9c22f1061e0b90e0e2424a455",
       "bytes": 6455
-    },
-    {
-      "path": "references/nile/.agents/skills/threejs-materials/SKILL.md",
-      "sha256": "d5846d1b8254b903eacb3014486efbe331101518604b451098fd31989c3e7fe7",
-      "bytes": 13418
     },
     {
       "path": "references/nile/.agents/skills/threejs-postprocessing/SKILL.md",
@@ -15575,11 +15595,6 @@
       "path": "references/nile/.agents/skills/threejs-textures/SKILL.md",
       "sha256": "2a90ce70931e9b172fa5b70c13fd12e7b6f1600482d3ba0c73d95570fe728b65",
       "bytes": 13643
-    },
-    {
-      "path": "references/nile/.agents/skills/threejs/SKILL.md",
-      "sha256": "00ff10e743aab0ffbf6f520ba3eab247b00b704059bbf8e1e854210d95974903",
-      "bytes": 1169
     },
     {
       "path": "references/nile/.agents/skills/typeset/SKILL.md",
@@ -15732,14 +15747,14 @@
       "bytes": 511
     },
     {
-      "path": "references/nile/.agents/skills/xingchi-threejs-lighting/SKILL.md",
-      "sha256": "777875f7d6a75219d009ac69310772236231eec7cb57287c0509bb53e994af9d",
-      "bytes": 12027
-    },
-    {
       "path": "references/nile/.agents/skills/xingchi-threejs/SKILL.md",
       "sha256": "00ff10e743aab0ffbf6f520ba3eab247b00b704059bbf8e1e854210d95974903",
       "bytes": 1169
+    },
+    {
+      "path": "references/nile/.agents/skills/xingchi-threejs-lighting/SKILL.md",
+      "sha256": "777875f7d6a75219d009ac69310772236231eec7cb57287c0509bb53e994af9d",
+      "bytes": 12027
     },
     {
       "path": "references/nile/.agents/skills/xingchi-unity-quickstart/SKILL.md",
@@ -18407,11 +18422,6 @@
       "bytes": 2473
     },
     {
-      "path": "references/nile/cartoon-shorts-lab/sources/rea-video/docs/cases.md",
-      "sha256": "0dac6437ca25e83ca396488670f39da8ec4403fbbec2945934ddd5870afbb3bd",
-      "bytes": 6110
-    },
-    {
       "path": "references/nile/cartoon-shorts-lab/sources/rea-video/docs/cases/dual_role/report.md",
       "sha256": "22445ddc9a16718e61d3be425da4b774091f9b90b8bf41d698d2cdf3bc0af9fd",
       "bytes": 77961
@@ -18495,6 +18505,11 @@
       "path": "references/nile/cartoon-shorts-lab/sources/rea-video/docs/cases/v12/report.md",
       "sha256": "f4bb0d6945a17d7b2e5409753bd5642c08aead247508b453eaf1cc4b915de630",
       "bytes": 39136
+    },
+    {
+      "path": "references/nile/cartoon-shorts-lab/sources/rea-video/docs/cases.md",
+      "sha256": "0dac6437ca25e83ca396488670f39da8ec4403fbbec2945934ddd5870afbb3bd",
+      "bytes": 6110
     },
     {
       "path": "references/nile/cartoon-shorts-lab/sources/rea-video/docs/cli.md",
@@ -20417,6 +20432,56 @@
       "bytes": 4295
     },
     {
+      "path": "resources/rickstyle/RUNTIME.json",
+      "sha256": "b71894ac62bcc2c83dc622e4f4f5e50332dd99321372a662350aee9b15ef26cd",
+      "bytes": 1348
+    },
+    {
+      "path": "resources/rickstyle/SOURCES.json",
+      "sha256": "4755633691ff1896042daeca45bf389677a8d704fb1887280bde850fef8d9dc8",
+      "bytes": 3375
+    },
+    {
+      "path": "resources/rickstyle/upstream/LICENSE",
+      "sha256": "685afa70b148bf09e7158541c0cd9e1ebc1c434d77df5626f72749bb84fafa01",
+      "bytes": 1066
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/SKILL.md",
+      "sha256": "8159a90013b32569d945b63bf192c9a52db1dde9812adf743c87233ff59415ac",
+      "bytes": 13356
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/modes/v5-rickstyle.md",
+      "sha256": "301f3059c79769507ac941d8b92a78010ea29bc3ee50d42afc90f81499c0e30b",
+      "bytes": 18587
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/references/rickstyle-cinematography.md",
+      "sha256": "986ef46bd4f1a668b04239c8d5d6e4f90723e09c9026155e9675adab02dd1272",
+      "bytes": 13821
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/scripts/render_rickstyle.py",
+      "sha256": "23977e39c46fb65086cfe12f8645f4b55515daf3a9a63e1a807f4532abc3e5ce",
+      "bytes": 22295
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/templates/v5-rickstyle/rickstyle_kit.py",
+      "sha256": "ed34388fe4de93aa4617b6847a8f0f384fa5a7b97447e5a233f475f2e9a20ea9",
+      "bytes": 94754
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/templates/v5-rickstyle/rickstyle_textures.py",
+      "sha256": "03eeb4d2b9622d77e668af460c025cad1eca1017854dbcf14a78ec6feb90ae7b",
+      "bytes": 22918
+    },
+    {
+      "path": "resources/rickstyle/upstream/skills/grabityman/templates/v5-rickstyle/scene_rickstyle.py",
+      "sha256": "9b32845bc065ce541c315d6f5adb6fd5d7a58017818b43836e909bc6b4c34149",
+      "bytes": 7824
+    },
+    {
       "path": "scripts/captions.py",
       "sha256": "98f4c2065603a29ad8dfb149696af3fabf61ab4993b7dac8a7d74eb6127d78a1",
       "bytes": 2950
@@ -20432,24 +20497,34 @@
       "bytes": 1257
     },
     {
-      "path": "scripts/install.py",
-      "sha256": "cc4dadd8b58099a91f6aa07652823f1132c5ee952276519c47269dfa33d0510d",
-      "bytes": 2801
-    },
-    {
       "path": "scripts/new_project.py",
       "sha256": "98289511ba1bf7e9a3a1324c386b17df7338b77c003b8c3a920e1deb76d44c7c",
       "bytes": 2437
     },
     {
+      "path": "scripts/nile_cli.py",
+      "sha256": "a9ca54df3fec03ab72b6d14ba09d1cfc6abb7c35af8562f6f4042b7a5bf0432c",
+      "bytes": 19390
+    },
+    {
       "path": "scripts/reference.py",
-      "sha256": "86eea62b29573ff8aa4ae072fdaeffe5f3792eb44bd0430b7b8dd0d3be356857",
-      "bytes": 4338
+      "sha256": "330b887f442101b7a3e2614615118a9f4429a6502e545adef7fa0f0563c3355c",
+      "bytes": 4914
+    },
+    {
+      "path": "scripts/rickstyle.py",
+      "sha256": "bf123f1ed37e446ee19effa032f2ffe957933cd84c02a7f2d3af4018f3aa93ff",
+      "bytes": 10661
+    },
+    {
+      "path": "scripts/update_fetch.py",
+      "sha256": "6db1b40ef2f955135e34a26191a826ee9903d8fcb7c2e5983347fda0cdf753d9",
+      "bytes": 15443
     },
     {
       "path": "scripts/verify_compact.py",
-      "sha256": "368669c2030a3e4f39b40fcccd737b01624c3dea839cc34ed12e51b0eae2df13",
-      "bytes": 7346
+      "sha256": "fcd7e72f4a6b5b0ffe083e9a77bb27d6e9ff5bab7a2ace28d14b1fe32ffac4db",
+      "bytes": 17250
     },
     {
       "path": "scripts/verify_media.py",
@@ -20465,6 +20540,26 @@
       "path": "templates/blender/scene.py",
       "sha256": "5bba420701ce29b2ddb5dfc21c7600ef89330253f2874849ff6e56f92217fd8c",
       "bytes": 3267
+    },
+    {
+      "path": "templates/rickstyle/nile_compat.py",
+      "sha256": "74bb92a442e9173c86a3d740e212d7d17d1cd7d1253aa6a3cb5a04e31c0ed955",
+      "bytes": 8093
+    },
+    {
+      "path": "templates/rickstyle/rickstyle_kit.py",
+      "sha256": "9fea27de6bf666aee9a50efa7bf2c18906a96879a4201a20b261e9b2e694e068",
+      "bytes": 92650
+    },
+    {
+      "path": "templates/rickstyle/rickstyle_textures.py",
+      "sha256": "03eeb4d2b9622d77e668af460c025cad1eca1017854dbcf14a78ec6feb90ae7b",
+      "bytes": 22918
+    },
+    {
+      "path": "templates/rickstyle/scene_rickstyle.py",
+      "sha256": "9a841db49200c869f2d98f1eefceae72977d8f4325ed73dc92bf18d941d76bd0",
+      "bytes": 8530
     },
     {
       "path": "templates/shot-ledger.csv",

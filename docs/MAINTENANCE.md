@@ -10,10 +10,59 @@ Build a fresh candidate from that source folder:
 
 ```sh
 python3 -B /path/to/full-source/scripts/build_compact_distribution.py \
-  --output /path/to/new-candidate/nile-animator \
-  --archive /path/to/releases/nile-animator-compact.tar.gz
+  --output /path/to/new-candidate/nile-animator
 python3 -B /path/to/new-candidate/nile-animator/scripts/verify_compact.py
 ```
+
+The preserved builder's packaging templates include the reviewed npx-only
+entrypoint, documentation, Rickstyle source/runtime helpers and animated header.
+Keep those packaging inputs synchronized with reviewed compact-root changes.
+Before archiving a generated candidate, overlay the current reviewed surface and
+verify again. The overlay below preserves intentional removals, including retired
+installer files, and does not replace unrelated reference-library content.
+Do not run it against a working checkout or an unreviewed source folder.
+
+```sh
+python3 -B - /path/to/full-source /path/to/current/nile-animator \
+  /path/to/new-candidate/nile-animator \
+  /path/to/releases/nile-animator-compact.tar.gz <<'PY'
+import importlib.util
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+full_source, current, candidate, archive = [Path(p).resolve() for p in sys.argv[1:]]
+if current == candidate or candidate.is_relative_to(current) or (candidate / '.git').exists():
+    raise SystemExit('Use a separate generated candidate, outside the current checkout')
+for package in (current, candidate):
+    subprocess.run([sys.executable, '-B', str(package / 'scripts/verify_compact.py')], check=True)
+
+spec = importlib.util.spec_from_file_location(
+    'compact_builder', full_source / 'scripts/build_compact_distribution.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+for name in ['README.md', 'SKILL.md', 'AGENTS.md']:
+    shutil.copyfile(current / name, candidate / name)
+for name in ['docs', 'scripts', 'templates', 'resources', 'bin']:
+    destination = candidate / name
+    if destination.exists():
+        shutil.rmtree(destination)
+    shutil.copytree(current / name, destination)
+shutil.copyfile(current / 'manifests/install-route.json', candidate / 'manifests/install-route.json')
+# Remove only retired generated installer files in this separate candidate.
+for name in ['install.sh', 'scripts/install.py']:
+    (candidate / name).unlink(missing_ok=True)
+builder.seal(candidate)
+subprocess.run([sys.executable, '-B', str(candidate / 'scripts/verify_compact.py')], check=True)
+print(builder.create_archive(candidate, archive))
+PY
+```
+
+This creates the archive and checksum only after the reviewed header, assets and
+documentation have been sealed together. Compare their hashes in the candidate
+and extracted archive before publishing. Never reuse an earlier archive made
+before this overlay step.
 
 The builder checks source hashes, retains all indexed skill and method texts,
 supporting skill Markdown, small default Blender Python scripts and licence
@@ -28,12 +77,40 @@ at a working Git checkout: its default replacement behavior is for generated
 directories. The initial root conversion preserves the full source tree and
 does not alter the Git index or history.
 
-Publish the reviewed compact root through your normal Git workflow. Then upload
-the compact archive and matching sidecar to the same GitHub release using the
-exact names documented in README. A same-channel checksum checks corruption;
-it is not an independent signature. The default curl route follows the latest
-published release. Test npx and curl on a clean target after publication.
+Publish the reviewed compact root through the user's normal Git workflow.
+Nile has one supported installation route: `npx skills@1.10.1 add ...` in
+[INSTALL.md](INSTALL.md). There is no custom release-download installer.
+Archives remain optional source backups and integrity evidence; an extracted
+snapshot uses the same npx local-path command. Test the CLI from a clean,
+isolated project, then verify every copied payload file. A remote test before
+publication proves only the already published revision. Do not stage, commit or
+publish without the user's authorization.
 
 Do not rewrite history for this fix. Ordinary full-history clones retain the
 old source blobs; the checked Skills CLI uses a shallow clone. Users who need
-only the skill can use the bounded release-archive installer.
+only the skill can use the same Skills CLI route against a reviewed extracted compact snapshot.
+
+## Maintained regression checks
+
+Run from the preserved full source library, not the compact install:
+
+```sh
+python3 -B scripts/verify_package.py
+python3 -B -m unittest discover -s tests -v
+```
+
+The maintained suite includes native CLI success/error streams, physical-copy
+and enclosing-checkout guards, rollback and installation-identity cases;
+bounded verifier/acquisition cases; and deterministic archive regressions.
+Acquisition regressions use offline fixtures; namespace probes must not run a
+live npm/Git update. Keep tests outside the compact payload. Native acquisition
+currently requires Linux/Bubblewrap; Windows/macOS update behavior has not been
+certified. See [CLI.md](CLI.md) for precise limits and JSON/helper contracts.
+
+Release archives normalize gzip filename/time and tar owner, time and modes,
+with sorted entries. Identical payload content and executable bits yield
+identical archive bytes on the same Python/zlib toolchain, even when source
+mtimes and archive output names differ. This is not a cross-toolchain compressed
+byte guarantee. Archives reject symlinks and special nodes; retain launcher
+executability and verify every archived regular file against the sealed source.
+The 16 MiB archive cap does not describe npm/Git acquisition bandwidth.

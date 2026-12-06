@@ -1,0 +1,63 @@
+{
+  "repository": "https://github.com/Hatchuuuu/GrabityMan",
+  "commit": "3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "685afa70b148bf09e7158541c0cd9e1ebc1c434d77df5626f72749bb84fafa01",
+      "git_blob_sha": "4d7eaaf52a014bb8603355b5dc8611c576e9cd2c",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/LICENSE"
+    },
+    {
+      "path": "skills/grabityman/SKILL.md",
+      "bytes": 13356,
+      "sha256": "8159a90013b32569d945b63bf192c9a52db1dde9812adf743c87233ff59415ac",
+      "git_blob_sha": "5aff857a951c912e8cf5977010ff348cf3096761",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/SKILL.md"
+    },
+    {
+      "path": "skills/grabityman/modes/v5-rickstyle.md",
+      "bytes": 18587,
+      "sha256": "301f3059c79769507ac941d8b92a78010ea29bc3ee50d42afc90f81499c0e30b",
+      "git_blob_sha": "1881def8ee9947488c84860461e5c4b8fa17086d",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/modes/v5-rickstyle.md"
+    },
+    {
+      "path": "skills/grabityman/references/rickstyle-cinematography.md",
+      "bytes": 13821,
+      "sha256": "986ef46bd4f1a668b04239c8d5d6e4f90723e09c9026155e9675adab02dd1272",
+      "git_blob_sha": "67390be9f4516ecacccd317b0ff580417ad72f84",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/references/rickstyle-cinematography.md"
+    },
+    {
+      "path": "skills/grabityman/scripts/render_rickstyle.py",
+      "bytes": 22295,
+      "sha256": "23977e39c46fb65086cfe12f8645f4b55515daf3a9a63e1a807f4532abc3e5ce",
+      "git_blob_sha": "de4cbcd4abe27d9e5f9c48491055ea77d8d507eb",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/scripts/render_rickstyle.py"
+    },
+    {
+      "path": "skills/grabityman/templates/v5-rickstyle/rickstyle_kit.py",
+      "bytes": 94754,
+      "sha256": "ed34388fe4de93aa4617b6847a8f0f384fa5a7b97447e5a233f475f2e9a20ea9",
+      "git_blob_sha": "ef1c26b4e5d950a1c41530cc512d428b5d1baaf9",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/templates/v5-rickstyle/rickstyle_kit.py"
+    },
+    {
+      "path": "skills/grabityman/templates/v5-rickstyle/rickstyle_textures.py",
+      "bytes": 22918,
+      "sha256": "03eeb4d2b9622d77e668af460c025cad1eca1017854dbcf14a78ec6feb90ae7b",
+      "git_blob_sha": "8b00e09bbd340056d89d84fa405e2deaa04f39a0",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/templates/v5-rickstyle/rickstyle_textures.py"
+    },
+    {
+      "path": "skills/grabityman/templates/v5-rickstyle/scene_rickstyle.py",
+      "bytes": 7824,
+      "sha256": "9b32845bc065ce541c315d6f5adb6fd5d7a58017818b43836e909bc6b4c34149",
+      "git_blob_sha": "cc2e7df23943182111738e41c5192e20fb87dc50",
+      "url": "https://raw.githubusercontent.com/Hatchuuuu/GrabityMan/3ec8a3adef19c0ef9a2e7814ed2073703b5b2c1b/skills/grabityman/templates/v5-rickstyle/scene_rickstyle.py"
+    }
+  ]
+}
