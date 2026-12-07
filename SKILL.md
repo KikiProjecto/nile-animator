@@ -7,7 +7,8 @@ description: Produce verified 2D, 2.5D and real 3D animation with Nile's product
 
 This is the lightweight, installable guidance bundle. It contains Nile's core
 production workflow, 504 named skill entrypoints, 366 indexed Blender method
-entrypoints, supporting Markdown, default Blender Python helpers, source notices and original starter templates. It
+entrypoints, supporting Markdown, default Blender Python helpers, source notices,
+original starter templates and the complete 71-file user-provided Animated Shorts Kit. It
 does **not** include the 40-repository Blender source trees, large examples,
 media, large test fixtures, environments, models or renderer binaries. Those remain in
 the complete local source project and are not needed to read or route the method
@@ -47,6 +48,7 @@ the source for optional upstream examples and executable integration code.
 | Real mesh 3D / voxel / Minecraft | `skill:threejs-scene-setup`, `skill:threejs-animation`, `skill:minecraft` |
 | Blender scenes and animation | `blender`, `skill:blender-workflow`, `skill:blender-core`, then `docs/BLENDER.md` |
 | Rickstyle / GrabityMan V5 3D characters | `rickstyle`, then `rickstyle-mode` and `rickstyle-camera`; use `scripts/rickstyle.py` |
+| Animated Shorts Kit / 2D characters in 3D worlds | `animated-shorts`, then `shorts-workflow`, `shorts-camera`, `shorts-light`; use `scripts/animated_shorts.py` |
 | React / HTML film | `skill:remotion-create`, `skill:hyperframes`, `skill:hyperframes-cli` |
 | 2.5D / stickman | `cartoon`, `stickman`, `skill:directing-stickman-videos` |
 | Writing, acting, cameras | `creative`, `content`, `camera`, `craft3d` |
@@ -65,6 +67,13 @@ The bundled [native CLI](docs/CLI.md) exposes `explain`, `list`, `style`, `audio
 topic navigation and the existing production helpers. Its explicit `update`
 stages via the same npx route and verifies only this installed copy before
 replacement; it refuses local edits and retains a rollback backup.
+
+The [Animated Shorts route](docs/ANIMATED-SHORTS.md) includes every original guide,
+library, Lite/Full engine file, checker, template, tool and lockfile, with a pinned
+per-file inventory. The helper verifies it and scaffolds a fresh external project
+without installing dependencies. Current user requirements govern the upstream
+defaults. No licence grant accompanied this user-provided kit; local inclusion
+does not authorize publication or redistribution.
 
 ## Production contract
 

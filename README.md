@@ -27,8 +27,11 @@
 A compact agent skill for complete 2D, 2.5D and real 3D animation, narration,
 captions, sound and verified delivery. The repository root contains **504 named
 skill guides**, **366 indexed Blender method guides**, supporting Markdown,
-small Blender Python helpers, an executable Rickstyle kit, starter scenes and source notices. Renderers,
-models, media and full upstream source trees stay outside the install package.
+small Blender Python helpers, an executable Rickstyle kit, starter scenes and source notices.
+It also retains the complete **71-file Animated Shorts Kit**, including its
+Lite/Full source engine, guides, libraries, checkers, tools and lockfile.
+Renderers, dependencies, models, media and large upstream source libraries stay
+outside the install package.
 
 ## Install with npx
 
@@ -83,6 +86,8 @@ python3 -B scripts/reference.py read workflow
 python3 -B scripts/reference.py search blender
 python3 -B scripts/reference.py read skill:blender-core
 python3 -B scripts/reference.py read rickstyle
+python3 -B scripts/reference.py read animated-shorts
+python3 -B scripts/animated_shorts.py verify --json
 python3 -B scripts/doctor.py
 ```
 
@@ -95,6 +100,7 @@ install a renderer, authenticate an account or establish production readiness.
 - [Contents and limits](docs/CONTENTS.md)
 - [Blender guidance](docs/BLENDER.md)
 - [Rickstyle resources and proof rendering](docs/RICKSTYLE.md)
+- [Complete Animated Shorts Kit and portable scaffold](docs/ANIMATED-SHORTS.md)
 - [Rights and notices](docs/DISTRIBUTION.md)
 - [Refresh and release](docs/MAINTENANCE.md)
 

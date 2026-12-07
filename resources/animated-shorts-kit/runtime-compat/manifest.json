@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "react18-types-ts7",
+  "source_archive_sha256": "e743fd9a8c5d0126d7717a8abeb13798836972ce9fe666008098d5a3d73bb856",
+  "purpose": "Opt-in working-copy compatibility: match React18/Fiber8 type declarations and explicit TypeScript7 ambient globals",
+  "changes": [
+    "@types/react pinned18.3.32",
+    "@types/react-dom pinned18.3.7",
+    "compilerOptions.types=[node,react,react-dom]",
+    "compatible package-lock regenerated without lifecycle scripts"
+  ],
+  "files": {
+    "package.json": {
+      "original_path": "code/package.json",
+      "original_sha256": "5dcffa3857234b068508abf7c9796db89d21689f916e0ccd88815818a2100441",
+      "sha256": "9303434fa9c02612534a5bb68e4f8815c3086cfbb1f5964ef7b7273464ded641",
+      "bytes": 1133
+    },
+    "package-lock.json": {
+      "original_path": "code/package-lock.json",
+      "original_sha256": "31fc481b2593fa8a3b361f306a0db72967bac83ee3fe24776844424f40d2d70c",
+      "sha256": "84b16b8ac2b31e1e85e33c332bdbeb66c149878ae85631e8b4bb1e9f6648c7c0",
+      "bytes": 169354
+    },
+    "tsconfig.json": {
+      "original_path": "code/tsconfig.json",
+      "original_sha256": "55d9b3c6ba02c66ca473fee038f5a79baa527e87978eb5938e9d6fa7e655174a",
+      "sha256": "1062b9770a58f8be8247b224cdf0690c5e48edae2510b2d8edfa3b2c33608f3a",
+      "bytes": 282
+    }
+  },
+  "verified": [
+    "Complete example+engine TypeScript check passed",
+    "Original example gates passed: hard0 waived0 warnings0"
+  ],
+  "not_verified": [
+    "No full film rendered or audio/listening certification"
+  ]
+}

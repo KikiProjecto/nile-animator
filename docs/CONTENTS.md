@@ -21,3 +21,13 @@ The full source library is not duplicated in this package. Large upstream source
 trees, optional helper code and assets, test corpora, example media, renderer binaries, environments, weights,
 private state and process data are omitted. Counts describe indexed text
 entrypoints, not unique techniques, installed runtimes or certified tools.
+# Complete Animated Shorts Kit
+
+The [Animated Shorts guide](ANIMATED-SHORTS.md) routes to all 71 original files
+(781,758 bytes): eight production guides, 20-character/environment libraries,
+Lite and Full character variants, camera/staging/render engine, gates/checkers,
+tools, example, templates, platform launchers, package metadata and lockfile.
+They are pinned under `resources/animated-shorts-kit/source/`, with
+`manifest.json` and a user-provided provenance notice alongside. The portable
+`scripts/animated_shorts.py` verifies the full inventory, scaffolds an external
+project and explicitly checks an existing local runtime. It installs nothing.

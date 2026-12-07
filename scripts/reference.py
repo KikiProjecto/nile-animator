@@ -27,6 +27,14 @@ ALIASES = {
     'grabityman': 'docs/RICKSTYLE.md',
     'rickstyle-mode': 'resources/rickstyle/upstream/skills/grabityman/modes/v5-rickstyle.md',
     'rickstyle-camera': 'resources/rickstyle/upstream/skills/grabityman/references/rickstyle-cinematography.md',
+    'animated-shorts': 'docs/ANIMATED-SHORTS.md',
+    'shorts-original': 'resources/animated-shorts-kit/source/SKILL.md',
+    'shorts-workflow': 'resources/animated-shorts-kit/source/references/01_WORKFLOW.md',
+    'shorts-camera': 'resources/animated-shorts-kit/source/references/03_CAMERA_GRAMMAR.md',
+    'shorts-light': 'resources/animated-shorts-kit/source/references/08_PREMIUM_LIGHT.md',
+    'shorts-characters': 'resources/animated-shorts-kit/source/library/characters/CHARACTERS.md',
+    'shorts-environments': 'resources/animated-shorts-kit/source/library/environments/ENVIRONMENTS.md',
+    'shorts-code': 'resources/animated-shorts-kit/source/code/CODE_README.md',
     'effectcraft': 'docs/OPERATING.md',
     'video-references': 'references/nile/.agents/skills/rea-video/SKILL.md',
 }
@@ -79,6 +87,9 @@ def search(query, limit):
     for identifier, relative in ALIASES.items():
         if 'rickstyle' in relative.casefold() and needle in (identifier + ' rickstyle grabityman v5 blender toon character').casefold():
             hits.append((identifier, 'Rickstyle bundled route', relative))
+        elif ('shorts' in identifier and needle in
+              (identifier + ' animated shorts cartoon lite full characters environments camera story').casefold()):
+            hits.append((identifier, 'Animated Shorts bundled route', relative))
     for item in skills:
         text = ' '.join((item['slug'], item['category'], item['description'])).casefold()
         if needle in text:

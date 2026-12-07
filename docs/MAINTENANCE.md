@@ -16,6 +16,13 @@ python3 -B /path/to/new-candidate/nile-animator/scripts/verify_compact.py
 
 The preserved builder's packaging templates include the reviewed npx-only
 entrypoint, documentation, Rickstyle source/runtime helpers and animated header.
+Its `resources/animated-shorts-kit/` input retains all 71 original kit files,
+including code and lockfile, plus the source manifest and user-provided provenance
+notice. Its checked optional `runtime-compat/` overlay stays separate from the
+71 originals; preserve both its original-file bindings and its exact bytes.
+The maintained `animated_shorts.py` helper and discovery/docs templates
+are copied into every candidate. The builder checks complete inventory, sizes
+and hashes; a docs-only refresh must not replace the complete source resource.
 Keep those packaging inputs synchronized with reviewed compact-root changes.
 Before archiving a generated candidate, overlay the current reviewed surface and
 verify again. The overlay below preserves intentional removals, including retired

@@ -27,10 +27,12 @@ TOPICS = {
     'camera': ('camera', 'Camera staging, movement and composition'),
     'blender': ('blender', 'Blender methods and runtime prerequisites'),
     'effects': ('effects', 'Creative effects and isolated runtimes'),
+    'shorts': ('animated-shorts', 'Complete Animated Shorts Kit, Lite/Full and portable scaffold'),
 }
 HELPERS = {
     'doctor': 'doctor.py', 'verify': 'verify_compact.py',
     'new': 'new_project.py', 'rickstyle': 'rickstyle.py',
+    'animated-shorts': 'animated_shorts.py',
     'captions': 'captions.py', 'verify-media': 'verify_media.py',
 }
 TERMS = {
@@ -39,6 +41,7 @@ TERMS = {
     'camera': ('camera', 'cinematograph', 'staging'),
     'blender': ('blender',), 'effects': ('effect', 'particle', 'shader', 'fluid'),
     'workflow': ('workflow', 'director', 'production'),
+    'shorts': ('animated-shorts', 'shorts-', 'animated shorts'),
 }
 
 
@@ -78,6 +81,7 @@ def command_rows():
         ('read ROUTE', 'Read an alias, skill:slug, blender-method:id or bundled path'),
         *[(f'{name} [list|QUERY]', description) for name, (_, description) in TOPICS.items()],
         ('rickstyle [check|scaffold|preview]', 'Read guidance or explicitly run the 3D starter'),
+        ('animated-shorts [verify|scaffold|doctor|check]', 'Complete pinned kit, fresh project and explicit local checks'),
         ('captions [ARGS]', 'Read audio guidance or create SRT from measured word events'),
         ('new PATH [ARGS]', 'Create a fresh Three.js or Blender project'),
         ('doctor', 'Inspect local renderer and audio prerequisites'),

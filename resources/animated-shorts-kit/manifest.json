@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "name": "animated-shorts-kit",
+  "archive_filename": "animated-shorts-kit.zip",
+  "archive_sha256": "e743fd9a8c5d0126d7717a8abeb13798836972ce9fe666008098d5a3d73bb856",
+  "file_count": 71,
+  "payload_bytes": 781758,
+  "provenance": "User-provided local archive; complete unchanged original files. No upstream install script executed.",
+  "redistribution_license": "not supplied",
+  "instruction_precedence": "Current user, Nile and host instructions govern; upstream defaults, setup or publishing prompts do not authorize actions.",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 3805,
+      "sha256": "1064e3047e95a10ac39b56baf92df306b0be3b640f0c4062784be5ed6d19d422"
+    },
+    {
+      "path": "code/CODE_README.md",
+      "bytes": 2397,
+      "sha256": "6c613af656b311d48224243d4df0c1961f95a40fd43ff26a3928621b1f737ed7"
+    },
+    {
+      "path": "code/package-lock.json",
+      "bytes": 168581,
+      "sha256": "31fc481b2593fa8a3b361f306a0db72967bac83ee3fe24776844424f40d2d70c"
+    },
+    {
+      "path": "code/package.json",
+      "bytes": 1098,
+      "sha256": "5dcffa3857234b068508abf7c9796db89d21689f916e0ccd88815818a2100441"
+    },
+    {
+      "path": "code/remotion.config.ts",
+      "bytes": 1361,
+      "sha256": "a94b2f32994f40c3793ad277a0d9a2e0dd2e546d42c8e21076f96e586cadfd76"
+    },
+    {
+      "path": "code/render.bat",
+      "bytes": 1865,
+      "sha256": "364cf38cffaa9df02e6fe2512b8ff04178d90654897d9a5a888df68119c257bd"
+    },
+    {
+      "path": "code/render.command",
+      "bytes": 1781,
+      "sha256": "ab46ac916f206b39af9bded9cf66808cd921af3112a6b84552a372f4d53071e9"
+    },
+    {
+      "path": "code/src/Root.tsx",
+      "bytes": 445,
+      "sha256": "56cd93ff3debd4b575968433bdc907c3387e6034d00bbad5e0d1dd8d91c09ba2"
+    },
+    {
+      "path": "code/src/engine/VERSION",
+      "bytes": 3,
+      "sha256": "81db67b6a5702b9b68f0016f061c409bf3fb16d062fc854d1b424bb4e9c28c56"
+    },
+    {
+      "path": "code/src/engine/camera/camera.ts",
+      "bytes": 24879,
+      "sha256": "cbf85e315f770dc980b5faa0e4073f26f90393c94235e38a0e1d1c2a177c8059"
+    },
+    {
+      "path": "code/src/engine/camera/takes_api.ts",
+      "bytes": 2353,
+      "sha256": "38d3917184ab509a0cc4de24404ded3630038628ddbbc1e3dfeb9e0834aca0e5"
+    },
+    {
+      "path": "code/src/engine/chars/charparts.ts",
+      "bytes": 68631,
+      "sha256": "30b3860b3d5fcbcd31f09653ce39ee9749a2779d82d9511edaaeb5224f253d61"
+    },
+    {
+      "path": "code/src/engine/chars/faceLight.ts",
+      "bytes": 583,
+      "sha256": "83e6bc352954c271dec5c5db18801afbb08b93267db8bd84a7d3d63e57b4a9db"
+    },
+    {
+      "path": "code/src/engine/chars/rig.tsx",
+      "bytes": 29576,
+      "sha256": "8e259549ce310027a00668295baae18c77a588790b3d68c8448cd8dd9f18a1a8"
+    },
+    {
+      "path": "code/src/engine/chars_full/charparts.ts",
+      "bytes": 74705,
+      "sha256": "6a4360ddb7cf6c62ed46c87b5687274b04d7b230f42e251d4cfb38c0a92c4a0d"
+    },
+    {
+      "path": "code/src/engine/chars_full/faceLight.ts",
+      "bytes": 13454,
+      "sha256": "121b1a186769b2c9af723013b44b043a293c9730e3569e1c3385ddec38ebc820"
+    },
+    {
+      "path": "code/src/engine/chars_full/rig.tsx",
+      "bytes": 30870,
+      "sha256": "60d2986212ec6c1e7370f6ef9aa42b7f01ff754f8947aa2fed5a3226db785d42"
+    },
+    {
+      "path": "code/src/engine/check/check_framing.ts",
+      "bytes": 20598,
+      "sha256": "d7ac287e33ab32769a6b05bd04c28e0598503ec6cc00ef94eb881d3533c22cb5"
+    },
+    {
+      "path": "code/src/engine/check/check_logic.ts",
+      "bytes": 4634,
+      "sha256": "96d209586ebf0985b82445fe4e77edae240beaa48b6987f76045dc1d996d4949"
+    },
+    {
+      "path": "code/src/engine/check/gates.ts",
+      "bytes": 3958,
+      "sha256": "611c7af4fa4020cf8d6abea3e9d6ff8578a83ba43521bcd132fe3996d4d19bd6"
+    },
+    {
+      "path": "code/src/engine/core/clock.ts",
+      "bytes": 3325,
+      "sha256": "cf869b0e5e34e73127d1857782e4e6e4d249146f379c0c7a3a64edb544a1bc34"
+    },
+    {
+      "path": "code/src/engine/core/staging.ts",
+      "bytes": 3589,
+      "sha256": "4fd9dea218b9ec6631522fc8493a8648f894bd879b798e3a10e171caec1cccd6"
+    },
+    {
+      "path": "code/src/engine/kits/downtown/street.tsx",
+      "bytes": 19383,
+      "sha256": "4274418f478eeace1198ee16d420dee5f41364364e5654d8b044effbc1737d8d"
+    },
+    {
+      "path": "code/src/engine/kits/downtown/town.tsx",
+      "bytes": 27011,
+      "sha256": "deb2c339cd5f15f9faa22fcf86fffbf49f70ad3126d63fab7f62c3675ca7e048"
+    },
+    {
+      "path": "code/src/engine/kits/downtown/townData.ts",
+      "bytes": 7997,
+      "sha256": "01ebd8a7a78312874cc135887634a24c3cc5090c8705001a5df6f2c7de27fee2"
+    },
+    {
+      "path": "code/src/engine/kits/grocery/store.tsx",
+      "bytes": 44714,
+      "sha256": "ac10901f0b7c21743acd9c9e8b473faaaf86db57da6346b416de530765f00d8c"
+    },
+    {
+      "path": "code/src/engine/kits/streetcar/streetcar.tsx",
+      "bytes": 23392,
+      "sha256": "678b71e7eda336a7892161bc9d85b714650e1d6896b00a0e54cd7fc6af88ebc5"
+    },
+    {
+      "path": "code/src/engine/look/draw.ts",
+      "bytes": 36783,
+      "sha256": "504c68679d01a6f0a506708f61d8a77f98832b6b034795f5c716018b809fa051"
+    },
+    {
+      "path": "code/src/engine/look/ink.ts",
+      "bytes": 30958,
+      "sha256": "33a8b87208bd235a4cd5745c4aa8e47aed3ff380143984bc2df1a249839f596c"
+    },
+    {
+      "path": "code/src/engine/look/look.ts",
+      "bytes": 18948,
+      "sha256": "3240e6c4e56f5988d77554a173297c0c04a37e1e8f2c4085ece5383ad4ac2fda"
+    },
+    {
+      "path": "code/src/engine/look/premium.ts",
+      "bytes": 20744,
+      "sha256": "098e3bf1c480a433c865530da08914f0dc38b0d7d285fbc29c02ce82a472a778"
+    },
+    {
+      "path": "code/src/engine/render/Video.tsx",
+      "bytes": 17992,
+      "sha256": "a1102a2dfbcd8d449bf24ed9dc01a59c371e1a8f7d56897629c4d06d0c1d81f7"
+    },
+    {
+      "path": "code/src/engine/tools/align.py",
+      "bytes": 944,
+      "sha256": "fb381eaf256e4f42f45685989804fe144eb91ab6b578b301b106651d4036a668"
+    },
+    {
+      "path": "code/src/engine/tools/camdbg.ts",
+      "bytes": 338,
+      "sha256": "eaf3d1f6141cc26a534e1697f58bb31c7caa8a62653e1e235680697b50dfdd82"
+    },
+    {
+      "path": "code/src/engine/tools/estimate_timeline.py",
+      "bytes": 2542,
+      "sha256": "ca04f37f6cc5e74a1ec7a1329a25831e06490e846ac17c31aaeb4b79dcb6e9e8"
+    },
+    {
+      "path": "code/src/engine/tools/sbs.py",
+      "bytes": 606,
+      "sha256": "93d7aa982773d6e30ba9a1d36d6e19a9771f2bed3e6451705dd3b7690852da6b"
+    },
+    {
+      "path": "code/src/engine/tools/sheet.py",
+      "bytes": 2700,
+      "sha256": "be65c05fb39cafe1171dfb55313643a83eaf5c7c99956d8ff27cf10b9b97a17d"
+    },
+    {
+      "path": "code/src/engine/tools/stills.mjs",
+      "bytes": 1011,
+      "sha256": "29f6c26a08dafdb6ba9ca198688a84b8f231ce0aa500209d1e9cfc365acd59fa"
+    },
+    {
+      "path": "code/src/engine/tools/stills.sh",
+      "bytes": 780,
+      "sha256": "59271be02b01f94a04d7381d2d19e927d768028b2b1e274f09a5a8d1ece1a250"
+    },
+    {
+      "path": "code/src/engine/tools/timeline.py",
+      "bytes": 2935,
+      "sha256": "aa70029abd339e8b7c732799c8474590bac7c3163c5423501d1a04d9f6e6764c"
+    },
+    {
+      "path": "code/src/index.ts",
+      "bytes": 88,
+      "sha256": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6"
+    },
+    {
+      "path": "code/src/videos/01_example/ENGINE",
+      "bytes": 10,
+      "sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92"
+    },
+    {
+      "path": "code/src/videos/01_example/VERSION",
+      "bytes": 3,
+      "sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf"
+    },
+    {
+      "path": "code/src/videos/01_example/look.ts",
+      "bytes": 607,
+      "sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e"
+    },
+    {
+      "path": "code/src/videos/01_example/set.tsx",
+      "bytes": 938,
+      "sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b"
+    },
+    {
+      "path": "code/src/videos/01_example/solids.ts",
+      "bytes": 463,
+      "sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7"
+    },
+    {
+      "path": "code/src/videos/01_example/stage.ts",
+      "bytes": 1453,
+      "sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da"
+    },
+    {
+      "path": "code/src/videos/01_example/takes.ts",
+      "bytes": 859,
+      "sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba"
+    },
+    {
+      "path": "code/src/videos/01_example/timeline.ts",
+      "bytes": 821,
+      "sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332"
+    },
+    {
+      "path": "code/src/videos/01_example/tsconfig.json",
+      "bytes": 187,
+      "sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8"
+    },
+    {
+      "path": "code/src/videos/_template/ENGINE",
+      "bytes": 10,
+      "sha256": "f8a3e8554176f0bcbae48316a4ea43438a62c2b15046a483c93b73a88f8abc92"
+    },
+    {
+      "path": "code/src/videos/_template/VERSION",
+      "bytes": 3,
+      "sha256": "2d27fbdf4e8ca207afbfa388ca9172fbcc6c70e534af2476b3b704f87debadcf"
+    },
+    {
+      "path": "code/src/videos/_template/look.ts",
+      "bytes": 607,
+      "sha256": "0d9568aa392520add43d66be88f314e1a982ba6f09d167346b5b520eb7fdde6e"
+    },
+    {
+      "path": "code/src/videos/_template/set.tsx",
+      "bytes": 938,
+      "sha256": "369f50c81d6b084b400c0bc0b52c9601a86f79bb7f5e1bbdc5c5ee3e53bd225b"
+    },
+    {
+      "path": "code/src/videos/_template/solids.ts",
+      "bytes": 463,
+      "sha256": "4c83d68902ca28cbef1ba0206e435189a02aedf0e7004af0f3eb9803f58bb4a7"
+    },
+    {
+      "path": "code/src/videos/_template/stage.ts",
+      "bytes": 1453,
+      "sha256": "feff5d7e994c0b93a25f01af30d71b7abbefb2e892d6d686446aaae0425cb4da"
+    },
+    {
+      "path": "code/src/videos/_template/takes.ts",
+      "bytes": 859,
+      "sha256": "66fdc8aa49003f8a0acd211d3e7b2e5248c63ebe67b94c745a14a970262b0bba"
+    },
+    {
+      "path": "code/src/videos/_template/timeline.ts",
+      "bytes": 821,
+      "sha256": "dffc6019085b1994cc3d5d70682ad3c70f919e1cdad36fcf13028eb6af8cc332"
+    },
+    {
+      "path": "code/src/videos/_template/tsconfig.json",
+      "bytes": 187,
+      "sha256": "79d70db38b2efee8f8b17a4467540a1c12ccda7bf73b66bac9ff72885e05a3b8"
+    },
+    {
+      "path": "code/tsconfig.json",
+      "bytes": 163,
+      "sha256": "55d9b3c6ba02c66ca473fee038f5a79baa527e87978eb5938e9d6fa7e655174a"
+    },
+    {
+      "path": "library/characters/CHARACTERS.md",
+      "bytes": 4656,
+      "sha256": "daf7cc737a622e72fe856e866cd67390551cb18511e30b16e5f334872ef61ae3"
+    },
+    {
+      "path": "library/characters/characters.json",
+      "bytes": 5288,
+      "sha256": "8c7ed86becbbfb5c489b5f74c28f3cd7d9d6cf02196a0b2ec40c579a52640ffb"
+    },
+    {
+      "path": "library/environments/ENVIRONMENTS.md",
+      "bytes": 2425,
+      "sha256": "64c5b297128defb34fdd07f491cf1a6e1b52309561a6d5db9ab78fd157113c92"
+    },
+    {
+      "path": "references/01_WORKFLOW.md",
+      "bytes": 2413,
+      "sha256": "03d4dce899e2eb7b6343551a45e9c45a314e2e96b4553c8bb31c313859d829a0"
+    },
+    {
+      "path": "references/02_STORY_FORMULA.md",
+      "bytes": 1938,
+      "sha256": "ccf4b81cf1f034b304b9103deaf16ad4bc2bb18fc0efa077c7550392dd6716c9"
+    },
+    {
+      "path": "references/03_CAMERA_GRAMMAR.md",
+      "bytes": 10643,
+      "sha256": "71230e9f4c8fb6c13bd1ec8475b694427237d9d10cb68c5734890222139b809a"
+    },
+    {
+      "path": "references/04_SHAPE_GUIDE.md",
+      "bytes": 11311,
+      "sha256": "6c4125d80c3f711e846dbb01dd43bdbd71790c0efd1c80eff5c48cb46442367a"
+    },
+    {
+      "path": "references/05_AGENT_TEAM.md",
+      "bytes": 1809,
+      "sha256": "0e989c7bb297434ca83f548127c9bee75ef2072bce0ece6793d6f1c23009b7d0"
+    },
+    {
+      "path": "references/06_CHECKS.md",
+      "bytes": 1013,
+      "sha256": "b7537591d8958ef9e4e69bd2b66d789f4ce57b9f52b91d0fb8920cd743b900c7"
+    },
+    {
+      "path": "references/07_BASIC_LIGHT.md",
+      "bytes": 568,
+      "sha256": "ee9174a7f2569aa0345b4fc7dd49f327f349bd927ced64634d143d93a85581c2"
+    },
+    {
+      "path": "references/08_PREMIUM_LIGHT.md",
+      "bytes": 6492,
+      "sha256": "58c5108344e422d0d6e8833ad879a34eb8901ffe873d1ac8e52b11a7835f7100"
+    }
+  ]
+}

@@ -332,6 +332,49 @@ def verify(root=ROOT):
                 raise ValueError('Invalid Rickstyle file catalog')
             for row in rows:
                 indexed(row, prefix)
+        shorts = 'resources/animated-shorts-kit/'
+        if any(name.startswith(shorts) for name in actual_payload):
+            kit = catalog(shorts + 'manifest.json')
+            rows = kit['files']
+            if (kit.get('schema_version') != 1 or not isinstance(rows, list)
+                    or kit.get('archive_sha256') != 'e743fd9a8c5d0126d7717a8abeb13798836972ce9fe666008098d5a3d73bb856'
+                    or kit.get('file_count') != 71 or len(rows) != 71
+                    or kit.get('payload_bytes') != 781758
+                    or kit.get('redistribution_license') != 'not supplied'):
+                raise ValueError('Invalid Animated Shorts source inventory')
+            source_paths = set()
+            for row in rows:
+                name = indexed(row, shorts + 'source')
+                if name in source_paths or row.get('bytes') != actual[name].st_size:
+                    raise ValueError(f'Animated Shorts source inventory mismatch: {name}')
+                source_paths.add(name)
+            actual_sources = {name for name in actual_payload if name.startswith(shorts + 'source/')}
+            if (source_paths != actual_sources
+                    or sum(actual[name].st_size for name in source_paths) != 781758):
+                raise ValueError('Animated Shorts source inventory is incomplete or has extra files')
+            for name in ['scripts/animated_shorts.py', 'docs/ANIMATED-SHORTS.md', shorts + 'NOTICE.md']:
+                if name not in actual_payload:
+                    raise ValueError(f'Missing Animated Shorts integration: {name}')
+            overlay_prefix = shorts + 'runtime-compat/'
+            if any(name.startswith(overlay_prefix) for name in actual_payload):
+                overlay = catalog(overlay_prefix + 'manifest.json')
+                variants = overlay['files']
+                if (overlay.get('schema_version') != 1 or overlay.get('id') != 'react18-types-ts7'
+                        or overlay.get('source_archive_sha256') != kit['archive_sha256']
+                        or not isinstance(variants, dict)
+                        or set(variants) != {'package.json', 'package-lock.json', 'tsconfig.json'}):
+                    raise ValueError('Invalid Animated Shorts compatibility inventory')
+                originals = {row['path']: row['sha256'] for row in rows}
+                expected_overlay = {overlay_prefix + 'manifest.json'}
+                for filename, row in variants.items():
+                    name = indexed(dict(row, path=filename), overlay_prefix)
+                    if (row.get('original_path') != 'code/' + filename
+                            or row.get('original_sha256') != originals.get('code/' + filename)
+                            or row.get('bytes') != actual[name].st_size):
+                        raise ValueError(f'Animated Shorts compatibility original binding mismatch: {name}')
+                    expected_overlay.add(name)
+                if expected_overlay != {name for name in actual_payload if name.startswith(overlay_prefix)}:
+                    raise ValueError('Animated Shorts compatibility inventory mismatch')
         if not re.search(r'^name:\s*nile-animator\s*$', front, re.M):
             raise ValueError('SKILL.md must declare name nile-animator')
         access.unchanged(actual, directories)

@@ -190,3 +190,14 @@ The **16 MiB** limit applies to optional compressed release archives. It is not
 the npm/Git transfer limit; acquisition has the separate bounds above. A failed
 acquisition or check leaves the installed payload unchanged. Backups and stale
 locks follow the recovery rules above; do not edit an install while updating.
+# Animated Shorts commands
+
+`nile-animator shorts` reads the [complete kit guide](ANIMATED-SHORTS.md);
+`shorts list` and `search animated-shorts` discover its original guide/library
+routes. `nile-animator animated-shorts verify --json` verifies all 71 pinned files.
+Use `animated-shorts scaffold /absolute/work/film --story 02_my_short` to copy
+the complete source and make an editable story outside the install. `doctor`
+reports local prerequisites; `check --dry-run` describes the local gate command;
+explicit `check` executes the existing project-local checker and reports its real
+exit status. No command installs dependencies or runs the upstream launchers.
+The helper accepts `--json`; it emits structured results and errors.
