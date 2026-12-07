@@ -2,6 +2,7 @@
 """Verify bounded file integrity and expected indexes for a compact Nile install."""
 import argparse
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -20,6 +21,23 @@ MAX_DEPTH = 64
 READ_CHUNK = 1024 * 1024
 SAFE_DESCRIPTOR_ACCESS = (bool(getattr(os, 'O_NOFOLLOW', 0)) and os.open in os.supports_dir_fd
                           and os.stat in os.supports_dir_fd and os.scandir in os.supports_fd)
+TRUSTED_COMPANIONS = {}
+
+
+def trusted_companion(name):
+    """Load the invoking verifier's code, never code from the candidate root."""
+    if name in TRUSTED_COMPANIONS:
+        return TRUSTED_COMPANIONS[name]
+    folder = Path(__file__).resolve().parent
+    spec = importlib.util.spec_from_file_location('nile_verified_' + name, folder / (name + '.py'))
+    module = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, str(folder))
+    try:
+        spec.loader.exec_module(module)
+    finally:
+        sys.path.remove(str(folder))
+    TRUSTED_COMPANIONS[name] = module
+    return module
 
 
 def identity(info):
@@ -262,6 +280,39 @@ def verify(root=ROOT):
                 raise ValueError(f'Hash mismatch: {name[:160]}')
             verified[name] = value
 
+        graphics = 'GRAPHICS_QUALITY.md'
+        wrapper = '.agents/skills/nile-graphics-quality/SKILL.md'
+        if (verified.get(graphics) != 'c9f49c57c2176a1a384ebfad07d2092196c41142f56a11374b5623e60abce747'
+                or wrapper not in actual_payload):
+            raise ValueError('Mandatory graphics quality contract or skill wrapper missing/changed')
+
+        logical_verified = dict(verified)
+        theo_ids, theo_wrapper_paths = [], []
+        packed_index = 'resources/packed-library/index.json'
+        if packed_index in actual_payload:
+            packed_module = trusted_companion('packed_resources')
+            library = packed_module.PackedLibrary(root, packed_index)
+            library.verify()
+            for name, row in library.files.items():
+                if not name.startswith(('references/', 'resources/theo-catalog/')):
+                    raise ValueError('Unexpected packed logical namespace')
+                if name in actual_payload:
+                    raise ValueError('Ambiguous physical and packed reference: ' + name)
+                logical_verified[name] = row['sha256']
+            if (verified.get(packed_index) != 'd461208a2a671ea620777d83e8b57c646157acfc2feb6e8ad450d22cd01372e1'
+                    or len(library.files) != 3398 or library.logical_bytes != 46599420):
+                raise ValueError('Complete packed reference inventory identity mismatch')
+            theo = trusted_companion('theo_catalog')
+            theo_catalog = theo.Catalog(root, library)
+            theo_catalog.verify()
+            theo_ids = list(theo_catalog.resources)
+            for name in ['scripts/packed_resources.py', 'scripts/theo_catalog.py',
+                         'docs/THEO-CATALOG.md', 'docs/PACKED-REFERENCES.md']:
+                if name not in actual_payload:
+                    raise ValueError('Missing complete catalog component: ' + name)
+        elif 'resources/theo-catalog/registry.json' in actual_payload or 'docs/THEO-CATALOG.md' in actual_payload:
+            raise ValueError('Complete packed library is missing')
+
         def text(name):
             if name not in actual_payload:
                 raise ValueError(f'Missing authored or catalog file: {name}')
@@ -277,7 +328,7 @@ def verify(root=ROOT):
             if not isinstance(row, dict):
                 raise ValueError('Catalog file row must be an object')
             name = relative_name(str(PurePosixPath(prefix) / row['path']) if prefix else row['path']).as_posix()
-            if verified.get(name) != row['sha256']:
+            if logical_verified.get(name) != row['sha256']:
                 raise ValueError(f'Catalog hash mismatch: {name[:160]}')
             return name
 
@@ -297,7 +348,28 @@ def verify(root=ROOT):
             raise ValueError('Expected 366 unique Blender method entrypoints')
         for row in methods:
             indexed(row)
-        authored = ['SKILL.md', 'README.md', *sorted(name for name in actual_payload
+        if theo_ids:
+            extra = catalog('manifests/theo-skills.json')
+            extra_rows = extra.get('skills')
+            expected_wrappers = {'theo-skills', *('theo-' + name for name in theo_ids)}
+            if (extra.get('schema_version') != 1 or extra.get('named_entries') != 21
+                    or not isinstance(extra_rows, list) or len(extra_rows) != 21
+                    or {row.get('slug') for row in extra_rows} != expected_wrappers
+                    or expected_wrappers.intersection({row['slug'] for row in skill_rows})):
+                raise ValueError('Expected all 21 distinct physical Theo wrappers')
+            for row in extra_rows:
+                name = indexed(row)
+                if name != '.agents/skills/' + row['slug'] + '/SKILL.md':
+                    raise ValueError('Invalid Theo wrapper path')
+                if not re.search(r'^name:\s*' + re.escape(row['slug']) + r'\s*$', text(name), re.M):
+                    raise ValueError('Invalid Theo wrapper frontmatter')
+                if 'GRAPHICS_QUALITY.md' not in text(name):
+                    raise ValueError('Missing Theo graphics quality route')
+                theo_wrapper_paths.append(name)
+        for entrypoint in ['SKILL.md', 'AGENTS.md', wrapper]:
+            if graphics not in text(entrypoint):
+                raise ValueError(f'Missing mandatory graphics quality route: {entrypoint}')
+        authored = ['SKILL.md', 'README.md', 'AGENTS.md', graphics, wrapper, *theo_wrapper_paths, *sorted(name for name in actual_payload
                     if re.fullmatch(r'docs/[^/]+\.md', name))]
         for name in authored:
             body = re.sub(r'```.*?```', '', text(name), flags=re.S)
@@ -311,7 +383,7 @@ def verify(root=ROOT):
                 if not destination.is_relative_to(root):
                     raise ValueError(f'Broken authored link: {name} -> {target[:160]}')
                 relative = destination.relative_to(root).as_posix()
-                if relative not in actual and relative not in directories and relative != '.':
+                if relative not in actual and relative not in logical_verified and relative not in directories and relative != '.':
                     raise ValueError(f'Broken authored link: {name} -> {target[:160]}')
         front = text('SKILL.md')
         route = catalog('manifests/install-route.json')
@@ -375,6 +447,46 @@ def verify(root=ROOT):
                     expected_overlay.add(name)
                 if expected_overlay != {name for name in actual_payload if name.startswith(overlay_prefix)}:
                     raise ValueError('Animated Shorts compatibility inventory mismatch')
+        stickman = 'resources/stickman-whatif-studio/'
+        if any(name.startswith(stickman) for name in actual_payload):
+            for name, checksum in {
+                    'manifest.json': '5636f602933942963ed8bc2295f00ed0cafbf6f7fa81bb42022e1bbe127e2449',
+                    'embedded-manifest.json': 'da6c4bb886c537ce14df1e51d67d7cf5e86bed98039505628660cb8705f17223'}.items():
+                if verified.get(stickman + name) != checksum:
+                    raise ValueError(f'Stickman pinned manifest mismatch: {name}')
+            original = catalog(stickman + 'manifest.json')
+            embedded = catalog(stickman + 'embedded-manifest.json')
+            expected_resource = {stickman + name for name in ['manifest.json', 'embedded-manifest.json', 'NOTICE.md']}
+            for folder, rows, count, size in [
+                    ('source', original['files'], 6, 247587),
+                    ('embedded', [dict(row, path=name) for name, row in embedded['files'].items()], 16, 205926)]:
+                paths = set()
+                for row in rows:
+                    name = indexed(row, stickman + folder)
+                    if name in paths or row.get('bytes') != actual[name].st_size:
+                        raise ValueError('Stickman inventory size/duplicate mismatch')
+                    paths.add(name)
+                if len(paths) != count or sum(row['bytes'] for row in rows) != size:
+                    raise ValueError('Stickman complete inventory mismatch')
+                expected_resource.update(paths)
+            if expected_resource != {name for name in actual_payload if name.startswith(stickman)}:
+                raise ValueError('Stickman inventory missing files or has unexpected files')
+            guide_name = stickman + 'source/stickman_guide.md'
+            lines = access.read(guide_name, limit=300000, expected=actual[guide_name]).split(b'\n')
+            for name, row in embedded['files'].items():
+                line = row['guide_start_line']
+                if (type(line) is not int or not 1 <= line < len(lines) - 1
+                        or lines[line - 1] != f'`{name}`'.encode()
+                        or not re.fullmatch(rb'```[A-Za-z0-9_-]*', lines[line])):
+                    raise ValueError('Stickman guide filename/fence binding mismatch')
+                end = lines.index(b'```', line + 1)
+                body = b'\n'.join(lines[line + 1:end]) + b'\n'
+                derived_name = stickman + 'embedded/' + name
+                if body != access.read(derived_name, limit=300000, expected=actual[derived_name]):
+                    raise ValueError('Stickman guide body binding mismatch')
+            for name in ['scripts/stickman_whatif.py', 'docs/STICKMAN-WHATIF.md', stickman + 'NOTICE.md']:
+                if name not in actual_payload:
+                    raise ValueError(f'Missing Stickman integration: {name}')
         if not re.search(r'^name:\s*nile-animator\s*$', front, re.M):
             raise ValueError('SKILL.md must declare name nile-animator')
         access.unchanged(actual, directories)

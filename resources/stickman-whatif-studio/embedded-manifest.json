@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "guide_sha256": "5388ceb68d62d30d51cb8538ec33ea5975cb6ba6e1cf9937efd77ad62df928b2",
+  "derivation": "Exact documented fenced blocks, body plus one newline; data extraction only, no eval/exec",
+  "file_count": 16,
+  "payload_bytes": 205926,
+  "files": {
+    "kit/studio.py": {
+      "bytes": 80198,
+      "sha256": "a5344a81975942ebb4a6315675ff57219e76a2b915a20b551cd43cd96e46a2ef",
+      "guide_start_line": 180
+    },
+    "kit/chars.py": {
+      "bytes": 32691,
+      "sha256": "b52c6ed8a49bfc7ba3f03a243cc89dcbe3d40da9452f0e04fad7384e0901b7d2",
+      "guide_start_line": 1674
+    },
+    "kit/voice.py": {
+      "bytes": 9327,
+      "sha256": "94e93b8a51a0acc03f673e2c5a890608d699edb956c96a6b11a108fb687dd586",
+      "guide_start_line": 2287
+    },
+    "kit/render.py": {
+      "bytes": 3136,
+      "sha256": "fb8eb791fb8ffa3a7e843135cca92b84724669180c19793112ab297099dd53ca",
+      "guide_start_line": 2494
+    },
+    "kit/setup.py": {
+      "bytes": 8699,
+      "sha256": "64c56288856e8e1f133472b97c36a6a19806df9ae78b441bbbd902b1d3e0327b",
+      "guide_start_line": 2569
+    },
+    "kit/finish.py": {
+      "bytes": 7503,
+      "sha256": "4ebe3386a0e473a5e28595c782d3c7808c8f6082cb8b1c39457161f56d944089",
+      "guide_start_line": 2740
+    },
+    "kit/check.py": {
+      "bytes": 5988,
+      "sha256": "057fec3229d1b487812d75c1162601395d313088ffd8599c0b1836f3ec82aef5",
+      "guide_start_line": 2893
+    },
+    "kit/rater/rate_prep.py": {
+      "bytes": 9838,
+      "sha256": "8a5f4d98412b7e52b6b15c87172c64129c87254ac66a9a50abc67cb749f7bac8",
+      "guide_start_line": 2988
+    },
+    "kit/rater/RATER_PROMPT.md": {
+      "bytes": 7095,
+      "sha256": "a7005465ef7b6ef66501dbbb9a0d2953731444071535930173ffecced2c1c21e",
+      "guide_start_line": 3173
+    },
+    "examples/smoke/script.json": {
+      "bytes": 230,
+      "sha256": "437fc1f4f72e640580f891d4e27a537e4239d8fb2dc8042b47da11f5589d54a6",
+      "guide_start_line": 3287
+    },
+    "examples/smoke/cast.json": {
+      "bytes": 280,
+      "sha256": "fc710f73f3258d282d366b58091fdbfb03dc19ffbe8d734f0cb27f61b33b83bf",
+      "guide_start_line": 3294
+    },
+    "examples/smoke/scene.py": {
+      "bytes": 1091,
+      "sha256": "250f0c4a0c3add8e29fabfadb9fc23914a51ca80b4f4598fbe7f1bc7f5095308",
+      "guide_start_line": 3302
+    },
+    "examples/bridge/script.json": {
+      "bytes": 1901,
+      "sha256": "8a6e20ae3da2a55ebfe0668a0cc0e8fd489c915ce77fe5f599a2eb1b63f7a99c",
+      "guide_start_line": 3322
+    },
+    "examples/bridge/cast.json": {
+      "bytes": 1944,
+      "sha256": "9baa451a31d65e5bd108595d40232cae5584a3612c86aa76b15d11fb5d96c249",
+      "guide_start_line": 3388
+    },
+    "examples/bridge/scene.py": {
+      "bytes": 32974,
+      "sha256": "dcc14f35025728cf8ce6c1ae3a0c6db23437e177225607dddba3c09d59413ae6",
+      "guide_start_line": 3412
+    },
+    "examples/bridge/sources.md": {
+      "bytes": 3031,
+      "sha256": "d14ae8f9b7c4a9b72732bca10f25bd175851426a759ed94f17d8a5577ac72d86",
+      "guide_start_line": 3862
+    }
+  },
+  "python_syntax": "Parsed 10 Python sources without executing"
+}

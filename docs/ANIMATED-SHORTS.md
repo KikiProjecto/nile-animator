@@ -1,5 +1,10 @@
 # Animated Shorts Kit — complete local integration
 
+Read the mandatory [graphics quality contract](../GRAPHICS_QUALITY.md) before animation
+planning, production, delegation or review. Require individual per-asset shadows,
+grounded contacts, detailed graphics and expressive motion with bound per-shot
+still/motion evidence; unchecked required evidence blocks final acceptance.
+
 The complete user-provided kit is retained under
 [`resources/animated-shorts-kit/source/`](../resources/animated-shorts-kit/source/):
 all **71 original files, 781,758 bytes**, including the original skill, eight

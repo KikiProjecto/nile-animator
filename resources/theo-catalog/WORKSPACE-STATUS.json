@@ -1,0 +1,22 @@
+{
+  "source_preservation": "20 resources, 329 originals + 116 exact fenced bodies, 13,932,406 bytes; helper verified",
+  "method_review": "All 20 methods statically studied; technique metadata corrected, source-specific Nile adjustments documented; no upstream execution",
+  "source_security_review": "TroyHunt static source/helper/doc review accepted for inert preservation; original execution/production limits remain documented; portable pack acceptance pending",
+  "runtime_test": "Not performed; existing environments reused only on a later task",
+  "rendered_proof": "No film requested; not performed",
+  "listening": "Not performed",
+  "portable_integration": "Napoleon owns; final acceptance pending",
+  "source_images": "24 supplied JPEGs decoded and viewed on a contact sheet as references; no local motion/render proof",
+  "publication": "None",
+  "registry_sha256": "d274bd6178042d1967b42e6707c354dc6cfe728f8edaa48fb02bae4f80b9b7b4",
+  "workspace_acceptance": {
+    "tests_passed": 76,
+    "resources_scaffolded": 20,
+    "logical_files_compared": 445,
+    "validated_skills": 21,
+    "catalog_entries": 459,
+    "environment_roots_metadata_unchanged": 13,
+    "environment_entries": 74721,
+    "evidence": "/home/kiki/OpenBot/Shared/nile-theo-catalog-20261207/WORKSPACE-VERIFICATION.json"
+  }
+}

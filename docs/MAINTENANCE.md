@@ -24,6 +24,16 @@ The maintained `animated_shorts.py` helper and discovery/docs templates
 are copied into every candidate. The builder checks complete inventory, sizes
 and hashes; a docs-only refresh must not replace the complete source resource.
 Keep those packaging inputs synchronized with reviewed compact-root changes.
+The builder also includes the exact shared `GRAPHICS_QUALITY.md` contract and
+its portable local skill wrapper. Preserve the mandatory entrypoint links and
+per-shot evidence gates; the compact verifier refuses an omitted/changed contract.
+`resources/stickman-whatif-studio/` likewise preserves all six originals and
+sixteen exact guide extractions, their MIT notice and both pinned inventories.
+Keep `packaging/compact/scripts/stickman_whatif.py` and its route/discovery
+templates together; its helper reuses the existing atomic scaffold publication.
+The builder and independent compact verifier check this complete inventory and
+the guide bindings. Never replace it with a docs-only import or execute setup
+while refreshing the package.
 Before archiving a generated candidate, overlay the current reviewed surface and
 verify again. The overlay below preserves intentional removals, including retired
 installer files, and does not replace unrelated reference-library content.
@@ -32,7 +42,7 @@ Do not run it against a working checkout or an unreviewed source folder.
 ```sh
 python3 -B - /path/to/full-source /path/to/current/nile-animator \
   /path/to/new-candidate/nile-animator \
-  /path/to/releases/nile-animator-compact.tar.gz <<'PY'
+  /path/to/releases/nile-animator-compact.tar.xz <<'PY'
 import importlib.util
 from pathlib import Path
 import shutil
@@ -114,10 +124,27 @@ live npm/Git update. Keep tests outside the compact payload. Native acquisition
 currently requires Linux/Bubblewrap; Windows/macOS update behavior has not been
 certified. See [CLI.md](CLI.md) for precise limits and JSON/helper contracts.
 
-Release archives normalize gzip filename/time and tar owner, time and modes,
-with sorted entries. Identical payload content and executable bits yield
-identical archive bytes on the same Python/zlib toolchain, even when source
-mtimes and archive output names differ. This is not a cross-toolchain compressed
-byte guarantee. Archives reject symlinks and special nodes; retain launcher
+Release archives normalize gzip filename/time where applicable and tar owner,
+time and modes, with sorted entries. Identical payload content and executable
+bits yield identical archive bytes on the same Python/compression toolchain,
+even when source mtimes and archive output names differ. This is not a
+cross-toolchain compressed byte guarantee. Archives reject symlinks and special
+nodes; retain launcher
 executability and verify every archived regular file against the sealed source.
 The 16 MiB archive cap does not describe npm/Git acquisition bandwidth.
+
+## Complete Theo source and packed resources
+
+Preserve resources/theo-catalog/registry.json, all sources/ and derived/ raw inputs,
+METHODS.md and notices. Preserve resources/packed-library/index.json and data.xz
+together. The builder independently verifies every logical file and exact guide
+binding before copying the pack and removing only corresponding generated candidate
+physical duplicates. All original maintained inputs remain unchanged. Update the
+explicit index/registry pins only with a reviewed intentional source refresh.
+
+Use an additive `.tar.xz` backup for this complete catalog: deterministic XZ fits
+the unchanged 16 MiB cap. Existing `.tar.gz` creation remains supported and rejects
+outputs over the same cap. Installation and native update still use npx Skills;
+no archive extractor or acquisition mechanism changed. Keep raw files in a verified
+backup before converting generated supplementary physical paths to logical storage.
+See [packed access](PACKED-REFERENCES.md) for relative-link compatibility.

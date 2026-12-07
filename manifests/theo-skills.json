@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "named_entries": 21,
+  "skills": [
+    {
+      "slug": "theo-skills",
+      "path": ".agents/skills/theo-skills/SKILL.md",
+      "sha256": "a4236cfae44e85bd0fb23abb07b44a0cbdfacaa2212abfd6787e9db2b29f32cf",
+      "category": "Theo complete local resources",
+      "description": "Route the complete 20 user-supplied Theo kits and prompts, all original and embedded source, through Nile's exact inventories, safe inert helpers and graphics, soundtrack and final-file production gates.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-moment-reel",
+      "path": ".agents/skills/theo-moment-reel/SKILL.md",
+      "sha256": "86a47c0888233cd2b96bc3909d450c989a1c88ed4be66cfb9b685b37cd78d73d",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Moment Reel reference for a sourced sporting moment built around one visible turning point.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-story-video-studio",
+      "path": ".agents/skills/theo-story-video-studio/SKILL.md",
+      "sha256": "8eccfe1871f7b03a026dd2ca69fe66c4bd115808ace40aa378764b023edf0197",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Story Video Studio reference for character-led short stories using flat actors in modeled 3D environments.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-whatif-3d-studio",
+      "path": ".agents/skills/theo-whatif-3d-studio/SKILL.md",
+      "sha256": "b9bff1bbdf41bab45a45cc0e35ca05f35865646bfeb823415cb8fc0795202495",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned What-if 3D Studio reference for mechanism-first transformations: an ordinary start visibly becomes an engineered result.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-stickman-whatif-studio",
+      "path": ".agents/skills/theo-stickman-whatif-studio/SKILL.md",
+      "sha256": "3a967d75577aa85df4aceb6c3ba5cf6887f9c294d53d44217ccad8f28a308e31",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Stickman Story Studio reference for narrated what-if stories with cut-out characters in lit Blender sets.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-stickman-advanced",
+      "path": ".agents/skills/theo-stickman-advanced/SKILL.md",
+      "sha256": "1af40d06583a5c35336af81dccad291f26b91044f7db504df68c611e7ed0bf32",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Stickman Studio Advanced reference for more detailed cut-out-character stories with an authored Blender studio and a complete shoemaker example.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-explainer-reel-studio",
+      "path": ".agents/skills/theo-explainer-reel-studio/SKILL.md",
+      "sha256": "e52625cf46b87c4b197f0a4e5af324a1160f7fb4f7085958f27ce507b5f20abf",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Explainer Reel Studio reference for a calm lecture-style explanation with one usable point, a 2D presenter and word-timed cards, labels, code or numbers.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-ad-or-real",
+      "path": ".agents/skills/theo-ad-or-real/SKILL.md",
+      "sha256": "31d3a1603d7a900929bb632574d94ca0f1c39c1fb409cc4f69d5600e1e56e197",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Ad or real? reference for public-data triage for candidate video references before copying their format.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-dark-story-reels",
+      "path": ".agents/skills/theo-dark-story-reels/SKILL.md",
+      "sha256": "7b8072d74daef6c79867ddc561a1dd0871ac2bbec8b08ffda55d7fd67dfcf0dc",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Dark Story Reels reference for original short suspense stories told with procedural ink/comic imagery.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-science-shorts-studio",
+      "path": ".agents/skills/theo-science-shorts-studio/SKILL.md",
+      "sha256": "3a45181bac6b1b304998b8b8dd5c7697279af51b81654913cd2bce6cedb1f67c",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Science Shorts Studio reference for a visible science mechanism, with concrete scale/comparison and an understandable payoff.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-history-i-guess",
+      "path": ".agents/skills/theo-history-i-guess/SKILL.md",
+      "sha256": "c85990085f1f9d70cf4cda8fcb6637fb88b0a3b004aacfda7ed640fd33d8afc3",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned History, I Guess reference for original history explainers with maps, timelines, characters and an intentionally comic voice.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-riddle-studio",
+      "path": ".agents/skills/theo-riddle-studio/SKILL.md",
+      "sha256": "6d4fa9b8cfbc810d30dcb774924b7775dc9f3945220fbb90ad7d8abf3612f88f",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Riddle Studio reference for an original visual logic puzzle with an explicit model, reveal and solver evidence.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-perfect-loop",
+      "path": ".agents/skills/theo-perfect-loop/SKILL.md",
+      "sha256": "f44236e1253abb115044a0d9fd8d8d3c3e5a785d62d1e78bb5391b3e501396ff",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Perfect Loop reference for a designed visual cycle with deliberate anticipation, action and return to the starting state.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-fake-game-ad",
+      "path": ".agents/skills/theo-fake-game-ad/SKILL.md",
+      "sha256": "d1b446a2011b14d6bdc562a93944549fcf59c1e841418475f66c025a64c02083",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Fake Game Ad reference for an original game-like visual action sequence with a readable objective and payoff.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-popup-book-studio",
+      "path": ".agents/skills/theo-popup-book-studio/SKILL.md",
+      "sha256": "b3605e4d03490484e2fbd00622f79defc8b4b75d6f6c51f374e8df4cf79170ec",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Pop-up Book Studio reference for a paper-engineered 3D book reveal with depth, folds and physically motivated page turns.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-format-finder",
+      "path": ".agents/skills/theo-format-finder/SKILL.md",
+      "sha256": "a75298106587799a0df79eff640ca73a4c7af84e5f40037a03778d8e6a14c6d5",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Format Finder reference for find an honestly reproducible short-video format from public channel evidence.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-title-formulas",
+      "path": ".agents/skills/theo-title-formulas/SKILL.md",
+      "sha256": "2f78e87337180e913d34776c33781effe888d902f905cac608585ced3fde93fd",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned 3 title formulas that got new channels millions of views reference for truthful packaging of a video whose visible events are already known.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-old-problem-short",
+      "path": ".agents/skills/theo-old-problem-short/SKILL.md",
+      "sha256": "8fd86243b5c13281cc51dd3e6b78f0ddadae5678c480774e52ce5da4fccc366e",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Old Problem Shorts reference for a source-backed history of an everyday object, shown as a changing modeled desktop product.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-stick-figure-stories",
+      "path": ".agents/skills/theo-stick-figure-stories/SKILL.md",
+      "sha256": "761b97cce47de50a32e4630db03ab45f8d59c01c8fa2b1449a68a3391148a95e",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Stick Figure Stories reference for a contrast-of-traits story with expressive stick figures, one shared test and a three-act payoff.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-two-figures-one-job",
+      "path": ".agents/skills/theo-two-figures-one-job/SKILL.md",
+      "sha256": "874e4743ec96254301320d0f270d9ba4a5a2ec62224c583f7f5b2b6becda3acf",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Two Figures, One Job reference for two opposite working habits, one visible cumulative job, one continuous shot and a looping contrast.",
+      "access": "Inert complete reference; runtime and film unverified"
+    },
+    {
+      "slug": "theo-theo-prompt",
+      "path": ".agents/skills/theo-theo-prompt/SKILL.md",
+      "sha256": "0b426587d141d8433c9a312f646ea8405e290d4afb75d9cd200d2b52daf6e93a",
+      "category": "Theo complete local resources",
+      "description": "Use the complete pinned Theo Prompt reference for a fictional UGC-style product video with tightly controlled identity, product continuity and three time blocks.",
+      "access": "Inert complete reference; runtime and film unverified"
+    }
+  ]
+}

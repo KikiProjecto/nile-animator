@@ -37,6 +37,7 @@ PROCESS_COUNT = 64
 FILE_BYTES = 64 * 1024 * 1024
 OPEN_FILES = 128
 SANDBOX_VERIFIER = '/nile-trusted/scripts/verify_compact.py'
+TRUSTED_COMPANIONS = ('packed_resources.py', 'theo_catalog.py', 'animated_shorts.py')
 
 
 class BoundedReader:
@@ -227,8 +228,18 @@ def sandbox_command(command, verifier_path):
             args += ['--ro-bind', source, source]
     args += ['--ro-bind', str(helper), '/nile-update-fetch.py',
              '--dir', '/nile-trusted', '--dir', '/nile-trusted/scripts',
-             '--ro-bind', str(verifier), SANDBOX_VERIFIER,
-             '--size', str(DISK_BYTES), '--tmpfs', '/work',
+             '--ro-bind', str(verifier), SANDBOX_VERIFIER]
+    for name in TRUSTED_COMPANIONS:
+        companion = verifier.parent / name
+        try:
+            info = companion.lstat()
+        except FileNotFoundError:
+            continue
+        companion = _physical(companion)
+        if not stat.S_ISREG(info.st_mode):
+            raise ValueError('Trusted verifier companions must be regular physical files')
+        args += ['--ro-bind', str(companion), str(Path(SANDBOX_VERIFIER).parent / name)]
+    args += ['--size', str(DISK_BYTES), '--tmpfs', '/work',
              '--dir', '/work/home', '--dir', '/work/tmp', '--dir', '/work/npm-cache',
              '--dir', '/work/config', '--symlink', '/work/tmp', '/tmp',
              '--dir', '/var', '--symlink', '/work/tmp', '/var/tmp',

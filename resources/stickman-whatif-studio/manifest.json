@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "stickman-whatif-studio",
+  "archive": "stickman-whatif-studio.zip",
+  "archive_sha256": "b7a7629fc865c39922b118bb941baa3c7ec7f92f0f02d32727cf5de48d4a7bc9",
+  "file_count": 6,
+  "payload_bytes": 247587,
+  "license": "MIT",
+  "guide_sha256": "5388ceb68d62d30d51cb8538ec33ea5975cb6ba6e1cf9937efd77ad62df928b2",
+  "references": [
+    "https://x.com/theoardley/status/2129264097585689054",
+    "https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/",
+    "https://theoardley.orderly-oak.workers.dev/"
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1092,
+      "sha256": "b0c52a1e0fc8838cb81195618b86317948fe846fd6bca416560a545c34ada2f8"
+    },
+    {
+      "path": "PROOF.md",
+      "bytes": 3047,
+      "sha256": "a8e7533b9e84fda97b3a23a0c280ba6101b6c1ba6d0f65becb71189e75a9f114"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2828,
+      "sha256": "c47bf160dce6cee7407a56ba9bd8b258efd3b77269fc5b69a37541548537b988"
+    },
+    {
+      "path": "rater/RATER_PROMPT.md",
+      "bytes": 7095,
+      "sha256": "a7005465ef7b6ef66501dbbb9a0d2953731444071535930173ffecced2c1c21e"
+    },
+    {
+      "path": "rater/rate_prep.py",
+      "bytes": 10019,
+      "sha256": "2c1bdf8e79f538951de956905330017517dbe46da42ca3ce4a5d1ed56f8157cd"
+    },
+    {
+      "path": "stickman_guide.md",
+      "bytes": 223506,
+      "sha256": "5388ceb68d62d30d51cb8538ec33ea5975cb6ba6e1cf9937efd77ad62df928b2"
+    }
+  ]
+}

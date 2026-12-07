@@ -79,7 +79,10 @@ route, checks compact integrity, preserves a backup and updates only this instal
 Tables render through Glow when it is available; Markdown and JSON work without
 it. See [all commands, activation and update safeguards](docs/CLI.md).
 
-Ask the CLI agent to read [SKILL.md](SKILL.md). Then load only the selected route:
+Ask the CLI agent to read [SKILL.md](SKILL.md) and the mandatory
+[graphics quality contract](GRAPHICS_QUALITY.md). Require per-asset shadows,
+grounded animation and checked per-shot evidence before final acceptance.
+Then load only the selected route:
 
 ```sh
 python3 -B scripts/reference.py read workflow
@@ -88,6 +91,8 @@ python3 -B scripts/reference.py read skill:blender-core
 python3 -B scripts/reference.py read rickstyle
 python3 -B scripts/reference.py read animated-shorts
 python3 -B scripts/animated_shorts.py verify --json
+python3 -B scripts/reference.py read stickman-whatif
+python3 -B scripts/stickman_whatif.py verify
 python3 -B scripts/doctor.py
 ```
 
@@ -95,6 +100,12 @@ Supporting Markdown and default Blender scripts are included. Optional upstream
 assets, non-Blender runtime helpers and full source examples may still require
 the separately preserved full source library. A guide does not activate MCP,
 install a renderer, authenticate an account or establish production readiness.
+
+The [complete Stickman What-If kit](docs/STICKMAN-WHATIF.md) preserves all six
+original ZIP files and sixteen exact embedded files, including both rater
+variants and the supplied MIT notice. Its verify/scaffold/doctor helper keeps
+upstream setup and production instructions inert. Current Nile rules govern
+duration, natural voice, captions, soundtrack and final-file acceptance.
 
 - [Production contract](docs/OPERATING.md)
 - [Contents and limits](docs/CONTENTS.md)
@@ -108,3 +119,8 @@ The full local library is preserved separately at
 `~/Projects/nile-animator-full-source-20261205/` on the originating workstation.
 It is optional for routine skill installation. No repository or release is
 published by these files.
+
+The [complete Theo catalog](docs/THEO-CATALOG.md) adds all twenty supplied methods,
+fonts, assets, examples and exact embedded source. Read supplementary original
+links with the [packed reference reader](docs/PACKED-REFERENCES.md) or materialize
+a fresh external tree. The npx installation/update route and compact caps stay unchanged.

@@ -1,5 +1,10 @@
 # Rickstyle — bundled and executable
 
+Read the mandatory [graphics quality contract](../GRAPHICS_QUALITY.md) before animation
+planning, production, delegation or review. Require individual per-asset shadows,
+grounded contacts, detailed graphics and expressive motion with bound per-shot
+still/motion evidence; unchecked required evidence blocks final acceptance.
+
 Use this route for Rickstyle / GrabityMan V5: actual mesh-based Blender 3D,
 rounded white heads, capsule torsos, curved limbs, expressive face textures,
 PBR rooms, ink outlines and restrained practical-light glow. This is a starter

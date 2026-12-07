@@ -28,11 +28,15 @@ TOPICS = {
     'blender': ('blender', 'Blender methods and runtime prerequisites'),
     'effects': ('effects', 'Creative effects and isolated runtimes'),
     'shorts': ('animated-shorts', 'Complete Animated Shorts Kit, Lite/Full and portable scaffold'),
+    'whatif': ('stickman-whatif', 'Complete Stickman What-If source, guide extractions and inert scaffold'),
 }
 HELPERS = {
     'doctor': 'doctor.py', 'verify': 'verify_compact.py',
     'new': 'new_project.py', 'rickstyle': 'rickstyle.py',
     'animated-shorts': 'animated_shorts.py',
+    'stickman-whatif': 'stickman_whatif.py',
+    'theo': 'theo_catalog.py',
+    'references': 'reference.py',
     'captions': 'captions.py', 'verify-media': 'verify_media.py',
 }
 TERMS = {
@@ -42,6 +46,7 @@ TERMS = {
     'blender': ('blender',), 'effects': ('effect', 'particle', 'shader', 'fluid'),
     'workflow': ('workflow', 'director', 'production'),
     'shorts': ('animated-shorts', 'shorts-', 'animated shorts'),
+    'whatif': ('whatif', 'what-if', 'stickman-whatif'),
 }
 
 
@@ -76,12 +81,15 @@ def emit(markdown, args, data=None):
 def command_rows():
     return [
         ('explain', 'Explain the skill, limits and command groups'),
-        ('list [overview|skills|blender|routes|files]', 'Indexed tables; filter, paginate or use --all'),
+        ('list [overview|skills|blender|routes|files|logical]', 'Indexed tables; logical includes all packed original paths'),
         ('search WORD', 'Search skill and Blender catalogs'),
         ('read ROUTE', 'Read an alias, skill:slug, blender-method:id or bundled path'),
         *[(f'{name} [list|QUERY]', description) for name, (_, description) in TOPICS.items()],
         ('rickstyle [check|scaffold|preview]', 'Read guidance or explicitly run the 3D starter'),
         ('animated-shorts [verify|scaffold|doctor|check]', 'Complete pinned kit, fresh project and explicit local checks'),
+        ('stickman-whatif [verify|scaffold|doctor]', 'Complete pinned source, inert fresh project and read-only inspection'),
+        ('theo [list|read|verify|scaffold|doctor]', 'All 20 complete local Theo resources; no source execution'),
+        ('references [read|read-link|resolve-link|materialize]', 'Read logical references or make a fresh external physical tree'),
         ('captions [ARGS]', 'Read audio guidance or create SRT from measured word events'),
         ('new PATH [ARGS]', 'Create a fresh Three.js or Blender project'),
         ('doctor', 'Inspect local renderer and audio prerequisites'),
@@ -104,12 +112,22 @@ def catalog(kind, query='', topic=None):
     if kind in {'routes', 'all'}:
         rows.extend({'id': name, 'kind': 'route', 'description': name + ' guidance',
                      'path': path, 'status': 'bundled guide'} for name, path in reference.ALIASES.items())
+        if (ROOT / 'resources/theo-catalog/registry.json').is_file():
+            from theo_catalog import Catalog, RESOURCE
+            rows.extend({'id': 'theo:' + r['id'], 'kind': 'theo', 'description': r['title'] + ': ' + r['technique'],
+                         'path': 'packed:' + RESOURCE + '/' + r['files'][r['primary']]['path'],
+                         'status': 'complete reference; renderer untested'} for r in Catalog(ROOT).resources.values())
     if kind == 'files':
         seal = json.loads((ROOT / 'manifests/compact-files.json').read_text())
         rows = [{'id': r['path'], 'kind': 'file', 'description': str(r['bytes']) + ' bytes',
                  'path': r['path'], 'status': r['sha256']} for r in seal['files']]
         rows.append({'id': 'manifests/compact-files.json', 'kind': 'seal', 'description': 'Integrity index',
                      'path': 'manifests/compact-files.json', 'status': 'self excluded from seal'})
+    if kind == 'logical':
+        library = reference.packed_library()
+        rows = [{'id': name, 'kind': 'packed file', 'description': str(row['bytes']) + ' original bytes',
+                 'path': 'packed:' + name, 'status': row['sha256']}
+                for name, row in library.files.items()] if library is not None else []
     if topic:
         rows = [r for r in rows if any(t in (r['id'] + ' ' + r['description']).casefold() for t in TERMS[topic])]
     if query:
@@ -284,7 +302,7 @@ def make_parser():
         page_options(p)
         output_options(p)
     p = subs.add_parser('list', help='Browse every indexed guide or payload file')
-    p.add_argument('kind', nargs='?', choices=['overview', 'skills', 'blender', 'routes', 'files'], default='overview')
+    p.add_argument('kind', nargs='?', choices=['overview', 'skills', 'blender', 'routes', 'files', 'logical'], default='overview')
     page_options(p)
     output_options(p)
     p = subs.add_parser('search', help='Search every catalog')
@@ -311,9 +329,9 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     # Pass helper options exactly, including --help, to their existing parsers.
     if argv and argv[0] in HELPERS:
-        if len(argv) == 1 and argv[0] in {'rickstyle', 'captions'}:
+        if len(argv) == 1 and argv[0] in {'rickstyle', 'captions', 'theo'}:
             args = argparse.Namespace(json=False, render='auto')
-            return read('rickstyle' if argv[0] == 'rickstyle' else 'voice', args)
+            return read({'rickstyle': 'rickstyle', 'captions': 'voice', 'theo': 'theo'}[argv[0]], args)
         return subprocess.run([sys.executable, '-B', str(ROOT / 'scripts' / HELPERS[argv[0]]), *argv[1:]], check=False).returncode
     parser, subs = make_parser()
     args = None

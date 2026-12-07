@@ -77,6 +77,15 @@ Review the [update behavior and lock-file limits](CLI.md) before using it.
 An unpublished local change is not available from the remote update command.
 No automatic/background updater runs with Nile.
 
+Installations from before packed references validate the physical package seal;
+their verifier does not check the inner logical inventory. Keep the complete
+reviewed package together during a format upgrade, then run the new installed
+verifier to check every packed source. Do not replace individual verifier files
+or bypass an integrity refusal. A fresh project or agent scope using the same
+local-path npx command is also available; check that installation before retiring
+an older customized copy. Packed installations retain the normal native update
+route and verify staged data with the invoking installation's trusted helpers.
+
 ## Renderer and runtime prerequisites
 
 Installing Nile gives workflows, reference guides and small runnable helpers.

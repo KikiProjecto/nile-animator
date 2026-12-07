@@ -54,6 +54,10 @@ and verifier support is not certified; unsupported platforms fail closed.
 | `rickstyle check` | Check source hashes and local prerequisites | Local checks |
 | `rickstyle scaffold PATH` | Create a fresh 3D starter | Writes new project |
 | `rickstyle preview PATH` | Run project scripts and render proof PNGs | Explicit rendering |
+| `whatif`, `whatif list` | Browse the complete Stickman What-If source route | Read only |
+| `stickman-whatif verify` | Check all six originals and sixteen guide extractions | Read only |
+| `stickman-whatif scaffold PATH` | Copy complete source to a fresh external project | Writes new project, Linux atomic publication |
+| `stickman-whatif doctor [PATH]` | Inspect source/project metadata and PATH tools | Read only, no runtime probe |
 | `captions` | Open audio/timing guidance | Read only |
 | `captions ARGS` | Create SRT from measured word events | Writes new SRT |
 | `new PATH` | Create a Three.js/Blender starter | Writes new project |
@@ -201,3 +205,14 @@ reports local prerequisites; `check --dry-run` describes the local gate command;
 explicit `check` executes the existing project-local checker and reports its real
 exit status. No command installs dependencies or runs the upstream launchers.
 The helper accepts `--json`; it emits structured results and errors.
+
+## Complete catalog and logical reference access
+
+`theo list/read/verify/scaffold/doctor` covers all twenty complete resources.
+`read theo:RESOURCE` reads its original primary guide. `references read-link BASE
+TARGET` resolves a relative Markdown link; `references materialize PATH` creates
+a complete fresh external tree. See [Theo](THEO-CATALOG.md) and
+[packed references](PACKED-REFERENCES.md) for exact commands, write-platform limits
+and inert source boundaries. None installs dependencies or runs source code.
+
+Discover every packed original path and hash with `nile-animator list logical --all --json`.
