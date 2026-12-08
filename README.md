@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/nile-animator-icon.svg" width="112" height="112" alt="A grass-green hexagon gently moves while its two white-circle eyes glance and blink.">
+  <img src="docs/assets/nile-animator-icon.svg" width="112" height="112" alt="nile's icon">
 </div>
 
 <div align="center">
